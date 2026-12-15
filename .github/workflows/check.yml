@@ -1,0 +1,25 @@
+# Runs on every pull request: validates the data and makes sure the site builds.
+# A PR with a broken border (open ring, bad dates, missing source...) gets a red X with the exact error.
+name: Check data
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate data
+        run: npm run validate
+      - name: Unit tests
+        run: npm test
+      - name: Build atlas
+        run: npm run build

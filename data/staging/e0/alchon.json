@@ -1,0 +1,68 @@
+{
+  "id": "alchon",
+  "name": "Alchon Huns",
+  "color": "#2c3e50",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alchon_Huns",
+  "summary": "Hunnic rulers (Toramana, Mihirakula) who broke Gupta power in the north-west.",
+  "capitals": [
+    {
+      "name": "Sakala (Sialkot)",
+      "coordinates": [74.53, 32.49],
+      "from": 500,
+      "to": 530
+    },
+    {
+      "name": "Kapisa",
+      "coordinates": [69.28, 35.0],
+      "from": 470,
+      "to": 500
+    }
+  ],
+  "territories": [
+    {
+      "from": 470,
+      "to": 500,
+      "confidence": "low",
+      "note": "Kabul, Gandhara and Kashmir.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[67.8, 34.8], [69.5, 35.5], [71.6, 36.5], [73.5, 36.0], [75.5, 34.8], [75.6, 33.3], [75.0, 32.2], [73.5, 31.6], [72.0, 31.8], [71.0, 32.8], [69.5, 33.0], [68.0, 33.8], [67.8, 34.8]]]
+      }
+    },
+    {
+      "from": 500,
+      "to": 530,
+      "confidence": "low",
+      "note": "Toramana and Mihirakula push into Punjab, Rajasthan and Malwa (Eran).",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[67.8, 34.8], [69.5, 35.5], [71.6, 36.5], [73.5, 36.0], [75.5, 34.8], [76.5, 33.0], [77.3, 30.8], [77.5, 29.0], [77.6, 27.2], [78.5, 25.5], [78.6, 24.0], [77.5, 23.0], [75.5, 23.3], [74.2, 24.5], [73.0, 25.8], [71.5, 27.5], [70.5, 28.5], [70.5, 30.5], [71.0, 32.8], [69.5, 33.0], [68.0, 33.8], [67.8, 34.8]]]
+      }
+    },
+    {
+      "from": 530,
+      "to": 570,
+      "confidence": "low",
+      "note": "After defeat by Yashodharman (c. 528), back to Kashmir and Gandhara.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[67.8, 34.8], [69.5, 35.5], [71.6, 36.5], [73.5, 36.0], [75.5, 34.8], [75.6, 33.3], [75.0, 32.2], [73.5, 31.6], [72.0, 31.8], [71.0, 32.8], [69.5, 33.0], [68.0, 33.8], [67.8, 34.8]]]
+      }
+    }
+  ]
+}

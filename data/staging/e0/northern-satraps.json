@@ -1,0 +1,32 @@
+{
+  "id": "northern-satraps",
+  "name": "Northern Satraps of Mathura",
+  "color": "#cd6155",
+  "wikipedia": "https://en.wikipedia.org/wiki/Northern_Satraps",
+  "summary": "Indo-Scythian satraps ruling Mathura before the Kushan expansion.",
+  "capitals": [
+    {
+      "name": "Mathura",
+      "coordinates": [77.67, 27.49],
+      "from": 1,
+      "to": 60
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 60,
+      "confidence": "low",
+      "note": "Rajuvula and Sodasa at Mathura.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.8, 28.5], [78.5, 28.3], [78.6, 26.8], [77.5, 26.6], [76.8, 27.3], [76.8, 28.5]]]
+      }
+    }
+  ]
+}

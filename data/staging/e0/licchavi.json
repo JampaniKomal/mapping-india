@@ -1,0 +1,32 @@
+{
+  "id": "licchavi",
+  "name": "Licchavi Kingdom (Nepal)",
+  "color": "#a93226",
+  "wikipedia": "https://en.wikipedia.org/wiki/Licchavi_(kingdom)",
+  "summary": "Kingdom of the Kathmandu valley.",
+  "capitals": [
+    {
+      "name": "Kathmandu valley",
+      "coordinates": [85.32, 27.7],
+      "from": 400,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 400,
+      "to": 650,
+      "confidence": "medium",
+      "note": "Kathmandu valley and central Nepal.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[83.5, 28.3], [84.5, 28.6], [85.8, 28.3], [86.5, 27.8], [86.3, 27.5], [85.3, 27.4], [84.3, 27.55], [83.5, 27.8], [83.5, 28.3]]]
+      }
+    }
+  ]
+}

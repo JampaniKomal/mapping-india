@@ -1,0 +1,30 @@
+{
+  "loads on MapLibre 6.20.0": {
+    "pass": true,
+    "info": "14 states in 600 CE; refused: 0; errors: "
+  },
+  "snap to neighbour edge": {
+    "pass": true,
+    "info": "vertex 9 of chalukya → t48 edge; moved [74.6,13] → [75.532803506,12.937852594]; off the line by 3.48e-5°"
+  },
+  "undo / redo": {
+    "pass": true,
+    "info": "undo → [74.6,13], redo → [75.532803506,12.937852594]"
+  },
+  "insert vertex from midpoint": {
+    "pass": false,
+    "info": "12 → 12 vertices"
+  },
+  "saved file validates": {
+    "pass": true,
+    "info": "data/staging/e0/chalukya.json; new errors: none; lines changed: 1 of 48 after normalising format (2 before)"
+  },
+  "draw new polygon": {
+    "pass": true,
+    "info": "1 new polygon(s)"
+  },
+  "touch drag + snap (phone)": {
+    "pass": true,
+    "info": "off the line by 6.10e-5°; map centre after drag 80.000,21.206; errors: "
+  }
+}

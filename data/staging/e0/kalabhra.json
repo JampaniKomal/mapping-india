@@ -1,0 +1,40 @@
+{
+  "id": "kalabhra",
+  "name": "Kalabhras",
+  "color": "#808b96",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalabhra_dynasty",
+  "summary": "Little-known rulers who displaced the three crowned Tamil kings.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 300,
+      "to": 575,
+      "confidence": "low",
+      "note": "Tamil country (very uncertain).",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.9, 10.9], [77.2, 11.6], [78.2, 11.8], [78.8, 11.9], [79.6, 12.1], [80.3, 11.9], [80.3, 10.2], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9.0], [77.1, 9.6], [77.1, 10.2], [76.9, 10.9]]]
+      }
+    },
+    {
+      "from": 575,
+      "to": 590,
+      "confidence": "low",
+      "note": "Pandya country only, after the Pallavas take the Kaveri delta.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.1, 9.6], [77.5, 10.3], [78.3, 10.3], [78.8, 10.2], [79.3, 10.0], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9.0], [77.1, 9.6]]]
+      }
+    }
+  ]
+}

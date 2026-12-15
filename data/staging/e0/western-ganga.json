@@ -1,0 +1,38 @@
+{
+  "id": "western-ganga",
+  "name": "Western Ganga Dynasty",
+  "color": "#f5b041",
+  "wikipedia": "https://en.wikipedia.org/wiki/Western_Ganga_dynasty",
+  "summary": "Rulers of Gangavadi in southern Karnataka.",
+  "capitals": [
+    {
+      "name": "Talakad",
+      "coordinates": [77.03, 12.19],
+      "from": 390,
+      "to": 650
+    },
+    {
+      "name": "Kolar",
+      "coordinates": [78.13, 13.14],
+      "from": 350,
+      "to": 390
+    }
+  ],
+  "territories": [
+    {
+      "from": 350,
+      "to": 650,
+      "confidence": "medium",
+      "note": "Gangavadi (southern Karnataka).",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[75.5, 13.2], [76.2, 13.6], [77.5, 13.8], [78.6, 13.5], [78.5, 12.6], [78.0, 11.9], [77.2, 11.6], [76.4, 11.8], [75.6, 12.4], [75.5, 13.2]]]
+      }
+    }
+  ]
+}

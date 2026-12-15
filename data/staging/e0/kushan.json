@@ -1,0 +1,95 @@
+{
+  "id": "kushan",
+  "name": "Kushan Empire",
+  "color": "#c0392b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kushan_Empire",
+  "summary": "Yuezhi-descended empire from Bactria; under Kanishka it reached the middle Ganga plain.",
+  "capitals": [
+    {
+      "name": "Bagram (Kapisa)",
+      "coordinates": [69.28, 35.0],
+      "from": 1,
+      "to": 110
+    },
+    {
+      "name": "Purushapura (Peshawar)",
+      "coordinates": [71.58, 34.01],
+      "from": 110,
+      "to": 230
+    },
+    {
+      "name": "Mathura",
+      "coordinates": [77.67, 27.49],
+      "from": 110,
+      "to": 230
+    },
+    {
+      "name": "Taxila",
+      "coordinates": [72.83, 33.75],
+      "from": 230,
+      "to": 350
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 60,
+      "confidence": "low",
+      "note": "Kujula Kadphises unites the Yuezhi in Bactria.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[65.5, 36.0], [66.0, 37.4], [67.3, 37.6], [69.0, 37.4], [70.8, 38.0], [71.6, 37.0], [70.8, 36.0], [69.5, 35.3], [67.8, 35.2], [65.5, 36.0]]]
+      }
+    },
+    {
+      "from": 60,
+      "to": 110,
+      "confidence": "medium",
+      "note": "Kujula and Vima Kadphises take Kabul, Gandhara, Punjab and Mathura.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[65.5, 36.0], [66.0, 37.4], [67.3, 37.6], [69.0, 37.4], [70.8, 38.0], [71.6, 37.0], [73.5, 36.0], [75.5, 34.8], [76.5, 33.0], [77.3, 30.8], [78.5, 28.3], [78.6, 26.8], [77.5, 26.6], [76.0, 27.8], [74.0, 29.5], [72.5, 30.3], [71.3, 31.0], [70.2, 32.5], [69.0, 33.0], [67.5, 33.5], [66.5, 34.5], [65.8, 35.2], [65.5, 36.0]]]
+      }
+    },
+    {
+      "from": 110,
+      "to": 230,
+      "confidence": "medium",
+      "note": "Kanishka and Huvishka: peak extent to Varanasi; inscriptions at Mathura, Sarnath, Sui Vihar.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[65.5, 36.0], [66.0, 37.4], [67.3, 37.6], [69.0, 37.4], [70.8, 38.0], [71.6, 37.0], [73.5, 36.0], [75.5, 34.8], [76.5, 33.0], [77.5, 31.0], [79.5, 29.6], [81.0, 28.6], [83.0, 27.5], [83.8, 26.0], [83.0, 25.0], [81.5, 25.0], [80.0, 25.5], [78.5, 25.3], [77.0, 25.5], [75.8, 26.3], [74.5, 27.5], [73.0, 28.5], [71.0, 27.8], [69.6, 27.0], [68.9, 27.9], [68.5, 29.5], [67.5, 31.0], [67.3, 33.0], [66.5, 34.5], [65.8, 35.2], [65.5, 36.0]]]
+      }
+    },
+    {
+      "from": 230,
+      "to": 350,
+      "confidence": "low",
+      "note": "Later Kushans, reduced to Punjab after Sasanian conquest of Bactria.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[71.8, 34.3], [73.5, 34.6], [75.0, 33.5], [76.5, 32.2], [77.3, 30.5], [76.5, 29.3], [74.5, 29.6], [72.5, 30.0], [71.3, 31.0], [71.0, 32.8], [71.8, 34.3]]]
+      }
+    }
+  ]
+}

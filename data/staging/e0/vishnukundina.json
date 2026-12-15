@@ -1,0 +1,32 @@
+{
+  "id": "vishnukundina",
+  "name": "Vishnukundina Dynasty",
+  "color": "#a04000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vishnukundina_dynasty",
+  "summary": "Deccan dynasty of Telangana and coastal Andhra.",
+  "capitals": [
+    {
+      "name": "Indrapalanagara",
+      "coordinates": [79.2, 17.2],
+      "from": 420,
+      "to": 624
+    }
+  ],
+  "territories": [
+    {
+      "from": 420,
+      "to": 624,
+      "confidence": "low",
+      "note": "Telangana and the Krishna-Godavari region.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.8, 16.8], [78.5, 18.0], [80.0, 18.5], [81.5, 18.3], [82.5, 17.8], [83.0, 16.5], [81.5, 15.4], [80.6, 15.8], [80.0, 15.5], [78.8, 15.8], [77.8, 16.8]]]
+      }
+    }
+  ]
+}

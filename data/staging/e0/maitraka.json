@@ -1,0 +1,32 @@
+{
+  "id": "maitraka",
+  "name": "Maitraka Dynasty",
+  "color": "#5dade2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maitraka_dynasty",
+  "summary": "Rulers of Valabhi, first as Gupta feudatories, later independent.",
+  "capitals": [
+    {
+      "name": "Valabhi",
+      "coordinates": [71.88, 21.89],
+      "from": 475,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 475,
+      "to": 650,
+      "confidence": "medium",
+      "note": "Saurashtra and much of Gujarat.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[68.0, 23.0], [68.6, 24.0], [70.5, 24.3], [72.3, 24.5], [73.6, 23.8], [74.0, 22.5], [73.6, 21.0], [72.6, 20.0], [70.5, 20.3], [68.5, 21.6], [68.0, 23.0]]]
+      }
+    }
+  ]
+}

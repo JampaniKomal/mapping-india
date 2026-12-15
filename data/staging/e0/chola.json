@@ -1,0 +1,38 @@
+{
+  "id": "chola",
+  "name": "Early Cholas",
+  "color": "#922b21",
+  "wikipedia": "https://en.wikipedia.org/wiki/Early_Cholas",
+  "summary": "Sangam-age Cholas of the Kaveri delta (Karikala).",
+  "capitals": [
+    {
+      "name": "Uraiyur",
+      "coordinates": [78.68, 10.82],
+      "from": 1,
+      "to": 300
+    },
+    {
+      "name": "Kaveripattinam (Puhar)",
+      "coordinates": [79.85, 11.15],
+      "from": 1,
+      "to": 300
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 300,
+      "confidence": "low",
+      "note": "Kaveri delta.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[78.3, 10.3], [78.2, 11.3], [78.8, 11.8], [79.5, 12.0], [80.3, 11.8], [80.3, 10.2], [79.3, 10.0], [78.8, 10.2], [78.3, 10.3]]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+out/
+site/data/atlas.json
+.DS_Store
+# spike outputs (regenerate with the spike scripts)
+spikes/*/shots/
+spikes/gl/e0.topo.json
+# local Claude settings
+.claude/settings.local.json

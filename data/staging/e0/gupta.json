@@ -1,0 +1,113 @@
+{
+  "id": "gupta",
+  "name": "Gupta Empire",
+  "color": "#d4ac0d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gupta_Empire",
+  "summary": "Classical-age empire of north India, from Magadha to Gujarat at its peak.",
+  "capitals": [
+    {
+      "name": "Pataliputra",
+      "coordinates": [85.14, 25.61],
+      "from": 320,
+      "to": 550
+    },
+    {
+      "name": "Ujjayini (Ujjain)",
+      "coordinates": [75.78, 23.18],
+      "from": 405,
+      "to": 467
+    }
+  ],
+  "territories": [
+    {
+      "from": 320,
+      "to": 335,
+      "confidence": "medium",
+      "note": "Chandragupta I: Magadha, Prayaga, Saketa.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[81.3, 25.0], [81.5, 26.5], [82.5, 27.3], [84.0, 27.3], [85.5, 26.7], [87.3, 26.4], [87.8, 25.3], [87.0, 24.3], [85.5, 24.0], [84.0, 24.3], [82.5, 24.6], [81.3, 25.0]]]
+      }
+    },
+    {
+      "from": 335,
+      "to": 375,
+      "confidence": "medium",
+      "note": "Samudragupta: direct rule over the Ganga plain; tributaries beyond.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.2, 30.0], [78.0, 30.2], [79.5, 29.4], [81.0, 28.6], [83.0, 27.5], [84.5, 27.2], [86.0, 26.7], [88.0, 26.4], [89.3, 26.0], [89.5, 24.5], [88.6, 23.0], [87.3, 22.6], [86.0, 23.5], [84.5, 23.8], [82.5, 24.2], [80.5, 24.0], [78.8, 24.0], [77.5, 25.8], [76.5, 27.0], [76.2, 28.5], [77.2, 30.0]]]
+      }
+    },
+    {
+      "from": 375,
+      "to": 405,
+      "confidence": "medium",
+      "note": "Chandragupta II takes eastern Malwa.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.2, 30.0], [78.0, 30.2], [79.5, 29.4], [81.0, 28.6], [83.0, 27.5], [84.5, 27.2], [86.0, 26.7], [88.0, 26.4], [89.3, 26.0], [89.5, 24.5], [88.6, 23.0], [87.3, 22.6], [86.0, 23.5], [84.5, 23.8], [82.5, 24.2], [80.5, 23.8], [79.0, 23.0], [77.5, 22.8], [76.5, 23.5], [76.5, 25.0], [76.0, 27.0], [76.2, 28.5], [77.2, 30.0]]]
+      }
+    },
+    {
+      "from": 405,
+      "to": 467,
+      "confidence": "medium",
+      "note": "Peak: Western Satraps conquered; Gujarat, Malwa and Bengal held.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[75.5, 30.5], [77.3, 30.8], [78.0, 30.2], [79.5, 29.4], [81.0, 28.6], [83.0, 27.5], [84.5, 27.2], [86.0, 26.7], [88.0, 26.4], [89.5, 26.2], [90.5, 25.5], [90.5, 24.0], [89.5, 22.0], [87.5, 21.5], [86.0, 22.5], [84.0, 23.0], [82.0, 22.8], [79.5, 22.8], [77.5, 22.6], [75.0, 22.2], [73.6, 21.0], [72.6, 20.0], [70.5, 20.3], [68.5, 21.6], [68.0, 23.0], [68.6, 24.3], [70.5, 24.6], [72.3, 25.5], [73.5, 27.0], [74.0, 28.5], [75.5, 30.5]]]
+      }
+    },
+    {
+      "from": 467,
+      "to": 500,
+      "confidence": "low",
+      "note": "After Skandagupta: Gujarat and the north-west slip away.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.3, 30.2], [78.0, 30.2], [79.5, 29.4], [81.0, 28.6], [83.0, 27.5], [84.5, 27.2], [86.0, 26.7], [88.0, 26.4], [89.5, 26.2], [90.5, 25.5], [90.5, 24.0], [89.5, 22.0], [87.5, 21.5], [86.0, 22.5], [84.0, 23.0], [82.0, 22.8], [79.5, 22.8], [77.5, 22.8], [76.0, 23.5], [76.5, 25.5], [76.5, 28.0], [77.3, 30.2]]]
+      }
+    },
+    {
+      "from": 500,
+      "to": 550,
+      "confidence": "low",
+      "note": "Reduced to Magadha, eastern UP and parts of Bengal.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.0, 25.3], [80.5, 27.3], [82.5, 27.4], [84.5, 27.2], [86.0, 26.7], [88.0, 26.4], [89.5, 26.2], [90.0, 25.0], [89.5, 22.5], [88.0, 21.7], [86.5, 22.5], [85.0, 23.5], [83.0, 24.0], [81.5, 24.6], [80.0, 25.3]]]
+      }
+    }
+  ]
+}

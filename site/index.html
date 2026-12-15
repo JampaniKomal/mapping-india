@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapping India</title>
+  <meta name="description" content="An open, year-by-year map of who ruled where in South Asia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map" aria-label="Map of South Asia"></div>
+
+  <header class="card title-card">
+    <h1>Mapping India</h1>
+    <button class="about-btn" id="aboutBtn" aria-haspopup="dialog" aria-controls="about" title="About this map">
+      <span aria-hidden="true">i</span><span class="sr">About this map</span>
+    </button>
+  </header>
+
+  <!-- About / disclaimer. Final wording comes from docs/research/POLICY.md. -->
+  <dialog class="about" id="about" aria-labelledby="aboutTitle">
+    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+    <h2 id="aboutTitle">About this map</h2>
+    <div id="aboutBody">
+      <p>Mapping India shows, year by year from 1&nbsp;CE to 1947, which states held which land in the Indian subcontinent. It is an open project: anyone can check the sources and suggest a correction.</p>
+      <h3>Borders are approximate</h3>
+      <p>Pre-modern states rarely had fixed, surveyed borders. Each shape is a reconstruction from published scholarship and is marked with a confidence level. Faint and dashed shapes are the least certain. Dates are often approximate too.</p>
+      <h3>Not official boundaries</h3>
+      <p>This is a historical map. It shows no present-day borders and makes no claim about any present-day boundary or territory. For official boundaries of any country, refer to that country's government survey maps.</p>
+      <h3>Sources and corrections</h3>
+      <p>Every shape lists its sources. Select a state to see them, report a mistake or edit the border.</p>
+      <h3>Credits</h3>
+      <p id="aboutCredits">Coastline: Natural Earth (public domain). Relief: Esri. Borders and text: Mapping India contributors.</p>
+    </div>
+  </dialog>
+
+
+  <aside class="card side" id="side">
+    <button class="side-toggle" id="sideToggle" aria-expanded="true" aria-controls="sideBody">
+      <span id="sideTitle">In power</span><span class="chev" aria-hidden="true"></span>
+    </button>
+    <div class="side-body" id="sideBody">
+      <section class="info" id="info" hidden></section>
+      <ul class="polity-list" id="polityList"></ul>
+    </div>
+  </aside>
+
+  <div class="event-caption" id="eventCaption" hidden></div>
+
+  <footer class="card timeline" id="timeline">
+    <div class="year-row">
+      <div class="year" id="yearLabel" aria-live="polite">1 CE</div>
+      <div class="controls">
+        <button id="stepBack" class="icon-btn" title="Back 1 year (←)" aria-label="Back one year">&#8249;</button>
+        <button id="play" class="play-btn" title="Play (space)" aria-label="Play">
+          <svg viewBox="0 0 24 24" class="i-play"><path d="M8 5v14l11-7z"/></svg>
+          <svg viewBox="0 0 24 24" class="i-pause"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+        </button>
+        <button id="stepFwd" class="icon-btn" title="Forward 1 year (→)" aria-label="Forward one year">&#8250;</button>
+        <label class="speed">
+          <span class="sr">Speed</span>
+          <select id="speed">
+            <option value="5">5 yr/s</option>
+            <option value="15" selected>15 yr/s</option>
+            <option value="40">40 yr/s</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="slider-wrap">
+      <input type="range" id="slider" min="1" max="1947" step="1" value="1" aria-label="Year">
+      <div class="ticks" id="ticks"></div>
+    </div>
+    <div class="range-labels"><span id="rangeStart"></span><span id="rangeEnd"></span></div>
+  </footer>
+
+  <div class="video-progress" id="videoProgress"><div></div></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "id": "kamarupa",
+  "name": "Kamarupa (Varman dynasty)",
+  "color": "#1f618d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Varman_dynasty",
+  "summary": "Kingdom of the Brahmaputra valley.",
+  "capitals": [
+    {
+      "name": "Pragjyotishapura",
+      "coordinates": [91.75, 26.15],
+      "from": 350,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 350,
+      "to": 650,
+      "confidence": "low",
+      "note": "Brahmaputra valley.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[89.6, 26.4], [91.0, 26.9], [92.5, 27.0], [94.0, 27.6], [95.8, 28.0], [96.0, 27.2], [95.0, 26.5], [93.8, 25.8], [92.8, 25.2], [91.8, 25.0], [90.5, 25.3], [89.8, 25.6], [89.6, 26.4]]]
+      }
+    }
+  ]
+}

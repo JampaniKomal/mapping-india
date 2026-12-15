@@ -1,0 +1,32 @@
+{
+  "id": "kidarite",
+  "name": "Kidarite Kingdom",
+  "color": "#5d6d7e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kidarites",
+  "summary": "First wave of 'Huna' rulers, holding Gandhara and Kashmir.",
+  "capitals": [
+    {
+      "name": "Purushapura (Peshawar)",
+      "coordinates": [71.58, 34.01],
+      "from": 365,
+      "to": 470
+    }
+  ],
+  "territories": [
+    {
+      "from": 365,
+      "to": 470,
+      "confidence": "low",
+      "note": "Kidarites in Bactria, Gandhara and Kashmir.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[65.5, 36.0], [66.5, 37.3], [69.0, 37.4], [71.6, 37.0], [73.5, 36.0], [75.5, 34.8], [75.6, 33.3], [75.0, 32.2], [73.5, 31.6], [72.0, 31.8], [71.0, 32.8], [69.5, 33.0], [67.5, 33.8], [66.0, 35.0], [65.5, 36.0]]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pandya",
+  "name": "Pandya Dynasty",
+  "color": "#1e8449",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+  "summary": "Ancient Tamil dynasty of Madurai.",
+  "capitals": [
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.93],
+      "from": 1,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 300,
+      "confidence": "low",
+      "note": "Sangam-age Pandyas.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.1, 9.6], [77.5, 10.3], [78.3, 10.3], [78.8, 10.2], [79.3, 10.0], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9.0], [77.1, 9.6]]]
+      }
+    },
+    {
+      "from": 590,
+      "to": 650,
+      "confidence": "medium",
+      "note": "Revival under Kadungon after the Kalabhras.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.1, 9.6], [77.5, 10.3], [78.3, 10.3], [78.8, 10.2], [79.3, 10.0], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9.0], [77.1, 9.6]]]
+      }
+    }
+  ]
+}

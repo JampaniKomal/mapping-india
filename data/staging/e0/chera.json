@@ -1,0 +1,53 @@
+{
+  "id": "chera",
+  "name": "Chera Dynasty",
+  "color": "#7dcea0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chera_dynasty",
+  "summary": "Tamil dynasty of the Malabar coast and Kongu country.",
+  "capitals": [
+    {
+      "name": "Vanchi (Karur)",
+      "coordinates": [78.08, 10.96],
+      "from": 1,
+      "to": 300
+    },
+    {
+      "name": "Muziris",
+      "coordinates": [76.21, 10.2],
+      "from": 1,
+      "to": 300
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 300,
+      "confidence": "low",
+      "note": "Sangam-age Cheras: Kerala coast and Kongu.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[74.8, 12.6], [75.6, 12.4], [76.4, 11.8], [77.2, 11.6], [78.2, 11.3], [78.3, 10.3], [77.5, 10.3], [77.1, 9.6], [77.2, 9.0], [77.3, 8.3], [76.5, 8.0], [75.5, 10.0], [74.6, 12.0], [74.8, 12.6]]]
+      }
+    },
+    {
+      "from": 300,
+      "to": 650,
+      "confidence": "low",
+      "note": "Poorly documented period; coastal Kerala.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[74.8, 12.6], [75.6, 12.4], [76.2, 11.6], [76.9, 10.9], [77.1, 10.2], [77.1, 9.6], [77.2, 9.0], [77.3, 8.3], [76.5, 8.0], [75.5, 10.0], [74.6, 12.0], [74.8, 12.6]]]
+      }
+    }
+  ]
+}

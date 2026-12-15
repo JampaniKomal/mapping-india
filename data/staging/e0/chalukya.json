@@ -1,0 +1,47 @@
+{
+  "id": "chalukya",
+  "name": "Chalukyas of Badami",
+  "color": "#2874a6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chalukya_dynasty",
+  "summary": "Under Pulakeshin II they stopped Harsha at the Narmada.",
+  "capitals": [
+    {
+      "name": "Vatapi (Badami)",
+      "coordinates": [75.68, 15.92],
+      "from": 543,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 543,
+      "to": 610,
+      "confidence": "medium",
+      "note": "Pulakeshin I to Mangalesha: north Karnataka, Kadamba lands and Konkan.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[73.6, 15.8], [74.0, 17.0], [75.5, 17.5], [77.0, 17.2], [77.8, 16.2], [77.3, 15.0], [76.8, 14.6], [76.2, 13.6], [75.5, 13.2], [74.6, 13.0], [73.8, 14.0], [73.6, 15.8]]]
+      }
+    },
+    {
+      "from": 610,
+      "to": 650,
+      "confidence": "medium",
+      "note": "Pulakeshin II: Deccan from the Narmada to Karnataka.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[72.6, 20.5], [73.8, 21.5], [75.5, 21.8], [77.5, 21.6], [79.5, 20.5], [79.8, 19.0], [79.0, 17.5], [78.2, 16.3], [77.5, 15.0], [76.8, 14.6], [76.2, 13.6], [75.5, 13.2], [74.6, 13.0], [73.8, 14.0], [72.8, 17.0], [72.2, 18.8], [72.6, 20.5]]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "western-satraps",
+  "name": "Western Satraps",
+  "color": "#e67e22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Western_Satraps",
+  "summary": "Saka rulers (Kshatrapas) of Gujarat and Malwa for nearly four centuries.",
+  "capitals": [
+    {
+      "name": "Bharukaccha (Bharuch)",
+      "coordinates": [72.98, 21.7],
+      "from": 35,
+      "to": 125
+    },
+    {
+      "name": "Ujjayini (Ujjain)",
+      "coordinates": [75.78, 23.18],
+      "from": 125,
+      "to": 405
+    }
+  ],
+  "territories": [
+    {
+      "from": 35,
+      "to": 125,
+      "confidence": "medium",
+      "note": "Kshaharatas under Nahapana: Gujarat, Saurashtra, north Konkan, Nashik and Pune.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[68.0, 23.5], [68.8, 24.3], [70.5, 24.6], [72.3, 24.8], [73.8, 24.6], [75.2, 24.0], [75.8, 23.0], [75.2, 21.8], [74.8, 20.5], [74.3, 19.2], [73.9, 18.2], [73.0, 17.8], [71.5, 18.5], [70.5, 20.0], [68.5, 21.5], [67.8, 22.5], [68.0, 23.5]]]
+      }
+    },
+    {
+      "from": 125,
+      "to": 300,
+      "confidence": "medium",
+      "note": "Kardamakas (Chastana, Rudradaman I): Gujarat, Malwa, Kutch, lower Sindh.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[67.0, 23.6], [67.6, 25.5], [68.4, 26.0], [69.6, 25.8], [71.0, 25.6], [72.5, 25.6], [74.0, 25.4], [75.5, 24.8], [76.8, 24.0], [77.0, 23.0], [76.0, 22.0], [74.5, 21.6], [73.5, 21.0], [72.8, 20.2], [71.5, 19.5], [69.5, 20.5], [68.0, 22.0], [67.0, 23.6]]]
+      }
+    },
+    {
+      "from": 300,
+      "to": 405,
+      "confidence": "low",
+      "note": "Shrinking to Gujarat, Saurashtra and west Malwa until the Gupta conquest.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[68.0, 23.0], [68.6, 24.3], [70.5, 24.6], [72.3, 24.8], [73.8, 24.5], [75.6, 24.0], [76.0, 23.0], [75.2, 22.0], [73.8, 21.4], [73.0, 20.6], [71.5, 19.8], [69.5, 20.5], [68.0, 22.0], [68.0, 23.0]]]
+      }
+    }
+  ]
+}

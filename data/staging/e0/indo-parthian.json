@@ -1,0 +1,47 @@
+{
+  "id": "indo-parthian",
+  "name": "Indo-Parthian Kingdom",
+  "color": "#a569bd",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indo-Parthian_Kingdom",
+  "summary": "Parthian-origin rulers (Gondophares and successors) holding Gandhara, Arachosia and the lower Indus.",
+  "capitals": [
+    {
+      "name": "Taxila",
+      "coordinates": [72.83, 33.75],
+      "from": 1,
+      "to": 60
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 60,
+      "confidence": "medium",
+      "note": "Gondophares and successors: Gandhara, Kabul valley, Arachosia, Sindh.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[65.0, 31.0], [66.5, 33.0], [68.5, 34.8], [70.5, 35.2], [72.5, 35.5], [73.4, 34.4], [73.5, 33.2], [72.3, 32.4], [71.2, 31.0], [70.3, 29.0], [69.5, 27.5], [69.8, 26.0], [69.0, 24.3], [67.2, 23.8], [66.3, 25.3], [66.8, 27.5], [66.6, 29.5], [65.0, 30.2], [65.0, 31.0]]]
+      }
+    },
+    {
+      "from": 60,
+      "to": 110,
+      "confidence": "low",
+      "note": "Gandhara lost to the Kushans; remnants in Arachosia and Sindh.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[64.5, 30.0], [66.5, 31.8], [67.8, 30.8], [68.6, 29.0], [69.5, 27.5], [69.8, 26.0], [69.0, 24.3], [67.2, 23.8], [66.3, 25.3], [66.0, 27.5], [64.5, 28.5], [64.5, 30.0]]]
+      }
+    }
+  ]
+}

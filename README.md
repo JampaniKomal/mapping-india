@@ -1,0 +1,76 @@
+# Mapping India
+
+An open, year-by-year map of who ruled where in South Asia. Drag the slider and watch kingdoms rise and fall.
+
+All the borders are plain JSON files in `data/`. Anyone can fix one by opening a pull request. When a PR is merged, GitHub Actions checks the data, and rebuilds the website.
+
+> **Prototype status:** covers **1–649 CE** with 29 states and 52 border snapshots. Every border is a **hand-drawn draft** (`"status": "draft"`) that hasn't yet been checked against an atlas plate. Treat shapes as rough. Fixing them is exactly what contributions are for.
+
+## Run it locally
+
+Needs Node 20+.
+
+```powershell
+npm install
+npm run dev          # validate + build, then serve at http://localhost:5173
+```
+
+Other commands:
+
+| Command | What it does |
+|---|---|
+| `npm run validate` | Checks every data file and prints exact errors |
+| `npm test` | Unit tests for the validator |
+| `npm run build` | Clips borders to the coastline, writes `site/data/atlas.json` |
+
+Open `http://localhost:5173/?year=405` to jump to a year.
+
+Keys: `←` `→` step a year (hold Shift for 10), `Space` play or pause.
+
+## How it fits together
+
+```
+data/polities/*.json   one file per state: name, colour, capitals, territory snapshots
+data/events.json       dated events shown as captions and slider ticks
+data/sources.json      citations that borders refer to
+data/basemap/          simplified coastline used to clip borders
+        │
+        ▼  npm run build  (validate → clip to land → label points → areas)
+site/data/atlas.json
+        │
+        ├──▶ site/ (Leaflet map + timeline)        → GitHub Pages
+```
+
+- **`.github/workflows/check.yml`** runs on every PR: validate, test, build. A broken border gets a red X with the exact error.
+- **`.github/workflows/publish.yml`** runs on merge to `main`: build and deploy the site to Pages.
+
+Uploading to YouTube automatically is not wired up yet. It needs a YouTube Data API OAuth token stored as a repo secret.
+
+## Data model (short version)
+
+```jsonc
+{
+  "id": "gupta",                       // must match the file name
+  "name": "Gupta Empire",
+  "color": "#d4ac0d",
+  "capitals": [{ "name": "Pataliputra", "coordinates": [85.14, 25.61], "from": 320, "to": 550 }],
+  "territories": [
+    {
+      "from": 405, "to": 467,          // shown when from <= year < to; negative years = BCE
+      "confidence": "medium",          // high | medium | low  (low draws dashed and paler)
+      "status": "draft",               // draft | reviewed
+      "note": "Peak: Western Satraps conquered...",
+      "sources": ["schwartzberg1978"], // keys in data/sources.json
+      "geometry": { "type": "Polygon", "coordinates": [[[lon, lat], ...]] }
+    }
+  ]
+}
+```
+
+A state's borders change by adding another snapshot with a new `from`/`to`. Borders can run out to sea; the build trims them to the coast. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to draw one.
+
+## Licences
+
+- Code: MIT.
+- Data: intended CC BY-SA 4.0 (decide before publishing).
+- Relief tiles: © Esri. Leaflet: BSD-2.

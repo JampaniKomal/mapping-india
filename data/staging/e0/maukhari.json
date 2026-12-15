@@ -1,0 +1,32 @@
+{
+  "id": "maukhari",
+  "name": "Maukhari Dynasty",
+  "color": "#dc7633",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maukhari_dynasty",
+  "summary": "Rulers of Kanyakubja (Kannauj) between the Guptas and Harsha.",
+  "capitals": [
+    {
+      "name": "Kanyakubja (Kannauj)",
+      "coordinates": [79.92, 27.05],
+      "from": 550,
+      "to": 606
+    }
+  ],
+  "territories": [
+    {
+      "from": 550,
+      "to": 606,
+      "confidence": "low",
+      "note": "Western and central Ganga plain.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.6, 30.2], [78.0, 30.2], [79.5, 29.4], [81.0, 28.6], [82.5, 27.6], [83.0, 26.5], [82.5, 25.2], [81.0, 24.8], [79.5, 25.2], [78.0, 26.0], [77.2, 27.5], [77.4, 29.0], [77.6, 30.2]]]
+      }
+    }
+  ]
+}

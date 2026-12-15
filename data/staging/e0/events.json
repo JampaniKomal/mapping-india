@@ -1,0 +1,155 @@
+[
+  {
+    "year": 30,
+    "text": "Kujula Kadphises unites the Yuezhi tribes in Bactria",
+    "polities": [
+      "kushan"
+    ]
+  },
+  {
+    "year": 78,
+    "text": "Start of the Shaka era (still used in India's national calendar)",
+    "polities": [
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 124,
+    "text": "Gautamiputra Satakarni defeats Nahapana",
+    "polities": [
+      "satavahana",
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 127,
+    "text": "Kanishka begins his reign",
+    "polities": [
+      "kushan"
+    ]
+  },
+  {
+    "year": 150,
+    "text": "Rudradaman's Junagadh inscription, an early long Sanskrit inscription",
+    "polities": [
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 230,
+    "text": "Sasanians take Bactria from the Kushans",
+    "polities": [
+      "kushano-sasanian",
+      "kushan"
+    ]
+  },
+  {
+    "year": 320,
+    "text": "Chandragupta I founds the Gupta era",
+    "polities": [
+      "gupta"
+    ]
+  },
+  {
+    "year": 345,
+    "text": "Mayurasharma founds the Kadamba dynasty",
+    "polities": [
+      "kadamba"
+    ]
+  },
+  {
+    "year": 350,
+    "text": "Samudragupta's Allahabad pillar lists his conquests",
+    "polities": [
+      "gupta"
+    ]
+  },
+  {
+    "year": 405,
+    "text": "Chandragupta II ends Western Satrap rule",
+    "polities": [
+      "gupta",
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 455,
+    "text": "Skandagupta repels the Hunas",
+    "polities": [
+      "gupta",
+      "kidarite"
+    ]
+  },
+  {
+    "year": 475,
+    "text": "Harishena: Vakataka power at its height; Ajanta caves flourish",
+    "polities": [
+      "vakataka"
+    ]
+  },
+  {
+    "year": 499,
+    "text": "Aryabhata writes the Aryabhatiya",
+    "polities": [
+      "gupta"
+    ]
+  },
+  {
+    "year": 528,
+    "text": "Yashodharman defeats Mihirakula",
+    "polities": [
+      "alchon"
+    ]
+  },
+  {
+    "year": 543,
+    "text": "Pulakeshin I fortifies Vatapi (Badami)",
+    "polities": [
+      "chalukya"
+    ]
+  },
+  {
+    "year": 575,
+    "text": "Simhavishnu takes the Kaveri delta for the Pallavas",
+    "polities": [
+      "pallava"
+    ]
+  },
+  {
+    "year": 606,
+    "text": "Harsha becomes king",
+    "polities": [
+      "pushyabhuti"
+    ]
+  },
+  {
+    "year": 618,
+    "text": "Pulakeshin II stops Harsha at the Narmada (c. 618-619)",
+    "polities": [
+      "chalukya",
+      "pushyabhuti"
+    ]
+  },
+  {
+    "year": 630,
+    "text": "Xuanzang begins his travels in India",
+    "polities": [
+      "pushyabhuti"
+    ]
+  },
+  {
+    "year": 642,
+    "text": "Narasimhavarman I takes Badami; Pulakeshin II dies",
+    "polities": [
+      "pallava",
+      "chalukya"
+    ]
+  },
+  {
+    "year": 647,
+    "text": "Death of Harsha; his empire breaks up",
+    "polities": [
+      "pushyabhuti"
+    ]
+  }
+]

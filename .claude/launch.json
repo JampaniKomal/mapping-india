@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mapping-india",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/serve.mjs"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "spike-gl",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "spikes/gl/serve.mjs"
+      ],
+      "port": 5174
+    }
+  ]
+}

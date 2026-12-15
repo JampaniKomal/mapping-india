@@ -1,0 +1,32 @@
+{
+  "id": "anuradhapura",
+  "name": "Anuradhapura Kingdom",
+  "color": "#6e2c00",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anuradhapura_Kingdom",
+  "summary": "Sinhala kingdom of Sri Lanka.",
+  "capitals": [
+    {
+      "name": "Anuradhapura",
+      "coordinates": [80.4, 8.31],
+      "from": 1,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 650,
+      "confidence": "medium",
+      "note": "Sri Lanka.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[79.5, 10.0], [80.5, 10.0], [82.2, 7.5], [82.0, 5.7], [80.0, 5.7], [79.5, 7.5], [79.5, 10.0]]]
+      }
+    }
+  ]
+}

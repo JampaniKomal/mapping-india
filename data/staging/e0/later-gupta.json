@@ -1,0 +1,32 @@
+{
+  "id": "later-gupta",
+  "name": "Later Guptas of Magadha",
+  "color": "#b9770e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Later_Gupta_dynasty",
+  "summary": "A separate line ruling Magadha after the imperial Guptas.",
+  "capitals": [
+    {
+      "name": "Pataliputra",
+      "coordinates": [85.14, 25.61],
+      "from": 550,
+      "to": 606
+    }
+  ],
+  "territories": [
+    {
+      "from": 550,
+      "to": 606,
+      "confidence": "low",
+      "note": "Magadha.",
+      "sources": [
+        "schwartzberg1978",
+        "singh2008"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[83.0, 25.2], [83.5, 26.3], [84.5, 27.0], [86.0, 26.6], [87.5, 26.3], [87.8, 25.3], [87.0, 24.2], [85.5, 23.8], [84.0, 24.2], [83.0, 25.2]]]
+      }
+    }
+  ]
+}
