@@ -7,7 +7,7 @@ import { dirname, join, normalize, extname, sep } from "node:path";
 const TYPES = {
   ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8",
   ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8", ".svg": "image/svg+xml",
-  ".png": "image/png", ".jpg": "image/jpeg", ".ico": "image/x-icon", ".mp4": "video/mp4",
+  ".png": "image/png", ".webp": "image/webp", ".geojson": "application/geo+json", ".jpg": "image/jpeg", ".ico": "image/x-icon", ".mp4": "video/mp4",
 };
 
 export function startServer(siteDir, port = 5173) {

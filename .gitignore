@@ -7,3 +7,6 @@ spikes/*/shots/
 spikes/gl/e0.topo.json
 # local Claude settings
 .claude/settings.local.json
+raw/
+spikes/basemap/tiles/
+spikes/basemap/data/
