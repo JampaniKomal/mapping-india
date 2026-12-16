@@ -209,7 +209,8 @@ for (const s of slices) {
     }
   }
   rec.cracksBefore = thinCracks(Ub).reduce((n, c) => n + km2(c), 0);
-  rec.cracks = thinCracks(Ua).map((c) => ({
+  const crackPolys = thinCracks(Ua);
+  rec.cracks = crackPolys.map((c) => ({
     km2: km2(c), at: where(c),
     next: clean.filter((f) => inter(turf.buffer(c, 1, { units: "kilometers" }), f)).map((f) => f.properties.polity),
   }));
@@ -222,21 +223,25 @@ for (const s of slices) {
     if (Math.abs(diff) > Math.max(DUST_KM2, f.properties.area_km2 * 1e-4)) rec.unexplained.push({ id, km2: diff });
   }
   writeFileSync(join(here, "out", `${s.from}-${s.to}.json`), JSON.stringify(out["clean.json"]));
+  writeFileSync(join(here, "out", `${s.from}-${s.to}.before.json`), JSON.stringify(turf.featureCollection(act)));
+  writeFileSync(join(here, "out", `${s.from}-${s.to}.cracks.json`), JSON.stringify(turf.featureCollection(crackPolys)));
 
-  // Before/after picture: drawn borders with overlaps hatched and filled gaps in black, then the result.
+  // Before/after picture: drawn borders with overlaps in red and filled gaps in black, then the
+  // result, with the thin cracks still open in magenta.
   const pieces = turf.featureCollection(out["pieces.json"].features.filter((f) => f.properties.n > 1));
   const filled = turf.featureCollection(gained ? turf.flatten(gained).features : []);
   const box = turf.bbox(turf.buffer(Ub, 50, { units: "kilometers" }));
   const svg = await ms(
-    `-i land.json before.json pieces.json filled.json after.json combine-files ` +
+    `-i land.json before.json pieces.json filled.json after.json cracks.json combine-files ` +
       `-clip bbox=${box.join(",")} target=land -proj merc target=* ` +
       `-style fill='#e8e4dc' stroke='#b8b2a6' target=land ` +
       `-style fill=color fill-opacity=0.45 stroke=color stroke-width=0.6 target=before ` +
       `-style fill='#d22' fill-opacity=0.8 stroke='#d22' stroke-width=0.4 target=pieces ` +
       `-style fill='#111' stroke='#111' stroke-width=0.4 target=filled ` +
       `-style fill='none' stroke='#222' stroke-width=0.5 target=after ` +
-      `-o out.svg target=land,before,pieces,filled,after width=900`,
-    { "land.json": land, "before.json": turf.featureCollection(act), "pieces.json": pieces, "filled.json": filled, "after.json": out["clean.json"] },
+      `-style fill='#e0f' stroke='#e0f' stroke-width=0.8 target=cracks ` +
+      `-o out.svg target=land,before,pieces,filled,after,cracks width=900`,
+    { "land.json": land, "before.json": turf.featureCollection(act), "pieces.json": pieces, "filled.json": filled, "after.json": out["clean.json"], "cracks.json": turf.featureCollection(crackPolys) },
   );
   writeFileSync(join(here, "out", `${s.from}-${s.to}.svg`), svg["out.svg"]);
 
