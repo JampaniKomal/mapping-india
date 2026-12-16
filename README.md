@@ -69,8 +69,16 @@ Uploading to YouTube automatically is not wired up yet. It needs a YouTube Data 
 
 A state's borders change by adding another snapshot with a new `from`/`to`. Borders can run out to sea; the build trims them to the coast. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to draw one.
 
+## How this is built
+
+Mapping India is created and led by **Jampani Komal**. Komal sets the direction and makes the decisions: what to map, which sources count, how to show uncertainty, what the site looks like and when it goes public. Komal also reviews every change.
+
+It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic, used through Claude Code. Under Komal's direction, Claude writes much of the code, runs the tests, and does much of the research into sources, tools and licences. [docs/PLAN.md](docs/PLAN.md) records each decision and who made it.
+
+AI is never a source. Every border has to cite real historical sources, and a person checks them.
+
 ## Licences
 
 - Code: MIT.
-- Data: intended CC BY-SA 4.0 (decide before publishing).
+- Data: CC BY 4.0 (decided 15 Dec 2026).
 - Relief tiles: © Esri. Leaflet: BSD-2.
