@@ -2,7 +2,7 @@
 //   node spikes/editor/test.mjs
 // 1. no errors on MapLibre 6; 2. a dragged vertex snaps exactly onto a neighbour's edge;
 // 3. undo/redo; 4. midpoint insert; 5. draw a new polygon; 6. saved file passes validation;
-// 7. the same drag works with touch on a phone-sized screen.
+// 7. the same drag works with touch on a phone-sized screen; 8. so does adding a vertex by touch.
 import { chromium } from "playwright";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -40,6 +40,18 @@ const findSnapTarget = () => {
         if (d > 20 && d < 60 && (!best || d < best.d)) best = { d, vi, v, q, nid: f.id, seg: [ring[k], ring[k + 1]] };
       }
     }
+  }
+  return best;
+};
+// In the page: the longest on-screen edge of the edited polygon, its midpoint (px) and the
+// direction straight out from it (perpendicular), so a drag moves away from both of its corners.
+const findLongestEdge = () => {
+  const r = spike.draw.getSnapshotFeature(spike.editId).geometry.coordinates[0];
+  let best = null;
+  for (let i = 0; i < r.length - 1; i++) {
+    const a = spike.map.project(r[i]), b = spike.map.project(r[i + 1]);
+    const len = Math.hypot(b.x - a.x, b.y - a.y);
+    if (!best || len > best.len) best = { len, i, x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, nx: -(b.y - a.y) / len, ny: (b.x - a.x) / len };
   }
   return best;
 };
@@ -95,18 +107,23 @@ async function open(ctx, polity = "chalukya") {
       `undo → ${JSON.stringify(undone)}, redo → ${JSON.stringify(redone)}`);
   }
 
-  // 4. drag a midpoint to insert a vertex
+  // 4. drag the midpoint of the longest on-screen edge to insert a vertex there
   const n0 = await nVerts(page);
-  const mid = await page.evaluate(() => {
-    const r = spike.draw.getSnapshotFeature(spike.editId).geometry.coordinates[0];
-    const a = spike.map.project(r[0]), b = spike.map.project(r[1]);
-    return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
-  });
-  await page.mouse.move(mid.x, mid.y); await page.mouse.down();
-  for (let s = 1; s <= 6; s++) await page.mouse.move(mid.x + 3 * s, mid.y - 2 * s);
+  const mid = await page.evaluate(findLongestEdge);
+  const drop = { x: mid.x + 20 * mid.nx, y: mid.y + 20 * mid.ny };
+  await page.mouse.move(mid.x, mid.y); await page.waitForTimeout(50); await page.mouse.down();
+  for (let s = 1; s <= 6; s++) await page.mouse.move(mid.x + (drop.x - mid.x) * s / 6, mid.y + (drop.y - mid.y) * s / 6);
   await page.mouse.up(); await page.waitForTimeout(300);
   const n1 = await nVerts(page);
-  ok("insert vertex from midpoint", n1 === n0 + 1, `${n0} → ${n1} vertices`);
+  // the new vertex sits right after the edge's start and lands where we dropped it
+  const nv = await page.evaluate((i) => spike.map.project(spike.draw.getSnapshotFeature(spike.editId).geometry.coordinates[0][i]), mid.i + 1);
+  const off = Math.hypot(nv.x - drop.x, nv.y - drop.y);
+  // within the snapping range of the drop point (it may snap onto a neighbour's border nearby)
+  ok("insert vertex from midpoint", n1 === n0 + 1 && off < 8, `${n0} → ${n1} vertices; edge ${mid.i} (${mid.len.toFixed(0)} px); new vertex ${off.toFixed(1)} px from the drop point`);
+  // Terra Draw records "insert" and "drag" as two history steps: undo twice removes it, redo twice restores it
+  const steps = [];
+  for (const b of ["#undo", "#undo", "#redo", "#redo"]) { await page.click(b); await page.waitForTimeout(200); steps.push(await nVerts(page)); }
+  ok("undo / redo the insert", steps[1] === n0 && steps[3] === n1, `${n1} → undo ${steps[0]} → undo ${steps[1]} → redo ${steps[2]} → redo ${steps[3]} vertices`);
   await page.screenshot({ path: join(here, "shots", "edit-desk.png") });
 
   // 6. save → per-state file → validate in a scratch copy of the data folder
@@ -156,6 +173,27 @@ async function open(ctx, polity = "chalukya") {
     const d = segDist(after, tgt.seg);
     const center = await page.evaluate(() => spike.map.getCenter().toArray());
     ok("touch drag + snap (phone)", d < 1e-4 && errors.length === 0, `off the line by ${d.toExponential(2)}°; map centre after drag ${center.map((c) => c.toFixed(3))}; errors: ${errors.join(" | ")}`);
+  }
+  // add a vertex with a finger: zoom in on the state first (as a user would), then drag a midpoint
+  {
+    const touch = (type, p) => cdp.send("Input.dispatchTouchEvent", { type, touchPoints: p ? [{ x: p.x, y: p.y }] : [] });
+    await page.evaluate(() => {
+      const r = spike.draw.getSnapshotFeature(spike.editId).geometry.coordinates[0];
+      const xs = r.map((c) => c[0]), ys = r.map((c) => c[1]);
+      spike.map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { padding: 40, animate: false });
+    });
+    await page.waitForTimeout(300);
+    const n0 = await nVerts(page);
+    const mid = await page.evaluate(findLongestEdge);
+    const drop = { x: mid.x + 30 * mid.nx, y: mid.y + 30 * mid.ny };
+    await touch("touchStart", mid);
+    for (let s = 1; s <= 10; s++) { await touch("touchMove", { x: mid.x + (drop.x - mid.x) * s / 10, y: mid.y + (drop.y - mid.y) * s / 10 }); await page.waitForTimeout(16); }
+    await touch("touchEnd");
+    await page.waitForTimeout(300);
+    const n1 = await nVerts(page);
+    const nv = await page.evaluate((i) => spike.map.project(spike.draw.getSnapshotFeature(spike.editId).geometry.coordinates[0][i]), mid.i + 1);
+    const off = Math.hypot(nv.x - drop.x, nv.y - drop.y);
+    ok("touch insert vertex (phone)", n1 === n0 + 1 && off < 12 && errors.length === 0, `${n0} → ${n1} vertices; edge ${mid.i} (${mid.len.toFixed(0)} px); new vertex ${off.toFixed(1)} px from the finger; errors: ${errors.join(" | ")}`);
   }
   await page.screenshot({ path: join(here, "shots", "edit-phone.png") });
   await ctx.close();

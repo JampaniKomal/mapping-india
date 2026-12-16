@@ -12,8 +12,12 @@
     "info": "undo → [74.6,13], redo → [75.532803506,12.937852594]"
   },
   "insert vertex from midpoint": {
-    "pass": false,
-    "info": "12 → 12 vertices"
+    "pass": true,
+    "info": "12 → 13 vertices; edge 9 (45 px); new vertex 3.3 px from the drop point"
+  },
+  "undo / redo the insert": {
+    "pass": true,
+    "info": "13 → undo 13 → undo 12 → redo 13 → redo 13 vertices"
   },
   "saved file validates": {
     "pass": true,
@@ -26,5 +30,9 @@
   "touch drag + snap (phone)": {
     "pass": true,
     "info": "off the line by 6.10e-5°; map centre after drag 80.000,21.206; errors: "
+  },
+  "touch insert vertex (phone)": {
+    "pass": true,
+    "info": "12 → 13 vertices; edge 9 (161 px); new vertex 0.0 px from the finger; errors: "
   }
 }

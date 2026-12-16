@@ -69,6 +69,10 @@ const draw = new TerraDraw({
       styles: { polygonFillColor: color, polygonFillOpacity: 0.45, polygonOutlineColor: "#5a4a3a", polygonOutlineWidth: 1, zIndex: 1 },
     }),
     new TerraDrawSelectMode({
+      // How close (px) the pointer must be to grab a vertex or midpoint. Terra Draw's default is 40,
+      // and on drag-start a vertex within that range always wins over a midpoint, so on short edges
+      // you could never add a vertex. Smaller for a mouse; a bit larger for fingers.
+      pointerDistance: matchMedia("(pointer: coarse)").matches ? 24 : 12,
       flags: {
         polygon: {
           feature: {
@@ -157,6 +161,17 @@ map.on("click", "pick", (e) => {
 const syncUndo = () => { $("undo").disabled = !draw.canUndo(); $("redo").disabled = !draw.canRedo(); };
 draw.on("history", syncUndo);
 draw.on("change", syncUndo);
+// Terra Draw 1.40 drops the vertex and midpoint handles on undo/redo (buttons or Ctrl+Z), so
+// you could no longer add a vertex until you picked the state again. Select it again to rebuild them.
+draw.on("history", (e) => {
+  if ((e.cause === "undo" || e.cause === "redo") && editId && draw.getMode() === "select") {
+    queueMicrotask(() => {
+      if (!editId || !draw.getSnapshotFeature(editId)) return;
+      draw.deselectFeature(editId);
+      draw.selectFeature(editId);
+    });
+  }
+});
 
 // ---- Save: back to our per-state file format -------------------------------------------
 const round = (c) => c.map((ring) => ring.map(([x, y]) => [+x.toFixed(PREC), +y.toFixed(PREC)]));
