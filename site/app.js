@@ -1,7 +1,7 @@
 /* Mapping India: map + timeline. Reads data/atlas.json (built by `npm run build`). */
 (() => {
-  // Set this to the GitHub repo once it exists, e.g. "someone/mapping-india".
-  const REPO = "OWNER/mapping-india";
+  // The GitHub repo that "Report a mistake" and "Edit this border" link to.
+  const REPO = "JampaniKomal/mapping-india";
 
   const params = new URLSearchParams(location.search);
   const VIDEO = params.has("video");

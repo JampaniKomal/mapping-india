@@ -19,9 +19,10 @@ const polity = (over = {}, terr = {}) => ({
 });
 const run = (polities, events = []) => validate({ polities, sources, events });
 
-test("the repo's own data passes", () => {
-  const { errors } = validate(loadData(root));
-  assert.deepEqual(errors, []);
+test("the repo's own data passes, drafts included", () => {
+  const data = loadData(root, { staging: true });
+  assert.ok(data.polities.length > 0, "no data found");
+  assert.deepEqual(validate(data).errors, []);
 });
 
 test("a good polity passes", () => {
@@ -66,6 +67,14 @@ test("swapped lat/lon gives a warning", () => {
   const swapped = square.map(([a, b]) => [b, a]);
   const { warnings } = run([polity({}, { geometry: { type: "Polygon", coordinates: [swapped] } })]);
   assert.match(warnings.join(), /swapped/);
+});
+
+test("source url must be https or null", () => {
+  const errs = (url) => validate({ polities: [polity()], sources: { s1: { citation: "Some atlas", url } }, events: [] }).errors.join();
+  assert.match(errs("javascript:alert(1)"), /https URL/);
+  assert.match(errs("http://example.org/atlas"), /https URL/);
+  assert.equal(errs("https://example.org/atlas"), "");
+  assert.equal(errs(null), "");
 });
 
 test("events must point at real polities", () => {

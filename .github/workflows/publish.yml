@@ -1,11 +1,14 @@
-# Runs when a PR is merged into main: checks the data, rebuilds the site and deploys it to GitHub Pages.
+# Checks the data, rebuilds the site and deploys it to GitHub Pages.
 # Repo settings needed: Pages -> Source: GitHub Actions.
+#
+# Until launch (PLAN step 4.3) this runs only when started by hand, so nothing goes live by accident.
+# At launch, add this back under `on:` so every merge into main publishes:
+#   push:
+#     branches: [main]
+#     paths: ["data/**", "site/**", "scripts/**"]
 name: Publish site
 
 on:
-  push:
-    branches: [main]
-    paths: ["data/**", "site/**", "scripts/**"]
   workflow_dispatch:
 
 permissions:
@@ -22,6 +25,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # The public site must not load Esri tiles (not licensed for this use), Google Fonts
+      # or unpkg (third-party calls on every visit). PLAN step 3.4 removes them.
+      - name: Refuse to publish third-party tiles or fonts
+        run: |
+          if grep -rIn -e "arcgisonline" -e "fonts.googleapis.com" -e "unpkg.com" site/; then
+            echo "::error::site/ still loads Esri tiles, Google Fonts or unpkg (see PLAN step 3.4). Not publishing."
+            exit 1
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: 22

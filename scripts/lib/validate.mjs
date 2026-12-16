@@ -214,6 +214,10 @@ export function validate({ polities, sources, events }) {
 
   for (const [key, s] of Object.entries(sources)) {
     if (!isStr(s.citation)) errors.push(`data/sources.json "${key}": missing "citation"`);
+    // The site turns this into a link, so only https (never javascript: or http:).
+    if (s.url != null && !(isStr(s.url) && /^https:\/\//.test(s.url))) {
+      errors.push(`data/sources.json "${key}": "url" must be an https URL or null`);
+    }
   }
 
   if (!Array.isArray(events)) errors.push(`data/events.json: must be a list`);

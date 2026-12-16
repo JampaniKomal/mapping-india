@@ -12,7 +12,8 @@ Needs Node 20+.
 
 ```powershell
 npm install
-npm run dev          # validate + build, then serve at http://localhost:5173
+npm run build -- --staging   # include the drafts in data/staging/ (all of e0 today)
+npm run serve                # http://localhost:5173
 ```
 
 Other commands:
@@ -22,6 +23,8 @@ Other commands:
 | `npm run validate` | Checks every data file and prints exact errors |
 | `npm test` | Unit tests for the validator |
 | `npm run build` | Clips borders to the coastline, writes `site/data/atlas.json` |
+
+Add `-- --staging` to `validate` or `build` to include the drafts. Without it they see only reviewed files in `data/polities/`, which is still empty.
 
 Open `http://localhost:5173/?year=405` to jump to a year.
 
@@ -41,10 +44,10 @@ site/data/atlas.json
         ├──▶ site/ (Leaflet map + timeline)        → GitHub Pages
 ```
 
-- **`.github/workflows/check.yml`** runs on every PR: validate, test, build. A broken border gets a red X with the exact error.
-- **`.github/workflows/publish.yml`** runs on merge to `main`: build and deploy the site to Pages.
+Drafts live in `data/staging/<era>/`, in the same format, until a person has checked them against sources. Then they move into `data/polities/`. Today every state is still a draft, so `data/polities/` is empty.
 
-Uploading to YouTube automatically is not wired up yet. It needs a YouTube Data API OAuth token stored as a repo secret.
+- **`.github/workflows/check.yml`** runs on every PR: validate, test, build. A broken border gets a red X with the exact error.
+- **`.github/workflows/publish.yml`** builds the site and deploys it to Pages. Until launch it runs only when started by hand, and it refuses to publish while the site still loads Esri tiles, Google Fonts or unpkg.
 
 ## Data model (short version)
 
