@@ -1,8 +1,10 @@
 {
   "id": "western-ganga",
   "name": "Western Ganga Dynasty",
+  "short_name": "Western Ganga",
   "color": "#f5b041",
   "wikipedia": "https://en.wikipedia.org/wiki/Western_Ganga_dynasty",
+  "wikidata": "Q2018662",
   "summary": "Rulers of Gangavadi in southern Karnataka.",
   "capitals": [
     {
@@ -31,7 +33,7 @@
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[75.5, 13.2], [76.2, 13.6], [77.5, 13.8], [78.6, 13.5], [78.5, 12.6], [78.0, 11.9], [77.2, 11.6], [76.4, 11.8], [75.6, 12.4], [75.5, 13.2]]]
+        "coordinates": [[[75.5, 13.2], [76.2, 13.6], [77.5, 13.8], [78.6, 13.5], [78.5, 12.6], [78, 11.9], [77.2, 11.6], [76.4, 11.8], [75.6, 12.4], [75.5, 13.2]]]
       }
     }
   ]

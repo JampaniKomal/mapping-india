@@ -1,8 +1,10 @@
 {
   "id": "eastern-chalukya",
   "name": "Eastern Chalukyas of Vengi",
+  "short_name": "Eastern Chalukya",
   "color": "#85c1e9",
   "wikipedia": "https://en.wikipedia.org/wiki/Eastern_Chalukyas",
+  "wikidata": "Q3765117",
   "summary": "Branch set up in Vengi after Pulakeshin II's conquest of coastal Andhra.",
   "capitals": [
     {
@@ -25,7 +27,7 @@
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[80.0, 15.5], [80.5, 16.5], [81.0, 17.5], [82.5, 18.3], [84.2, 18.6], [84.5, 18.0], [83.0, 16.5], [81.5, 15.4], [80.6, 15.8], [80.0, 15.5]]]
+        "coordinates": [[[80, 15.5], [80.5, 16.5], [81, 17.5], [82.5, 18.3], [84.2, 18.6], [84.5, 18], [83, 16.5], [81.5, 15.4], [80.6, 15.8], [80, 15.5]]]
       }
     }
   ]

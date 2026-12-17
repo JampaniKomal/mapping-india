@@ -6,6 +6,15 @@ import { join, basename } from "node:path";
 
 export const CONFIDENCE = ["high", "medium", "low"];
 export const STATUS = ["draft", "reviewed"];
+// How sure a snapshot's years are (date_precision): one value for both, or { "from": ..., "to": ... }.
+export const PRECISION = ["exact", "circa", "decade", "century"];
+// Why a snapshot begins or ends (begin_change / end_change), after China Historical GIS.
+// "era-edge" = cut only because an era folder ends there, not a real change.
+export const CHANGE = ["founding", "conquest", "treaty", "succession", "annexation", "independence", "collapse", "era-edge", "unknown"];
+// A state under another (D7): drawn as its own state, with a strip of the overlord's colour.
+export const RELATION = ["vassal", "tributary"];
+const SHORT_NAME_MAX = 20; // map labels must stay short ("Gupta", not "Gupta Empire")
+const SUMMARY_MAX = 160;
 export const YEAR_MIN = -3000;
 export const YEAR_MAX = 2100;
 // Rough South Asia window. Shapes far outside it are probably a lat/lon swap.
@@ -13,6 +22,7 @@ const BBOX = { west: 55, east: 100, south: 0, north: 42 };
 
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const COLOR_RE = /^#[0-9a-fA-F]{6}$/;
+const QID_RE = /^Q[1-9][0-9]*$/;
 
 function readPolityDir(root, rel) {
   const dir = join(root, rel);
@@ -31,7 +41,7 @@ function readPolityDir(root, rel) {
 
 // staging: also read data/staging/<era>/ folders (used while eras are drafted in parallel).
 //   true = every era folder; an array like ["e1","e2"] = only those.
-// A staged file with the same id as an existing polity adds its territories and capitals to it.
+// A staged file with the same id as an existing polity adds its territories, capitals and overlords to it.
 // data/staging/eras.json gives each era's [from, to) window; staged years must stay inside it.
 export function loadData(root, { staging = false } = {}) {
   const polities = readPolityDir(root, join("data", "polities"));
@@ -58,6 +68,9 @@ export function loadData(root, { staging = false } = {}) {
             capitals: [...(prev.data.capitals || []), ...(p.data.capitals || [])],
             territories: [...(prev.data.territories || []), ...(p.data.territories || [])],
           };
+          if (prev.data.overlords || p.data.overlords) {
+            prev.data.overlords = [...(prev.data.overlords || []), ...(p.data.overlords || [])];
+          }
           prev.mergedFrom = [...(prev.mergedFrom || []), p.file];
           prev.eraErrors = [...(prev.eraErrors || []), ...(p.eraErrors || [])];
         } else {
@@ -81,6 +94,9 @@ function checkEraWindow(p, [lo, hi]) {
   });
   (p.data.capitals || []).forEach((c, k) => {
     if (c.from < lo || c.to > hi) bad.push(`${p.file} capital ${k} (${c.from}..${c.to}) is outside this era's window ${lo}..${hi}`);
+  });
+  (Array.isArray(p.data.overlords) ? p.data.overlords : []).forEach((o, k) => {
+    if (o.from < lo || o.to > hi) bad.push(`${p.file} overlord ${k} (${o.from}..${o.to}) is outside this era's window ${lo}..${hi}; cut it at the era edge`);
   });
   p.eraErrors = bad;
 }
@@ -161,10 +177,26 @@ function checkGeometry(g, where, errors, warnings) {
   }
 }
 
+function checkSources(list, sources, w, missing, errors) {
+  if (!Array.isArray(list) || list.length === 0) return errors.push(`${w}: ${missing}`);
+  list.forEach((s) => { if (!sources[s]) errors.push(`${w}: unknown source "${s}" (add it to data/sources.json)`); });
+}
+
+function checkPrecision(v, w, errors) {
+  if (v == null) return;
+  const bad = `${w}: "date_precision" must be one of ${PRECISION.join(", ")}, or { "from": ..., "to": ... } when they differ`;
+  if (typeof v === "string") { if (!PRECISION.includes(v)) errors.push(bad); return; }
+  if (!v || typeof v !== "object" || Array.isArray(v)) return errors.push(bad);
+  const keys = Object.keys(v);
+  if (keys.length === 0 || keys.some((k) => (k !== "from" && k !== "to") || !PRECISION.includes(v[k]))) errors.push(bad);
+}
+
 export function validate({ polities, sources, events }) {
   const errors = [];
   const warnings = [];
   const ids = new Set();
+  const spansById = new Map(); // id -> [[from, to], ...] of its territories
+  const overlordLinks = []; // checked once every id is known
 
   for (const { file, data: p, parseError, mergedFrom, eraErrors } of polities) {
     if (parseError) { errors.push(`${file}: not valid JSON (${parseError})`); continue; }
@@ -177,8 +209,42 @@ export function validate({ polities, sources, events }) {
       if (basename(file, ".json") !== p.id) errors.push(`${where}: file name must match id ("${p.id}.json")`);
     }
     if (!isStr(p.name)) errors.push(`${where}: missing "name"`);
+    if (!isStr(p.short_name)) errors.push(`${where}: missing "short_name" (the map label, e.g. "Gupta")`);
+    else if (p.short_name.length > SHORT_NAME_MAX) warnings.push(`${where}: "short_name" is ${p.short_name.length} characters; map labels should be ${SHORT_NAME_MAX} or fewer`);
     if (!isStr(p.color) || !COLOR_RE.test(p.color)) errors.push(`${where}: "color" must look like #a1b2c3`);
     if (p.wikipedia != null && !/^https:\/\//.test(p.wikipedia)) errors.push(`${where}: "wikipedia" must be an https URL`);
+    if (p.wikidata == null) warnings.push(`${where}: no "wikidata" id (like "Q11774"; the item of the state's Wikipedia article)`);
+    else if (typeof p.wikidata !== "string" || !QID_RE.test(p.wikidata)) errors.push(`${where}: "wikidata" must look like "Q11774"`);
+    if (p.summary != null) {
+      if (!isStr(p.summary)) errors.push(`${where}: "summary" must be text`);
+      else if (p.summary.length > SUMMARY_MAX) warnings.push(`${where}: "summary" is ${p.summary.length} characters; keep it under ${SUMMARY_MAX}`);
+    }
+
+    if (p.overlords != null) {
+      if (!Array.isArray(p.overlords)) errors.push(`${where}: "overlords" must be a list`);
+      else {
+        const periods = [];
+        p.overlords.forEach((o, k) => {
+          const w = `${where} overlord ${k} (${o?.from}..${o?.to})`;
+          if (!o || typeof o !== "object") return errors.push(`${w}: must be an object`);
+          if (!isStr(o.overlord)) errors.push(`${w}: missing "overlord" (the overlord state's id)`);
+          else if (o.overlord === p.id) errors.push(`${w}: a state cannot be its own overlord`);
+          if (!RELATION.includes(o.relation)) errors.push(`${w}: "relation" must be one of ${RELATION.join(", ")}`);
+          if (o.note != null && !isStr(o.note)) errors.push(`${w}: "note" must be text`);
+          checkSources(o.sources, sources, w, "every overlord period needs at least one source", errors);
+          if (checkYears(o, w, errors)) {
+            periods.push([o.from, o.to, k]);
+            if (isStr(o.overlord)) overlordLinks.push({ w, id: o.overlord, from: o.from, to: o.to });
+            const own = (p.territories || []).some((t) => t.from < o.to && o.from < t.to);
+            if (Array.isArray(p.territories) && !own) warnings.push(`${w}: ${p.id} has no territory in these years`);
+          }
+        });
+        periods.sort((a, b) => a[0] - b[0]);
+        for (let i = 1; i < periods.length; i++) {
+          if (periods[i][0] < periods[i - 1][1]) errors.push(`${where}: overlords ${periods[i - 1][2]} and ${periods[i][2]} overlap in time; a state has one overlord at a time`);
+        }
+      }
+    }
 
     if (!Array.isArray(p.capitals)) errors.push(`${where}: "capitals" must be a list (can be empty)`);
     else p.capitals.forEach((c, k) => {
@@ -200,9 +266,14 @@ export function validate({ polities, sources, events }) {
       if (!STATUS.includes(t.status)) errors.push(`${w}: "status" must be one of ${STATUS.join(", ")}`);
       if (!isStr(t.note)) warnings.push(`${w}: no "note"; say what this snapshot shows`);
       if (t.name != null && !isStr(t.name)) errors.push(`${w}: "name" (optional display name for this snapshot) must be text`);
-      if (!Array.isArray(t.sources) || t.sources.length === 0) errors.push(`${w}: every border needs at least one source`);
-      else t.sources.forEach((s) => { if (!sources[s]) errors.push(`${w}: unknown source "${s}" (add it to data/sources.json)`); });
+      if (t.method != null && !isStr(t.method)) errors.push(`${w}: "method" must be text, e.g. "drawn from located places"`);
+      checkPrecision(t.date_precision, w, errors);
+      for (const key of ["begin_change", "end_change"]) {
+        if (t[key] != null && !CHANGE.includes(t[key])) errors.push(`${w}: "${key}" must be one of ${CHANGE.join(", ")}`);
+      }
+      checkSources(t.sources, sources, w, "every border needs at least one source", errors);
       checkGeometry(t.geometry, w, errors, warnings);
+      if (isInt(t.from) && isInt(t.to)) (spansById.get(p.id) || spansById.set(p.id, []).get(p.id)).push([t.from, t.to]);
     });
     spans.sort((a, b) => a[0] - b[0]);
     for (let i = 1; i < spans.length; i++) {
@@ -210,6 +281,12 @@ export function validate({ polities, sources, events }) {
         errors.push(`${where}: territories ${spans[i - 1][2]} and ${spans[i][2]} overlap in time (${spans[i][0]} < ${spans[i - 1][1]})`);
       }
     }
+  }
+
+  for (const { w, id, from, to } of overlordLinks) {
+    if (!ids.has(id)) { errors.push(`${w}: unknown overlord "${id}"`); continue; }
+    const onMap = (spansById.get(id) || []).some(([a, b]) => a < to && from < b);
+    if (!onMap) warnings.push(`${w}: the overlord ${id} has no territory in these years`);
   }
 
   for (const [key, s] of Object.entries(sources)) {

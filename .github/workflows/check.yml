@@ -17,6 +17,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Data files in the canonical layout (fix with "npm run format")
+        run: npm run format -- --check
       - name: Validate data
         run: npm run validate -- --staging
       - name: Unit tests

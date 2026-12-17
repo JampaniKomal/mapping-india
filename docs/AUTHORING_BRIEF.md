@@ -31,28 +31,63 @@ Rules:
 
 One file per state: `data/staging/<era>/<id>.json`. The file name must equal the `id`.
 
+This is format v2 (17 Dec 2026). Fields marked OPTIONAL may be left out.
+
 ```jsonc
 {
   "id": "rashtrakuta",                         // lowercase-with-dashes, stable forever
   "name": "Rashtrakuta dynasty",               // the state's common English name (see Naming)
+  "short_name": "Rashtrakuta",                 // the map label: short, without "Empire" or "dynasty" (20 characters at most)
   "color": "#7b4fa0",
-  "wikipedia": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire",   // the article itself, not a redirect
+  "wikidata": "Q856691",                       // the Wikidata item of that article
   "summary": "One neutral sentence, under 160 characters.",
+  "overlords": [],                             // OPTIONAL: years this state was a vassal or tributary (below)
   "capitals": [ { "name": "Manyakheta", "coordinates": [77.16, 17.18], "from": 818, "to": 982 } ],
   "territories": [
     {
       "from": 753, "to": 780,                   // shown when from <= year < to
+      "date_precision": "circa",                // OPTIONAL: how sure the years are (below)
+      "begin_change": "conquest",               // OPTIONAL: why this snapshot begins (below)
+      "end_change": "conquest",                 // OPTIONAL: why it ends
       "name": "Rashtrakuta dynasty",            // OPTIONAL: display name for this snapshot (e.g. a new dynasty in the same state)
       "confidence": "medium",                   // high | medium | low
-      "status": "draft",                        // always "draft"; only a human sets "reviewed"
       "note": "Dantidurga overthrows the Badami Chalukyas; core in Maharashtra and north Karnataka.",
-      "sources": ["schwartzberg1978", "wp-rashtrakuta-dynasty"],
+      "method": "drawn from located places",    // OPTIONAL: how the shape was made (below)
+      "sources": ["schwartzberg1978", "wp-rashtrakuta-empire"],
+      "status": "draft",                        // always "draft"; only a human sets "reviewed"
       "geometry": { "type": "Polygon", "coordinates": [[[lon, lat], ..., [first point again]]] }
     }
   ]
 }
 ```
 
+- **Layout:** the formatter puts every file in one layout: 2-space JSON, each `coordinates` on one line, keys in the order above. Run `npm run format -- --era <your era>` before validating. CI rejects files that aren't formatted, so an edit only changes the lines it touches.
+- **`short_name`** is required; it's what the map shows. Use the short common form: "Gupta", "Western Ganga", "Pallava". The full `name` goes in the side panel.
+- **`wikidata`**: open the state's Wikipedia article and click "Wikidata item" in the Tools menu; the id starts with Q. Leaving it out gives a warning, not an error. It lets us compare our list of states with other datasets (Cliopatria).
+- **`overlords`**: one entry per period in which the state was under another (rule D7). The state is still drawn as its own shape, with a thin strip of the overlord's colour. A state has one overlord at a time, and each period needs a source:
+  ```json
+  "overlords": [
+    { "overlord": "pushyabhuti", "relation": "vassal", "from": 633, "to": 647, "note": "Feudatory of Harsha.", "sources": ["<key>"] }
+  ]
+  ```
+  `relation` is `vassal` (the overlord's subordinate ruler, owing troops and loyalty) or `tributary` (paid tribute but ran its own affairs). Like territories, periods are cut at your era's edge.
+- **`date_precision`**: `exact` (the year is known), `circa` (within a few years), `decade` or `century`. When the two ends differ, give both: `{ "from": "exact", "to": "circa" }`.
+- **`begin_change` / `end_change`**:
+
+  | Value | Meaning |
+  |---|---|
+  | `founding` | the state begins |
+  | `conquest` | land won or lost in war |
+  | `treaty` | a treaty or agreement moved the border |
+  | `succession` | a new ruler or dynasty; the border is redrawn without one known event |
+  | `annexation` | taken over or absorbed without a war |
+  | `independence` | broke away from an overlord |
+  | `collapse` | the state ends or breaks up |
+  | `era-edge` | cut only because the era folder ends here; not a real change |
+  | `unknown` | not known |
+
+- **`method`**: say how the shape was made, so a reader who sees "source: Schwartzberg" knows whether anything was traced. Examples: "drawn from located places", "drawn from the sources' descriptions", "traced from PD map: igi1909 plate 20" (public-domain maps only; see Sources).
 - `MultiPolygon` is fine for exclaves and islands.
 - Territory spans of one state must not overlap in time. Gaps in time are fine (the state is not shown then).
 - Era-specific events go in `data/staging/<era>/events.json`: `[{ "year": 1336, "text": "...", "polities": ["vijayanagara"] }]`.
@@ -67,7 +102,7 @@ One file per state: `data/staging/<era>/<id>.json`. The file name must equal the
 - **Shared borders:** in the same year, neighbouring states should meet along a shared line. Reuse the same vertices on both sides so they neither overlap nor leave slivers. Run `overlaps.mjs`; aim for **no overlap above 1,500 km²**. Keep an overlap only if it is genuinely contested, and say so in both notes.
 - **Gaps:** leave land empty only where no state is known to have held it, or the area was outside state control (some forest, hill and tribal tracts). Don't invent states to fill space.
 - **Change over time:** add a new snapshot whenever a state gains or loses a significant region (about 5% of its area, or a named province or doab). Large states typically need a snapshot every 10–40 years in eventful periods. Don't make a state jump in 200-year steps if it really grew over decades.
-- **Big empires:** show directly administered territory. Tributaries and vassals that kept their own rulers get their own shape (or stay out of the empire's shape), and the vassal status goes in the `note`. The exception is a vassal that was in practice a province.
+- **Big empires:** show directly administered territory. Tributaries and vassals that kept their own rulers get their own shape (or stay out of the empire's shape), and the vassal status goes in their `overlords` list. The exception is a vassal that was in practice a province.
 
 ## Confidence
 
@@ -123,6 +158,7 @@ Use exactly these where they apply. Add new ids freely for anything else, after 
 ## Checking your work (required, repeat until clean)
 
 ```
+node scripts/format.mjs --era e3
 node scripts/validate.mjs --era e3
 node scripts/build.mjs --era e3 --out atlas-e3.json
 node scripts/overlaps.mjs --era e3

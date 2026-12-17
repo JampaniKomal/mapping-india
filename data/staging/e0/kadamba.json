@@ -1,8 +1,10 @@
 {
   "id": "kadamba",
   "name": "Kadamba Dynasty",
+  "short_name": "Kadamba",
   "color": "#af7ac5",
   "wikipedia": "https://en.wikipedia.org/wiki/Kadamba_dynasty",
+  "wikidata": "Q1479952",
   "summary": "Founded by Mayurasharma; one of the first native dynasties of Karnataka.",
   "capitals": [
     {
@@ -25,7 +27,7 @@
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[73.6, 15.8], [74.4, 16.3], [75.5, 16.2], [76.5, 15.6], [76.8, 14.6], [76.2, 13.6], [75.5, 13.2], [74.6, 13.0], [73.8, 14.0], [73.6, 15.8]]]
+        "coordinates": [[[73.6, 15.8], [74.4, 16.3], [75.5, 16.2], [76.5, 15.6], [76.8, 14.6], [76.2, 13.6], [75.5, 13.2], [74.6, 13], [73.8, 14], [73.6, 15.8]]]
       }
     }
   ]

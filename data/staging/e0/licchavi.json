@@ -1,8 +1,10 @@
 {
   "id": "licchavi",
   "name": "Licchavi Kingdom (Nepal)",
+  "short_name": "Licchavi",
   "color": "#a93226",
-  "wikipedia": "https://en.wikipedia.org/wiki/Licchavi_(kingdom)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Licchavis_of_Nepal",
+  "wikidata": "Q3242360",
   "summary": "Kingdom of the Kathmandu valley.",
   "capitals": [
     {

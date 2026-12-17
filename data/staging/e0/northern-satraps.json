@@ -1,8 +1,10 @@
 {
   "id": "northern-satraps",
   "name": "Northern Satraps of Mathura",
+  "short_name": "Northern Satraps",
   "color": "#cd6155",
   "wikipedia": "https://en.wikipedia.org/wiki/Northern_Satraps",
+  "wikidata": "Q28221658",
   "summary": "Indo-Scythian satraps ruling Mathura before the Kushan expansion.",
   "capitals": [
     {

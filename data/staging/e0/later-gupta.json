@@ -1,8 +1,10 @@
 {
   "id": "later-gupta",
   "name": "Later Guptas of Magadha",
+  "short_name": "Later Gupta",
   "color": "#b9770e",
   "wikipedia": "https://en.wikipedia.org/wiki/Later_Gupta_dynasty",
+  "wikidata": "Q28116147",
   "summary": "A separate line ruling Magadha after the imperial Guptas.",
   "capitals": [
     {
@@ -25,7 +27,7 @@
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[83.0, 25.2], [83.5, 26.3], [84.5, 27.0], [86.0, 26.6], [87.5, 26.3], [87.8, 25.3], [87.0, 24.2], [85.5, 23.8], [84.0, 24.2], [83.0, 25.2]]]
+        "coordinates": [[[83, 25.2], [83.5, 26.3], [84.5, 27], [86, 26.6], [87.5, 26.3], [87.8, 25.3], [87, 24.2], [85.5, 23.8], [84, 24.2], [83, 25.2]]]
       }
     }
   ]

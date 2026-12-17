@@ -1,8 +1,10 @@
 {
   "id": "kushano-sasanian",
   "name": "Kushano-Sasanians",
+  "short_name": "Kushano-Sasanian",
   "color": "#95a5a6",
   "wikipedia": "https://en.wikipedia.org/wiki/Kushano-Sasanian_Kingdom",
+  "wikidata": "Q1661685",
   "summary": "Sasanian governors ('Kushanshahs') ruling former Kushan lands in Bactria and Kabul.",
   "capitals": [
     {
@@ -25,7 +27,7 @@
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[62.5, 35.5], [65.5, 37.0], [67.3, 37.6], [69.0, 37.4], [70.8, 38.0], [71.6, 37.0], [72.0, 35.5], [71.8, 34.3], [71.0, 32.8], [69.5, 32.2], [68.0, 32.5], [66.0, 33.5], [63.5, 34.0], [62.5, 35.5]]]
+        "coordinates": [[[62.5, 35.5], [65.5, 37], [67.3, 37.6], [69, 37.4], [70.8, 38], [71.6, 37], [72, 35.5], [71.8, 34.3], [71, 32.8], [69.5, 32.2], [68, 32.5], [66, 33.5], [63.5, 34], [62.5, 35.5]]]
       }
     }
   ]

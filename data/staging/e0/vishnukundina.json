@@ -1,8 +1,10 @@
 {
   "id": "vishnukundina",
   "name": "Vishnukundina Dynasty",
+  "short_name": "Vishnukundina",
   "color": "#a04000",
   "wikipedia": "https://en.wikipedia.org/wiki/Vishnukundina_dynasty",
+  "wikidata": "Q3765100",
   "summary": "Deccan dynasty of Telangana and coastal Andhra.",
   "capitals": [
     {
@@ -25,7 +27,7 @@
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[77.8, 16.8], [78.5, 18.0], [80.0, 18.5], [81.5, 18.3], [82.5, 17.8], [83.0, 16.5], [81.5, 15.4], [80.6, 15.8], [80.0, 15.5], [78.8, 15.8], [77.8, 16.8]]]
+        "coordinates": [[[77.8, 16.8], [78.5, 18], [80, 18.5], [81.5, 18.3], [82.5, 17.8], [83, 16.5], [81.5, 15.4], [80.6, 15.8], [80, 15.5], [78.8, 15.8], [77.8, 16.8]]]
       }
     }
   ]

@@ -1,8 +1,10 @@
 {
   "id": "chola",
   "name": "Early Cholas",
+  "short_name": "Chola",
   "color": "#922b21",
   "wikipedia": "https://en.wikipedia.org/wiki/Early_Cholas",
+  "wikidata": "Q3532146",
   "summary": "Sangam-age Cholas of the Kaveri delta (Karikala).",
   "capitals": [
     {
@@ -31,7 +33,7 @@
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[78.3, 10.3], [78.2, 11.3], [78.8, 11.8], [79.5, 12.0], [80.3, 11.8], [80.3, 10.2], [79.3, 10.0], [78.8, 10.2], [78.3, 10.3]]]
+        "coordinates": [[[78.3, 10.3], [78.2, 11.3], [78.8, 11.8], [79.5, 12], [80.3, 11.8], [80.3, 10.2], [79.3, 10], [78.8, 10.2], [78.3, 10.3]]]
       }
     }
   ]
