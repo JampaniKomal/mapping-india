@@ -1,103 +1,128 @@
-# Spike 4 (PLAN 1.3): where it stands, 16 Dec 2026 (evening)
+# Spike 4 (PLAN 1.3): border cleanup, done 17 Dec 2026
 
-In progress. `run.mjs` and these notes were committed half-done in `6a5dd5f`. Since then,
-`run.mjs` also saves `out/<years>.before.json` and `out/<years>.cracks.json` and draws the
-open cracks in magenta in the SVG (not committed yet).
+**8 of 8 checks pass on all 37 slices of e0** (`REPORT.md`, `results.json`). The summary for the
+plan is in `docs/research/STACK_NOTES.md` §6, Spike 4. These notes keep the details and the
+reasons.
 
-`run.mjs` works end to end. Try it on one slice first:
-`node spikes/cleanup/run.mjs --only 615` (about 15 s). The full run of 37 slices
-takes several minutes, because the turf crack check is slow. `REPORT.md` and `results.json`
-only come from a full run; trial runs overwrite them with one slice, so delete them after a trial.
+Run it with `node spikes/cleanup/run.mjs` (about 80 s for all 37 slices), or try one slice with
+`node spikes/cleanup/run.mjs --only 615` (about 4 s). `REPORT.md` and `results.json` only come
+from a full run; a trial run overwrites them with one slice, so run the full one again after a
+trial. Pictures go to `out/` (git-ignored): one SVG per slice, and the GeoJSON behind it.
 
-## Found so far
+## What the cleanup does, per slice
 
-- **The overlap rule works.** mapshaper's `overlap-rule=max-id` gives each overlap to the
-  feature that comes last, so `-sort` controls the winner. This was tested with two squares,
-  in both input orders.
-  - Chalukya × Vishnukundina, 610–624, 14,198 km²: goes 100% to Chalukya (medium confidence
-    beats low).
-  - No overlap is left (turf check). Every change is explained. No state vanishes.
-- **Gap width units:** `gap-width=10km` really is 10 km. mapshaper measures a gap's width as
-  2 × area ÷ perimeter.
-- **The e0 drafts mostly don't meet.** Uncovered land in cracks:
-  - narrower than 10 km: 500–1,400 km² per slice;
-  - narrower than 50 km: up to 25,000 km².
+1. **Clip to land**, after adding a point every 5 km along each drawn border
+   (`-densify interval=5km rhumb`; rhumb lines are straight on the web map, so no shape changes).
+2. **List the overlaps** with mapshaper `-mosaic`.
+3. **mapshaper `-sort` + `-clean overlap-rule=max-id gap-width=10km close-outer-gaps`.**
+   - The last feature wins an overlap, so `-sort` by our priority rule decides the winner:
+     reviewed beats draft, then higher confidence, then the smaller state.
+   - Gaps narrower than 10 km between states are filled; the neighbour with the longest shared
+     edge gets the whole gap.
+4. **Our own crack fill**, for the thin cracks mapshaper leaves (below).
+5. **The checks:** no overlaps left (turf), no cracks left, no state lost, and every change to every
+   state's area explained by a line in the report.
 
-  Only the thin ones should be filled automatically. Wider ones are drawing work for a
-  person (or Duet's e0 audit).
-- **Densify helps a little, then stops helping.** `close-outer-gaps` needs points on both
-  borders within the gap width, and the drafts have a point every 100+ km inland. With
-  `-densify interval=5km rhumb` (the default now; it changes no shape), slice 610–624 goes
-  from 1,093 to 561 km² of thin cracks. A closer spacing changes almost nothing: 2.5 km gives
-  559, and 1 km gives 558. A 15 km gap width leaves the same 15 pieces, 1,210 km²; a wider
-  gap just counts more land.
+## Why mapshaper alone leaves thin cracks
 
-## Why the last 561 km² stay open (610–624, 15 pieces)
+On 610–624, mapshaper left 15 thin pieces (561 km²). Two kinds:
 
-- **10 pieces (479 km²) are thin arms of two big enclosed holes.** The holes are 58,811 km²
-  (between Chalukya, Western Ganga, Pallava and Vishnukundina) and 32,934 km² (between Chera,
-  Western Ganga, Pallava and Pandya). They are land the e0 drafts give to no state. That is
-  fine for now: small states like the Renadu Cholas are not drafted yet.
-  - mapshaper's gap fill fills a whole gap or nothing. It measures the whole hole, which is
-    wide, so the hole's thin arms stay.
-  - `close-outer-gaps` only looks at borders with no gap tile on the other side
-    (`getOutsideFacingArcFlags`, about line 27397 of `node_modules/mapshaper/mapshaper.js`).
-    An enclosed hole is a tile, so it never looks there.
-  - So neither pass handles a thin arm of a wide enclosed gap. That is mapshaper's design,
-    not a setting we got wrong.
-  - Example: 143 km² at 76.0, 12.0. The Chera and Western Ganga borders meet, then spread
-    apart very slowly for about 25 km before the strip is 10 km wide. It looks like a
-    drawing error.
-- **5 pieces open to the outside.**
-  - The two biggest are corners where two borders meet at 45–60°, not cracks: 37 km² at
-    74.0, 21.5 (Chalukya, Maitraka) and 33 km² at 79.6, 18.4 (Chalukya, Vishnukundina).
-    mapshaper only starts a seam at a pair of points that are each other's nearest
-    (`findMouthSeeds`, about line 28009). That only happens where the two borders run nearly
-    side by side, so it rightly leaves corners alone.
-  - The rest are 1–6 km² bits. Two of them are notches in one state's outline (Pushyabhuti
-    at 80.6, 29.0; Kamarupa at 92.5, 27.1). `close-outer-gaps` never closes those, because it
-    needs two different states.
-- **Our check over-counts in two ways.**
-  - The "closing" (grow the covered land by 5 km, shrink it back) fills every sharp corner
-    of unclaimed land. So it counts corners as if they were cracks.
-  - `turf.buffer` is not exact. The JSTS it uses simplifies the outline by 1% of the radius
-    first (`simplifyFactor` 0.01, so up to 50 m per buffer at 5 km), and each buffer picks
-    its own projection centre. The grown-and-shrunk outline therefore wanders up to about
-    100 m from the real one. That leaves false slivers 20–200 m wide and up to 200+ km long
-    along open borders, and they get counted as cracks. Subtracting a 1 m margin removed only
-    the hair-thin ones.
-  - The JSTS bundle (`@turf/jsts`) exports only `BufferOp`, `GeoJSONReader` and
-    `GeoJSONWriter`. `BufferParameters.setSimplifyFactor` exists inside it but is not
-    exported. It may be reachable through a `BufferOp` instance; not tried yet.
+- **Thin arms of wide unclaimed land.** The e0 drafts leave two big holes in the south (58,811 and
+  32,934 km² in 610–624), land no drafted state covers. Where two states' borders spread apart
+  slowly, the hole ends in a long thin wedge.
+  - mapshaper's gap fill measures a whole gap: the hole is wide, so none of it is filled.
+  - `close-outer-gaps` only looks at borders with no gap on the other side
+    (`getOutsideFacingArcFlags`, about line 27397 of `node_modules/mapshaper/mapshaper.js`). An
+    enclosed hole counts as a gap, so it never looks there.
+  - So neither pass can close them. That is mapshaper's design, not a wrong setting.
+- **Corners.** Where two borders meet at an angle, unclaimed land on the other side has a sharp
+  tip. `close-outer-gaps` only starts a seam at two points that are each other's nearest
+  (`findMouthSeeds`, about line 28009), which needs borders running nearly side by side, so it
+  rightly leaves corners alone.
 
-## Next
+Densifying helps `close-outer-gaps` find points to pair, but only up to a point: 5 km spacing took
+610–624 from 1,093 to 561 km² of thin pieces; 2.5 km gave 559 and 1 km gave 558.
 
-1. **An exact crack check.** Project once with one fixed projection (d3-geo azimuthal
-   equidistant centred near 80° E, 22° N; `d3-geo` is already installed). Grow and shrink with
-   JSTS with simplification off, take the difference, and project back.
-   - If simplification can't be turned off, subtract a 100 m margin instead. Then say in the
-     report that cracks under 200 m wide are not seen.
-2. **Tell cracks from corners.** A thin piece is a crack if it is at least 20 km long
-   (2 × the gap width), measured as the distance between its two farthest points (on its
-   convex hull). Shorter pieces are corners: list them as information, not as a failure.
-   - For a corner, that length is 5 km × cot(angle ÷ 2). So 20 km means the borders meet at
-     about 28° or less.
-   - Rename the check: "no cracks left: unclaimed strips under 10 km wide and 20+ km long".
-3. **Our own crack fill, after mapshaper.** For each crack:
-   - Take the crack grown by 0.5 km, keep the part on land, and take away all land already
-     covered. That reaches the true borders, past the 0.003° simplify used for speed.
-   - Give it to the bank state with the longest shared edge, like mapshaper's own gap fill.
-     Measure the edge as the area of a 0.2 km ring ∩ the state, ÷ 0.2.
-   - Join it to that state, and add it to the covered land, so two fills never overlap.
-   - Add it to that state's gained area, so "the report explains every change" still holds.
-     List the fills in REPORT.md and draw them in the SVG.
-   - Time the fill and include it in the speed check.
-4. Then the full run, `REPORT.md`, `results.json`, step 1.4's notes in STACK_NOTES §6, and
-   PLAN (1.3 and 1.4 boxes, queue, log). Show Komal before committing.
+## Finding thin gaps exactly
 
-Tools used for the close-ups, kept outside the repo:
-- a small Python (Pillow) renderer that draws one place at a set zoom: land, the drawn
-  borders, the cleaned borders with their points, and the cracks;
-- a turf script that says whether each crack belongs to an enclosed hole.
+A thin gap is land no state covers that a **closing** fills: grow the covered land by 5 km, shrink
+it back by 5 km, and keep what was added, on land.
 
-Both read `out/<years>.json`, `.before.json` and `.cracks.json`. They are quick to rewrite.
+- **`turf.buffer` is not exact enough for this.** The JSTS inside it simplifies the outline by 1%
+  of the distance first (up to 50 m at 5 km), and every call picks its own projection centre. A
+  grow-and-shrink came back up to ~100 m off, which made false slivers 20–200 m wide and up to
+  200+ km long.
+- **So `run.mjs` calls JSTS directly**, in one fixed plane for every slice: azimuthal equidistant
+  centred on 80° E, 22° N, in km. Distances from the centre are true; at the far corners of the
+  map they are up to about 2% off.
+  - `@turf/jsts` exports only `BufferOp`, `GeoJSONReader` and `GeoJSONWriter`. The simplification
+    is turned off through an internal, `new BufferOp(g)._bufParams.setSimplifyFactor(0)`, which
+    works on 2.7.2. `run.mjs` stops with an error if that internal is ever missing.
+  - Even then, JSTS merges offset points closer than about 5 m, so a long border comes back a few
+    metres off, as hairs. They are thin but long, and they made two clean corners measure 21 and
+    24 km long. Taking away the covered land grown by **5 m** removes them; gaps narrower than
+    10 m are not seen.
+- **Boolean operations go to mapshaper, not turf.** Clipping the candidates to land took 12–50 s
+  per slice with turf (polyclip-ts); mapshaper's `-erase` and `-clip` did it in 0.1–0.3 s with the
+  same result (12 pieces, 541.6 km² in one test).
+- **mapshaper gotchas:** it writes a GeometryCollection when features have no attributes (pass
+  `geojson-type=FeatureCollection`), and it guesses degrees from the size of the numbers (give it
+  plane coordinates in metres, not km).
+
+## Cracks and corners
+
+Each thin piece of at least 1 km² is one of two kinds:
+
+- **A crack is at least 20 km long** (twice the gap width), measured between its two farthest
+  points (on its convex hull).
+- **A corner is shorter.** Where two borders meet at an angle θ, the closing fills the tip of the
+  unclaimed land up to 5 km × cot(θ/2) from the point. So 20 km means θ ≤ about 28°.
+  - Corners are the shape of the unclaimed land, not drawing noise, so they are left as they are.
+  - The report counts them per slice: summed over the slices, 308 pieces, 3,774 km².
+  - The borderline case in 610–624 is a 29.5° corner between Chera and Pandya (61 km², 19 km
+    long). It is left open.
+
+## The crack fill
+
+- Each crack is grown by 10 m (twice the margin), so that it reaches the true borders. It is then
+  cut back to the closed outline, so it does not also grow into the unclaimed land at its mouth.
+  The first version skipped that cut, and its fills left a sliver ~85 m wide round each new tip.
+- **A crack is split between the states along it: each point goes to the nearest one,** so they
+  meet halfway across. A crack along one state only goes to it whole.
+  - How: points every 100 m along each state's strip (its land within 0.2 km of the crack),
+    their Voronoi cells (`turf.voronoi`, with repeated points removed first), merged per state
+    (mapshaper `-dissolve`) and cut to the crack.
+  - Why not the longest shared edge, as mapshaper does: every crack in e0 is a wedge with the same
+    edge length on both sides (Chola 57 km and Pallava 57 km; Western Ganga 61 and Kalabhra 61;
+    and so on), so that rule would be a coin toss. The split also moves no border by more than
+    half the crack's width (at most 5 km).
+- The fill's area goes into each state's gain, so "the report explains every change" still holds.
+- **The check after the fill is cut to the closing from before it.** With exact circles a second
+  closing reaches no further than the first (the filled land lies inside the first, and closing
+  twice changes nothing). JSTS draws the 5 km rounding as straight 11.25° steps, up to ~24 m inside
+  the circle, and at the tip of a narrow wedge (half-angle α) the second closing reaches about
+  24 m ÷ sin α further. Uncut, that showed as two false corners round the mouths of filled cracks:
+  thin crescents up to 112 and 183 m wide (1.26 and 1.97 km²). They lie wholly outside the first
+  closing and touch only our fill, 3.6–4.9 km from any drawn border.
+
+e0 has **6 distinct cracks** (55 slice-pieces, 9,245 km² summed over slices). The biggest are
+444 km² between Chola and Pallava (275–300) and 266 km² between Western Ganga and Kalabhra
+(350–575).
+
+## Left for later
+
+- **For the data, not the cleanup:**
+  - the wide unclaimed land (Duet's e0 audit lists 12 states to add);
+  - overlaps over 1,500 km², which the report lists for a person to redraw.
+- **For step 2.2 (the real build):**
+  - declare `@turf/jsts` as a dependency (it comes with `@turf/turf` today);
+  - move the remaining turf unions and intersections to mapshaper if the crack fill gets slow (it
+    is ~0.5 s per slice now, most of it turf on big state outlines);
+  - tests: the two-squares overlap rule, a wedge split down the middle, a corner left alone.
+- mapshaper's own gap fill still gives a whole enclosed gap to one state. That is fine for the
+  thin slivers it fills today. A wide one might deserve the same split.
+
+Tools used for close-ups, kept outside the repo (quick to rewrite):
+- a small Python (Pillow) renderer that draws one place at a set zoom: land, the drawn borders,
+  the result with its points, our fills, corners and cracks, read from `out/<years>*.json`;
+- a turf script that says whether a crack belongs to an enclosed hole.

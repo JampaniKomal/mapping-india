@@ -1,0 +1,34 @@
+{
+  "overlap-rule=max-id follows the sorted order": {
+    "pass": true,
+    "info": "a ranked higher: a and a won (both input orders); b ranked higher: b and b won (both input orders)"
+  },
+  "every overlap goes to the state the rule picks": {
+    "pass": true,
+    "info": "37 overlap pieces in 37 slices; 0 went elsewhere"
+  },
+  "chalukya × vishnukundina goes to chalukya (medium confidence beats low)": {
+    "pass": true,
+    "info": "610..624: 14,198 km² to chalukya (100.0%)"
+  },
+  "no overlaps left (checked with turf)": {
+    "pass": true,
+    "info": "largest total overlap left in a slice: 0.000 km²"
+  },
+  "no cracks left: unclaimed strips under 10 km wide and 20+ km long": {
+    "pass": true,
+    "info": "summed over slices: 16,568 km² before cleanup, 9,223 km² after mapshaper, 9,245 km² filled by our crack fill (55 pieces); left: 0 pieces, 0 km². Corners left open as they are (shorter than 20 km): 308 pieces, 3,774 km²"
+  },
+  "every state is still on the map": {
+    "pass": true,
+    "info": "none vanished"
+  },
+  "the report explains every change": {
+    "pass": true,
+    "info": "0 state-slices changed by more than the report explains; 0 pieces of land lost"
+  },
+  "fast enough for every build": {
+    "pass": true,
+    "info": "mapshaper 1,307 ms + crack fill 19,165 ms for 37 slices (553 ms each)"
+  }
+}
