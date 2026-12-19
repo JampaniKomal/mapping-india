@@ -16,6 +16,14 @@
         "spikes/gl/serve.mjs"
       ],
       "port": 5174
+    },
+    {
+      "name": "mapping-india-gl",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "node_modules/vite/bin/vite.js"
+      ],
+      "port": 5175
     }
   ]
 }

@@ -25,3 +25,7 @@ jobs:
         run: npm test
       - name: Build atlas
         run: npm run build -- --staging
+      - name: Type-check the new site (web/)
+        run: npm run check:web
+      - name: Build the new site
+        run: npm run build:web

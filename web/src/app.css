@@ -1,0 +1,43 @@
+/* The new site's base styles. Fonts are the system's own until step 3.4 self-hosts Fraunces and Inter
+   (no visitor's browser may call Google Fonts or a CDN). */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #c9d8de;
+  font-family: Georgia, "Nirmala UI", "Noto Serif", serif;
+  color: #2b2118;
+}
+#app {
+  position: fixed;
+  inset: 0;
+}
+
+/* State labels (HTML markers; see src/map/labels.ts) */
+.lbl {
+  pointer-events: none;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 1.1;
+  color: #2b2118;
+  text-shadow: 0 0 3px #fffaf0, 0 0 3px #fffaf0, 0 0 6px #fffaf0;
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+.lbl.l {
+  font-size: 17px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.lbl.m {
+  font-size: 14px;
+  letter-spacing: 0.03em;
+}
+.lbl.s {
+  font-size: 12px;
+  font-style: italic;
+}
+.lbl.hidden,
+.lbl.gone {
+  opacity: 0;
+}

@@ -2,7 +2,8 @@
 //   1. site/data/atlas.json, for today's Leaflet site: every border clipped to the coastline.
 //   2. site/data/eras/, for the new MapLibre site (PLAN 2.2): each era cut into slices, every slice
 //      cleaned (no overlaps, thin gaps and cracks closed), one TopoJSON file per era, plus
-//      polities.json, events.json, sources.json and index.json. What the cleanup changed, and any
+//      polities.json, events.json, sources.json, index.json and land.topo.json (the coastline, until
+//      the relief tiles of PLAN 3.4 replace it). What the cleanup changed, and any
 //      border a person should redraw, goes into out/build-report.md.
 // Contributors can draw borders loosely past the coast; the build trims them to land.
 //
@@ -113,6 +114,7 @@ if (!args.includes("--atlas-only")) {
   const { buildEras, DEFAULT_WORKERS } = await import("./lib/eras.mjs");
   const { GAP_KM } = await import("./lib/cleanup.mjs");
   const { problems, report } = await import("./lib/report.mjs");
+  const { topology } = await import("topojson-server");
   const workers = args.includes("--workers") ? Number(args[args.indexOf("--workers") + 1]) : DEFAULT_WORKERS;
   if (!Number.isInteger(workers) || workers < 1) {
     console.error("--workers needs a whole number, 1 or more");
@@ -145,6 +147,7 @@ if (!args.includes("--atlas-only")) {
   write("polities.json", polities);
   write("events.json", atlas.events);
   write("sources.json", data.sources);
+  write("land.topo.json", topology({ land }, 1e5));
   write("index.json", {
     generated: atlas.generated,
     gap_km: GAP_KM,

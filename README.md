@@ -16,13 +16,23 @@ npm run build -- --staging   # include the drafts in data/staging/ (all of e0 to
 npm run serve                # http://localhost:5173
 ```
 
+The new MapLibre site (phase 3, not finished) lives in `web/`:
+
+```powershell
+npm run build -- --staging   # it reads site/data/eras/
+npm run dev:gl               # http://localhost:5175, reloads as you edit
+npm run build:web            # writes site/gl/; then open http://localhost:5173/?engine=gl
+```
+
 Other commands:
 
 | Command | What it does |
 |---|---|
 | `npm run validate` | Checks every data file and prints exact errors |
 | `npm test` | Unit tests for the validator, the formatter and the build |
+| `npm run check:web` | Type-checks the new site (`web/`) |
 | `npm run build` | Clips borders to the coastline, writes `site/data/atlas.json`; then cleans each era (no overlaps, thin gaps closed) into `site/data/eras/` for the new site, with a report in `out/build-report.md` |
+| `npm run build:web` | Builds the new site from `web/` into `site/gl/` |
 
 Add `-- --staging` to `validate` or `build` to include the drafts. Without it they see only reviewed files in `data/polities/`, which is still empty.
 
