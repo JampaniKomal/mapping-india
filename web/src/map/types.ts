@@ -48,7 +48,8 @@ export interface Territory {
   note?: string;
   method?: string;
   sources?: string[];
-  date_precision?: string;
+  /** one word, or one per end: { from: "exact", to: "circa" } */
+  date_precision?: string | { from?: string; to?: string };
   begin_change?: string;
   end_change?: string;
 }
@@ -97,6 +98,17 @@ export interface Polity {
   wikipedia?: string;
   wikidata?: string;
   summary?: string;
+  /** the data files this state comes from, repo-relative (one per era folder while in staging) */
+  files?: string[];
+  /** its first and last year on the map ([from, to)) */
+  from?: number;
+  to?: number;
+}
+
+/** sources.json: a citation, by the key territories use. */
+export interface Source {
+  citation: string;
+  url?: string | null;
 }
 
 export interface HistEvent {

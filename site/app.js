@@ -200,7 +200,9 @@
     const from = Math.min(...ts.map((t) => t.from)), to = Math.max(...ts.map((t) => t.to));
     const cur = ts.find((t) => t.from <= y && y < t.to);
     const src = cur ? cur.sources.map((k) => atlas.sources[k]).filter(Boolean) : [];
-    const editUrl = `https://github.com/${REPO}/edit/main/data/polities/${id}.json`;
+    // The state's real file: data/staging/<era>/ until step 6.0 moves e0 into data/polities/ (review B2).
+    const file = (p.files && p.files[0]) || `data/polities/${id}.json`;
+    const editUrl = `https://github.com/${REPO}/edit/main/${file}`;
     const issueUrl = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({
       title: `Border fix: ${p.name} (${cur ? `${cur.from}-${cur.to}` : "dates"})`,
       body: `**Polity:** ${p.name} (\`${id}\`)\n**Year viewed:** ${y}\n\n**What's wrong:**\n\n**Source (book, page or plate):**\n`,

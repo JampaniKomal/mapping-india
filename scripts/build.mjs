@@ -74,9 +74,16 @@ const polities = [];
 const territories = [];
 let minYear = Infinity, maxYear = -Infinity;
 
-for (const { data: p } of data.polities) {
+for (const { data: p, file, mergedFrom = [] } of data.polities) {
   const { territories: ts, ...meta } = p;
-  polities.push(meta);
+  // `files`: every data file this state comes from (one per era folder while in staging), so the
+  // site's "Edit this border" opens the right one. `from`/`to`: its first and last year on the map.
+  polities.push({
+    ...meta,
+    files: [file, ...mergedFrom].map((f) => f.split("\\").join("/")),
+    from: Math.min(...ts.map((t) => t.from)),
+    to: Math.max(...ts.map((t) => t.to)),
+  });
   for (const t of ts) {
     const clipped = clipToLand(t.geometry);
     if (!clipped) {

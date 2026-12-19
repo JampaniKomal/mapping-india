@@ -1,5 +1,6 @@
 // The map, without any UI framework (ported from spike 1, PLAN 3.1). The Svelte app calls
-// createAtlas() once and then setYear() as the year changes.
+// createAtlas() once, then setYear() as the year changes and select()/hover() as the reader points
+// at states.
 //
 // One GeoJSON source holds the whole current era (shapes, border arcs, capitals); changing the
 // year inside an era only fades feature-state values. Moving into another era loads that era's
@@ -10,10 +11,10 @@ import "maplibre-gl/dist/maplibre-gl.css";
 // bundler renames and moves both, so ship the worker as a plain asset and say where it is.
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { collection } from "./topo.ts";
-import { decodeEra, eraFor, sliceAt, targets, type Era } from "./era.ts";
+import { decodeEra, eraFor, sliceAt, targets, type Era, type Shape } from "./era.ts";
 import { Fader } from "./fade.ts";
 import { Labels } from "./labels.ts";
-import type { EraFile, EraIndex, HistEvent, Polity, Topology } from "./types.ts";
+import type { EraFile, EraIndex, HistEvent, Polity, Source, Topology } from "./types.ts";
 
 maplibregl.setWorkerUrl(workerUrl);
 
@@ -23,20 +24,44 @@ export interface AtlasData {
   index: EraIndex;
   polities: Map<string, Polity>;
   events: HistEvent[];
+  sources: Record<string, Source>;
   /** first and last year that have an era file */
   first: number;
   last: number;
+}
+
+/** Where the map looks: [west, south, east, north], as in `?view=` (the old site's form too). */
+export type View = [number, number, number, number];
+
+/** What the map shows in the current year. */
+export interface Now {
+  year: number;
+  /** the era on screen, or null for years no era file covers yet */
+  era: string | null;
+  /** the states shown, biggest first */
+  shapes: Shape[];
 }
 
 export interface Atlas {
   map: maplibregl.Map;
   data: AtlasData;
   setYear(year: number, animate?: boolean): Promise<void>;
+  now(): Now;
+  /** Outline a state (the selected one), or none. */
+  select(polity: string | null): void;
+  /** A lighter outline for the state under the pointer, or none. */
+  hover(polity: string | null): void;
+  /** Bring a state's shape in the current year into view (room left for a panel on the right). */
+  fit(polity: string, padRight?: number): void;
+  view(): View;
+  /** Called with the state clicked on the map, or null for a click on no state. */
+  onPick(fn: (polity: string | null) => void): void;
   /** For checks and the tests' browser runs. */
-  debug(): { era: string | null; slice: number; labels: number; features: number };
+  debug(): { era: string | null; slice: number; labels: number; features: number; selected: string | null };
 }
 
 const EMPTY: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
+const HOVER = 0.55;
 
 async function getJson<T>(url: URL): Promise<T> {
   const r = await fetch(url);
@@ -49,12 +74,13 @@ export function startBounds(width: number, height: number): [[number, number], [
   return width / height < 0.8 ? [[70, 6], [90, 35]] : [[61, 5], [97, 36.5]];
 }
 
-export async function createAtlas(container: HTMLElement, dataUrl: URL, year: number): Promise<Atlas> {
+export async function createAtlas(container: HTMLElement, dataUrl: URL, year: number, view?: View): Promise<Atlas> {
   const eras = new URL("eras/", dataUrl);
-  const [index, polityList, events, landTopo] = await Promise.all([
+  const [index, polityList, events, sources, landTopo] = await Promise.all([
     getJson<EraIndex>(new URL("index.json", eras)),
     getJson<Polity[]>(new URL("polities.json", eras)),
     getJson<HistEvent[]>(new URL("events.json", eras)),
+    getJson<Record<string, Source>>(new URL("sources.json", eras)),
     getJson<Topology>(new URL("land.topo.json", eras)),
   ]);
   if (!index.eras.length) throw new Error("No era has borders yet: run `npm run build -- --staging`.");
@@ -63,6 +89,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     index,
     polities,
     events,
+    sources,
     first: index.eras[0]!.from,
     last: index.eras[index.eras.length - 1]!.to - 1,
   };
@@ -82,9 +109,15 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
   });
   const map = new maplibregl.Map({
     container,
-    bounds: startBounds(container.clientWidth || innerWidth, container.clientHeight || innerHeight),
-    // the timeline and the year on its handle cover about the bottom 90 px
-    fitBoundsOptions: { padding: { top: 20, left: 20, right: 20, bottom: 95 } },
+    ...(view
+      ? // a shared view: the same box, whatever the screen
+        { bounds: [[view[0], view[1]], [view[2], view[3]]] as [[number, number], [number, number]] }
+      : {
+          bounds: startBounds(container.clientWidth || innerWidth, container.clientHeight || innerHeight),
+          // The timeline and the year on its handle cover about the bottom 90 px; on phones the
+          // title and the folded panel sit across the top (about 140 px).
+          fitBoundsOptions: { padding: { top: (container.clientWidth || innerWidth) < 720 ? 140 : 20, left: 20, right: 20, bottom: 95 } },
+        }),
     minZoom: 2.5,
     maxZoom: 9,
     renderWorldCopies: false,
@@ -92,7 +125,8 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     dragRotate: false,
     pitchWithRotate: false,
     touchPitch: false,
-    attributionControl: false, // added top-right below, so the bottom stays free for the timeline
+    // Natural Earth (public domain) needs no credit on the map; the About dialog gives every credit.
+    attributionControl: false,
     style: {
       version: 8,
       sources: {
@@ -113,6 +147,19 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
         line("#3b2c20", 0.9, 2.2, "inner"),
         { id: "coast", type: "line", source: "land", paint: { "line-color": "#93a9b1", "line-width": 0.7 } },
         {
+          // the selected state's outline (hl = 1), and a lighter one under the pointer
+          id: "era-highlight",
+          type: "line",
+          source: "era",
+          filter: ["==", ["get", "kind"], "area"],
+          layout: { "line-join": "round" },
+          paint: {
+            "line-color": "#2b2118",
+            "line-width": ["interpolate", ["linear"], ["zoom"], 3, 2.2, 7, 3.4],
+            "line-opacity": ["*", ["coalesce", ["feature-state", "hl"], 0], ["coalesce", ["feature-state", "o"], 0]],
+          },
+        },
+        {
           id: "era-capitals",
           type: "circle",
           source: "era",
@@ -130,7 +177,6 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     },
   });
   map.touchZoomRotate.disableRotation();
-  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: "Coastline: Natural Earth" }), "top-right");
   await new Promise<void>((resolve, reject) => {
     map.once("load", () => resolve());
     map.once("error", (e) => reject((e as unknown as { error: Error }).error));
@@ -152,8 +198,32 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
 
   let current: Era | null = null;
   let wanted = year;
+  let shownYear = year;
   let slice = -1;
   let features = 0;
+  let selected: string | null = null;
+  let hovered: string | null = null;
+  // the highlight values set on the map, so only changes are sent
+  let lit = new Map<number, number>();
+
+  const shown = (): Shape[] => (current && slice >= 0 ? (current.shapes[slice] ?? []) : []);
+
+  function paintHighlight() {
+    const want = new Map<number, number>();
+    for (const s of shown()) {
+      if (s.polity === selected) want.set(s.id, 1);
+      else if (s.polity === hovered) want.set(s.id, HOVER);
+    }
+    for (const [id, v] of lit) if (!want.has(id) && v) map.setFeatureState({ source: "era", id }, { hl: 0 });
+    for (const [id, v] of want) if (lit.get(id) !== v) map.setFeatureState({ source: "era", id }, { hl: v });
+    lit = want;
+  }
+
+  function clearEra() {
+    map.removeFeatureState({ source: "era" });
+    fader.reset();
+    lit = new Map();
+  }
 
   async function setYear(y: number, animate = true): Promise<void> {
     wanted = y;
@@ -162,11 +232,12 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       if (current) {
         current = null;
         source().setData(EMPTY);
-        map.removeFeatureState({ source: "era" });
-        fader.reset();
+        clearEra();
         labels.update([], [], animate);
         features = 0;
       }
+      slice = -1;
+      shownYear = y;
       return;
     }
     if (current?.id !== entry.id) {
@@ -175,23 +246,91 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       if (current?.id !== era.id) {
         current = era;
         source().setData(era.source);
-        map.removeFeatureState({ source: "era" });
-        fader.reset();
+        clearEra();
         animate = false;
         features = era.source.features.length;
       }
     }
     const era = current!;
     slice = sliceAt(era, y);
+    shownYear = y;
     fader.to(targets(era, y), animate);
-    labels.update(era.shapes[slice] ?? [], era.capitals.filter((c) => c.from <= y && y < c.to), animate);
+    labels.update(shown(), era.capitals.filter((c) => c.from <= y && y < c.to), animate);
+    paintHighlight();
   }
+
+  // The state under a point, among those shown this year (faded-out shapes are still in the source).
+  function polityAt(point: maplibregl.PointLike): string | null {
+    const ids = new Map(shown().map((s) => [s.id, s.polity]));
+    for (const f of map.queryRenderedFeatures(point, { layers: ["era-fill"] })) {
+      const p = ids.get(Number(f.id));
+      if (p) return p;
+    }
+    return null;
+  }
+
+  const pickers: ((polity: string | null) => void)[] = [];
+  map.on("click", (e) => {
+    const p = polityAt(e.point);
+    for (const fn of pickers) fn(p);
+  });
+  map.on("mousemove", (e) => {
+    const p = polityAt(e.point);
+    map.getCanvas().style.cursor = p ? "pointer" : "";
+    if (p !== hovered) {
+      hovered = p;
+      paintHighlight();
+    }
+  });
+  map.on("mouseout", () => {
+    hovered = null;
+    paintHighlight();
+  });
 
   await setYear(year, false);
   return {
     map,
     data,
     setYear,
-    debug: () => ({ era: current?.id ?? null, slice, labels: labels.shown(), features }),
+    now: () => ({
+      year: shownYear,
+      era: current?.id ?? null,
+      shapes: [...shown()].sort((a, b) => b.area - a.area),
+    }),
+    select(polity) {
+      selected = polity;
+      paintHighlight();
+    },
+    hover(polity) {
+      hovered = polity;
+      paintHighlight();
+    },
+    fit(polity, padRight = 0) {
+      const s = shown().find((x) => x.polity === polity);
+      if (!s) return;
+      const [w, so, e, n] = s.bbox;
+      const pad = { top: 70, left: 30, right: 30 + padRight, bottom: 120 };
+      // Already in view: leave the map alone.
+      const { width, height } = map.getCanvas().getBoundingClientRect();
+      const a = map.project([w, n]);
+      const b = map.project([e, so]);
+      if (a.x >= pad.left && a.y >= pad.top && b.x <= width - pad.right && b.y <= height - pad.bottom) return;
+      // Otherwise pan to it, zooming out if it does not fit, but never in: the reader keeps the context.
+      const cam = map.cameraForBounds(
+        [
+          [w, so],
+          [e, n],
+        ],
+        { padding: pad },
+      );
+      if (!cam) return;
+      map.easeTo({ center: cam.center, zoom: Math.min(cam.zoom ?? map.getZoom(), map.getZoom()), duration: 600 });
+    },
+    view: () => {
+      const b = map.getBounds();
+      return [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
+    },
+    onPick: (fn) => void pickers.push(fn),
+    debug: () => ({ era: current?.id ?? null, slice, labels: labels.shown(), features, selected }),
   };
 }

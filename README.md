@@ -38,7 +38,9 @@ Add `-- --staging` to `validate` or `build` to include the drafts. Without it th
 
 Open `http://localhost:5173/?year=405` to jump to a year.
 
-Keys: `←` `→` step a year (hold Shift for 10), `Space` play or pause. The new site also takes `Home` and `End`.
+Keys: `←` `→` step a year (hold Shift for 10), `Space` play or pause. The new site also takes `Home` and `End`, and `Escape` closes a state's details.
+
+The new site's address keeps what is on screen, so a link shares it: `?engine=gl&year=405&view=66,8,92,30&state=gupta` (year, the map's box as west,south,east,north, and the selected state).
 
 ## How it fits together
 

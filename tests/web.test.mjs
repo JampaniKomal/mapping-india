@@ -5,7 +5,12 @@ import assert from "node:assert/strict";
 import * as turf from "@turf/turf";
 import { fromPlane } from "../scripts/lib/cleanup.mjs";
 import { eraTopology } from "../scripts/lib/eras.mjs";
-import { decodeEra, sliceAt, targets, eraFor, hexA } from "../web/src/map/era.ts";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { loadData } from "../scripts/lib/validate.mjs";
+import { decodeEra, sliceAt, targets, eraFor, hexA, bboxOf } from "../web/src/map/era.ts";
+import { REPO, changeText, editUrl, fileFor, fmtArea, fmtSpan, formatView, issueUrl, parseView, recentEvent } from "../web/src/panels.ts";
 import { place } from "../web/src/map/collide.ts";
 import { segments, pct, labelShift, ticks, keyYear, advance } from "../web/src/timeline.ts";
 import { ribbon } from "../scripts/lib/eras.mjs";
@@ -158,3 +163,60 @@ test("web: keys move the year and stop at the ends; Play runs at its speed and s
   assert.deepEqual(advance(640, 1000, 649, 25), { pos: 649, done: true });
 });
 
+
+test("web: area features carry their state and a box to fly to", () => {
+  const e = decodeEra(era().file, polities);
+  const areas = e.source.features.filter((f) => f.properties.kind === "area");
+  assert.ok(areas.every((f) => polities.has(f.properties.polity)));
+  const [a, b] = e.shapes[1];
+  assert.equal(a.polity, "a");
+  // a spans x -50..0 km and b 0..50 km around the plane's origin: a's box lies west of b's
+  assert.ok(a.bbox[0] < a.bbox[2] && a.bbox[1] < a.bbox[3]);
+  assert.ok(Math.abs(a.bbox[2] - b.bbox[0]) < 1e-6, "a's east edge is b's west edge");
+  assert.deepEqual(bboxOf({ type: "MultiPolygon", coordinates: [[[[1, 2], [3, 0], [2, 5], [1, 2]]], [[[-1, 1], [0, 1], [0, 2], [-1, 1]]]] }), [-1, 0, 3, 5]);
+});
+
+test("web: panels format dates, changes, areas and the caption's event", () => {
+  assert.equal(fmtSpan({ from: 335, to: 500 }), "335 – 499 CE");
+  assert.equal(fmtSpan({ from: 335, to: 500, date_precision: "circa" }), "c. 335 – c. 499 CE");
+  assert.equal(fmtSpan({ from: 335, to: 500, date_precision: { from: "exact", to: "century" } }), "335 – c. 499 CE");
+  assert.equal(changeText({ begin_change: "conquest", end_change: "era-edge" }), "Begins with conquest.");
+  assert.equal(changeText({ begin_change: "unknown", end_change: "collapse" }), "Ends with the state's collapse.");
+  assert.equal(changeText({ begin_change: "founding", end_change: "treaty" }), "Begins with the state's founding; ends with a treaty.");
+  assert.equal(changeText({}), null);
+  assert.equal(fmtArea(2_345_678), "2.3 million km²");
+  assert.equal(fmtArea(331_400), "331,000 km²");
+  assert.equal(fmtArea(4_260), "4300 km²");
+  const events = [{ year: 10, text: "a" }, { year: 30, text: "b" }, { year: 30, text: "c" }];
+  assert.equal(recentEvent(events, 9), null);
+  assert.equal(recentEvent(events, 29).text, "a");
+  assert.equal(recentEvent(events, 30).text, "c", "the later of two in one year");
+  assert.equal(recentEvent(events, 49).text, "c");
+  assert.equal(recentEvent(events, 50), null, "20 years on, the caption goes");
+});
+
+test("web: ?view= round-trips and refuses nonsense", () => {
+  assert.deepEqual(parseView(formatView([66.123, 8, 92, 30.456])), [66.12, 8, 92, 30.46]);
+  for (const bad of [null, "", "1,2,3", "a,b,c,d", "92,8,66,30", "66,30,92,8", "66,8,92,90"]) assert.equal(parseView(bad), null, bad);
+});
+
+test("web: 'Edit this border' opens the state's real file, in the year's era folder", () => {
+  const p = { id: "gupta", name: "Gupta Empire", files: ["data/staging/e0/gupta.json", "data/staging/e1/gupta.json"] };
+  assert.equal(fileFor(p, "e1"), "data/staging/e1/gupta.json");
+  assert.equal(fileFor(p, "e0"), "data/staging/e0/gupta.json");
+  assert.equal(fileFor(p, null), "data/staging/e0/gupta.json");
+  assert.equal(fileFor({ id: "maurya" }, "e0"), "data/polities/maurya.json", "an old build without files");
+  assert.equal(editUrl(p, "e1"), `https://github.com/${REPO}/edit/main/data/staging/e1/gupta.json`);
+  const issue = new URL(issueUrl(p, { from: 335, to: 500 }, 400, "https://x.test/?year=400"));
+  assert.equal(issue.pathname, `/${REPO}/issues/new`);
+  assert.equal(issue.searchParams.get("title"), "Border fix: Gupta Empire (335-500)");
+  assert.match(issue.searchParams.get("body"), /`gupta`[\s\S]*Year viewed:\*\* 400[\s\S]*https:\/\/x\.test\/\?year=400/);
+  // the build passes each state's files on (see scripts/build.mjs); every one must exist, with / separators
+  const root = fileURLToPath(new URL("..", import.meta.url));
+  for (const { file, mergedFrom = [], data } of loadData(root, { staging: true }).polities) {
+    for (const f of [file, ...mergedFrom]) {
+      assert.ok(existsSync(join(root, f)), `${data?.id}: ${f}`);
+      assert.match(f.split("\\").join("/"), /^data\/(staging\/e\d|polities)\/[a-z0-9-]+\.json$/);
+    }
+  }
+});

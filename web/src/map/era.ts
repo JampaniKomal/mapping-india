@@ -23,6 +23,8 @@ export interface Shape {
   area: number;
   /** [lon, lat] to hang the label on */
   label: [number, number];
+  /** [west, south, east, north], to fly to */
+  bbox: [number, number, number, number];
 }
 export interface Capital extends CapitalProps {
   id: number;
@@ -34,12 +36,35 @@ export interface Era {
   to: number;
   slices: { from: number; to: number }[];
   /** The one source for MapLibre: shapes, arcs and capitals, each with a unique numeric id. */
-  source: FeatureCollection<Geometry, { kind: FeatureKind; fill?: string }>;
+  source: FeatureCollection<Geometry, FeatureProps>;
   /** shapes[i]: the shapes shown in slice i */
   shapes: Shape[][];
   /** arcKinds.get(featureId)[i]: 0 hidden, 1 outer edge, 2 border between two states, in slice i */
   arcKinds: Map<number, Int8Array>;
   capitals: Capital[];
+}
+
+export interface FeatureProps {
+  kind: FeatureKind;
+  /** areas: fill colour with the confidence's alpha, and the state's id (for clicks) */
+  fill?: string;
+  polity?: string;
+}
+
+/** The bounding box of any GeoJSON geometry's coordinates. */
+export function bboxOf(g: Geometry): [number, number, number, number] {
+  const b: [number, number, number, number] = [Infinity, Infinity, -Infinity, -Infinity];
+  const walk = (c: unknown): void => {
+    if (typeof (c as number[])[0] === "number") {
+      const [x, y] = c as [number, number];
+      if (x < b[0]) b[0] = x;
+      if (y < b[1]) b[1] = y;
+      if (x > b[2]) b[2] = x;
+      if (y > b[3]) b[3] = y;
+    } else for (const d of c as unknown[]) walk(d);
+  };
+  if ("coordinates" in g) walk(g.coordinates);
+  return b;
 }
 
 export function hexA(hex: string, a: number): string {
@@ -48,7 +73,8 @@ export function hexA(hex: string, a: number): string {
 }
 
 export function decodeEra(file: EraFile, polities: Map<string, Polity>): Era {
-  const features: Feature<Geometry, { kind: FeatureKind; fill?: string }>[] = [];
+  const features: Feature<Geometry, FeatureProps>[] = [];
+  const boxes = new Map<number, [number, number, number, number]>();
   const seen = new Set<number>();
   let maxId = -1;
   const shapes = file.slices.map((s) => {
@@ -64,9 +90,10 @@ export function decodeEra(file: EraFile, polities: Map<string, Polity>): Era {
       if (!seen.has(id)) {
         seen.add(id);
         const color = polities.get(territory.polity)?.color ?? "#888888";
-        features.push({ type: "Feature", id, properties: { kind: "area", fill: hexA(color, ALPHA[territory.confidence] ?? 0.5) }, geometry: f.geometry });
+        features.push({ type: "Feature", id, properties: { kind: "area", fill: hexA(color, ALPHA[territory.confidence] ?? 0.5), polity: territory.polity }, geometry: f.geometry });
+        boxes.set(id, bboxOf(f.geometry));
       }
-      return { id, polity: territory.polity, territory, area: a, label: l };
+      return { id, polity: territory.polity, territory, area: a, label: l, bbox: boxes.get(id)! };
     });
   });
 

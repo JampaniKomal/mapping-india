@@ -1,61 +1,114 @@
 <script lang="ts">
-  // The app shell: the map, the ribbon timeline and Play. Step 3.3 adds the panels.
+  // The app shell: the map, the title with the disclaimer, the side panel (states, a state's
+  // details, events), the About dialog, the event caption, the ribbon timeline and Play.
   import { onMount } from "svelte";
-  import { createAtlas, type Atlas } from "./map/index.ts";
+  import { createAtlas, type Atlas, type Now } from "./map/index.ts";
   import Timeline from "./Timeline.svelte";
   import Play from "./Play.svelte";
+  import Panel from "./Panel.svelte";
+  import About from "./About.svelte";
   import { keyYear, segments, ticks } from "./timeline.ts";
+  import { formatView, parseView, recentEvent } from "./panels.ts";
 
   const params = new URLSearchParams(location.search);
   // The data sits next to the app's own folder: site/gl/ reads site/data/.
   const dataUrl = new URL("../data/", document.baseURI);
+  const NARROW = 720;
 
   let container: HTMLDivElement;
   let atlas = $state.raw<Atlas | null>(null); // raw: the map and its data need no deep proxy
   let error = $state<string | null>(null);
   let year = $state(Number(params.get("year")) || 1);
   let playing = $state(false);
+  let now = $state.raw<Now | null>(null);
+  let selected = $state<string | null>(params.get("state"));
+  let hovered = $state<string | null>(null);
+  // the view goes into the address only once the reader has moved the map
+  let view = $state<string | null>(params.get("view") && formatView(parseView(params.get("view"))!));
+  // phones start with the panel folded, so the map shows
+  let panelOpen = $state(innerWidth >= NARROW || !!params.get("state"));
+  let tab = $state<"states" | "events">("states");
+  let aboutOpen = $state(false);
 
   const data = $derived(atlas?.data);
   const ribbon = $derived(data ? segments(data.index) : []);
   const eventTicks = $derived(data ? ticks(data.events, data.first, data.last) : []);
+  const caption = $derived(data && now ? recentEvent(data.events, now.year) : null);
+
+  const fail = (e: unknown) => (error = e instanceof Error ? e.message : String(e));
 
   onMount(() => {
-    createAtlas(container, dataUrl, year)
+    createAtlas(container, dataUrl, year, parseView(params.get("view")) ?? undefined)
       .then((a) => {
         atlas = a;
         year = Math.max(a.data.first, Math.min(a.data.last, year));
+        if (selected && !a.data.polities.has(selected)) selected = null;
+        now = a.now();
+        a.onPick((p) => {
+          selected = p;
+          if (p) {
+            tab = "states";
+            panelOpen = true;
+          }
+        });
+        a.map.on("moveend", () => (view = formatView(a.view())));
         (window as unknown as { atlas: Atlas }).atlas = a; // for checks from the browser console
       })
-      .catch((e: unknown) => (error = e instanceof Error ? e.message : String(e)));
+      .catch(fail);
   });
 
-  // Every year change moves the map.
+  // Every year change moves the map, then the panels read what it shows.
   $effect(() => {
     if (!atlas) return;
-    atlas.setYear(year).catch((e: unknown) => (error = e instanceof Error ? e.message : String(e)));
+    const a = atlas;
+    a.setYear(year)
+      .then(() => (now = a.now()))
+      .catch(fail);
   });
+  $effect(() => atlas?.select(selected));
+  $effect(() => atlas?.hover(hovered));
 
-  // Keep ?year= in the address so links share the view, at most every 400 ms: Play changes the
-  // year 25 times a second, and browsers refuse too many address changes.
+  // Picking a state from the list flies to it; picking on the map does not (it is already in view).
+  function choose(id: string | null) {
+    selected = id;
+    if (id && atlas) atlas.fit(id, innerWidth >= NARROW ? 340 : 0);
+  }
+  function go(y: number) {
+    playing = false;
+    year = y;
+  }
+
+  // Keep ?year=&view=&state= in the address so links share what is on screen, at most every
+  // 400 ms: Play changes the year 25 times a second, and browsers refuse too many address changes.
   let urlTimer: ReturnType<typeof setTimeout> | undefined;
   $effect(() => {
-    const y = year;
+    const y = year,
+      v = view,
+      s = selected;
     clearTimeout(urlTimer);
     urlTimer = setTimeout(() => {
       const url = new URL(location.href);
       url.searchParams.set("year", String(y));
+      if (v) url.searchParams.set("view", v);
+      if (s) url.searchParams.set("state", s);
+      else url.searchParams.delete("state");
+      url.search = url.search.replaceAll("%2C", ","); // view=72.10,8.00,… reads better than %2C
       history.replaceState(null, "", url);
     }, 400);
   });
 
-  // Keys: ← → a year (Shift: ten), Home / End, Space to play or pause. Not while typing in a field,
-  // and Space on a button is left to the button. Caught on the way down (capture), so a focused map
-  // does not also pan with the arrows; it keeps + and − for zoom.
+  // Keys: ← → a year (Shift: ten), Home / End, Space to play or pause, Escape to close a state's
+  // details. Not while typing in a field or with a dialog open, and Space on a button is left to the
+  // button. Caught on the way down (capture), so a focused map does not also pan with the arrows;
+  // it keeps + and − for zoom.
   function onkeydown(e: KeyboardEvent) {
-    if (!data || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (!data || aboutOpen || e.altKey || e.ctrlKey || e.metaKey) return;
     const t = e.target as HTMLElement;
     if (t.closest("textarea, select, [contenteditable]") || (t instanceof HTMLInputElement && t.type !== "range")) return;
+    if (e.key === "Escape" && selected) {
+      selected = null;
+      return;
+    }
     if (e.code === "Space") {
       if (t.closest("button, a")) return;
       e.preventDefault();
@@ -78,9 +131,36 @@
 
 {#if error}
   <p class="note" role="alert">The map could not load: {error}</p>
-{:else if !atlas || !data}
+{:else if !atlas || !data || !now}
   <p class="note">Loading the map…</p>
 {:else}
+  <div class="chrome">
+    <header class="card title">
+      <div class="row">
+        <h1>Mapping India</h1>
+        <button class="about-btn" onclick={() => (aboutOpen = true)} aria-label="About this map" title="About this map">i</button>
+      </div>
+      <!-- POLICY C.1: always on screen -->
+      <p class="disclaimer">
+        Historical borders are approximate and drawn from cited sources. Not official boundaries. No present-day claim.
+      </p>
+    </header>
+    <Panel
+      {data}
+      {now}
+      {selected}
+      bind:open={panelOpen}
+      bind:tab
+      onselect={choose}
+      onhover={(id) => (hovered = id)}
+      ongo={go}
+    />
+  </div>
+
+  {#if caption}
+    <p class="caption" aria-live="polite"><b>{caption.year}</b> {caption.text}</p>
+  {/if}
+
   <Timeline
     bind:year
     min={data.first}
@@ -91,6 +171,7 @@
     ongrab={() => (playing = false)}
   />
   <Play bind:year bind:playing min={data.first} max={data.last} />
+  <About bind:open={aboutOpen} />
 {/if}
 
 <style>
@@ -107,5 +188,100 @@
     border-radius: 8px;
     background: rgba(255, 252, 245, 0.95);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
+  /* The title and the panel share the space above the caption and the timeline: side by side on
+     wide screens, stacked on phones. Clicks pass through the gaps to the map. */
+  .chrome {
+    position: absolute;
+    top: env(safe-area-inset-top);
+    left: 0;
+    right: 0;
+    bottom: calc(118px + env(safe-area-inset-bottom));
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    pointer-events: none;
+  }
+  .title {
+    padding: 10px 14px 10px 16px;
+    max-width: 300px;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 26px;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+  .about-btn {
+    all: unset;
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--muted);
+    font: italic 700 15px/26px var(--serif);
+    text-align: center;
+    cursor: pointer;
+  }
+  .about-btn:hover {
+    background: var(--paper-2);
+    color: var(--ink);
+  }
+  .about-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .disclaimer {
+    margin: 6px 0 0;
+    font: 11.5px/1.35 var(--sans);
+    color: var(--muted);
+  }
+  .caption {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: calc(80px + env(safe-area-inset-bottom));
+    width: max-content;
+    max-width: min(600px, calc(100vw - 32px));
+    box-sizing: border-box;
+    margin: 0;
+    padding: 6px 12px;
+    border-radius: 10px;
+    background: rgba(43, 33, 24, 0.88);
+    color: var(--paper);
+    text-align: center;
+    font-size: 13.5px;
+    pointer-events: none;
+  }
+  .caption b {
+    margin-right: 4px;
+  }
+  @media (max-width: 719px) {
+    .chrome {
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: stretch;
+      gap: 8px;
+      padding: 10px;
+    }
+    .title {
+      max-width: none;
+      padding: 8px 12px;
+    }
+    h1 {
+      font-size: 21px;
+    }
+    .disclaimer {
+      margin-top: 4px;
+    }
   }
 </style>
