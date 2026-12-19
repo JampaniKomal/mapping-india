@@ -10,3 +10,5 @@ spikes/gl/e0.topo.json
 raw/
 spikes/basemap/tiles/
 spikes/basemap/data/
+# era files and the build report (npm run build)
+site/data/eras/

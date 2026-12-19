@@ -21,8 +21,8 @@ Other commands:
 | Command | What it does |
 |---|---|
 | `npm run validate` | Checks every data file and prints exact errors |
-| `npm test` | Unit tests for the validator |
-| `npm run build` | Clips borders to the coastline, writes `site/data/atlas.json` |
+| `npm test` | Unit tests for the validator, the formatter and the build |
+| `npm run build` | Clips borders to the coastline, writes `site/data/atlas.json`; then cleans each era (no overlaps, thin gaps closed) into `site/data/eras/` for the new site, with a report in `out/build-report.md` |
 
 Add `-- --staging` to `validate` or `build` to include the drafts. Without it they see only reviewed files in `data/polities/`, which is still empty.
 
@@ -42,6 +42,9 @@ data/basemap/          simplified coastline used to clip borders
 site/data/atlas.json
         │
         ├──▶ site/ (Leaflet map + timeline)        → GitHub Pages
+        │
+        ▼  then, per era: slices → overlaps and gaps cleaned → TopoJSON
+site/data/eras/        for the new MapLibre site (phase 3); out/build-report.md lists what was fixed
 ```
 
 Drafts live in `data/staging/<era>/`, in the same format, until a person has checked them against sources. Then they move into `data/polities/`. Today every state is still a draft, so `data/polities/` is empty.
