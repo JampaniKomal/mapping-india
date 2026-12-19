@@ -83,11 +83,15 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
   const map = new maplibregl.Map({
     container,
     bounds: startBounds(container.clientWidth || innerWidth, container.clientHeight || innerHeight),
-    // the bottom bar (year, and later the timeline) covers about 80 px
-    fitBoundsOptions: { padding: { top: 20, left: 20, right: 20, bottom: 80 } },
+    // the timeline and the year on its handle cover about the bottom 90 px
+    fitBoundsOptions: { padding: { top: 20, left: 20, right: 20, bottom: 95 } },
     minZoom: 2.5,
     maxZoom: 9,
     renderWorldCopies: false,
+    // a flat map: no rotating or tilting by accident
+    dragRotate: false,
+    pitchWithRotate: false,
+    touchPitch: false,
     attributionControl: false, // added top-right below, so the bottom stays free for the timeline
     style: {
       version: 8,
@@ -125,6 +129,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       ],
     },
   });
+  map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: "Coastline: Natural Earth" }), "top-right");
   await new Promise<void>((resolve, reject) => {
     map.once("load", () => resolve());

@@ -1,17 +1,24 @@
 <script lang="ts">
-  // The app shell. For now: the map and a plain year slider to drive it. Step 3.2 replaces the
-  // slider with the ribbon timeline and Play; 3.3 adds the panels.
+  // The app shell: the map, the ribbon timeline and Play. Step 3.3 adds the panels.
   import { onMount } from "svelte";
   import { createAtlas, type Atlas } from "./map/index.ts";
+  import Timeline from "./Timeline.svelte";
+  import Play from "./Play.svelte";
+  import { keyYear, segments, ticks } from "./timeline.ts";
 
   const params = new URLSearchParams(location.search);
   // The data sits next to the app's own folder: site/gl/ reads site/data/.
   const dataUrl = new URL("../data/", document.baseURI);
 
   let container: HTMLDivElement;
-  let atlas: Atlas | null = $state(null);
-  let error: string | null = $state(null);
+  let atlas = $state.raw<Atlas | null>(null); // raw: the map and its data need no deep proxy
+  let error = $state<string | null>(null);
   let year = $state(Number(params.get("year")) || 1);
+  let playing = $state(false);
+
+  const data = $derived(atlas?.data);
+  const ribbon = $derived(data ? segments(data.index) : []);
+  const eventTicks = $derived(data ? ticks(data.events, data.first, data.last) : []);
 
   onMount(() => {
     createAtlas(container, dataUrl, year)
@@ -23,27 +30,67 @@
       .catch((e: unknown) => (error = e instanceof Error ? e.message : String(e)));
   });
 
-  // Every year change: update the map and keep ?year= in the address, so links share the view.
+  // Every year change moves the map.
   $effect(() => {
     if (!atlas) return;
     atlas.setYear(year).catch((e: unknown) => (error = e instanceof Error ? e.message : String(e)));
-    const url = new URL(location.href);
-    url.searchParams.set("year", String(year));
-    history.replaceState(null, "", url);
   });
+
+  // Keep ?year= in the address so links share the view, at most every 400 ms: Play changes the
+  // year 25 times a second, and browsers refuse too many address changes.
+  let urlTimer: ReturnType<typeof setTimeout> | undefined;
+  $effect(() => {
+    const y = year;
+    clearTimeout(urlTimer);
+    urlTimer = setTimeout(() => {
+      const url = new URL(location.href);
+      url.searchParams.set("year", String(y));
+      history.replaceState(null, "", url);
+    }, 400);
+  });
+
+  // Keys: ← → a year (Shift: ten), Home / End, Space to play or pause. Not while typing in a field,
+  // and Space on a button is left to the button. Caught on the way down (capture), so a focused map
+  // does not also pan with the arrows; it keeps + and − for zoom.
+  function onkeydown(e: KeyboardEvent) {
+    if (!data || e.altKey || e.ctrlKey || e.metaKey) return;
+    const t = e.target as HTMLElement;
+    if (t.closest("textarea, select, [contenteditable]") || (t instanceof HTMLInputElement && t.type !== "range")) return;
+    if (e.code === "Space") {
+      if (t.closest("button, a")) return;
+      e.preventDefault();
+      e.stopPropagation();
+      playing = !playing;
+      return;
+    }
+    const y = keyYear(e.key, e.shiftKey, year, data.first, data.last);
+    if (y == null) return;
+    e.preventDefault(); // the slider would also move by its own step
+    e.stopPropagation(); // and the map would pan
+    playing = false;
+    year = y;
+  }
 </script>
+
+<svelte:window onkeydowncapture={onkeydown} />
 
 <div class="map" bind:this={container} aria-label="Map of South Asia"></div>
 
 {#if error}
   <p class="note" role="alert">The map could not load: {error}</p>
-{:else if !atlas}
+{:else if !atlas || !data}
   <p class="note">Loading the map…</p>
 {:else}
-  <div class="year-bar">
-    <output for="year">{year} <small>CE</small></output>
-    <input id="year" type="range" min={atlas.data.first} max={atlas.data.last} bind:value={year} aria-label="Year" />
-  </div>
+  <Timeline
+    bind:year
+    min={data.first}
+    max={data.last}
+    segments={ribbon}
+    ticks={eventTicks}
+    polities={data.polities}
+    ongrab={() => (playing = false)}
+  />
+  <Play bind:year bind:playing min={data.first} max={data.last} />
 {/if}
 
 <style>
@@ -60,32 +107,5 @@
     border-radius: 8px;
     background: rgba(255, 252, 245, 0.95);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-  }
-  .year-bar {
-    position: absolute;
-    left: 16px;
-    right: 16px;
-    bottom: calc(20px + env(safe-area-inset-bottom));
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 8px 14px;
-    border-radius: 14px;
-    background: rgba(255, 252, 245, 0.92);
-    box-shadow: 0 3px 12px rgba(40, 30, 20, 0.25);
-  }
-  output {
-    min-width: 5.5em;
-    font-size: 22px;
-    font-weight: 600;
-    font-variant-numeric: tabular-nums;
-  }
-  output small {
-    font-size: 13px;
-    font-weight: 400;
-  }
-  input {
-    flex: 1;
-    accent-color: #2b2118;
   }
 </style>

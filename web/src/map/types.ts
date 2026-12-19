@@ -26,7 +26,15 @@ export type Confidence = "low" | "medium" | "high";
 export interface EraIndex {
   generated: string;
   gap_km: number;
-  eras: { id: string; from: number; to: number; file: string; slices: number }[];
+  eras: {
+    id: string;
+    from: number;
+    to: number;
+    file: string;
+    slices: number;
+    /** The timeline ribbon: who held the most land in each span of years */
+    ribbon?: { from: number; to: number; polity: string | null }[];
+  }[];
 }
 
 /** One border snapshot, without its geometry. */

@@ -251,3 +251,20 @@ export async function buildEras(polities, windows, land, { gapKm = GAP_KM, worke
   const landKm2 = clipped.map((f) => ({ polity: f.properties.polity, from: f.properties.from, km2: f.properties.area_km2 }));
   return { built, atSea: drawn.length - clipped.length, outside, landKm2 };
 }
+
+// The timeline ribbon for an era: who held the most land in each span of years. Neighbouring
+// slices with the same biggest state are merged; a slice with no state has polity null.
+export function ribbon(file) {
+  const out = [];
+  for (const s of file.slices) {
+    let best = null;
+    for (const g of file.objects[s.object].geometries || []) {
+      if (!best || g.properties.a > best.properties.a) best = g;
+    }
+    const polity = best ? file.territories[best.properties.t].polity : null;
+    const last = out.at(-1);
+    if (last && last.polity === polity && last.to === s.from) last.to = s.to;
+    else out.push({ from: s.from, to: s.to, polity });
+  }
+  return out;
+}

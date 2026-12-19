@@ -111,7 +111,7 @@ console.log(`Built site/data/${outName}: ${polities.length} polities, ${territor
 
 // --- The era files for the new site ---------------------------------------------------------------
 if (!args.includes("--atlas-only")) {
-  const { buildEras, DEFAULT_WORKERS } = await import("./lib/eras.mjs");
+  const { buildEras, ribbon, DEFAULT_WORKERS } = await import("./lib/eras.mjs");
   const { GAP_KM } = await import("./lib/cleanup.mjs");
   const { problems, report } = await import("./lib/report.mjs");
   const { topology } = await import("topojson-server");
@@ -151,7 +151,7 @@ if (!args.includes("--atlas-only")) {
   write("index.json", {
     generated: atlas.generated,
     gap_km: GAP_KM,
-    eras: built.map(({ era, file }) => ({ id: era.id, from: era.from, to: era.to, file: `${era.id}.topo.json`, slices: file.slices.length })),
+    eras: built.map(({ era, file }) => ({ id: era.id, from: era.from, to: era.to, file: `${era.id}.topo.json`, slices: file.slices.length, ribbon: ribbon(file) })),
   });
 
   const { errors: buildErrors, warnings } = problems(built, { atSea, outside });

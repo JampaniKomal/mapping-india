@@ -34,7 +34,7 @@ function serveSiteData(): Plugin {
 }
 
 export default defineConfig({
-  root: "web",
+  root: fileURLToPath(new URL("./web/", import.meta.url)), // so it runs from any folder
   base: "./",
   plugins: [svelte(), serveSiteData()],
   server: { port: 5175, strictPort: true },

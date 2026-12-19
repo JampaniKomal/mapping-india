@@ -38,7 +38,7 @@ Add `-- --staging` to `validate` or `build` to include the drafts. Without it th
 
 Open `http://localhost:5173/?year=405` to jump to a year.
 
-Keys: `←` `→` step a year (hold Shift for 10), `Space` play or pause.
+Keys: `←` `→` step a year (hold Shift for 10), `Space` play or pause. The new site also takes `Home` and `End`.
 
 ## How it fits together
 
