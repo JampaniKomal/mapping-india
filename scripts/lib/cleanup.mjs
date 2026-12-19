@@ -50,12 +50,17 @@ export function why(w, cands) {
 // `densifyKm` along each border: close-outer-gaps only starts where two borders have points within
 // the gap width of each other, and drafts have a point every 100+ km inland. The new points lie on
 // the rhumb lines the web map draws as straight, so no shape changes.
+// Each border is clipped on its own: mapshaper's -clip goes wrong when shapes in one layer overlap
+// (found in 2.3: clipped together with Kalabhra, which overlaps it by 39 km², Anuradhapura kept
+// 225 of its 66,566 km²). That costs about 25 ms per border.
 // Returns the features that keep some land, with `area_km2` (of the land part) added.
 export async function clipToLand(features, land, { densifyKm = GAP_KM / 2 } = {}) {
-  if (!features.length) return [];
-  const { "out.json": out } = await ms(`-i drawn.json ${densifyKm > 0 ? `-densify interval=${densifyKm}km rhumb` : ""} -clip land.json -o out.json geojson-type=FeatureCollection`,
-    { "drawn.json": fc(features), "land.json": land });
-  const kept = out.features.filter((f) => f.geometry);
+  const kept = [];
+  for (const f of features) {
+    const { "out.json": out } = await ms(`-i drawn.json ${densifyKm > 0 ? `-densify interval=${densifyKm}km rhumb` : ""} -clip land.json -o out.json geojson-type=FeatureCollection`,
+      { "drawn.json": fc([f]), "land.json": land });
+    kept.push(...out.features.filter((g) => g.geometry));
+  }
   for (const f of kept) f.properties.area_km2 = km2(f);
   return kept;
 }

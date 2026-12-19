@@ -25,6 +25,7 @@ Eras are drafted in parallel, each in its own folder. Its year window is set in 
 Rules:
 - Write **only** inside your own era folder. Other eras' folders are read-only context for you.
 - Every territory and capital in your folder must sit inside your window: `from >= start` and `to <= end`. A state that lives on past your era is cut at the edge (`"to": 1300`). The next era continues it with **the same `id`**. The validator enforces this.
+- A capital must lie inside its own state's border for all of its years. Give a capital only the years the state has a border; if the state disappears for a while, split the capital into two entries. `npm run build` lists any capital that breaks this in `out/build-report.md`.
 - A state that crosses an era edge uses the **same id** in both folders. The canonical ids are listed below. The merge step joins the files.
 
 ## File format

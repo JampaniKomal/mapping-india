@@ -122,7 +122,7 @@ if (!args.includes("--atlas-only")) {
   const windows = existsSync(erasFile) ? JSON.parse(readFileSync(erasFile, "utf8")) : {};
   const t0 = performance.now();
   const tty = process.stdout.isTTY;
-  const { built, atSea, outside } = await buildEras(data.polities.map((p) => p.data), windows, land, {
+  const { built, atSea, outside, landKm2 } = await buildEras(data.polities.map((p) => p.data), windows, land, {
     gapKm: GAP_KM,
     workers,
     onDone: tty ? (era, i, n) => process.stdout.write(`\rCleaning ${era}: ${i}/${n} slices`) : undefined,
@@ -152,6 +152,14 @@ if (!args.includes("--atlas-only")) {
   });
 
   const { errors: buildErrors, warnings } = problems(built, { atSea, outside });
+  // The era build clips with mapshaper, the atlas above with turf. They must agree: mapshaper once
+  // dropped most of a state when it clipped overlapping states together (PLAN 2.3).
+  for (const c of landKm2) {
+    const t = territories.find((x) => x.polity === c.polity && x.from === c.from);
+    if (t && Math.abs(c.km2 - t.area_km2) > Math.max(1, 0.01 * t.area_km2)) {
+      buildErrors.push(`${c.polity} ${c.from}: ${Math.round(c.km2).toLocaleString("en-US")} km² of land after the era clip, but ${Math.round(t.area_km2).toLocaleString("en-US")} km² after the atlas clip`);
+    }
+  }
   mkdirSync(join(root, "out"), { recursive: true });
   writeFileSync(join(root, "out", "build-report.md"), report(built, { gapKm: GAP_KM, date: atlas.generated.slice(0, 10), errors: buildErrors, warnings }));
   const secs = ((performance.now() - t0) / 1000).toFixed(1);

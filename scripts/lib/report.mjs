@@ -24,7 +24,7 @@ export function problems(built, { atSea = 0, outside = 0 } = {}) {
   const errors = [], warnings = [];
   if (atSea) warnings.push(`${atSea} border snapshot(s) lie entirely at sea and are left out`);
   if (outside) warnings.push(`${outside} border snapshot(s) lie outside every era in data/staging/eras.json and are left out`);
-  for (const { era, slices } of built) {
+  for (const { era, slices, capitals = [] } of built) {
     for (const s of slices) {
       const at = `${era.id} ${years(s)}`;
       for (const o of s.misplaced) errors.push(`${at}: the overlap of ${o.ids.join(" × ")} at ${o.at} went to ${o.got} (${Math.round(o.gotShare * 100)}%), but the rule picks ${o.want}`);
@@ -38,6 +38,7 @@ export function problems(built, { atSea = 0, outside = 0 } = {}) {
     for (const h of hidden) warnings.push(`${era.id} ${years(h)}: ${h.id} is not on the map; higher-ranked neighbours cover all of it`);
     const left = group([...rowsOf(slices, "cracks"), ...rowsOf(slices, "open")], (c) => `${c.at}|${Math.round(c.km2)}`);
     for (const c of left) warnings.push(`${era.id} ${years(c)}: a thin crack of ${fmt(c.km2)} km² at ${c.at} is still open`);
+    for (const c of group(capitals, (c) => `${c.polity}|${c.name}|${c.problem}`)) warnings.push(`${era.id} ${years(c)}: capital ${c.name} of ${c.polity} is ${c.problem.startsWith(c.polity) ? `shown, but ${c.problem}` : c.problem}`);
   }
   return { errors, warnings };
 }
@@ -55,9 +56,9 @@ export function report(built, { gapKm, date, errors, warnings }) {
     "",
     "## Summary",
     "",
-    "| Era | Years | Slices | Overlaps given out (km²) | Gaps filled by mapshaper (km²) | Cracks filled (km²) | Corners left (km²) |",
-    "|---|---|---|---|---|---|---|",
-    ...built.map(({ era, slices }) => `| ${era.id} | ${era.from}–${era.to} | ${slices.length} | ${fmt(sum(rowsOf(slices, "overlaps")))} | ${fmt(sum(rowsOf(slices, "gaps")))} | ${fmt(sum(rowsOf(slices, "fills")))} | ${fmt(sum(rowsOf(slices, "corners")))} |`),
+    "| Era | Years | Slices | Capitals | Overlaps given out (km²) | Gaps filled by mapshaper (km²) | Cracks filled (km²) | Corners left (km²) |",
+    "|---|---|---|---|---|---|---|---|",
+    ...built.map(({ era, file, slices }) => `| ${era.id} | ${era.from}–${era.to} | ${slices.length} | ${file.objects.capitals?.geometries.length ?? 0} | ${fmt(sum(rowsOf(slices, "overlaps")))} | ${fmt(sum(rowsOf(slices, "gaps")))} | ${fmt(sum(rowsOf(slices, "fills")))} | ${fmt(sum(rowsOf(slices, "corners")))} |`),
     "",
     "Areas are summed over slices, so a fix that holds for ten slices counts ten times.",
     "",

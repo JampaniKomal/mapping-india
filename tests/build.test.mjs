@@ -6,7 +6,7 @@ import * as turf from "@turf/turf";
 import { topology } from "topojson-server";
 import { feature } from "topojson-client";
 import { cleanSlice, clipToLand, fromPlane } from "../scripts/lib/cleanup.mjs";
-import { cutSlices, arcKinds, eraTopology, buildEras } from "../scripts/lib/eras.mjs";
+import { cutSlices, arcKinds, eraTopology, buildEras, capitalProblems } from "../scripts/lib/eras.mjs";
 
 // --- helpers ---------------------------------------------------------------------------------------
 // A polygon given in km on the plane centred on 80° E, 22° N.
@@ -87,7 +87,54 @@ test("era file: the same snapshot with the same shape keeps its id from slice to
   }
 });
 
+// --- capitals --------------------------------------------------------------------------------------
+test("era file: capitals are one more object, with their own years and ids after the shapes", () => {
+  const a = turf.feature(box(-50, -50, 0, 50), { t: 0 });
+  const caps = [
+    { polity: "a", name: "Old", from: 0, to: 15, coordinates: fromPlane([-25, 0]) },
+    { polity: "a", name: "New", from: 15, to: 30, coordinates: fromPlane([-10, 10]) },
+  ];
+  const file = eraTopology({ id: "x", from: 0, to: 30 }, [{ from: 0, to: 10, states: [a] }, { from: 10, to: 30, states: [a] }], [{ polity: "a", from: 0, to: 30 }], caps);
+  const pts = feature(file, file.objects.capitals).features;
+  assert.deepEqual(pts.map((f) => f.properties), caps.map(({ coordinates, ...rest }) => rest));
+  pts.forEach((f, i) => assert.ok(turf.distance(f, turf.point(caps[i].coordinates)) < 0.1, "a capital moved more than 100 m"));
+  const shapeIds = file.slices.flatMap((s) => file.objects[s.object].geometries.map((g) => g.id));
+  assert.deepEqual([...new Set(shapeIds)], [0]);
+  assert.deepEqual(pts.map((f) => f.id), [1, 2], "capital ids follow on after the shape ids");
+  assert.equal(eraTopology({ id: "x", from: 0, to: 10 }, [{ from: 0, to: 10, states: [a] }], [{ polity: "a" }]).objects.capitals, undefined);
+});
+
+test("capitals: one outside its own land, or with no border in force, is reported for the years it is wrong", () => {
+  const slices = [
+    { from: 0, to: 10, states: [state("a", box(-50, -50, 0, 50)), state("b", box(0, -50, 50, 50))] },
+    { from: 10, to: 20, states: [state("b", box(0, -50, 50, 50))] },
+  ];
+  const cap = (name, xy, from = 0, to = 20) => ({ polity: "a", name, from, to, coordinates: fromPlane(xy) });
+  const rows = capitalProblems([
+    cap("Inside", [-25, 0], 0, 10),
+    cap("Coast", [-25, 53], 0, 10), // 3 km off a's edge: the coastline is simplified, so this counts as in
+    cap("Across", [25, 0], 5, 15), // in b's land, and a ends at 10
+    cap("Away", [-25, 80], 0, 10), // 30 km out, on nobody's land
+  ], slices);
+  assert.deepEqual(rows.map((r) => [r.name, r.from, r.to]), [["Across", 5, 10], ["Across", 10, 15], ["Away", 0, 10]]);
+  assert.match(rows[0].problem, /^25 km outside a's land, in b's$/);
+  assert.equal(rows[1].problem, "a has no border in force");
+  assert.match(rows[2].problem, /^30 km outside a's land, on no state's land$/);
+});
+
 // --- the cleanup -----------------------------------------------------------------------------------
+test("clip to land: two overlapping borders each keep their own land", async () => {
+  // mapshaper's -clip drops most of a shape when shapes in one call overlap: here the island's
+  // state vanished entirely. clipToLand clips each border on its own.
+  const island = turf.featureCollection([turf.polygon([[[80, 6], [82, 6], [82, 10], [80, 10], [80, 6]]])]);
+  const sq = (x0, y0, x1, y1, polity) => turf.polygon([[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]], { polity });
+  const out = await clipToLand([sq(79, 5, 83, 11, "isle"), sq(75, 9.5, 81, 20, "main")], island);
+  const km2Of = (id) => out.find((f) => f.properties.polity === id)?.properties.area_km2 ?? 0;
+  const whole = turf.area(island) / 1e6;
+  assert.ok(Math.abs(km2Of("isle") - whole) < 0.001 * whole, `the island's state kept ${Math.round(km2Of("isle"))} of ${Math.round(whole)} km²`);
+  assert.ok(km2Of("main") > 5000 && km2Of("main") < 6500, `the mainland state kept ${Math.round(km2Of("main"))} km² of the island`);
+});
+
 test("cleanup, two squares: the rule picks the overlap winner, whichever comes first", async () => {
   const big = box(-100, -100, 20, 20), small = box(0, 0, 60, 60); // they overlap on 0..20 x 0..20
   const cases = [
@@ -160,14 +207,16 @@ test("cleanup: the corners of a wide hole are left alone", async () => {
 // --- the whole era build, with worker threads ------------------------------------------------------
 test("era build: two states over three slices, cleaned in worker threads", async () => {
   const polities = [
-    { id: "a", territories: [{ from: 0, to: 60, confidence: "medium", status: "draft", note: "n", sources: ["s"], geometry: box(-100, -50, 10, 50) }] },
+    { id: "a", capitals: [{ name: "A town", coordinates: fromPlane([-50, 0]), from: 0, to: 60 }], territories: [{ from: 0, to: 60, confidence: "medium", status: "draft", note: "n", sources: ["s"], geometry: box(-100, -50, 10, 50) }] },
     { id: "b", territories: [{ from: 30, to: 100, confidence: "low", status: "draft", sources: ["s"], geometry: box(0, -50, 100, 50) }] },
   ];
   const { built, atSea, outside } = await buildEras(polities, { x: [0, 100], y: [100, 200] }, land, { workers: 2 });
   assert.equal(atSea, 0);
   assert.equal(outside, 0);
   assert.equal(built.length, 1, "era y has no borders, so no file");
-  const [{ era, file, slices }] = built;
+  const [{ era, file, slices, capitals }] = built;
+  assert.deepEqual(feature(file, file.objects.capitals).features.map((f) => f.properties.name), ["A town"]);
+  assert.deepEqual(capitals, [], "the capital lies inside its own state");
   assert.equal(era.id, "x");
   assert.deepEqual(file.slices.map((s) => [s.from, s.to]), [[0, 30], [30, 60], [60, 100]]);
   assert.deepEqual(file.territories.map((t) => t.polity), ["a", "b"]);

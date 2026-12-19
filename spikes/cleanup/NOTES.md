@@ -126,3 +126,7 @@ Tools used for close-ups, kept outside the repo (quick to rewrite):
 - a small Python (Pillow) renderer that draws one place at a set zoom: land, the drawn borders,
   the result with its points, our fills, corners and cracks, read from `out/<years>*.json`;
 - a turf script that says whether a crack belongs to an enclosed hole.
+
+## Correction (19 Dec 2026)
+
+This spike clipped every border to land in one mapshaper call. mapshaper's `-clip` goes wrong when shapes in one call overlap: Anuradhapura, which Kalabhra overlaps by 39 km², kept 225 of its 66,566 km² (most of Sri Lanka was gone), and REPORT.md reflects that. The real build (`scripts/lib/cleanup.mjs`, PLAN 2.3) clips each border on its own and checks the result against a turf clip.
