@@ -25,8 +25,9 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 
 FLAT = 206.0
-# Region covered: the subcontinent with Afghanistan, Tibet and Burma around it.
-WEST, EAST, SOUTH, NORTH = 50.0, 105.0, -2.0, 45.0
+# Region covered: the land layer's box (scripts/prepare-land.mjs), so the shading reaches as far as
+# the land does on wide screens and in the share previews (widened from 50-105 E, 2 S-45 N on 21 Dec 2026).
+WEST, EAST, SOUTH, NORTH = 40.0, 110.0, -5.0, 50.0
 SHADOW_RGB = (58, 45, 32)
 LIGHT_RGB = (255, 250, 236)
 SHADOW_MAX_ALPHA = 0.62  # alpha at the darkest value (0)

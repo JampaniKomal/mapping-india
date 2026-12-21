@@ -70,6 +70,9 @@ async function getJson<T>(url: URL): Promise<T> {
 }
 
 /** Tall phone screens fit the north–south extent and let the far west and east crop off. */
+/** The box the land and relief cover, west-south and east-north. */
+const MAP_BOX: [[number, number], [number, number]] = [[40, -5], [110, 50]];
+
 export function startBounds(width: number, height: number): [[number, number], [number, number]] {
   return width / height < 0.8 ? [[70, 6], [90, 35]] : [[61, 5], [97, 36.5]];
 }
@@ -124,6 +127,9 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
           // title and the folded panel sit across the top (about 140 px).
           fitBoundsOptions: { padding: { top: (container.clientWidth || innerWidth) < 720 ? 140 : 20, left: 20, right: 20, bottom: 95 } },
         }),
+    // The land layer (scripts/prepare-land.mjs) and the relief tiles stop at this box, so the map
+    // never shows past it: a wide screen zooms in a little instead of showing the cut edges.
+    maxBounds: MAP_BOX,
     minZoom: 2.5,
     maxZoom: 9,
     renderWorldCopies: false,
@@ -139,7 +145,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
         land: { type: "geojson", data: land },
         era: { type: "geojson", data: EMPTY },
         // transparent shading tiles, z3-6 (MapLibre stretches z6 when you zoom in further)
-        relief: { type: "raster", tiles: [reliefTiles], tileSize: 256, minzoom: 3, maxzoom: 6, bounds: [50, -2, 105, 45] },
+        relief: { type: "raster", tiles: [reliefTiles], tileSize: 256, minzoom: 3, maxzoom: 6, bounds: [...MAP_BOX[0], ...MAP_BOX[1]] },
         lakes: { type: "geojson", data: new URL("lakes.json", basemap).href },
         rivers: { type: "geojson", data: new URL("rivers.json", basemap).href },
       },

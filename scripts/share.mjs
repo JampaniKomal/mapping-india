@@ -124,6 +124,10 @@ export async function webp(p, png, quality) {
   return Buffer.from(b64, "base64");
 }
 
+// WebP quality of the posters. With the relief across the whole picture the biggest is 65 KB at 0.7;
+// 0.6 saved only 8 KB and looked softer (21 Dec 2026), so 0.7 stays.
+const POSTER_QUALITY = 0.7;
+
 const HIDE = `#app > :not(.map), .poster, .maplibregl-control-container { display: none !important; }
 #share-card { position: fixed; left: 28px; bottom: 28px; padding: 18px 26px 20px; border-radius: 14px;
   background: rgba(248, 243, 232, 0.94); box-shadow: 0 6px 24px rgba(42, 32, 23, 0.2); color: #2b2118; }
@@ -189,8 +193,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
       const files = { [`${d}.jpg`]: await picture(wide, { year: `${year} CE`, line: "Who held which land in South Asia" }) };
       if (!posters.has(poster)) {
         posters.add(poster);
-        files[`${poster}-wide.webp`] = await webp(wide, await picture(wide), 0.7);
-        files[`${poster}-tall.webp`] = await webp(tall, await picture(tall), 0.7);
+        files[`${poster}-wide.webp`] = await webp(wide, await picture(wide), POSTER_QUALITY);
+        files[`${poster}-tall.webp`] = await webp(tall, await picture(tall), POSTER_QUALITY);
       }
       for (const [name, buf] of Object.entries(files)) {
         writeFileSync(join(shareDir, name), buf);

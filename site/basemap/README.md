@@ -4,7 +4,7 @@ Everything here comes from [Natural Earth](https://www.naturalearthdata.com/) 1:
 
 | Path | What | Made by |
 |---|---|---|
-| `relief/{z}/{x}/{y}.webp` | Shaded relief as transparent shading tiles, zoom 3–6, for 50–105°E and 2°S–45°N (164 tiles, about 2.1 MB). The map stretches z6 when you zoom in further. | `scripts/basemap/relief_tiles.py` from `SR_HR` |
+| `relief/{z}/{x}/{y}.webp` | Shaded relief as transparent shading tiles, zoom 3–6, for 40–110°E and 5°S–50°N, the land layer's own box (230 tiles, about 3.3 MB; the map stops at this box). The map stretches z6 when you zoom in further. | `scripts/basemap/relief_tiles.py` from `SR_HR` |
 | `rivers.json` | Rivers and lake centrelines (GeoJSON), with `name` and `scalerank` (0 is the biggest) | `scripts/basemap/water.mjs` from `ne_10m_rivers_lake_centerlines` |
 | `lakes.json` | Lakes, without reservoirs (GeoJSON) | `scripts/basemap/water.mjs` from `ne_10m_lakes` |
 

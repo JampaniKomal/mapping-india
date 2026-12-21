@@ -41,7 +41,7 @@ test("basemap: the old Leaflet site is gone (step 3.6), and nothing still builds
 
 test("basemap: every relief tile in the region exists, so the map never asks for a missing one", () => {
   // the region and zooms of scripts/basemap/relief_tiles.py, which the map's raster source repeats
-  const [W, S, E, N] = [50, -2, 105, 45];
+  const [W, S, E, N] = [40, -5, 110, 50]; // the land layer's box too (scripts/prepare-land.mjs)
   const tile = (lon, lat, z) => {
     const n = 2 ** z;
     const r = (lat * Math.PI) / 180;
@@ -58,9 +58,13 @@ test("basemap: every relief tile in the region exists, so the map never asks for
         assert.equal(readFileSync(f).subarray(8, 12).toString(), "WEBP");
       }
   }
-  assert.equal(count, 164);
+  assert.equal(count, 230);
   assert.equal(walk(join(root, "site/basemap/relief")).length, count, "no stray files");
-  assert.match(read("web/src/map/index.ts"), /minzoom: 3, maxzoom: 6, bounds: \[50, -2, 105, 45\]/);
+  const map = read("web/src/map/index.ts");
+  assert.match(map, /const MAP_BOX: \[\[number, number\], \[number, number\]\] = \[\[40, -5\], \[110, 50\]\];/);
+  assert.match(map, /minzoom: 3, maxzoom: 6, bounds: \[\.\.\.MAP_BOX\[0\], \.\.\.MAP_BOX\[1\]\] \}/);
+  assert.match(map, /maxBounds: MAP_BOX,/);
+  assert.match(read("scripts/prepare-land.mjs"), /const BOX = \[40, -5, 110, 50\];/);
 });
 
 test("basemap: rivers and lakes are GeoJSON with a scalerank for the zoom filter", () => {
