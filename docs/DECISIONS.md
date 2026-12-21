@@ -6,6 +6,28 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 21 Dec 2026: code audit (Komal asked; all three trims chosen)
+
+Komal asked whether the code base had grown too complicated and, if so, to simplify it. Claude read the whole of it after the design round was committed (`0a1b087`).
+
+- **Verdict: mostly not.** About 6,000 lines of real code: the site 2,950, the build scripts 2,000, the tests 900. Each file does one job, nothing is copied twice, and the three scripts that photograph the site share one helper.
+- **Looked complicated, kept on purpose:**
+  - the border cleanup (`scripts/lib/cleanup.mjs`): hard geometry that took a whole spike to get right;
+  - clipping every border to the coast twice (turf and mapshaper): a safety check that once caught a state losing 99% of its land;
+  - `spikes/`: the old experiments, 169 KB in git, which the docs cite as evidence.
+- **Trimmed (Komal chose all three):**
+  1. **The three timeline designs not chosen** (thermometer, both, thermometer with fine drag) left the live code, along with what fed only them: the `?lab` switcher (`Lab.svelte`), the switching code in `App.svelte`, and the build's "biggest state of each span" list in `index.json` (`ribbon()`). `Tape.svelte` went from 637 to 374 lines. **They are not lost:** git keeps them. To look at them, or bring one back, take the files from commit `0a1b087`:
+     ```
+     git show 0a1b087:web/src/Tape.svelte
+     git show 0a1b087:web/src/Lab.svelte
+     ```
+     (In that commit `variant` picks the design, and `TIMELINE` in `App.svelte` sets the default.) Komal's idea: point to the history rather than keep a tag or a copy.
+  2. **`scripts/overlaps.mjs` removed:** the build report already lists every overlap and flags each one above 1,500 km², so `docs/AUTHORING_BRIEF.md` now points there.
+  3. **Small tidying:** stale comments (one still described the thermometer strip), a type nothing used, and the key handler's check for a range slider that no longer exists.
+- **Checked afterwards:** the screenshots are pixel-identical to before, the same measurements at all 7 screen sizes, 58 tests (the ribbon test went with the ribbon), svelte-check clean, budgets met (the app is 244 KB, was 246), guard clean.
+
+---
+
 ## 21 Dec 2026: the look and feel before going public
 
 Komal reviewed the site fullscreen (1920 px) and raised four things: the slider, India not being centred, whether the site fits every screen, and more texture. Komal also asked whether everything had been stress-tested.
@@ -50,7 +72,7 @@ What the finished timeline does:
 | Both | A thin thermometer above the tape | Kept in the code, not shown |
 | Thermometer + fine drag | The thermometer; dragging upward off it moves 12× slower, with a magnifier of the nearby years | Kept in the code, not shown |
 
-- **Kept on purpose (Komal's call):** the three other designs stay in `web/src/Tape.svelte`, so changing later is one line: `TIMELINE` in `web/src/App.svelte`. Anyone can still compare them with `?lab` in the address.
+- **Kept on purpose (Komal's call):** the three other designs were kept so they can come back. At first they stayed in the code; after the code audit (below) they live in git history instead, at commit `0a1b087`.
 - **No box around the timeline (Komal's call):** five separate pieces float on the map, with the map showing between them: ‹, the year, ›, the tube, Play. On phones the tube takes its own row under the other four.
 - **The tube no longer grows and shrinks:** it did because the year's width changed with its digits ("7" vs "405"). The year card now has a fixed width (fits "1947 CE"). Checked: the tube is the same width at years 7, 99 and 405 on all 7 screen sizes.
 - **Old-paper look everywhere (Komal's call):** every piece (the timeline pieces, Play, the title card and the panel) uses the same paper as the map: paper colour with the map's fine grain. Play changed from a dark circle to paper.
@@ -97,7 +119,7 @@ Checked at 7 sizes. India's middle lands at 46–50% across and about 43–50% d
 ### Questions raised, not yet decided
 
 - **Is there a visual border editor, or do people edit code?** A visual editor was built and tested as spike 2 (16 Dec, `spikes/editor/`, 9 of 9 checks passed: drag points, draw, snap to neighbours, undo, save as our JSON). It is not in the site yet; that is plan step 5.5. Today a contributor edits the border's JSON file on GitHub ("Edit this border" opens it).
-- **Is the code base too complicated?** Komal asked for an audit and, if it is, a simplification. Proposed: once this design round is committed, so the audit sees the real code.
+- **Is the code base too complicated?** Answered by the code audit below.
 
 ---
 

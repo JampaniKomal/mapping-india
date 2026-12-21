@@ -12,8 +12,7 @@ import { loadData } from "../scripts/lib/validate.mjs";
 import { decodeEra, sliceAt, targets, eraFor, hexA, bboxOf } from "../web/src/map/era.ts";
 import { REPO, changeText, editUrl, fileFor, fmtArea, fmtSpan, formatView, issueUrl, parseView, recentEvent } from "../web/src/panels.ts";
 import { place } from "../web/src/map/collide.ts";
-import { segments, pct, ticks, keyYear, advance } from "../web/src/timeline.ts";
-import { ribbon } from "../scripts/lib/eras.mjs";
+import { ticks, keyYear, advance } from "../web/src/timeline.ts";
 
 const km = (pts) => turf.polygon([[...pts, pts[0]].map(fromPlane)]).geometry;
 const box = (x0, y0, x1, y1) => km([[x0, y0], [x1, y0], [x1, y1], [x0, y1]]);
@@ -123,31 +122,9 @@ test("web: labels place largest first, step off capital dots, and hide when they
 });
 
 // --- timeline (3.2) ---------------------------------------------------------------------------------
-test("web: the ribbon names the biggest state of each span and merges repeats", () => {
-  const { file } = era();
-  // slice 0: a alone; slice 1: a (5,000 km wide) beside b (same size, so the first found stays);
-  // slice 2: a cut back, so b is bigger
-  const r = ribbon(file);
-  assert.deepEqual(r.map((s) => [s.from, s.to, s.polity]), [[0, 20, "a"], [20, 30, "b"]]);
-  const empty = { slices: [{ from: 0, to: 5, object: "s0" }], objects: { s0: { type: "GeometryCollection", geometries: [] } }, territories: [] };
-  assert.deepEqual(ribbon(empty), [{ from: 0, to: 5, polity: null }]);
-});
-
-test("web: the timeline joins eras, fills years with no era, and places events", () => {
-  const index = {
-    generated: "", gap_km: 10,
-    eras: [
-      { id: "e0", from: 1, to: 650, file: "", slices: 2, ribbon: [{ from: 1, to: 300, polity: "a" }, { from: 300, to: 650, polity: "b" }] },
-      { id: "e1", from: 650, to: 1000, file: "", slices: 1, ribbon: [{ from: 650, to: 1000, polity: "b" }] },
-      { id: "e3", from: 1300, to: 1526, file: "", slices: 1 },
-    ],
-  };
-  assert.deepEqual(segments(index).map((s) => [s.from, s.to, s.polity]), [[1, 300, "a"], [300, 1000, "b"], [1000, 1526, null]], "the gap and an era without a ribbon are one empty stretch");
-  assert.equal(pct(1, 1, 649), 0);
-  assert.equal(pct(649, 1, 649), 100);
-  assert.equal(pct(325, 1, 649), 50);
+test("web: the timeline shows only the events inside its years", () => {
   const t = ticks([{ year: 0, text: "too early" }, { year: 325, text: "middle" }, { year: 650, text: "too late" }], 1, 649);
-  assert.deepEqual(t.map((e) => [e.text, e.at]), [["middle", 50]]);
+  assert.deepEqual(t.map((e) => e.text), ["middle"]);
 });
 
 test("web: keys move the year and stop at the ends; Play runs at its speed and stops at the end", () => {

@@ -32,8 +32,6 @@ export interface EraIndex {
     to: number;
     file: string;
     slices: number;
-    /** The timeline ribbon: who held the most land in each span of years */
-    ribbon?: { from: number; to: number; polity: string | null }[];
   }[];
 }
 
@@ -86,8 +84,6 @@ export interface EraFile extends Topology {
   slices: SliceInfo[];
   territories: Territory[];
 }
-
-export type SliceObject = GeometryCollection<ShapeProps>;
 
 /** polities.json: one entry per state, without its borders. */
 export interface Polity {

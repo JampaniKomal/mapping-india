@@ -100,7 +100,7 @@ This is format v2 (17 Dec 2026). Fields marked OPTIONAL may be left out.
 - **Coasts:** let shapes run 0.3–1° out to sea. The build clips every shape to the Natural Earth coastline, so never trace the coast yourself.
 - **Land borders:** anchor them on real, located features. Use fort and capital towns, river courses (Narmada, Tapti, Krishna, Tungabhadra, Godavari, Kaveri, Mahanadi, Ganga, Yamuna, Sutlej, Indus), mountain crests (Vindhya, Satpura, Western Ghats, Aravalli, Himalayan foothills) and known frontier towns. Look up exact coordinates (e.g. on Wikipedia) instead of guessing.
 - **Detail:** big states need 20–80 vertices so they don't look like blobs; small ones 8–25. Never let a border cross itself.
-- **Shared borders:** in the same year, neighbouring states should meet along a shared line. Reuse the same vertices on both sides so they neither overlap nor leave slivers. Run `overlaps.mjs`; aim for **no overlap above 1,500 km²**. Keep an overlap only if it is genuinely contested, and say so in both notes.
+- **Shared borders:** in the same year, neighbouring states should meet along a shared line. Reuse the same vertices on both sides so they neither overlap nor leave slivers. The build report lists every overlap; aim for **no overlap above 1,500 km²** (the report flags each one bigger than that). Keep an overlap only if it is genuinely contested, and say so in both notes.
 - **Gaps:** leave land empty only where no state is known to have held it, or the area was outside state control (some forest, hill and tribal tracts). Don't invent states to fill space.
 - **Change over time:** add a new snapshot whenever a state gains or loses a significant region (about 5% of its area, or a named province or doab). Large states typically need a snapshot every 10–40 years in eventful periods. Don't make a state jump in 200-year steps if it really grew over decades.
 - **Big empires:** show directly administered territory. Tributaries and vassals that kept their own rulers get their own shape (or stay out of the empire's shape), and the vassal status goes in their `overlords` list. The exception is a vassal that was in practice a province.
@@ -162,14 +162,13 @@ Use exactly these where they apply. Add new ids freely for anything else, after 
 node scripts/format.mjs --era e3
 node scripts/validate.mjs --era e3
 node scripts/build.mjs --era e3 --out e3-draft
-node scripts/overlaps.mjs --era e3
 node scripts/snapshot.mjs --data e3-draft --tag e3 --years 1300,1320,1340,1360
 node scripts/snapshot.mjs --data e3-draft --tag e3z --years 1350 --view 72,8,82,20
 ```
 
 - Snapshots land in `out/snapshots/`. Open the PNGs and look at them. Check that borders follow sense on the ground, that there are no slivers or jagged mistakes, that labels read correctly, and that nothing appears where it shouldn't.
 - The snapshots need the site built once (`npm run build:web`). Add `--map-only` to hide the title, panel and timeline.
-- Each build also writes `out/build-report-<your --out name>.md`: what the cleanup changed, and any border a person should redraw. Read it.
+- Each build also writes `out/build-report-<your --out name>.md`: every overlap and gap the cleanup fixed, and any border a person should redraw (each overlap above 1,500 km² is listed as a warning). Read it.
 - To see the neighbouring era next to yours, build with `--era e2,e3` (still writing to your own `--out` folder).
 - Always use **your own** `--out` folder name. Other agents are building at the same time.
 - Never edit files under `scripts/`, `site/` or other eras' folders. If a tool is broken, say so in your report.

@@ -4,10 +4,9 @@
   import { onMount, tick } from "svelte";
   import { createAtlas, type Atlas, type Now } from "./map/index.ts";
   import Tape from "./Tape.svelte";
-  import Lab from "./Lab.svelte";
   import Panel from "./Panel.svelte";
   import About from "./About.svelte";
-  import { keyYear, segments, ticks } from "./timeline.ts";
+  import { keyYear, ticks } from "./timeline.ts";
   import { formatView, parseView, recentEvent } from "./panels.ts";
 
   const params = new URLSearchParams(location.search);
@@ -33,25 +32,17 @@
   let hovered = $state<string | null>(null);
   // the view goes into the address only once the reader has moved the map
   let view = $state<string | null>(params.get("view") && formatView(parseView(params.get("view"))!));
-  // phones start with the panel folded, so the map shows
   // open from the start where it leaves the map room beside it (not on phones or portrait tablets)
   let panelOpen = $state(innerWidth >= 1000 || !!params.get("state"));
   let tab = $state<"states" | "events">("states");
   let aboutOpen = $state(false);
   // how much of the bottom the timeline covers (measured once it is drawn)
   let dockH = $state(130);
-  // "Try options" (?lab): timeline designs side by side, until one is chosen
-  const lab = params.has("lab");
-  type Variant = "thermo" | "tube" | "both" | "fine";
-  // The timeline design. "tube" chosen 21 Dec 2026; the others are kept and can be put back here.
-  const TIMELINE: Variant = "tube";
-  let variant = $state<Variant>((lab && (localStorage.getItem("lab-timeline") as Variant)) || TIMELINE);
   // Until the reader moves the map, it keeps the subcontinent centred in the space the panels leave,
   // whatever the window's size; a shared view counts as moved.
   let userMoved = !!params.get("view");
 
   const data = $derived(atlas?.data);
-  const ribbon = $derived(data ? segments(data.index) : []);
   const eventTicks = $derived(data ? ticks(data.events, data.first, data.last) : []);
   const caption = $derived(data && now ? recentEvent(data.events, now.year) : null);
 
@@ -178,7 +169,7 @@
   function onkeydown(e: KeyboardEvent) {
     if (!data || aboutOpen || e.altKey || e.ctrlKey || e.metaKey) return;
     const t = e.target as HTMLElement;
-    if (t.closest("textarea, select, [contenteditable]") || (t instanceof HTMLInputElement && t.type !== "range")) return;
+    if (t.closest("input, textarea, select, [contenteditable]")) return; // typing a year in the year box
     if (e.key === "Escape" && selected) {
       selected = null;
       return;
@@ -192,7 +183,7 @@
     }
     const y = keyYear(e.key, e.shiftKey, year, data.first, data.last);
     if (y == null) return;
-    e.preventDefault(); // the slider would also move by its own step
+    e.preventDefault(); // the page would also scroll
     e.stopPropagation(); // and the map would pan
     playing = false;
     year = y;
@@ -240,9 +231,8 @@
   {/if}
 
   <div class="dockwrap" bind:clientHeight={dockH}>
-    <Tape bind:year bind:playing min={data.first} max={data.last} segments={ribbon} ticks={eventTicks} polities={data.polities} {variant} />
+    <Tape bind:year bind:playing min={data.first} max={data.last} ticks={eventTicks} />
   </div>
-  {#if lab}<Lab bind:variant />{/if}
   <About bind:open={aboutOpen} />
 {/if}
 

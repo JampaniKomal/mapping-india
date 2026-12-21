@@ -94,7 +94,7 @@ console.log(`Clipped ${polities.length} polities, ${territories.length} territor
 
 // --- The era files --------------------------------------------------------------------------------
 {
-  const { buildEras, ribbon, DEFAULT_WORKERS } = await import("./lib/eras.mjs");
+  const { buildEras, DEFAULT_WORKERS } = await import("./lib/eras.mjs");
   const { GAP_KM } = await import("./lib/cleanup.mjs");
   const { problems, report } = await import("./lib/report.mjs");
   const { topology } = await import("topojson-server");
@@ -134,7 +134,7 @@ console.log(`Clipped ${polities.length} polities, ${territories.length} territor
   write("index.json", {
     generated,
     gap_km: GAP_KM,
-    eras: built.map(({ era, file }) => ({ id: era.id, from: era.from, to: era.to, file: `${era.id}.topo.json`, slices: file.slices.length, ribbon: ribbon(file) })),
+    eras: built.map(({ era, file }) => ({ id: era.id, from: era.from, to: era.to, file: `${era.id}.topo.json`, slices: file.slices.length })),
   });
 
   const { errors: buildErrors, warnings } = problems(built, { atSea, outside });

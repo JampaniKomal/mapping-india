@@ -1,5 +1,6 @@
 <script lang="ts">
-  // Play button, in the timeline's top row: runs the year forward at PLAY_SPEED years a second, one step per frame.
+  // Play button, at the right end of the timeline: runs the year forward at PLAY_SPEED years a
+  // second, one step per frame.
   // From the last year it starts again at the first. The parent stops it when the reader grabs the
   // timeline (bind:playing).
   import { untrack } from "svelte";

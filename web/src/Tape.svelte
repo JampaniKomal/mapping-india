@@ -2,13 +2,11 @@
   // The timeline: the years slide under a fixed needle, like a tape measure, at 7–9 px a year, so a
   // finger can land on any year however long the range grows. Drag it (a flick keeps it moving), tap
   // a spot or an event dot to go there, or scroll a wheel or trackpad over it. The tape is only a
-  // tape: who held most land is in the panel. The thin strip above it is a thermometer: it fills,
-  // in the colour of the biggest state of each stretch, from the first year to this one; tap or drag
-  // it to go far. Five separate pieces of paper float on the map, with no box around them: ‹, the
-  // year (a box you can type in, of fixed width so nothing moves as the digits change), ›, the tube,
-  // and Play. On phones the tube takes a row of its own under the others.
-  import type { Polity } from "./map/types.ts";
-  import type { Segment } from "./timeline.ts";
+  // tape: who held most land is in the panel. Five separate pieces of paper float on the map, with no
+  // box around them: ‹, the year (a box you can type in, of fixed width so nothing moves as the
+  // digits change), ›, the tape in its tube, and Play. On phones the tube takes a row of its own.
+  // Three other designs were tried and set aside on 21 Dec 2026 (docs/DECISIONS.md says how to get
+  // them back from git).
   import YearBox from "./YearBox.svelte";
   import Play from "./Play.svelte";
 
@@ -17,23 +15,15 @@
     playing: boolean;
     min: number;
     max: number;
-    segments: Segment[];
     ticks: { year: number; text: string }[];
-    polities: Map<string, Polity>;
-    /** trial designs (Try options): the whole range as a thermometer, the tape in a tube, both, or
-     *  the thermometer with a slow "fine" drag and a magnifier */
-    variant?: "thermo" | "tube" | "both" | "fine";
   }
-  let { year = $bindable(), playing = $bindable(), min, max, segments, ticks, polities, variant = "tube" }: Props = $props();
-  const big = $derived(variant === "thermo" || variant === "fine");
-  const hasTape = $derived(variant === "tube" || variant === "both");
+  let { year = $bindable(), playing = $bindable(), min, max, ticks }: Props = $props();
 
   let width = $state(0);
   const ppy = $derived(width < 720 ? 7 : 9);
   let pos = $state(year); // the year under the needle, with its fraction while it moves
   let free = $state(false); // dragged, flung, gliding or scrolled: the tape leads and the year follows
   let tape = $state<HTMLDivElement>();
-  let overview = $state<HTMLDivElement>();
 
   const clamp = (p: number) => Math.max(min, Math.min(max, p));
   const x = (y: number) => (y - min) * ppy;
@@ -147,56 +137,9 @@
     return () => el.removeEventListener("wheel", onwheel);
   });
 
-  // The thermometer: the whole range; press or drag on it to go far.
-  let scrubbing = $state(false);
-  let fine = $state(false); // "fine": the pointer is above the tube, so it moves 12 times slower
-  let lastX = 0;
-  function scrub(e: PointerEvent) {
-    const r = overview!.getBoundingClientRect();
-    if (variant === "fine") {
-      fine = r.top - e.clientY > 24;
-      if (fine) set(pos + ((e.clientX - lastX) * span) / r.width / 12);
-      lastX = e.clientX;
-      if (fine) return;
-    }
-    set(min + ((e.clientX - r.left) / r.width) * (max - min));
-  }
-  function odown(e: PointerEvent) {
-    if (e.button > 0) return;
-    stop();
-    playing = false;
-    overview!.setPointerCapture(e.pointerId);
-    scrubbing = free = true;
-    lastX = e.clientX;
-    scrub(e);
-  }
-  function omove(e: PointerEvent) {
-    if (scrubbing) scrub(e);
-  }
-  function oup() {
-    if (!scrubbing) return;
-    scrubbing = fine = false;
-    glide(Math.round(pos), 150);
-  }
-
-  const color = (s: Segment) => (s.polity ? (polities.get(s.polity)?.color ?? "#b9ae98") : "transparent");
   const decades = $derived.by(() => {
     const out: number[] = [];
     for (let y = Math.ceil(min / 10) * 10; y <= max; y += 10) out.push(y);
-    return out;
-  });
-  const span = $derived(max - min || 1);
-  const filled = $derived(((pos - min) / span) * 100);
-  const centuries = $derived.by(() => {
-    const out = [min];
-    for (let y = Math.ceil((min + 1) / 100) * 100; y < max - span * 0.05; y += 100) out.push(y);
-    return [...out, max];
-  });
-  const nowColor = $derived(color(segments.find((s) => pos >= s.from && pos <= s.to) ?? segments[0]!));
-  // the magnifier's years: 18 either side, 6 px apart
-  const near = $derived.by(() => {
-    const out: number[] = [];
-    for (let y = Math.max(min, Math.floor(pos) - 18); y <= Math.min(max, Math.ceil(pos) + 18); y++) out.push(y);
     return out;
   });
   const step = (d: number) => {
@@ -215,84 +158,37 @@
   <button class="step next" type="button" onclick={() => step(1)} disabled={year >= max} aria-label="One year on" title="One year on (→)">
     ›
   </button>
-  <div class="middle" class:big>
-    {#if variant !== "tube"}
-      <!-- it takes the keyboard (tabindex) only when it is the slider, that is when there is no tape -->
-      <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-      <div
-        class="thermo"
-        class:big
-        bind:this={overview}
-        onpointerdown={odown}
-        onpointermove={omove}
-        onpointerup={oup}
-        onpointercancel={oup}
-        role={hasTape ? undefined : "slider"}
-        tabindex={hasTape ? undefined : 0}
-        aria-hidden={hasTape ? "true" : undefined}
-        aria-label={hasTape ? undefined : "Year"}
-        aria-valuemin={hasTape ? undefined : min}
-        aria-valuemax={hasTape ? undefined : max}
-        aria-valuenow={hasTape ? undefined : year}
-        aria-valuetext={hasTape ? undefined : `${year} CE`}
-      >
-        {#if big}<span class="bulb" style:background={nowColor}></span>{/if}
-        <div class="bands faint">{#each segments as s (s.from)}<i style:flex={s.to - s.from} style:background={color(s)}></i>{/each}</div>
-        <div class="bands" style:clip-path="inset(0 {100 - filled}% 0 0)">
-          {#each segments as s (s.from)}<i style:flex={s.to - s.from} style:background={color(s)}></i>{/each}
-        </div>
-        <b class="knob" style:left="{filled}%">
-          {#if variant === "fine" && scrubbing}
-            <span class="loupe">
-              <span class="lens" style:transform="translateX({110 - (pos - Math.max(min, Math.floor(pos) - 18)) * 6}px)">
-                {#each near as y (y)}<i class:ten={y % 10 === 0} style:left="{(y - Math.max(min, Math.floor(pos) - 18)) * 6}px">{#if y % 10 === 0}<em>{y}</em>{/if}</i>{/each}
-              </span>
-              <span class="hint">{fine ? "Fine: 12× slower" : "Slide up for exact years"}</span>
-            </span>
-          {/if}
-        </b>
-      </div>
-      {#if big}
-        <div class="centuries" aria-hidden="true">
-          {#each centuries as c (c)}<span style:left="{((c - min) / span) * 100}%">{c}</span>{/each}
-        </div>
-      {/if}
-    {/if}
-    {#if hasTape}
-      <div
-        class="tape"
-        class:tube={variant === "tube"}
-        bind:this={tape}
-        bind:clientWidth={width}
-        role="slider"
-        tabindex="0"
-        aria-label="Year"
-        aria-valuemin={min}
-        aria-valuemax={max}
-        aria-valuenow={year}
-        aria-valuetext="{year} CE"
-        onpointerdown={down}
-        onpointermove={move}
-        onpointerup={up}
-        onpointercancel={up}
-      >
-        <div
-          class="strip"
-          class:smooth={!free}
-          style:transform="translateX({shift}px)"
-          style:width="{x(max) + 1}px"
-          style:--ppy="{ppy}px"
-          style:--first="{((10 - (min % 10)) % 10) * ppy}px"
-        >
-          <div class="beyond before"><span>No maps before {min} CE</span></div>
-          <div class="beyond after"><span>Maps after {max} CE are still being drawn</span></div>
-          {#each ticks as t (t.year + t.text)}<i class="dot" style:left="{x(t.year)}px" title="{t.year} CE: {t.text}"></i>{/each}
-          <div class="ticks"></div>
-          {#each decades as d (d)}<span class="num" class:century={d % 100 === 0} style:left="{x(d)}px">{d}</span>{/each}
-        </div>
-        <div class="needle" aria-hidden="true"></div>
-      </div>
-    {/if}
+  <div
+    class="tape"
+    bind:this={tape}
+    bind:clientWidth={width}
+    role="slider"
+    tabindex="0"
+    aria-label="Year"
+    aria-valuemin={min}
+    aria-valuemax={max}
+    aria-valuenow={year}
+    aria-valuetext="{year} CE"
+    onpointerdown={down}
+    onpointermove={move}
+    onpointerup={up}
+    onpointercancel={up}
+  >
+    <div
+      class="strip"
+      class:smooth={!free}
+      style:transform="translateX({shift}px)"
+      style:width="{x(max) + 1}px"
+      style:--ppy="{ppy}px"
+      style:--first="{((10 - (min % 10)) % 10) * ppy}px"
+    >
+      <div class="beyond before"><span>No maps before {min} CE</span></div>
+      <div class="beyond after"><span>Maps after {max} CE are still being drawn</span></div>
+      {#each ticks as t (t.year + t.text)}<i class="dot" style:left="{x(t.year)}px" title="{t.year} CE: {t.text}"></i>{/each}
+      <div class="ticks"></div>
+      {#each decades as d (d)}<span class="num" class:century={d % 100 === 0} style:left="{x(d)}px">{d}</span>{/each}
+    </div>
+    <div class="needle" aria-hidden="true"></div>
   </div>
   <div class="play"><Play bind:year bind:playing {min} {max} /></div>
 </div>
@@ -327,10 +223,6 @@
     height: 46px;
     box-sizing: border-box;
   }
-  .middle {
-    grid-area: middle;
-    min-width: 0;
-  }
   .play {
     grid-area: play;
   }
@@ -359,168 +251,22 @@
     color: rgba(43, 33, 24, 0.3);
     cursor: default;
   }
-  /* The thermometer: coloured up to this year, faint after it, a knob at the top of the fill. */
-  .thermo {
-    position: relative;
-    height: 8px;
-    margin: 6px 0 4px;
-    border-radius: 4px;
-    background: var(--paper-2);
-    box-shadow: 0 0 0 1px var(--line) inset;
-    cursor: pointer;
-    touch-action: none;
-  }
-  .bands {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    border-radius: 4px;
-    overflow: hidden;
-  }
-  .bands.faint {
-    opacity: 0.22;
-  }
-  .thermo.big {
-    height: 22px;
-    margin: 0 0 0 16px;
-    border-radius: 11px;
-    background: var(--paper-2);
-    box-shadow:
-      inset 0 1px 3px rgba(0, 0, 0, 0.2),
-      0 0 0 1px var(--line);
-    outline: none;
-  }
-  .thermo.big .bands {
-    border-radius: 11px;
-  }
-  .thermo.big .bands.faint {
-    opacity: 0.15;
-  }
-  .thermo.big:focus-visible {
-    box-shadow: 0 0 0 3px rgba(29, 111, 165, 0.5);
-  }
-  .bulb {
-    position: absolute;
-    left: -16px;
-    top: 50%;
-    width: 30px;
-    height: 30px;
-    margin-top: -15px;
-    border-radius: 50%;
-    box-shadow:
-      0 0 0 2px var(--paper),
-      0 0 0 3px var(--line);
-  }
-  .thermo.big .knob {
-    width: 26px;
-    height: 26px;
-    margin: -13px 0 0 -13px;
-  }
-  .centuries {
-    position: relative;
-    height: 16px;
-    margin: 3px 0 0 16px;
-  }
-  .centuries span {
-    position: absolute;
-    transform: translateX(-50%);
-    font: 11px var(--sans);
-    font-variant-numeric: tabular-nums;
-    color: var(--muted);
-  }
-  .middle.big {
-    padding-top: 10px;
-  }
-  .loupe {
-    position: absolute;
-    bottom: calc(100% + 12px);
-    left: 50%;
-    width: 220px;
-    margin-left: -110px;
-    padding-bottom: 4px;
-    border-radius: 10px;
-    background: var(--paper);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
-    overflow: hidden;
-    pointer-events: none;
-  }
-  .loupe::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    height: 30px;
-    left: 109px;
-    width: 2px;
-    background: var(--accent);
-  }
-  .lens {
-    position: relative;
-    display: block;
-    height: 30px;
-  }
-  .lens i {
-    position: absolute;
-    top: 0;
-    height: 7px;
-    border-left: 1px solid rgba(43, 33, 24, 0.45);
-  }
-  .lens i.ten {
-    height: 12px;
-    border-left-color: var(--ink);
-  }
-  .lens em {
-    position: absolute;
-    top: 13px;
-    transform: translateX(-50%);
-    font: normal 11px var(--sans);
-    color: var(--ink);
-  }
-  .hint {
-    display: block;
-    text-align: center;
-    font: 11px var(--sans);
-    color: var(--muted);
-  }
-  .knob {
-    position: absolute;
-    top: 50%;
-    width: 14px;
-    height: 14px;
-    margin: -7px 0 0 -7px;
-    box-sizing: border-box;
-    border-radius: 50%;
-    border: 2px solid var(--ink);
-    background: #fffaf0;
-    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
-  }
+  /* the tape in its tube: a groove of paper, the years printed along it */
   .tape {
+    grid-area: middle;
+    min-width: 0;
     position: relative;
-    height: 50px;
+    height: 46px;
+    border-radius: 23px;
     overflow: hidden;
     cursor: grab;
     touch-action: none;
     outline: none;
-    /* the tape fades out at both ends */
-    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-  }
-  .tape.tube {
-    height: 46px;
-    border-radius: 23px;
     background: var(--grain), var(--paper);
     box-shadow:
       inset 0 1px 3px rgba(42, 32, 23, 0.22),
       0 0 0 1px var(--line),
       var(--shadow);
-    mask-image: none;
-  }
-  .tape.tube .ticks {
-    top: 14px;
-  }
-  .tape.tube .num {
-    top: 29px;
-  }
-  .tape.tube .dot {
-    top: 4px;
   }
   .tape:active {
     cursor: grabbing;
@@ -540,7 +286,7 @@
   }
   .dot {
     position: absolute;
-    top: 5px;
+    top: 4px;
     width: 7px;
     height: 7px;
     margin-left: -3.5px;
@@ -575,7 +321,7 @@
     position: absolute;
     left: 0;
     right: 0;
-    top: 16px;
+    top: 14px;
     height: 14px;
     background:
       linear-gradient(rgba(43, 33, 24, 0.5), rgba(43, 33, 24, 0.5)) 0 0 / 100% 1px no-repeat,
@@ -584,7 +330,7 @@
   }
   .num {
     position: absolute;
-    top: 32px;
+    top: 29px;
     transform: translateX(-50%);
     font: 11px/14px var(--sans);
     font-variant-numeric: tabular-nums;
@@ -623,15 +369,6 @@
     .dock {
       padding-top: 2px;
       padding-bottom: calc(2px + env(safe-area-inset-bottom));
-    }
-    .tape {
-      height: 44px;
-    }
-    .ticks {
-      top: 13px;
-    }
-    .num {
-      top: 28px;
     }
   }
 </style>
