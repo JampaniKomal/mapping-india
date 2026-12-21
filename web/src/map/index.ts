@@ -11,7 +11,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 // bundler renames and moves both, so ship the worker as a plain asset and say where it is.
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { collection } from "./topo.ts";
-import { decodeEra, eraFor, sliceAt, targets, type Era, type Shape } from "./era.ts";
+import { decodeEra, eraFor, overlordAt, sliceAt, targets, type Era, type Shape } from "./era.ts";
 import { Fader } from "./fade.ts";
 import { Labels } from "./labels.ts";
 import type { EraFile, EraIndex, HistEvent, Polity, Source, Topology } from "./types.ts";
@@ -128,6 +128,21 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       "line-opacity": ["coalesce", ["feature-state", state], 0],
     },
   });
+  const overlordStrip = (state: "ov" | "ot", dash?: number[]): maplibregl.LayerSpecification => ({
+    id: state === "ov" ? "era-overlord-vassal" : "era-overlord-tributary",
+    type: "line",
+    source: "era",
+    filter: ["==", ["get", "kind"], "area"],
+    layout: { "line-join": "round" },
+    paint: {
+      "line-color": ["coalesce", ["feature-state", "ovc"], "#000000"],
+      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 2.8, 7, 5.2],
+      // For polygon sources MapLibre defines positive line-offset as an inset (inside the border).
+      "line-offset": ["interpolate", ["linear"], ["zoom"], 3, 1.4, 7, 2.6],
+      "line-opacity": ["*", 0.9, ["coalesce", ["feature-state", state], 0], ["coalesce", ["feature-state", "o"], 0]],
+      ...(dash ? { "line-dasharray": dash } : {}),
+    },
+  });
   const map = new maplibregl.Map({
     container,
     ...(view
@@ -195,6 +210,8 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
             ],
           },
         },
+        overlordStrip("ov"),
+        overlordStrip("ot", [2.2, 1.6]),
         line("#6b5644", 0.6, 1.4, "outer"),
         line("#3b2c20", 0.9, 2.2, "inner"),
         { id: "coast", type: "line", source: "land", paint: { "line-color": "#93a9b1", "line-width": 0.7 } },
@@ -255,8 +272,9 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
   let features = 0;
   let selected: string | null = null;
   let hovered: string | null = null;
-  // the highlight values set on the map, so only changes are sent
+  // the highlight and overlord-colour values set on the map, so only changes are sent
   let lit = new Map<number, number>();
+  let ovColors = new Map<number, string>();
 
   const shown = (): Shape[] => (current && slice >= 0 ? (current.shapes[slice] ?? []) : []);
 
@@ -271,10 +289,22 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     lit = want;
   }
 
+  function paintOverlords(y: number) {
+    for (const s of shown()) {
+      const o = overlordAt(polities.get(s.polity), y);
+      const color = o ? polities.get(o.overlord)?.color : undefined;
+      if (color && ovColors.get(s.id) !== color) {
+        map.setFeatureState({ source: "era", id: s.id }, { ovc: color });
+        ovColors.set(s.id, color);
+      }
+    }
+  }
+
   function clearEra() {
     map.removeFeatureState({ source: "era" });
     fader.reset();
     lit = new Map();
+    ovColors = new Map();
   }
 
   async function setYear(y: number, animate = true): Promise<void> {
@@ -306,6 +336,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     const era = current!;
     slice = sliceAt(era, y);
     shownYear = y;
+    paintOverlords(y);
     fader.to(targets(era, y), animate);
     labels.update(shown(), era.capitals.filter((c) => c.from <= y && y < c.to), animate);
     paintHighlight();

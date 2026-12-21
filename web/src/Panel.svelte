@@ -2,6 +2,7 @@
   // The side panel: the states on the map this year (with one state's details on top when one is
   // selected) and the events list. It folds to its header; on phones it starts folded.
   import type { AtlasData, Now } from "./map/index.ts";
+  import { overlordAt } from "./map/era.ts";
   import { REPO, fmtArea, fmtYear, recentEvent } from "./panels.ts";
   import StateInfo from "./StateInfo.svelte";
 
@@ -49,15 +50,19 @@
     <div class="body" bind:this={body}>
       {#if tab === "states"}
         {#if selected}
-          <StateInfo id={selected} {data} {now} onclose={() => onselect(null)} {ongo} />
+          <StateInfo id={selected} {data} {now} onclose={() => onselect(null)} {onselect} {ongo} />
         {/if}
         {#if now.shapes.length}
           <ul class="list">
             {#each now.shapes as s (s.id)}
               {@const p = data.polities.get(s.polity)}
+              {@const ov = overlordAt(p, now.year)}
+              {@const ovp = ov ? data.polities.get(ov.overlord) : undefined}
               <li>
                 <button
                   class:active={s.polity === selected}
+                  style:border-left={ov && ovp ? `3px ${ov.relation === "tributary" ? "dashed" : "solid"} ${ovp.color}` : undefined}
+                  title={ov && ovp ? `${ov.relation === "vassal" ? "Vassal of" : "Tributary to"} ${ovp.name}` : undefined}
                   onclick={() => onselect(s.polity)}
                   onmouseenter={() => onhover(s.polity)}
                   onmouseleave={() => onhover(null)}
@@ -178,7 +183,8 @@
     grid-template-columns: 14px 1fr auto;
     gap: 10px;
     align-items: center;
-    padding: 6px 16px;
+    padding: 6px 16px 6px 13px;
+    border-left: 3px solid transparent;
   }
   .list button:hover,
   .list button.active {

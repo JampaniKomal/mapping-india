@@ -10,7 +10,7 @@
 // No browser APIs here, so the tests run it in Node.
 import { collection, single } from "./topo.ts";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
-import type { CapitalProps, EraFile, Polity, ShapeProps, Territory } from "./types.ts";
+import type { CapitalProps, EraFile, Overlord, Polity, ShapeProps, Territory } from "./types.ts";
 
 export const ALPHA: Record<string, number> = { high: 0.62, medium: 0.5, low: 0.34 };
 
@@ -42,6 +42,9 @@ export interface Era {
   /** arcKinds.get(featureId)[i]: 0 hidden, 1 outer edge, 2 border between two states, in slice i */
   arcKinds: Map<number, Int8Array>;
   capitals: Capital[];
+  /** overlord periods and known polity ids, so targets() can toggle the D7 strip per year */
+  overlords: Map<string, Overlord[]>;
+  polityIds: Set<string>;
 }
 
 export interface FeatureProps {
@@ -137,7 +140,14 @@ export function decodeEra(file: EraFile, polities: Map<string, Polity>): Era {
     shapes,
     arcKinds,
     capitals,
+    overlords: new Map([...polities].filter(([, p]) => p.overlords?.length).map(([id, p]) => [id, p.overlords!])),
+    polityIds: new Set(polities.keys()),
   };
+}
+
+/** The overlord period in force for a state in `year` (from <= year < to), or null. */
+export function overlordAt(polity: Pick<Polity, "overlords"> | undefined, year: number): Overlord | null {
+  return polity?.overlords?.find((o) => o.from <= year && year < o.to) ?? null;
 }
 
 /** The slice that holds `year` (slices cover the era's window without gaps). */
@@ -159,7 +169,11 @@ export function targets(era: Era, year: number): Map<number, StateValues> {
   const i = sliceAt(era, year);
   const out = new Map<number, StateValues>();
   for (const slice of era.shapes) for (const s of slice) out.set(s.id, { o: 0 });
-  for (const s of era.shapes[i] ?? []) out.set(s.id, { o: 1 });
+  for (const s of era.shapes[i] ?? []) {
+    const o = overlordAt({ overlords: era.overlords.get(s.polity) }, year);
+    const known = o && era.polityIds.has(o.overlord);
+    out.set(s.id, { o: 1, ov: known && o.relation === "vassal" ? 1 : 0, ot: known && o.relation === "tributary" ? 1 : 0 });
+  }
   for (const [id, kinds] of era.arcKinds) out.set(id, { outer: kinds[i] === 1 ? 1 : 0, inner: kinds[i] === 2 ? 1 : 0 });
   for (const c of era.capitals) out.set(c.id, { o: c.from <= year && year < c.to ? 1 : 0 });
   return out;

@@ -9,7 +9,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadData } from "../scripts/lib/validate.mjs";
-import { decodeEra, sliceAt, targets, eraFor, hexA, bboxOf } from "../web/src/map/era.ts";
+import { decodeEra, sliceAt, targets, eraFor, hexA, bboxOf, overlordAt } from "../web/src/map/era.ts";
 import { REPO, changeText, editUrl, fileFor, fmtArea, fmtSpan, formatView, issueUrl, parseView, recentEvent } from "../web/src/panels.ts";
 import { place } from "../web/src/map/collide.ts";
 import { ticks, keyYear, advance } from "../web/src/timeline.ts";
@@ -100,6 +100,34 @@ test("web: a year's targets show exactly that slice and its capitals", () => {
   }
   assert.equal(eraFor([{ from: 1, to: 650 }, { from: 650, to: 1000 }], 650).from, 650);
   assert.equal(eraFor([{ from: 1, to: 650 }], 650), undefined);
+});
+
+test("web: overlords drive D7 vassal and tributary targets inside a single shape's years", () => {
+  const withOv = new Map([
+    ["a", { id: "a", name: "A Empire", short_name: "A", color: "#ff0000" }],
+    ["b", {
+      id: "b",
+      name: "B Kingdom",
+      short_name: "B",
+      color: "#0000ff",
+      overlords: [
+        { overlord: "a", relation: "tributary", from: 12, to: 16 },
+        { overlord: "a", relation: "vassal", from: 18, to: 25 },
+        { overlord: "missing", relation: "vassal", from: 26, to: 29 },
+      ],
+    }],
+  ]);
+  const e = decodeEra(era().file, withOv);
+  const bId = e.shapes[1].find((s) => s.polity === "b").id;
+  assert.equal(overlordAt(withOv.get("b"), 11), null);
+  assert.equal(overlordAt(withOv.get("b"), 12).relation, "tributary");
+  assert.equal(overlordAt(withOv.get("b"), 16), null);
+  assert.equal(overlordAt(withOv.get("b"), 18).relation, "vassal");
+  assert.deepEqual(targets(e, 10).get(bId), { o: 1, ov: 0, ot: 0 });
+  assert.deepEqual(targets(e, 12).get(bId), { o: 1, ov: 0, ot: 1 });
+  assert.deepEqual(targets(e, 16).get(bId), { o: 1, ov: 0, ot: 0 });
+  assert.deepEqual(targets(e, 20).get(bId), { o: 1, ov: 1, ot: 0 });
+  assert.deepEqual(targets(e, 27).get(bId), { o: 1, ov: 0, ot: 0 }, "unknown overlord draws no strip");
 });
 
 test("web: labels place largest first, step off capital dots, and hide when they do not fit", () => {
