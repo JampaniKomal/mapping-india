@@ -1,0 +1,46 @@
+name: Report a concern
+description: Wording you find offensive, behaviour that breaks the code of conduct, or a legal concern other than copyright.
+title: "Concern: "
+labels: ["concern"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Anyone can read what you write here, and edits stay in the history until the maintainer removes them.
+        Please don't include private details: no names of private people, no addresses or phone numbers, no screenshots of private messages.
+        Describe the concern in general terms and the maintainer will reply here.
+
+        Some concerns have a better route:
+        - **Copyright:** use GitHub's own DMCA form, linked on the "new issue" page.
+        - **Something that must stay private, or content that breaks GitHub's rules:** report it to GitHub from the "..." menu on the comment, issue or pull request.
+        - **If you posted something private by mistake:** add a comment asking for it to be removed, without repeating it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of concern?
+      options:
+        - Wording on the map that seems offensive or one-sided
+        - Behaviour that breaks the code of conduct
+        - A legal concern (not copyright)
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: A link to the issue, pull request or comment, or the state and year on the map.
+  - type: textarea
+    id: concern
+    attributes:
+      label: Your concern
+      description: In general terms, with no private details.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I understand this issue is public, and I haven't included private details about anyone.
+          required: true

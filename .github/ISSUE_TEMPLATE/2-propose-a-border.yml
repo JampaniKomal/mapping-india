@@ -1,0 +1,89 @@
+name: Propose a border
+description: Suggest a new or changed border for a state in a given span of years.
+title: "Border: "
+labels: ["border"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Borders before modern surveys were often zones, not lines, so every shape is a reconstruction from sources.
+        We trace only from public-domain maps (see CONTENT_POLICY.md). From copyrighted maps we take facts (which places a state held), never the drawing.
+        Issues are public, so please don't include personal details.
+  - type: input
+    id: state_id
+    attributes:
+      label: State id
+      description: The state's id, if you know it. Leave it blank if you don't.
+  - type: input
+    id: state_name
+    attributes:
+      label: State name
+    validations:
+      required: true
+  - type: input
+    id: year_from
+    attributes:
+      label: From year
+      description: Whole year CE, between 1 and 1947.
+    validations:
+      required: true
+  - type: input
+    id: year_to
+    attributes:
+      label: To year
+      description: Whole year CE, between 1 and 1947.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: The border you propose
+      description: Describe it in words, by rivers, hills, coasts and towns. Name the places, rivers or regions it should take in or leave out.
+    validations:
+      required: true
+  - type: textarea
+    id: places
+    attributes:
+      label: Places that fix the border (optional)
+      description: Towns, forts or inscriptions the state held in these years, one per line, with coordinates if you have them.
+      placeholder: "Place, latitude, longitude, what the source says about it"
+  - type: textarea
+    id: source
+    attributes:
+      label: Source, with page or plate
+      description: A published scholarly work with page, plate or inscription number. Blogs, videos, unsourced maps and AI-generated text don't count.
+    validations:
+      required: true
+  - type: dropdown
+    id: map_status
+    attributes:
+      label: If your source is a map, is it in the public domain?
+      description: See our public-domain rule in CONTENT_POLICY.md and docs/research/POLICY.md (it advances each January as copyrights expire).
+      options:
+        - My source is not a map
+        - "Yes, public domain"
+        - "No, or not sure (facts only, no tracing)"
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How firm is the evidence?
+      options:
+        - "high: two or more scholarly sources agree"
+        - "medium: one scholarly source"
+        - "low: sources disagree or the evidence is thin"
+        - "not sure"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: This is a historical border, up to August 1947. It doesn't follow or claim any present-day border.
+          required: true
+        - label: I haven't traced or copied a copyrighted map.
+          required: true
+        - label: My source is a published work, not AI-generated text.
+          required: true

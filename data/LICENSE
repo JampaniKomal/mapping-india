@@ -1,0 +1,11 @@
+Mapping India data (everything in the `data/` folder)
+Copyright (c) 2026 Mapping India contributors.
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: "Mapping India contributors, CC BY 4.0, https://github.com/JampaniKomal/mapping-india".
+If you change the borders or names, say so.
+
+The coastline in `data/basemap/` is derived from Natural Earth (public domain).
+The data shows approximate historical borders. It is not an official map, shows no present-day boundaries and makes no claim about any territory today. Provided as is, without warranty of any kind.

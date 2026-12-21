@@ -1,0 +1,80 @@
+name: Report a mistake
+description: A border, name, date, capital or note on the map looks wrong.
+title: "Mistake: "
+labels: ["mistake"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking the map. Corrections are judged on sources, as the content policy explains.
+        Issues are public, so please don't include personal details about yourself or anyone else.
+  - type: input
+    id: state_id
+    attributes:
+      label: State id
+      description: The state's id. The "Report a mistake" link on the map fills it in. Leave it blank if you don't know it.
+  - type: input
+    id: state_name
+    attributes:
+      label: State name
+    validations:
+      required: true
+  - type: input
+    id: years
+    attributes:
+      label: Year or years
+      description: Whole years CE. One year, or a range such as 450-500.
+      placeholder: 450-500
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: What looks wrong?
+      multiple: true
+      options:
+        - Border
+        - Name
+        - Dates
+        - Capital
+        - Note or summary
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: whats_wrong
+    attributes:
+      label: What is wrong, and what should it be?
+      description: Name places, rivers or regions where you can, so the change can be checked.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source, with page or plate
+      description: |
+        A published scholarly work: author, title, year, and the page, plate or inscription number.
+        Wikipedia can support a source but can't stand alone. Blogs, videos, unsourced maps and AI-generated text don't count.
+      placeholder: "Smith, The Early History of India (1914), p. 395"
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How firm is the evidence?
+      options:
+        - "high: two or more scholarly sources agree"
+        - "medium: one scholarly source"
+        - "low: sources disagree or the evidence is thin"
+        - "not sure"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: My source is a published work, not AI-generated text or an unsourced map.
+          required: true
+        - label: This is about the past, up to August 1947, not a present-day border.
+          required: true

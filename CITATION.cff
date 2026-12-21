@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Mapping India data or code, please cite it using the metadata below."
+title: "Mapping India"
+type: software
+authors:
+  - family-names: "Jampani"
+    given-names: "Komal"
+repository-code: "https://github.com/JampaniKomal/mapping-india"
+url: "https://jampanikomal.github.io/mapping-india/"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - historical-atlas
+  - south-asia
+  - india
+  - historical-gis
+  - maplibre
+  - topojson
+abstract: "An open, citation-per-border, year-by-year historical map of states in the Indian subcontinent from 1 CE to 1947. Code is MIT; map data is CC BY 4.0."

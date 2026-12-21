@@ -185,8 +185,12 @@ test("web: 'Edit this border' opens the state's real file, in the year's era fol
   assert.equal(editUrl(p, "e1"), `https://github.com/${REPO}/edit/main/data/staging/e1/gupta.json`);
   const issue = new URL(issueUrl(p, { from: 335, to: 500 }, 400, "https://x.test/?year=400"));
   assert.equal(issue.pathname, `/${REPO}/issues/new`);
-  assert.equal(issue.searchParams.get("title"), "Border fix: Gupta Empire (335-500)");
-  assert.match(issue.searchParams.get("body"), /`gupta`[\s\S]*Year viewed:\*\* 400[\s\S]*https:\/\/x\.test\/\?year=400/);
+  assert.equal(issue.searchParams.get("template"), "1-report-a-mistake.yml");
+  assert.equal(issue.searchParams.get("title"), "Mistake: Gupta Empire (335-499)");
+  assert.equal(issue.searchParams.get("state_id"), "gupta");
+  assert.equal(issue.searchParams.get("state_name"), "Gupta Empire");
+  assert.equal(issue.searchParams.get("years"), "335-499");
+  assert.match(issue.searchParams.get("whats_wrong"), /Viewed year 400: https:\/\/x\.test\/\?year=400/);
   // the build passes each state's files on (see scripts/build.mjs); every one must exist, with / separators
   const root = fileURLToPath(new URL("..", import.meta.url));
   for (const { file, mergedFrom = [], data } of loadData(root, { staging: true }).polities) {

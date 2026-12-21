@@ -1,0 +1,84 @@
+name: Add a state
+description: Suggest a state, kingdom or dynasty that the map doesn't show yet.
+title: "New state: "
+labels: ["new-state"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use the standard English scholarly name, as in the naming policy, without diacritics.
+        Issues are public, so please don't include personal details.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: proposed_id
+    attributes:
+      label: Proposed id (optional)
+      description: Lowercase letters, digits and single dashes, as in the naming policy. If the state continues one already on the map, use that one's id.
+  - type: input
+    id: wikidata
+    attributes:
+      label: Wikidata item (optional)
+      description: The Q-number of the state's item on wikidata.org, if you know it.
+  - type: input
+    id: year_from
+    attributes:
+      label: From year
+      description: Whole year CE, between 1 and 1947.
+    validations:
+      required: true
+  - type: input
+    id: year_to
+    attributes:
+      label: To year
+      description: Whole year CE, between 1 and 1947.
+    validations:
+      required: true
+  - type: textarea
+    id: capitals
+    attributes:
+      label: Capital or capitals, with years
+      placeholder: "Capital, from year - to year"
+  - type: input
+    id: overlord
+    attributes:
+      label: Overlord, if it was a vassal (optional)
+      description: The state it paid tribute to or served, with years. Vassals are drawn as their own state with a strip of the overlord's colour.
+  - type: textarea
+    id: area
+    attributes:
+      label: Where it ruled
+      description: Regions, rivers and main towns, with years where its reach changed.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Sources, with page or plate
+      description: At least one published scholarly work. Wikipedia can support a source but can't stand alone. AI-generated text doesn't count.
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How firm is the evidence?
+      options:
+        - "high: two or more scholarly sources agree"
+        - "medium: one scholarly source"
+        - "low: sources disagree or the evidence is thin"
+        - "not sure"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: The state existed between 1 CE and August 1947.
+          required: true
+        - label: My sources are published works, not AI-generated text or unsourced maps.
+          required: true
