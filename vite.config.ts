@@ -1,14 +1,14 @@
-// The new MapLibre site (PLAN phase 3). Source in web/, built into site/gl/, which the old site
-// opens with ?engine=gl until step 3.6 makes it the default.
-//   npm run dev:gl     dev server at http://localhost:5175 (run `npm run build -- --staging` first)
-//   npm run build:web  writes site/gl/
-// The app reads its data from ../data/, the relief tiles and water from ../basemap/ and the fonts
-// from ../fonts/, all next to its own folder, so the same build works at /gl/ locally and on GitHub
-// Pages, and the old site shares the same files. The dev server serves those three site/ folders
-// at /data/, /basemap/ and /fonts/ to match.
+// The site (PLAN phase 3). Source in web/, built into site/ beside the folders that are not built
+// by Vite: data/ (npm run build), basemap/ and fonts/ (committed).
+//   npm run dev        dev server at http://localhost:5175 (run `npm run build -- --staging` first)
+//   npm run build:web  writes site/index.html and site/assets/ (and nothing else in site/)
+// Every path is relative (base "./"), so the same build works at / locally and at /mapping-india/
+// on GitHub Pages. The dev server serves site/data, site/basemap and site/fonts at /data/,
+// /basemap/ and /fonts/ to match.
 import { defineConfig, type Plugin } from "vite";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir, rm } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { extname, join, normalize, sep } from "node:path";
 
@@ -45,14 +45,59 @@ function serveSiteFolders(): Plugin {
   };
 }
 
+// site/ also holds data/, basemap/ and fonts/, so Vite must not empty it. This clears only what the
+// last build and `npm run build:share` wrote, so old hashed files do not pile up in site/assets/ and
+// no share page points at a bundle that is gone.
+function clearLastBuild(): Plugin {
+  return {
+    name: "clear-last-build",
+    apply: "build",
+    async buildStart() {
+      for (const f of ["assets", "share", "index.html", "sw.js", "sitemap.xml"]) await rm(join(site, f), { recursive: true, force: true });
+      for (const f of await readdir(site)) if (/^\d+$/.test(f)) await rm(join(site, f), { recursive: true, force: true });
+    },
+  };
+}
+
+/** Every file under a folder, as paths relative to it. */
+async function walk(dir: string, sub = ""): Promise<string[]> {
+  const out: string[] = [];
+  for (const e of await readdir(join(dir, sub), { withFileTypes: true }))
+    out.push(...(e.isDirectory() ? await walk(dir, join(sub, e.name)) : [join(sub, e.name)]));
+  return out.sort();
+}
+
+// The service worker (web/sw.js) with its two cache versions filled in: one from the bundle's file
+// names (they carry content hashes), one from the content of site/basemap/ and site/fonts/.
+function serviceWorker(): Plugin {
+  return {
+    name: "service-worker",
+    apply: "build",
+    async generateBundle(_, bundle) {
+      const hash = (parts: (string | Buffer)[]) => {
+        const h = createHash("sha256");
+        for (const p of parts) h.update(p);
+        return h.digest("hex").slice(0, 12);
+      };
+      const files: (string | Buffer)[] = [];
+      for (const folder of ["basemap", "fonts"])
+        for (const f of await walk(join(site, folder))) files.push(`${folder}/${f}`, await readFile(join(site, folder, f)));
+      const source = (await readFile(fileURLToPath(new URL("./web/sw.js", import.meta.url)), "utf8"))
+        .replace("__APP_VERSION__", hash(Object.keys(bundle).sort()))
+        .replace("__FILES_VERSION__", hash(files));
+      this.emitFile({ type: "asset", fileName: "sw.js", source });
+    },
+  };
+}
+
 export default defineConfig({
   root: fileURLToPath(new URL("./web/", import.meta.url)), // so it runs from any folder
   base: "./",
-  plugins: [svelte(), serveSiteFolders()],
+  plugins: [svelte(), serveSiteFolders(), clearLastBuild(), serviceWorker()],
   server: { port: 5175, strictPort: true },
   build: {
-    outDir: "../site/gl",
-    emptyOutDir: true,
+    outDir: "../site",
+    emptyOutDir: false,
     target: "es2022",
     // MapLibre (about 280 KB gzip) gets its own file: it changes rarely, so browsers keep it cached
     // while our code changes, and the size budget (PLAN 3.5) counts the rest on its own.

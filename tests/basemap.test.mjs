@@ -1,4 +1,4 @@
-// Step 3.4: the sites fetch nothing from other hosts, and the basemap and fonts they point at are all
+// Step 3.4: the site fetches nothing from other hosts, and the basemap and fonts they point at are all
 // there (every relief tile in the region, the water files, the font files and their licences).
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -15,9 +15,6 @@ test("basemap: no source file points a visitor's browser at a tile server, Googl
   const banned = /arcgisonline|googleapis|gstatic|unpkg\.com|jsdelivr|cdnjs/i;
   const files = [
     ...walk(join(root, "web")),
-    join(root, "site", "index.html"),
-    join(root, "site", "app.js"),
-    join(root, "site", "style.css"),
     join(root, "site", "fonts", "fonts.css"),
     join(root, "vite.config.ts"),
   ].filter((f) => /\.(html|js|ts|svelte|css)$/.test(f));
@@ -25,19 +22,21 @@ test("basemap: no source file points a visitor's browser at a tile server, Googl
   for (const f of files) assert.doesNotMatch(readFileSync(f, "utf8"), banned, relative(root, f));
 });
 
-test("basemap: the old site's local links, the fonts and their licences are all there", () => {
-  const html = read("site/index.html");
-  const local = [...html.matchAll(/(?:href|src)="([^"#:?]+\.(?:css|js))"/g)].map((m) => m[1]);
-  assert.deepEqual(local.sort(), ["app.js", "fonts/fonts.css", "style.css", "vendor/leaflet/leaflet.css", "vendor/leaflet/leaflet.js"]);
-  for (const f of local) assert.ok(existsSync(join(root, "site", f)), f);
-  // the new site links the same fonts, one folder up from site/gl/
-  assert.match(read("web/index.html"), /href="\.\.\/fonts\/fonts\.css" vite-ignore/);
+test("basemap: the page links the self-hosted fonts, which are there with their licences", () => {
+  // site/fonts/ sits beside the built page (site/index.html); vite-ignore keeps the link as written
+  assert.match(read("web/index.html"), /href="\.\/fonts\/fonts\.css" vite-ignore/);
 
   const fonts = [...read("site/fonts/fonts.css").matchAll(/url\(([^)]+)\)/g)].map((m) => m[1]);
   assert.equal(fonts.length, 4);
   for (const f of fonts) assert.ok(statSync(join(root, "site/fonts", f)).size > 10_000, f);
   for (const lic of ["OFL-Fraunces.txt", "OFL-Inter.txt"]) assert.match(read(`site/fonts/${lic}`), /SIL Open Font License, Version 1\.1/);
-  assert.match(read("site/vendor/leaflet/LICENSE.txt"), /BSD 2-Clause/);
+});
+
+test("basemap: the old Leaflet site is gone (step 3.6), and nothing still builds or loads it", () => {
+  for (const f of ["site/app.js", "site/style.css", "site/vendor", "site/gl"]) assert.ok(!existsSync(join(root, f)), f);
+  assert.doesNotMatch(read("package.json"), /leaflet/i);
+  for (const f of ["scripts/build.mjs", "scripts/snapshot.mjs", "vite.config.ts", ".github/workflows/publish.yml"])
+    assert.doesNotMatch(read(f), /atlas\.json|land\.json|site\/gl|Leaflet/, f);
 });
 
 test("basemap: every relief tile in the region exists, so the map never asks for a missing one", () => {

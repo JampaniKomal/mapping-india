@@ -161,15 +161,17 @@ Use exactly these where they apply. Add new ids freely for anything else, after 
 ```
 node scripts/format.mjs --era e3
 node scripts/validate.mjs --era e3
-node scripts/build.mjs --era e3 --out atlas-e3.json
+node scripts/build.mjs --era e3 --out e3-draft
 node scripts/overlaps.mjs --era e3
-node scripts/snapshot.mjs --data atlas-e3.json --tag e3 --years 1300,1320,1340,1360
-node scripts/snapshot.mjs --data atlas-e3.json --tag e3z --years 1350 --view 72,8,82,20
+node scripts/snapshot.mjs --data e3-draft --tag e3 --years 1300,1320,1340,1360
+node scripts/snapshot.mjs --data e3-draft --tag e3z --years 1350 --view 72,8,82,20
 ```
 
 - Snapshots land in `out/snapshots/`. Open the PNGs and look at them. Check that borders follow sense on the ground, that there are no slivers or jagged mistakes, that labels read correctly, and that nothing appears where it shouldn't.
-- To see the neighbouring era next to yours, build with `--era e2,e3` (still writing to your own `--out` file).
-- Always use **your own** `--out` file name. Other agents are building at the same time.
+- The snapshots need the site built once (`npm run build:web`). Add `--map-only` to hide the title, panel and timeline.
+- Each build also writes `out/build-report-<your --out name>.md`: what the cleanup changed, and any border a person should redraw. Read it.
+- To see the neighbouring era next to yours, build with `--era e2,e3` (still writing to your own `--out` folder).
+- Always use **your own** `--out` folder name. Other agents are building at the same time.
 - Never edit files under `scripts/`, `site/` or other eras' folders. If a tool is broken, say so in your report.
 - To fix a mistake, edit the JSON and rebuild.
 

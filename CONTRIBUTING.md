@@ -15,7 +15,7 @@ The map is only as good as its sources. Every change needs one.
 1. Open [geojson.io](https://geojson.io), find the region and draw a polygon. Going over the coastline is fine; the build clips to land.
 2. Copy the `coordinates` from the right-hand panel into the territory's `geometry` in `data/polities/<id>.json`.
 3. To show a change over time, split one snapshot into two with different `from`/`to` years. A polity's snapshots must not overlap in time.
-4. Run `npm run format` (it puts the file in the one layout CI expects), then `npm run validate`, then `npm run dev` and look at the years you changed.
+4. Run `npm run format` (it puts the file in the one layout CI expects), then `npm run validate`, then `npm run build -- --staging`, `npm run build:web` and `npm run serve`, and look at the years you changed.
 5. Open a PR. The **Check data** job must pass.
 
 Coordinates are `[longitude, latitude]`: longitude first. India is roughly longitude 68–97 and latitude 8–37. If the validator warns "outside South Asia", you probably swapped them.

@@ -23,11 +23,11 @@ jobs:
         run: npm run validate -- --staging
       - name: Unit tests
         run: npm test
-      - name: Build atlas
+      - name: Build the data (era files)
         run: npm run build -- --staging
-      - name: Type-check the new site (web/)
+      - name: Type-check the site (web/)
         run: npm run check:web
-      - name: Build the new site
+      - name: Build the site
         run: npm run build:web
       - name: Size budgets (app before the map engine, each era file)
         run: npm run budgets

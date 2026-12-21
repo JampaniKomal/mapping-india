@@ -33,7 +33,10 @@ jobs:
       - run: npm run validate
       - run: npm run build
       - run: npm run build:web
-      # Checked after the build, so the new site's bundle (site/gl/) is covered too.
+      # A page, preview image and poster per decade (PLAN 3.7, 3.8), photographed in the runner's
+      # own Google Chrome (installed on ubuntu-latest), so no browser download.
+      - run: npm run build:share
+      # Checked after the build, so the built page and bundle (site/index.html, site/assets/) are covered too.
       # The public site must not load Esri tiles (not licensed for this use), Google Fonts
       # or unpkg (third-party calls on every visit). PLAN step 3.4 removed them; this keeps them out.
       - name: Refuse to publish third-party tiles or fonts

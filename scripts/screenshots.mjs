@@ -5,15 +5,15 @@
 //   node scripts/screenshots.mjs --update    save the current pictures as the new baselines
 //   node scripts/screenshots.mjs --only desk-400   one case
 // Run it after `npm run build -- --staging` and `npm run build:web`. It uses the installed Chrome
-// (Playwright's `channel: "chrome"`) with software WebGL (SwiftShader), so the map draws the same
-// whatever the graphics card. Text is drawn by the operating system, so each platform keeps its own
+// with software WebGL (scripts/lib/browser.mjs), so the map draws the same whatever the graphics
+// card. Text is drawn by the operating system, so each platform keeps its own
 // baselines (`<case>.win32.png`, `<case>.linux.png`). Pictures and difference images go to
 // out/screenshots/: a difference image shows changed pixels in red over a faded copy.
-import { chromium } from "playwright";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { startServer } from "./serve.mjs";
+import { launchChrome, settle } from "./lib/browser.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(root, "site");
@@ -86,7 +86,8 @@ async function compare(page, a, b) {
 
 /** Opens one case and waits until the map, its tiles, the fonts and every fade have settled. */
 async function shoot(browser, base, c) {
-  const ctx = await browser.newContext({ ...c.context, deviceScaleFactor: 1, reducedMotion: "reduce" });
+  // no service worker: every run starts from the network, as the baselines did
+  const ctx = await browser.newContext({ ...c.context, deviceScaleFactor: 1, reducedMotion: "reduce", serviceWorkers: "block" });
   const page = await ctx.newPage();
   const errors = [];
   page.on("pageerror", (e) => errors.push(String(e)));
@@ -94,22 +95,8 @@ async function shoot(browser, base, c) {
   page.on("console", (m) => m.type() === "error" && !/status of 404/.test(m.text()) && errors.push(m.text()));
   page.on("response", (r) => r.status() >= 400 && !r.url().endsWith("/favicon.ico") && errors.push(`${r.status()} ${r.url()}`));
   page.on("requestfailed", (r) => errors.push(`failed: ${r.url()}`));
-  await page.goto(`${base}/gl/?${c.query}`);
-  await page.waitForFunction(() => window.atlas, null, { timeout: 30_000 });
-  await page.evaluate(async () => {
-    const { map } = window.atlas;
-    await document.fonts.ready;
-    if (!(map.loaded() && map.areTilesLoaded())) await new Promise((r) => map.once("idle", r));
-  });
-  await page.waitForTimeout(700); // the 300 ms fades and the panel's transitions
-  // one more full frame after the fades, so the picture shows their end state
-  await page.evaluate(
-    () =>
-      new Promise((r) => {
-        window.atlas.map.once("idle", r);
-        window.atlas.map.triggerRepaint();
-      }),
-  );
+  await page.goto(`${base}/?${c.query}`);
+  await settle(page);
   const png = await page.screenshot();
   await ctx.close();
   return { png, errors };
@@ -121,7 +108,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;
   const cases = CASES.filter((c) => !only || c.name === only);
   if (!cases.length) throw new Error(`No case named ${only}. Cases: ${CASES.map((c) => c.name).join(", ")}`);
-  if (!existsSync(join(site, "gl", "index.html")) || !existsSync(join(site, "data", "eras", "index.json"))) {
+  if (!existsSync(join(site, "index.html")) || !existsSync(join(site, "data", "eras", "index.json"))) {
     console.error("Build first: `npm run build -- --staging` and `npm run build:web`.");
     process.exit(1);
   }
@@ -130,7 +117,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
 
   const server = await startServer(site, 0);
   const base = `http://127.0.0.1:${server.address().port}`;
-  const browser = await chromium.launch({ channel: "chrome", args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
+  const browser = await launchChrome();
   const blank = await browser.newPage();
   const failed = [];
   try {

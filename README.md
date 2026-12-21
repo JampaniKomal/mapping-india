@@ -12,17 +12,12 @@ Needs Node 20+.
 
 ```powershell
 npm install
-npm run build -- --staging   # include the drafts in data/staging/ (all of e0 today)
+npm run build -- --staging   # the data, with the drafts in data/staging/ (all of e0 today)
+npm run build:web            # the site, from web/ into site/
 npm run serve                # http://localhost:5173
 ```
 
-The new MapLibre site (phase 3, not finished) lives in `web/`:
-
-```powershell
-npm run build -- --staging   # it reads site/data/eras/
-npm run dev:gl               # http://localhost:5175, reloads as you edit
-npm run build:web            # writes site/gl/; then open http://localhost:5173/?engine=gl
-```
+To work on the site itself (source in `web/`), run `npm run dev` after the data build: http://localhost:5175, reloading as you edit.
 
 Other commands:
 
@@ -30,19 +25,20 @@ Other commands:
 |---|---|
 | `npm run validate` | Checks every data file and prints exact errors |
 | `npm test` | Unit tests for the validator, the formatter and the build |
-| `npm run check:web` | Type-checks the new site (`web/`) |
-| `npm run build` | Clips borders to the coastline, writes `site/data/atlas.json`; then cleans each era (no overlaps, thin gaps closed) into `site/data/eras/` for the new site, with a report in `out/build-report.md` |
-| `npm run build:web` | Builds the new site from `web/` into `site/gl/` |
+| `npm run check:web` | Type-checks the site (`web/`) |
+| `npm run build` | Clips borders to the coastline and cleans each era (no overlaps, thin gaps closed) into `site/data/eras/`, with a report in `out/build-report.md` |
+| `npm run build:web` | Builds the site from `web/` into `site/index.html` and `site/assets/` |
+| `npm run build:share` | After both builds: a page, a preview image for shared links and a poster per decade (`site/400/`, `site/share/`), photographed in Chrome; about a minute |
 | `npm run budgets` | Checks download sizes after both builds: the app before the map engine ≤ 250 KB, each era file ≤ 150 KB |
-| `npm run screenshots` | Photographs the built new site at fixed years in Chrome and compares with `tests/screenshots/`; `-- --update` saves new baselines after you have looked at them (pictures and red difference images go to `out/screenshots/`) |
+| `npm run screenshots` | Photographs the built site at fixed years in Chrome and compares with `tests/screenshots/`; `-- --update` saves new baselines after you have looked at them (pictures and red difference images go to `out/screenshots/`) |
 
 Add `-- --staging` to `validate` or `build` to include the drafts. Without it they see only reviewed files in `data/polities/`, which is still empty.
 
 Open `http://localhost:5173/?year=405` to jump to a year.
 
-Keys: `←` `→` step a year (hold Shift for 10), `Space` play or pause. The new site also takes `Home` and `End`, and `Escape` closes a state's details.
+Keys: `←` `→` step a year (hold Shift for 10), `Home` and `End`, `Space` play or pause, and `Escape` closes a state's details.
 
-The new site's address keeps what is on screen, so a link shares it: `?engine=gl&year=405&view=66,8,92,30&state=gupta` (year, the map's box as west,south,east,north, and the selected state).
+The address keeps what is on screen, so a link shares it: `/400/?year=405&view=66,8,92,30&state=gupta` (the decade's page, the year, the map's box as west,south,east,north, and the selected state). After `npm run build:share` each decade's page carries its own preview image, so a shared link shows the right map. The built site also keeps itself in the browser (a service worker), so a second visit is quick and works offline.
 
 ## How it fits together
 
@@ -52,13 +48,14 @@ data/events.json       dated events shown as captions and slider ticks
 data/sources.json      citations that borders refer to
 data/basemap/          simplified coastline used to clip borders
         │
-        ▼  npm run build  (validate → clip to land → label points → areas)
-site/data/atlas.json
+        ▼  npm run build  (validate → clip to land → areas → per era: slices → overlaps and gaps cleaned → TopoJSON)
+site/data/eras/        out/build-report.md lists what was fixed
         │
-        ├──▶ site/ (Leaflet map + timeline)        → GitHub Pages
+        ▼  npm run build:web  (web/: Svelte + MapLibre)
+site/                  index.html, assets/, sw.js, beside data/, basemap/ and fonts/
         │
-        ▼  then, per era: slices → overlaps and gaps cleaned → TopoJSON
-site/data/eras/        for the new MapLibre site (phase 3); out/build-report.md lists what was fixed
+        ▼  npm run build:share  (Chrome photographs each decade)
+site/<decade>/, site/share/, site/sitemap.xml                                  → GitHub Pages
 ```
 
 Drafts live in `data/staging/<era>/`, in the same format, until a person has checked them against sources. Then they move into `data/polities/`. Today every state is still a draft, so `data/polities/` is empty.
@@ -103,4 +100,4 @@ AI is never a source. Every border has to cite real historical sources, and a pe
 - Data: CC BY 4.0 (decided 15 Dec 2026).
 - Relief, rivers, lakes and coastline: Natural Earth (public domain), served from `site/basemap/`.
 - Fonts: Fraunces and Inter, SIL Open Font License 1.1, served from `site/fonts/` with their licence texts.
-- Map libraries: MapLibre GL JS (BSD-3-Clause); Leaflet (BSD-2-Clause, `site/vendor/leaflet/`) until step 3.6 removes the old site.
+- Map library: MapLibre GL JS (BSD-3-Clause).

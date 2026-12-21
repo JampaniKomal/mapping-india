@@ -1,7 +1,6 @@
 node_modules/
 out/
-site/data/atlas.json
-site/data/land.json
+site/data/
 .DS_Store
 # spike outputs (regenerate with the spike scripts)
 spikes/*/shots/
@@ -11,6 +10,11 @@ spikes/gl/e0.topo.json
 raw/
 spikes/basemap/tiles/
 spikes/basemap/data/
-# era files and the build report (npm run build)
-site/data/eras/
-site/gl/
+# the built site (npm run build:web): site/basemap/ and site/fonts/ are committed, the rest is built
+site/index.html
+site/assets/
+site/sw.js
+# the share pages, previews and posters (npm run build:share)
+site/share/
+site/sitemap.xml
+site/[0-9]*/

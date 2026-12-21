@@ -74,8 +74,10 @@ export function startBounds(width: number, height: number): [[number, number], [
   return width / height < 0.8 ? [[70, 6], [90, 35]] : [[61, 5], [97, 36.5]];
 }
 
-export async function createAtlas(container: HTMLElement, dataUrl: URL, year: number, view?: View): Promise<Atlas> {
-  const eras = new URL("eras/", dataUrl);
+/** `eraFolder` names the folder in data/ the era files come from: `eras` (what `npm run build` writes),
+ * or another one an author built with `--out` and opens with `?data=`. */
+export async function createAtlas(container: HTMLElement, dataUrl: URL, year: number, view?: View, eraFolder = "eras"): Promise<Atlas> {
+  const eras = new URL(`${eraFolder}/`, dataUrl);
   const [index, polityList, events, sources, landTopo] = await Promise.all([
     getJson<EraIndex>(new URL("index.json", eras)),
     getJson<Polity[]>(new URL("polities.json", eras)),

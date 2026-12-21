@@ -1,6 +1,7 @@
 // npm run budgets — checks the new site's download sizes against the budgets in STACK.md:
 //   1. the app before the map engine: everything the page loads except MapLibre (HTML, our JS and
-//      CSS, fonts.css and the two Latin font files) ≤ 250 KB;
+//      CSS, fonts.css, the two Latin font files and, after `npm run build:share`, the biggest poster
+//      any page shows) ≤ 250 KB;
 //   2. each era file in site/data/eras/ ≤ 150 KB.
 // Sizes are what a browser downloads: text files gzipped (as GitHub Pages sends them), fonts and
 // images as they are (already compressed). Other first-load files are listed for information.
@@ -22,19 +23,22 @@ export function wireSize(file) {
 
 /** The files the built page loads before the map engine, and the engine's own files. */
 export function startFiles(siteDir) {
-  const gl = join(siteDir, "gl");
-  const html = readFileSync(join(gl, "index.html"), "utf8");
-  const refs = [...html.matchAll(/<(?:script|link)\b[^>]*?(?:src|href)="([^"]+)"/g)].map((m) => join(gl, m[1]));
+  const html = readFileSync(join(siteDir, "index.html"), "utf8");
+  const refs = [...html.matchAll(/<(?:script|link)\b[^>]*?(?:src|href)="([^"]+)"/g)].map((m) => join(siteDir, m[1]));
   const engine = refs.filter((f) => /maplibre/.test(f));
   // MapLibre starts its worker from its own chunk, so it counts as the engine too.
-  for (const f of readdirSync(join(gl, "assets"))) if (/^maplibre-gl-worker/.test(f)) engine.push(join(gl, "assets", f));
-  const app = [join(gl, "index.html"), ...refs.filter((f) => !/maplibre/.test(f))];
+  for (const f of readdirSync(join(siteDir, "assets"))) if (/^maplibre-gl-worker/.test(f)) engine.push(join(siteDir, "assets", f));
+  const app = [join(siteDir, "index.html"), ...refs.filter((f) => !/maplibre/.test(f))];
   const fontsCss = app.find((f) => f.endsWith("fonts.css"));
   if (fontsCss) {
     // The Latin files always load; the Latin Extended ones only for letters such as ā (unicode-range).
     for (const m of readFileSync(fontsCss, "utf8").matchAll(/url\(([^)]+)\)[^}]*unicode-range: U\+0000-/g))
       app.push(join(dirname(fontsCss), m[1]));
   }
+  // A page shows one poster (wide or tall, PLAN 3.7); count the biggest of all, the worst page.
+  const share = join(siteDir, "share");
+  const posters = existsSync(share) ? readdirSync(share).filter((f) => /-(wide|tall)\.webp$/.test(f)) : [];
+  if (posters.length) app.push(posters.map((f) => join(share, f)).reduce((a, b) => (wireSize(b) > wireSize(a) ? b : a)));
   return { app, engine };
 }
 
@@ -50,8 +54,8 @@ export function checkBudgets(siteDir) {
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  if (!existsSync(join(site, "gl", "index.html"))) {
-    console.error("site/gl/ is missing: run `npm run build -- --staging` and `npm run build:web` first.");
+  if (!existsSync(join(site, "index.html"))) {
+    console.error("site/index.html is missing: run `npm run build -- --staging` and `npm run build:web` first.");
     process.exit(1);
   }
   const results = checkBudgets(site);

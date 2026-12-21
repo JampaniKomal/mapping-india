@@ -11,14 +11,22 @@
   import { formatView, parseView, recentEvent } from "./panels.ts";
 
   const params = new URLSearchParams(location.search);
-  // The data sits next to the app's own folder: site/gl/ reads site/data/.
-  const dataUrl = new URL("../data/", document.baseURI);
+  // The data sits beside the page: site/index.html reads site/data/. `?data=` picks another era
+  // folder in data/, one an author built with `npm run build -- --out <name>` (AUTHORING_BRIEF).
+  const dataUrl = new URL("data/", document.baseURI);
+  const eraFolder = /^[\w-]+$/.test(params.get("data") ?? "") ? params.get("data")! : "eras";
   const NARROW = 720;
+  // `npm run build:share` (PLAN 3.8) writes a page per decade, e.g. 400/ for 400–409 CE, so a shared
+  // link previews the right map. Those pages carry their year, and the address moves between them.
+  const meta = (name: string) => document.querySelector<HTMLMetaElement>(`meta[name="${name}"]`)?.content;
+  const pageYear = Number(meta("share-year")) || 1;
+  const sharePages = meta("share-pages") === "decades";
+  const siteRoot = new URL("./", document.baseURI);
 
   let container: HTMLDivElement;
   let atlas = $state.raw<Atlas | null>(null); // raw: the map and its data need no deep proxy
   let error = $state<string | null>(null);
-  let year = $state(Number(params.get("year")) || 1);
+  let year = $state(Number(params.get("year")) || pageYear);
   let playing = $state(false);
   let now = $state.raw<Now | null>(null);
   let selected = $state<string | null>(params.get("state"));
@@ -38,7 +46,11 @@
   const fail = (e: unknown) => (error = e instanceof Error ? e.message : String(e));
 
   onMount(() => {
-    createAtlas(container, dataUrl, year, parseView(params.get("view")) ?? undefined)
+    // The poster (a picture of this page's map, PLAN 3.7) shows while the code and the map load. It
+    // moves into the map's box, under the title and panels, and fades once the map has drawn.
+    const poster = document.querySelector<HTMLElement>(".poster");
+    if (poster) container.append(poster);
+    createAtlas(container, dataUrl, year, parseView(params.get("view")) ?? undefined, eraFolder)
       .then((a) => {
         atlas = a;
         year = Math.max(a.data.first, Math.min(a.data.last, year));
@@ -53,6 +65,11 @@
         });
         a.map.on("moveend", () => (view = formatView(a.view())));
         (window as unknown as { atlas: Atlas }).atlas = a; // for checks from the browser console
+        if (poster)
+          a.map.once("idle", () => {
+            poster.classList.add("gone");
+            setTimeout(() => poster.remove(), 400);
+          });
       })
       .catch(fail);
   });
@@ -88,6 +105,12 @@
     clearTimeout(urlTimer);
     urlTimer = setTimeout(() => {
       const url = new URL(location.href);
+      if (sharePages) {
+        const decade = Math.floor(y / 10) * 10;
+        url.pathname = new URL(decade ? `${decade}/` : "./", siteRoot).pathname;
+        // the same title the decade's page has (scripts/share.mjs), so tabs and bookmarks match
+        document.title = decade ? `South Asia in ${Math.max(decade, data?.first ?? 1)}–${decade + 9} CE · Mapping India` : "Mapping India";
+      }
       url.searchParams.set("year", String(y));
       if (v) url.searchParams.set("view", v);
       if (s) url.searchParams.set("state", s);
@@ -178,6 +201,7 @@
   .map {
     position: absolute;
     inset: 0;
+    z-index: 0; /* the poster's z-index stays inside the map's box, under the panels */
   }
   .note {
     position: absolute;

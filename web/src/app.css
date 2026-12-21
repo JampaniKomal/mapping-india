@@ -42,6 +42,24 @@ body {
   inset: 0;
 }
 
+/* The poster: a picture of the page's map (npm run build:share, PLAN 3.7), shown until the map has
+   drawn. Fixed to the window while the code loads, then inside the map's box. */
+.poster {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+.poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.poster.gone {
+  opacity: 0;
+}
+
 /* State labels (HTML markers; see src/map/labels.ts) */
 .lbl {
   pointer-events: none;
