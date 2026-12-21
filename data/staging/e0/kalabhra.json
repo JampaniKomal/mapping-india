@@ -12,10 +12,10 @@
       "from": 300,
       "to": 575,
       "confidence": "low",
-      "note": "Tamil country (very uncertain).",
+      "note": "Tamil country (very uncertain). The start is unverified; the Kalabhra period may begin only c. 500.",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -28,9 +28,9 @@
       "to": 590,
       "confidence": "low",
       "note": "Pandya country only, after the Pallavas take the Kaveri delta.",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

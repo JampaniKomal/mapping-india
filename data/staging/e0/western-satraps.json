@@ -25,10 +25,11 @@
       "from": 35,
       "to": 125,
       "confidence": "medium",
-      "note": "Kshaharatas under Nahapana: Gujarat, Saurashtra, north Konkan, Nashik and Pune.",
+      "note": "Kshaharatas under Nahapana: Gujarat, Saurashtra, north Konkan, Nashik and Pune. Smith 1914 places the Kshaharata capital at Nasik. (Smith 1914 p.209–211, 291–292)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -40,10 +41,11 @@
       "from": 125,
       "to": 300,
       "confidence": "medium",
-      "note": "Kardamakas (Chastana, Rudradaman I): Gujarat, Malwa, Kutch, lower Sindh.",
+      "note": "Kardamakas (Chastana, Rudradaman I): Gujarat, Malwa, Kutch, lower Sindh. Smith 1914 has Chashtana at Ujjain c. 80–110. (Smith 1914 p.209–211, 291–292)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -55,10 +57,11 @@
       "from": 300,
       "to": 405,
       "confidence": "low",
-      "note": "Shrinking to Gujarat, Saurashtra and west Malwa until the Gupta conquest.",
+      "note": "Shrinking to Gujarat, Saurashtra and west Malwa until the Gupta conquest. The last record of the satraps is from 388 (Smith); the Gupta conquest was 388–401. (Smith 1914 p.209–211, 291–292)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

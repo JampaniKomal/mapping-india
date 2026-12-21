@@ -6,6 +6,18 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Maitraka_dynasty",
   "wikidata": "Q6737189",
   "summary": "Rulers of Valabhi, first as Gupta feudatories, later independent.",
+  "overlords": [
+    {
+      "overlord": "pushyabhuti",
+      "relation": "vassal",
+      "from": 633,
+      "to": 647,
+      "note": "Feudatory of Harsha.",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
   "capitals": [
     {
       "name": "Valabhi",
@@ -19,15 +31,16 @@
       "from": 475,
       "to": 650,
       "confidence": "medium",
-      "note": "Saurashtra and much of Gujarat.",
+      "note": "Saurashtra and much of Gujarat. South Gujarat (Lata) is left to the Chalukyas and their vassals. (Smith 1914 p.314, 325, 340)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[68, 23], [68.6, 24], [70.5, 24.3], [72.3, 24.5], [73.6, 23.8], [74, 22.5], [73.6, 21], [72.6, 20], [70.5, 20.3], [68.5, 21.6], [68, 23]]]
+        "coordinates": [[[68, 23], [68.5, 21.6], [70.5, 20.3], [72.6, 20.5], [73.8, 21.5], [74, 22.5], [73.6, 23.8], [72.3, 24.5], [70.5, 24.3], [68.6, 24], [68, 23]]]
       }
     }
   ]

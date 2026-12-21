@@ -55,7 +55,7 @@ This is format v2 (17 Dec 2026). Fields marked OPTIONAL may be left out.
       "confidence": "medium",                   // high | medium | low
       "note": "Dantidurga overthrows the Badami Chalukyas; core in Maharashtra and north Karnataka.",
       "method": "drawn from located places",    // OPTIONAL: how the shape was made (below)
-      "sources": ["schwartzberg1978", "wp-rashtrakuta-empire"],
+      "sources": ["smith1914", "wikipedia"],
       "status": "draft",                        // always "draft"; only a human sets "reviewed"
       "geometry": { "type": "Polygon", "coordinates": [[[lon, lat], ..., [first point again]]] }
     }
@@ -92,7 +92,7 @@ This is format v2 (17 Dec 2026). Fields marked OPTIONAL may be left out.
 - `MultiPolygon` is fine for exclaves and islands.
 - Territory spans of one state must not overlap in time. Gaps in time are fine (the state is not shown then).
 - Era-specific events go in `data/staging/<era>/events.json`: `[{ "year": 1336, "text": "...", "polities": ["vijayanagara"] }]`.
-- New citations go in `data/staging/<era>/sources.json`: `{ "key": { "citation": "...", "url": "..." } }`. Already available globally: `schwartzberg1978` (Schwartzberg, *A Historical Atlas of South Asia*, the reference atlas; the plates are online at DSAL) and `singh2008` (Upinder Singh).
+- New citations go in `data/staging/<era>/sources.json`: `{ "key": { "citation": "...", "url": "..." } }`. Already in `data/sources.json`: `smith1914` (Vincent Smith, *The Early History of India*, 1914, public domain; put page numbers in the note) and `wikipedia` (the state's own English article, for facts and dates). **Cite only what was actually read for this border.** A famous atlas or textbook that nobody opened is not a source, even if it is the standard one; `schwartzberg1978` and `singh2008` stay in the file for the day someone reads them.
 
 ## Drawing geometry well
 

@@ -19,10 +19,10 @@
       "from": 1,
       "to": 60,
       "confidence": "low",
-      "note": "Rajuvula and Sodasa at Mathura.",
+      "note": "Rajuvula and Sodasa at Mathura. Single source; the satraps may have ended c. 30 as Kushan vassals.",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

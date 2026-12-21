@@ -19,10 +19,11 @@
       "from": 345,
       "to": 540,
       "confidence": "medium",
-      "note": "North Karnataka, Goa and the Konkan edge.",
+      "note": "North Karnataka, Goa and the Konkan edge. (Smith 1914 p.423)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

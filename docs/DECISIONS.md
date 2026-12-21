@@ -6,6 +6,58 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 21 Dec 2026: launch quietly (Komal's call)
+
+- **Asked:** can the site go public without legal trouble, or being picked up on X and attacked?
+- **Claude's answer:** the legal risk is low, because the map draws no present-day border and stops before Partition (1947). The real risk is a hostile reading of a border or a sentence, so the texts (4.1) get a "hostile reader" review by Duet first.
+- **Komal decided:**
+  - **A quiet launch.** The repo and the site will simply be public; nothing is posted on X or anywhere else. People find it on their own.
+
+---
+
+## 21 Dec 2026: e0 quality pass, part 1 (Komal said "start with e0")
+
+### Sources: cite only what was read
+
+- **Found:** every e0 border cited Schwartzberg's atlas (1978) and Upinder Singh (2008). Neither book was actually read for these borders; they were the standard works, named because they are standard. That is not honest, and a hostile reader could check it.
+- **Done:** every border now cites only what was really read:
+  - `smith1914`: Vincent Smith, *The Early History of India* (3rd ed., 1914, public domain, on archive.org). Duet read it for its e0 audit; page numbers are at the end of each note, e.g. "(Smith 1914 p.279–313)".
+  - `wikipedia`: the state's own article, for facts and dates, as the modern view where it differs from Smith. Where they differ, the note gives both (Kanishka: Smith 78–123 CE, modern c. 127–150).
+  - Six states rest on Wikipedia alone, because Smith says little or nothing about them: Ikshvaku, Kalabhra, Northern Satraps, Vishnukundina, Western Ganga, Kushano-Sasanian.
+  - `schwartzberg1978` and `singh2008` stay in `data/sources.json`, uncited, for the day someone reads them. The authoring guide now says: cite only what was read.
+  - Every border's `method` now says "drawn from the sources' descriptions", which is the truth: nothing was traced.
+- **Not chosen:** keeping Schwartzberg because "everyone uses it"; it is not a source until someone opens it.
+
+### Facts from Duet's e0 audit
+
+Dates, capitals and notes per `docs/research/duet/e0_AUDIT.md`, each checked against the file:
+- **Capitals:** Bagram (Kushan) now starts in 60 CE; Madurai (Pandya) is split into 1–300 and 590–650, the years Pandya has a border; Alchon gets Kapisa and then Sakala; Chola gets Uraiyur, then Puhar, then Uraiyur.
+- **Overlords added:** Kamarupa paid tribute to the Guptas (350–375) and served Harsha (606–647); the Maitrakas served Harsha (633–647); the Pandyas probably paid tribute to the Pallavas (640–650). Each cites Smith.
+- Licchavi (Gupta suzerainty) and Western Ganga (Chalukya overlordship from an unverified year) got a note instead of an overlord period, because the years are not firm.
+
+### Shapes: the overlaps fixed by exact cuts
+
+The four big overlaps in the build report are gone. Each was fixed by cutting one shape with the other (turf), so the two states share one line, not two lines that nearly meet:
+- **Gupta × Kamarupa** (405–500): Gupta stops at Kamarupa's edge.
+- **Maitraka × Chalukya** (610–650): south Gujarat is left to the Chalukyas and their vassals.
+- **Chalukya × Vishnukundina** (610–624), Duet's answer to problem A:
+  - 610–616 Chalukya up to the Vishnukundina lands;
+  - 616: Pulakeshin II takes Vengi, ruled by a viceroy to 624; a Vishnukundina remnant inland 616–624 (low confidence);
+  - 624: the Eastern Chalukyas of Vengi;
+  - 642–650 (low): the Pallavas held Vatapi, so the Chalukya capital ends in 642 and the shape is a claim, not firm rule (Smith p.424–427).
+- **Pallava** (problem B), now five snapshots instead of two: beside the Ikshvakus (275–325); to the Krishna (325–350); the northern limit unknown (350–575, low); the Kaveri delta added (575–616); north of the Pennar lost to the Chalukyas (616–650; the line follows the Pennar from our own rivers file).
+- **What went wrong first, and the fix:** the first cuts were rounded to 3 decimals. That left a 4 km² crack the build refused to pass, and it made the era file twice as big (64 KB instead of 35), because the two sides of each border no longer used the same points. Cutting at full precision and giving both neighbours the same corner points brought it back to 36 KB.
+
+**Checked afterwards:** validator clean (29 states, 59 border snapshots); the build report has 0 problems for a person to fix, and both capital warnings are gone. 58 tests pass. The 5 screenshots changed only where the data changed (the Madurai dot gone 300–590, the new Maitraka and Pallava edges, the new sources in the Gupta panel) and were accepted. Budgets met; guard clean.
+
+### Not done yet (rest of 6.0)
+
+- The borders are still coarse (6–31 corner points each; the guide wants 20–80). Redrawing them along the named rivers is the next big step; Komal sees it before it is done.
+- Duet's 12 suggested states are not added.
+- Files move to `data/polities/` only after Komal's spot check.
+
+---
+
 ## 21 Dec 2026: code audit (Komal asked; all three trims chosen)
 
 Komal asked whether the code base had grown too complicated and, if so, to simplify it. Claude read the whole of it after the design round was committed (`0a1b087`).

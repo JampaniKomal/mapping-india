@@ -19,10 +19,11 @@
       "from": 590,
       "to": 625,
       "confidence": "low",
-      "note": "Bengal and northern Odisha.",
+      "note": "Bengal and northern Odisha. (Smith 1914 p.337n, 339)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

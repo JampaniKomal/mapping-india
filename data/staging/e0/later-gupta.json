@@ -19,10 +19,11 @@
       "from": 550,
       "to": 606,
       "confidence": "low",
-      "note": "Magadha.",
+      "note": "Magadha. (Smith 1914 p.312–313)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

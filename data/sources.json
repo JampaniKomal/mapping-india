@@ -6,5 +6,13 @@
   "singh2008": {
     "citation": "Singh, Upinder. A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century. Pearson Longman, 2008.",
     "url": null
+  },
+  "smith1914": {
+    "citation": "Smith, Vincent A. The Early History of India, from 600 B.C. to the Muhammadan Conquest. 3rd ed. Oxford: Clarendon Press, 1914 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/earlyhistoryofin00smit"
+  },
+  "wikipedia": {
+    "citation": "English Wikipedia, the state's own article (linked from its panel), for facts and dates only; read December 2026. The modern view where it differs from Smith 1914; both are given in the note.",
+    "url": null
   }
 }

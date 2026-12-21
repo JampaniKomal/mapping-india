@@ -19,15 +19,16 @@
       "from": 624,
       "to": 650,
       "confidence": "medium",
-      "note": "Coastal Andhra between the Krishna and Godavari.",
+      "note": "Coastal Andhra between the Krishna and Godavari. Smith 1914 has a viceroy at Vengi from 609 and independence c. 615. (Smith 1914 p.425)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[80, 15.5], [80.5, 16.5], [81, 17.5], [82.5, 18.3], [84.2, 18.6], [84.5, 18], [83, 16.5], [81.5, 15.4], [80.6, 15.8], [80, 15.5]]]
+        "coordinates": [[[80, 15.5], [80.5, 16.5], [81, 17.5], [82.016129, 18.041935], [82.5, 18.3], [84.2, 18.6], [84.5, 18], [83, 16.5], [81.5, 15.4], [80.6, 15.8], [80, 15.5]]]
       }
     }
   ]

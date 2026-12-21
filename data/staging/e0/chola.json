@@ -11,12 +11,18 @@
       "name": "Uraiyur",
       "coordinates": [78.68, 10.82],
       "from": 1,
-      "to": 300
+      "to": 100
     },
     {
       "name": "Kaveripattinam (Puhar)",
       "coordinates": [79.85, 11.15],
-      "from": 1,
+      "from": 100,
+      "to": 225
+    },
+    {
+      "name": "Uraiyur",
+      "coordinates": [78.68, 10.82],
+      "from": 225,
       "to": 300
     }
   ],
@@ -25,10 +31,11 @@
       "from": 1,
       "to": 300,
       "confidence": "low",
-      "note": "Kaveri delta.",
+      "note": "Kaveri delta. Karikala moved the capital from Uraiyur to Puhar (late 1st or 2nd century; years approximate). (Smith 1914 p.444, 460–462)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

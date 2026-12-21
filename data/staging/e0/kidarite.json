@@ -10,7 +10,7 @@
     {
       "name": "Purushapura (Peshawar)",
       "coordinates": [71.58, 34.01],
-      "from": 365,
+      "from": 390,
       "to": 470
     }
   ],
@@ -19,10 +19,11 @@
       "from": 365,
       "to": 470,
       "confidence": "low",
-      "note": "Kidarites in Bactria, Gandhara and Kashmir.",
+      "note": "Kidarites in Bactria, Gandhara and Kashmir. Peshawar and Gandhara were probably taken between 390 and 410. (Smith 1914 p.274, 310)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

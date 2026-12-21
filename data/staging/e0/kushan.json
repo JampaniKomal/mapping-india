@@ -10,7 +10,7 @@
     {
       "name": "Bagram (Kapisa)",
       "coordinates": [69.28, 35],
-      "from": 1,
+      "from": 60,
       "to": 110
     },
     {
@@ -37,10 +37,11 @@
       "from": 1,
       "to": 60,
       "confidence": "low",
-      "note": "Kujula Kadphises unites the Yuezhi in Bactria.",
+      "note": "Kujula Kadphises unites the Yuezhi in Bactria. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -52,10 +53,11 @@
       "from": 60,
       "to": 110,
       "confidence": "medium",
-      "note": "Kujula and Vima Kadphises take Kabul, Gandhara, Punjab and Mathura.",
+      "note": "Kujula and Vima Kadphises take Kabul, Gandhara, Punjab and Mathura. Bagram (Kapisa) is shown as a capital once the Kushans hold the Kabul valley. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -67,10 +69,11 @@
       "from": 110,
       "to": 230,
       "confidence": "medium",
-      "note": "Kanishka and Huvishka: peak extent to Varanasi; inscriptions at Mathura, Sarnath, Sui Vihar.",
+      "note": "Kanishka and Huvishka: peak extent to Varanasi; inscriptions at Mathura, Sarnath, Sui Vihar. Smith 1914 dates Kanishka from c. 78 to c. 123; the modern dates are used here. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -82,10 +85,11 @@
       "from": 230,
       "to": 350,
       "confidence": "low",
-      "note": "Later Kushans, reduced to Punjab after Sasanian conquest of Bactria.",
+      "note": "Later Kushans, reduced to Punjab after Sasanian conquest of Bactria. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

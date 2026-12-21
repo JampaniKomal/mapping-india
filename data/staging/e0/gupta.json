@@ -25,10 +25,11 @@
       "from": 320,
       "to": 335,
       "confidence": "medium",
-      "note": "Chandragupta I: Magadha, Prayaga, Saketa.",
+      "note": "Chandragupta I: Magadha, Prayaga, Saketa. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -40,10 +41,11 @@
       "from": 335,
       "to": 375,
       "confidence": "medium",
-      "note": "Samudragupta: direct rule over the Ganga plain; tributaries beyond.",
+      "note": "Samudragupta: direct rule over the Ganga plain; tributaries beyond. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -55,10 +57,11 @@
       "from": 375,
       "to": 405,
       "confidence": "medium",
-      "note": "Chandragupta II takes eastern Malwa.",
+      "note": "Chandragupta II takes eastern Malwa. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -70,40 +73,43 @@
       "from": 405,
       "to": 467,
       "confidence": "medium",
-      "note": "Peak: Western Satraps conquered; Gujarat, Malwa and Bengal held.",
+      "note": "Peak: Western Satraps conquered; Gujarat, Malwa and Bengal held. Smith 1914 dates the western conquest 388–401. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[75.5, 30.5], [77.3, 30.8], [78, 30.2], [79.5, 29.4], [81, 28.6], [83, 27.5], [84.5, 27.2], [86, 26.7], [88, 26.4], [89.5, 26.2], [90.5, 25.5], [90.5, 24], [89.5, 22], [87.5, 21.5], [86, 22.5], [84, 23], [82, 22.8], [79.5, 22.8], [77.5, 22.6], [75, 22.2], [73.6, 21], [72.6, 20], [70.5, 20.3], [68.5, 21.6], [68, 23], [68.6, 24.3], [70.5, 24.6], [72.3, 25.5], [73.5, 27], [74, 28.5], [75.5, 30.5]]]
+        "coordinates": [[[68, 23], [68.5, 21.6], [70.5, 20.3], [72.6, 20], [73.6, 21], [75, 22.2], [77.5, 22.6], [79.5, 22.8], [82, 22.8], [84, 23], [86, 22.5], [87.5, 21.5], [89.5, 22], [90.5, 24], [90.5, 25.3], [89.8, 25.6], [89.681697, 26.073211], [89.5, 26.2], [88, 26.4], [86, 26.7], [84.5, 27.2], [83, 27.5], [81, 28.6], [78, 30.2], [77.3, 30.8], [75.5, 30.5], [74, 28.5], [73.5, 27], [72.3, 25.5], [70.5, 24.6], [68.6, 24.3], [68, 23]]]
       }
     },
     {
       "from": 467,
       "to": 500,
       "confidence": "low",
-      "note": "After Skandagupta: Gujarat and the north-west slip away.",
+      "note": "After Skandagupta: Gujarat and the north-west slip away. Smith 1914 has Skandagupta die c. 480, not c. 467. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[77.3, 30.2], [78, 30.2], [79.5, 29.4], [81, 28.6], [83, 27.5], [84.5, 27.2], [86, 26.7], [88, 26.4], [89.5, 26.2], [90.5, 25.5], [90.5, 24], [89.5, 22], [87.5, 21.5], [86, 22.5], [84, 23], [82, 22.8], [79.5, 22.8], [77.5, 22.8], [76, 23.5], [76.5, 25.5], [76.5, 28], [77.3, 30.2]]]
+        "coordinates": [[[76, 23.5], [77.5, 22.8], [82, 22.8], [84, 23], [86, 22.5], [87.5, 21.5], [89.5, 22], [90.5, 24], [90.5, 25.3], [89.8, 25.6], [89.681697, 26.073211], [89.5, 26.2], [88, 26.4], [86, 26.7], [84.5, 27.2], [83, 27.5], [81, 28.6], [78, 30.2], [77.3, 30.2], [76.5, 28], [76.5, 25.5], [76, 23.5]]]
       }
     },
     {
       "from": 500,
       "to": 550,
       "confidence": "low",
-      "note": "Reduced to Magadha, eastern UP and parts of Bengal.",
+      "note": "Reduced to Magadha, eastern UP and parts of Bengal. Budhagupta and Bhanugupta held Malwa to c. 510 (Smith). (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

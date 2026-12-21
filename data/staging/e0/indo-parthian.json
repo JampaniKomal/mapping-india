@@ -19,10 +19,11 @@
       "from": 1,
       "to": 60,
       "confidence": "medium",
-      "note": "Gondophares and successors: Gandhara, Kabul valley, Arachosia, Sindh.",
+      "note": "Gondophares and successors: Gandhara, Kabul valley, Arachosia, Sindh. (Smith 1914 p.252, 277)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -34,10 +35,11 @@
       "from": 60,
       "to": 110,
       "confidence": "low",
-      "note": "Gandhara lost to the Kushans; remnants in Arachosia and Sindh.",
+      "note": "Gandhara lost to the Kushans; remnants in Arachosia and Sindh. (Smith 1914 p.252, 277)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

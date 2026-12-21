@@ -8,16 +8,16 @@
   "summary": "Hunnic rulers (Toramana, Mihirakula) who broke Gupta power in the north-west.",
   "capitals": [
     {
-      "name": "Sakala (Sialkot)",
-      "coordinates": [74.53, 32.49],
-      "from": 500,
-      "to": 530
-    },
-    {
       "name": "Kapisa",
       "coordinates": [69.28, 35],
       "from": 470,
-      "to": 500
+      "to": 510
+    },
+    {
+      "name": "Sakala (Sialkot)",
+      "coordinates": [74.53, 32.49],
+      "from": 510,
+      "to": 530
     }
   ],
   "territories": [
@@ -25,10 +25,11 @@
       "from": 470,
       "to": 500,
       "confidence": "low",
-      "note": "Kabul, Gandhara and Kashmir.",
+      "note": "Kabul, Gandhara and Kashmir. (Smith 1914 p.310, 316–321)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -40,10 +41,11 @@
       "from": 500,
       "to": 530,
       "confidence": "low",
-      "note": "Toramana and Mihirakula push into Punjab, Rajasthan and Malwa (Eran).",
+      "note": "Toramana and Mihirakula push into Punjab, Rajasthan and Malwa (Eran). (Smith 1914 p.310, 316–321)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -55,10 +57,11 @@
       "from": 530,
       "to": 570,
       "confidence": "low",
-      "note": "After defeat by Yashodharman (c. 528), back to Kashmir and Gandhara.",
+      "note": "After defeat by Yashodharman (c. 528), back to Kashmir and Gandhara. Mihirakula died c. 540 (Smith). (Smith 1914 p.310, 316–321)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

@@ -25,10 +25,11 @@
       "from": 1,
       "to": 35,
       "confidence": "low",
-      "note": "Western and central Deccan.",
+      "note": "Western and central Deccan. (Smith 1914 p.205–212)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -40,10 +41,11 @@
       "from": 35,
       "to": 125,
       "confidence": "low",
-      "note": "North-west Deccan lost to Nahapana.",
+      "note": "North-west Deccan lost to Nahapana. Smith 1914 starts Nahapana's rule later (c. 60–90) and is not consistent on its end (124 or 126). (Smith 1914 p.205–212)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -55,10 +57,11 @@
       "from": 125,
       "to": 225,
       "confidence": "medium",
-      "note": "Gautamiputra Satakarni defeats Nahapana; later kings hold the Andhra coast.",
+      "note": "Gautamiputra Satakarni defeats Nahapana; later kings hold the Andhra coast. (Smith 1914 p.205–212)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

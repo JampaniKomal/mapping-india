@@ -25,10 +25,11 @@
       "from": 250,
       "to": 400,
       "confidence": "low",
-      "note": "Vidarbha and Marathwada.",
+      "note": "Vidarbha and Marathwada. (Smith 1914 ch. XI)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -40,10 +41,11 @@
       "from": 400,
       "to": 500,
       "confidence": "low",
-      "note": "Both branches at their height (Harishena, c. 475).",
+      "note": "Both branches at their height (Harishena, c. 475). The end may be c. 510 (Harishena); the sources disagree. (Smith 1914 ch. XI)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

@@ -25,10 +25,11 @@
       "from": 580,
       "to": 606,
       "confidence": "low",
-      "note": "Prabhakaravardhana at Thanesar.",
+      "note": "Prabhakaravardhana at Thanesar. (Smith 1914 p.335–352)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -40,10 +41,11 @@
       "from": 606,
       "to": 625,
       "confidence": "medium",
-      "note": "Harsha unites Thanesar and Kannauj.",
+      "note": "Harsha unites Thanesar and Kannauj. (Smith 1914 p.335–352)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -55,10 +57,11 @@
       "from": 625,
       "to": 647,
       "confidence": "low",
-      "note": "After Shashanka's death; control of Bengal and Odisha is debated.",
+      "note": "After Shashanka's death; control of Bengal and Odisha is debated. (Smith 1914 p.335–352)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

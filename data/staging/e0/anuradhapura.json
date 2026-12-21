@@ -19,10 +19,11 @@
       "from": 1,
       "to": 650,
       "confidence": "medium",
-      "note": "Sri Lanka.",
+      "note": "Sri Lanka. (Smith 1914 p.287, 452)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

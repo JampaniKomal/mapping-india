@@ -11,23 +11,40 @@
       "name": "Indrapalanagara",
       "coordinates": [79.2, 17.2],
       "from": 420,
-      "to": 624
+      "to": 616
     }
   ],
   "territories": [
     {
       "from": 420,
-      "to": 624,
+      "to": 616,
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Telangana and the Krishna-Godavari region.",
+      "note": "Telangana and the Krishna-Godavari region. Later capitals at Amaravati and Denduluru are not shown (their years are unverified).",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[77.8, 16.8], [78.5, 18], [80, 18.5], [81.5, 18.3], [82.5, 17.8], [83, 16.5], [81.5, 15.4], [80.6, 15.8], [80, 15.5], [78.8, 15.8], [77.8, 16.8]]]
+        "coordinates": [[[77.8, 16.8], [78.5, 18], [79.432432, 18.310811], [80, 18.5], [81.5, 18.3], [82.5, 17.8], [83, 16.5], [81.5, 15.4], [80.6, 15.8], [80, 15.5], [78.8, 15.8], [78.24, 16.36], [77.8, 16.8]]]
+      }
+    },
+    {
+      "from": 616,
+      "to": 624,
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "After losing Vengi to the Chalukyas (616), an inland remnant; Madhava Varma IV died fighting them in 621, and Vishnukundina rule ended by 624.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[78.24, 16.36], [78.8, 15.8], [80, 15.5], [80.5, 16.5], [81, 17.5], [82.016129, 18.041935], [81.5, 18.3], [80, 18.5], [79.432432, 18.310811], [79, 17.5], [78.24, 16.36]]]
       }
     }
   ]

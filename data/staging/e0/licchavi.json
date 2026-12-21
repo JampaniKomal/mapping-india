@@ -19,10 +19,11 @@
       "from": 400,
       "to": 650,
       "confidence": "medium",
-      "note": "Kathmandu valley and central Nepal.",
+      "note": "Kathmandu valley and central Nepal. Nepal kept its autonomy under Samudragupta's suzerainty (c. 350) and was subject to Tibet from 647 (Smith). (Smith 1914 p.279, 285, 352)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

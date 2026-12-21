@@ -25,10 +25,11 @@
       "from": 1,
       "to": 300,
       "confidence": "low",
-      "note": "Sangam-age Cheras: Kerala coast and Kongu.",
+      "note": "Sangam-age Cheras: Kerala coast and Kongu. Smith 1914 puts the capital Vanji on the upper Periyar, not at Karur; Kongu was probably distinct from Kerala. (Smith 1914 p.447, 456–458)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -40,10 +41,11 @@
       "from": 300,
       "to": 650,
       "confidence": "low",
-      "note": "Poorly documented period; coastal Kerala.",
+      "note": "Poorly documented period; coastal Kerala. (Smith 1914 p.447, 456–458)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

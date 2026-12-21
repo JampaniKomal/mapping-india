@@ -6,11 +6,29 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Pandya_dynasty",
   "wikidata": "Q844910",
   "summary": "Ancient Tamil dynasty of Madurai.",
+  "overlords": [
+    {
+      "overlord": "pallava",
+      "relation": "tributary",
+      "from": 640,
+      "to": 650,
+      "note": "Probably a tributary of the Pallavas.",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
   "capitals": [
     {
       "name": "Madurai",
       "coordinates": [78.12, 9.93],
       "from": 1,
+      "to": 300
+    },
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.93],
+      "from": 590,
       "to": 650
     }
   ],
@@ -19,10 +37,11 @@
       "from": 1,
       "to": 300,
       "confidence": "low",
-      "note": "Sangam-age Pandyas.",
+      "note": "Sangam-age Pandyas. (Smith 1914 p.446, 450–455)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
@@ -34,10 +53,11 @@
       "from": 590,
       "to": 650,
       "confidence": "medium",
-      "note": "Revival under Kadungon after the Kalabhras.",
+      "note": "Revival under Kadungon after the Kalabhras. Probably a tributary of the Pallavas c. 640 (Smith). (Smith 1914 p.446, 450–455)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

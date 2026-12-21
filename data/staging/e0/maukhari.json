@@ -19,10 +19,11 @@
       "from": 550,
       "to": 606,
       "confidence": "low",
-      "note": "Western and central Ganga plain.",
+      "note": "Western and central Ganga plain. Whether Grahavarman held Kannauj is uncertain (Smith). (Smith 1914 p.312, 337n)",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "smith1914",
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {

@@ -25,10 +25,10 @@
       "from": 350,
       "to": 650,
       "confidence": "medium",
-      "note": "Gangavadi (southern Karnataka).",
+      "note": "Gangavadi (southern Karnataka). The Gangas accepted Chalukya overlordship, from a year not yet verified.",
+      "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
-        "singh2008"
+        "wikipedia"
       ],
       "status": "draft",
       "geometry": {
