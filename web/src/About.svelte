@@ -1,7 +1,5 @@
 <script lang="ts">
   // The About dialog. The wording is docs/research/POLICY.md part C.2; change it there first.
-  // Differences from C.2, until later steps: no relief or web fonts yet (3.4), and the map library
-  // is MapLibre, not Leaflet.
   import { REPO } from "./panels.ts";
 
   let { open = $bindable() }: { open: boolean } = $props();
@@ -61,8 +59,10 @@
   </p>
   <h3>Licences and credits</h3>
   <p>
-    Map data: © Mapping India contributors, CC BY 4.0. Code: MIT. Coastline: Natural Earth (public domain). Map library:
-    MapLibre GL JS (BSD-3-Clause). The data is provided as is, without warranty of any kind.
+    Map data: © Mapping India contributors, CC BY 4.0. Code: MIT. Relief, rivers, lakes and coastline: Natural Earth
+    (public domain); the rivers follow their present-day courses, and some have moved since. Fonts: Fraunces and Inter
+    (SIL Open Font License). Map library: MapLibre GL JS (BSD-3-Clause). The data is provided as is, without warranty
+    of any kind.
   </p>
 </dialog>
 

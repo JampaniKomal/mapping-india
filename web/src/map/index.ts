@@ -94,6 +94,10 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     last: index.eras[index.eras.length - 1]!.to - 1,
   };
   const land = collection(landTopo, landTopo.objects.land!);
+  // The basemap folder sits beside the data folder (site/basemap/README.md). MapLibre needs the
+  // tile template's braces as they are, not escaped by URL.
+  const basemap = new URL("../basemap/", dataUrl);
+  const reliefTiles = new URL("relief/{z}/{x}/{y}.webp", basemap).href.replace(/%7B/g, "{").replace(/%7D/g, "}");
 
   const line = (color: string, w3: number, w7: number, state: string): maplibregl.LayerSpecification => ({
     id: `era-${state}`,
@@ -132,7 +136,14 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       sources: {
         land: { type: "geojson", data: land },
         era: { type: "geojson", data: EMPTY },
+        // transparent shading tiles, z3-6 (MapLibre stretches z6 when you zoom in further)
+        relief: { type: "raster", tiles: [reliefTiles], tileSize: 256, minzoom: 3, maxzoom: 6, bounds: [50, -2, 105, 45] },
+        lakes: { type: "geojson", data: new URL("lakes.json", basemap).href },
+        rivers: { type: "geojson", data: new URL("rivers.json", basemap).href },
       },
+      // Bottom to top: sea, land, state fills, relief, lakes, rivers, borders, coast, the
+      // selected outline, capitals. The relief lies over the fills so mountains show through
+      // every state's colour; borders lie over the relief so the shading never dims them.
       layers: [
         { id: "sea", type: "background", paint: { "background-color": "#c9d8de" } },
         { id: "land", type: "fill", source: "land", paint: { "fill-color": "#efe8d8" } },
@@ -142,6 +153,28 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
           source: "era",
           filter: ["==", ["get", "kind"], "area"],
           paint: { "fill-color": ["get", "fill"], "fill-opacity": ["coalesce", ["feature-state", "o"], 0] },
+        },
+        { id: "relief", type: "raster", source: "relief", paint: { "raster-fade-duration": 0 } },
+        { id: "lakes", type: "fill", source: "lakes", paint: { "fill-color": "#b9ccd3", "fill-outline-color": "#93a9b1" } },
+        {
+          id: "rivers",
+          type: "line",
+          source: "rivers",
+          // the big rivers (low scalerank) from the start, smaller ones as you zoom in
+          filter: ["<=", ["get", "scalerank"], ["step", ["zoom"], 5, 4.5, 7, 5.5, 9, 6.5, 12]],
+          layout: { "line-join": "round", "line-cap": "round" },
+          paint: {
+            "line-color": "#7c9fb0",
+            "line-width": [
+              "interpolate",
+              ["linear"],
+              ["zoom"],
+              3,
+              ["max", 0.4, ["-", 1.6, ["*", 0.15, ["get", "scalerank"]]]],
+              8,
+              ["max", 0.8, ["-", 3.2, ["*", 0.25, ["get", "scalerank"]]]],
+            ],
+          },
         },
         line("#6b5644", 0.6, 1.4, "outer"),
         line("#3b2c20", 0.9, 2.2, "inner"),

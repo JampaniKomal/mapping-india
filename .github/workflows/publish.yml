@@ -35,11 +35,11 @@ jobs:
       - run: npm run build:web
       # Checked after the build, so the new site's bundle (site/gl/) is covered too.
       # The public site must not load Esri tiles (not licensed for this use), Google Fonts
-      # or unpkg (third-party calls on every visit). PLAN step 3.4 removes them.
+      # or unpkg (third-party calls on every visit). PLAN step 3.4 removed them; this keeps them out.
       - name: Refuse to publish third-party tiles or fonts
         run: |
-          if grep -rIn -e "arcgisonline" -e "fonts.googleapis.com" -e "unpkg.com" site/; then
-            echo "::error::site/ still loads Esri tiles, Google Fonts or unpkg (see PLAN step 3.4). Not publishing."
+          if grep -rIn -e "arcgisonline" -e "fonts.googleapis.com" -e "fonts.gstatic.com" -e "unpkg.com" site/; then
+            echo "::error::site/ loads Esri tiles, Google Fonts or unpkg (see PLAN step 3.4). Not publishing."
             exit 1
           fi
 

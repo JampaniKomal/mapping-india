@@ -1,6 +1,7 @@
 node_modules/
 out/
 site/data/atlas.json
+site/data/land.json
 .DS_Store
 # spike outputs (regenerate with the spike scripts)
 spikes/*/shots/

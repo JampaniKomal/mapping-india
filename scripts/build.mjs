@@ -1,9 +1,10 @@
 // npm run build — validates the data, then writes two things:
-//   1. site/data/atlas.json, for today's Leaflet site: every border clipped to the coastline.
+//   1. site/data/atlas.json, for today's Leaflet site: every border clipped to the coastline, and
+//      site/data/land.json, the land it draws under the relief tiles (until 3.6 removes that site).
 //   2. site/data/eras/, for the new MapLibre site (PLAN 2.2): each era cut into slices, every slice
 //      cleaned (no overlaps, thin gaps and cracks closed), one TopoJSON file per era, plus
-//      polities.json, events.json, sources.json, index.json and land.topo.json (the coastline, until
-//      the relief tiles of PLAN 3.4 replace it). What the cleanup changed, and any
+//      polities.json, events.json, sources.json, index.json and land.topo.json (the land and coastline,
+//      drawn under the relief tiles in site/basemap/). What the cleanup changed, and any
 //      border a person should redraw, goes into out/build-report.md.
 // Contributors can draw borders loosely past the coast; the build trims them to land.
 //
@@ -114,6 +115,7 @@ const atlas = {
 
 mkdirSync(join(root, "site", "data"), { recursive: true });
 writeFileSync(join(root, "site", "data", outName), JSON.stringify(atlas));
+if (outName === "atlas.json") writeFileSync(join(root, "site", "data", "land.json"), JSON.stringify(land));
 console.log(`Built site/data/${outName}: ${polities.length} polities, ${territories.length} territories, years ${minYear}..${maxYear}`);
 
 // --- The era files for the new site ---------------------------------------------------------------

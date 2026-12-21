@@ -1,5 +1,5 @@
-/* The new site's base styles. Fonts are the system's own until step 3.4 self-hosts Fraunces and Inter
-   (no visitor's browser may call Google Fonts or a CDN). */
+/* The new site's base styles. Fraunces and Inter are self-hosted in site/fonts/ (index.html links
+   them), so no visitor's browser calls Google Fonts or a CDN. */
 :root {
   --paper: #f8f3e8;
   --paper-2: #efe6d3;
@@ -8,8 +8,8 @@
   --line: #d9cbb0;
   --accent: #9c3d1c;
   --shadow: 0 6px 24px rgba(42, 32, 23, 0.16), 0 1px 3px rgba(42, 32, 23, 0.12);
-  --serif: Georgia, "Nirmala UI", "Noto Serif", serif;
-  --sans: system-ui, "Segoe UI", sans-serif;
+  --serif: "Fraunces", Georgia, "Nirmala UI", "Noto Serif", serif;
+  --sans: "Inter", system-ui, "Segoe UI", sans-serif;
   --radius: 12px;
 }
 html,

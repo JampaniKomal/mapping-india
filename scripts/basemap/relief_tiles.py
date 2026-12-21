@@ -1,6 +1,6 @@
 """Bake Natural Earth shaded relief (public domain) into transparent WebP map tiles.
 
-    python scripts/basemap/relief_tiles.py raw/ne/SR_HR/SR_HR.tif OUT_DIR [--zooms 3-6]
+    python scripts/basemap/relief_tiles.py raw/ne/SR_HR/SR_HR.tif site/basemap/relief [--zooms 3-6]
 
 SR_HR is a 21600 x 10800 grey image (1 arc-minute, plate carree). Flat ground and the sea
 are both value 206; darker is shadow, lighter is a sunlit slope. Each tile pixel becomes

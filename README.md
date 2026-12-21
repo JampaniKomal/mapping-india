@@ -62,7 +62,7 @@ site/data/eras/        for the new MapLibre site (phase 3); out/build-report.md 
 Drafts live in `data/staging/<era>/`, in the same format, until a person has checked them against sources. Then they move into `data/polities/`. Today every state is still a draft, so `data/polities/` is empty.
 
 - **`.github/workflows/check.yml`** runs on every PR: validate, test, build. A broken border gets a red X with the exact error.
-- **`.github/workflows/publish.yml`** builds the site and deploys it to Pages. Until launch it runs only when started by hand, and it refuses to publish while the site still loads Esri tiles, Google Fonts or unpkg.
+- **`.github/workflows/publish.yml`** builds the site and deploys it to Pages. Until launch it runs only when started by hand, and it refuses to publish if the site ever loads Esri tiles, Google Fonts or unpkg again. Since step 3.4 every file a visitor's browser fetches comes from the site itself.
 
 ## Data model (short version)
 
@@ -75,7 +75,7 @@ Drafts live in `data/staging/<era>/`, in the same format, until a person has che
   "territories": [
     {
       "from": 405, "to": 467,          // shown when from <= year < to; negative years = BCE
-      "confidence": "medium",          // high | medium | low  (low draws dashed and paler)
+      "confidence": "medium",          // high | medium | low  (lower is paler)
       "status": "draft",               // draft | reviewed
       "note": "Peak: Western Satraps conquered...",
       "sources": ["schwartzberg1978"], // keys in data/sources.json
@@ -99,4 +99,6 @@ AI is never a source. Every border has to cite real historical sources, and a pe
 
 - Code: MIT.
 - Data: CC BY 4.0 (decided 15 Dec 2026).
-- Relief tiles: © Esri. Leaflet: BSD-2.
+- Relief, rivers, lakes and coastline: Natural Earth (public domain), served from `site/basemap/`.
+- Fonts: Fraunces and Inter, SIL Open Font License 1.1, served from `site/fonts/` with their licence texts.
+- Map libraries: MapLibre GL JS (BSD-3-Clause); Leaflet (BSD-2-Clause, `site/vendor/leaflet/`) until step 3.6 removes the old site.

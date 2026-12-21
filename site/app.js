@@ -35,11 +35,29 @@
       ? { paddingTopLeft: [0, 80], paddingBottomRight: [0, 150] }
       : { paddingTopLeft: [20, 20], paddingBottomRight: [330, 150] });
 
-  // Physical relief, no modern borders or labels.
-  const tiles = L.tileLayer(
-    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}",
-    { maxZoom: 8, attribution: "Relief &copy; Esri, US National Park Service &middot; Borders: Mapping India contributors (drafts)" }
-  ).addTo(map);
+  // The basemap, all Natural Earth (public domain) and served from this site (basemap/README.md):
+  // land, then lakes, the relief shading (transparent tiles, z3-6, stretched beyond), then rivers,
+  // all under the state shapes. No modern borders or labels.
+  for (const [name, z] of [["land", 150], ["water", 160], ["rivers", 250]]) map.createPane(name).style.zIndex = z;
+  const tiles = L.tileLayer("basemap/relief/{z}/{x}/{y}.webp", {
+    minZoom: 3, maxZoom: 8, minNativeZoom: 3, maxNativeZoom: 6,
+    bounds: [[-2, 50], [45, 105]],
+    attribution: "Relief, rivers, coast: Natural Earth &middot; Borders: Mapping India contributors (drafts)",
+  }).addTo(map);
+  const loadJson = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return r.json(); });
+  loadJson("data/land.json").then((land) => L.geoJSON(land, {
+    pane: "land", interactive: false,
+    style: { color: "#93a9b1", weight: 0.7, fillColor: "#efe8d8", fillOpacity: 1 },
+  }).addTo(map)).catch((e) => console.error(e));
+  loadJson("basemap/lakes.json").then((lakes) => L.geoJSON(lakes, {
+    pane: "water", interactive: false,
+    style: { color: "#93a9b1", weight: 0.5, fillColor: "#b9ccd3", fillOpacity: 1 },
+  }).addTo(map)).catch((e) => console.error(e));
+  loadJson("basemap/rivers.json").then((rivers) => L.geoJSON(rivers, {
+    pane: "rivers", interactive: false,
+    filter: (f) => f.properties.scalerank <= 7, // the bigger rivers only
+    style: (f) => ({ color: "#7c9fb0", weight: Math.max(0.5, 2 - 0.2 * f.properties.scalerank), lineCap: "round", lineJoin: "round" }),
+  }).addTo(map)).catch((e) => console.error(e));
   // One-line disclaimer, always visible next to the credits.
   map.attributionControl.setPrefix(
     `Historical borders are approximate, not official boundaries · <a href="#about" class="about-link">About</a>`
