@@ -274,7 +274,9 @@ async function splitByNearest(region, banks) {
   const R = turf.feature(mapGeom(region.geometry, toM));
   const [x0, y0, x1, y1] = turf.bbox(R);
   const cells = turf.voronoi(fc(pts), { bbox: [x0 - 1000, y0 - 1000, x1 + 1000, y1 + 1000] });
-  const { "out.json": out } = await ms(`-i cells.json -dissolve id -clip crack.json -o out.json geojson-type=FeatureCollection`,
+  // -clean merges dead Voronoi cell-junction nodes so -simplify can collapse 100 m sampling steps
+  // along the shared midline. Done in metres BEFORE clipping so the outer edges stay exact.
+  const { "out.json": out } = await ms(`-i cells.json -dissolve id -clean -simplify planar dp interval=50 keep-shapes -clip crack.json -o out.json geojson-type=FeatureCollection`,
     { "cells.json": cells, "crack.json": fc([R]) });
   return out.features.filter((q) => q.geometry).map((q) => turf.feature(mapGeom(q.geometry, fromM), { id: q.properties.id }));
 }

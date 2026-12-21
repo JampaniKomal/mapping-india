@@ -31,7 +31,7 @@ import { topology } from "topojson-server";
 import * as turf from "@turf/turf";
 import { cleanSlice, clipToLand, km2, GAP_KM } from "./cleanup.mjs";
 
-// About 50 m steps across South Asia: plenty for a map read at zoom 3–8, and it snaps the
+// About 35 m steps across South Asia (at 22° N): plenty for a map read at zoom 3–8, and it snaps the
 // last floating-point noise between neighbours' shared borders.
 export const QUANTIZATION = 1e5;
 

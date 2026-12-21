@@ -194,6 +194,37 @@ test("cleanup: a wedge-shaped crack is split down the middle", async () => {
   assert.ok(r.overlapLeftKm2 < 0.5);
 });
 
+test("cleanup: simplifying Voronoi crack dividers keeps sloping hairline cracks compact", async () => {
+  const wideLand = turf.featureCollection([km([[-200, -200], [200, -200], [200, 200], [-200, 200]])]);
+  const clip = async (s) => cleanSlice(await clipToLand(s, wideLand), wideLand);
+  const s1 = [
+    state("a", km([[-150, 50], [-50, 50], [-0.25, 50], [11.95, 110], [12, 160], [-150, 160]])),
+    state("b", km([[0.25, 50], [50, 50], [150, 50], [150, 160], [12, 160], [12.05, 110]])),
+    state("c", km([[-150, -150], [150, -150], [150, -50], [-150, -50]])),
+    state("d", box(-150, -50, -50, 50)),
+    state("e", box(50, -50, 150, 50)),
+  ];
+  const s2 = [
+    state("a", km([[-150, 50], [-50, 50], [-0.20, 50], [11.97, 110], [12, 160], [-150, 160]])),
+    ...s1.slice(1),
+  ];
+  const r1 = await clip(s1), r2 = await clip(s2);
+  for (const r of [r1, r2]) {
+    assert.equal(r.fills.length, 3);
+    assert.deepEqual(r.unexplained, []);
+    assert.deepEqual(r.lost, []);
+    assert.ok(r.overlapLeftKm2 < 0.5);
+  }
+  const topo = eraTopology({ id: "t", from: 0, to: 20 }, [
+    { from: 0, to: 10, states: r1.states.map((f, i) => ({ ...f, properties: { ...f.properties, t: i } })) },
+    { from: 10, to: 20, states: r2.states.map((f, i) => ({ ...f, properties: { ...f.properties, t: i } })) },
+  ], "abcde".split("").map((polity) => ({ polity })));
+  const verts = topo.arcs.reduce((s, a) => s + a.length, 0);
+  // Before cleaning + simplifying the Voronoi seam, this case produced 591 arcs and 8,898 vertices.
+  assert.ok(topo.arcs.length < 150, `too many arcs: ${topo.arcs.length}`);
+  assert.ok(verts < 2000, `too many vertices: ${verts}`);
+});
+
 test("cleanup: the corners of a wide hole are left alone", async () => {
   const r = await ring();
   assert.deepEqual(holder(r.states, at(0, 0)), [], "the hole stays unclaimed");
