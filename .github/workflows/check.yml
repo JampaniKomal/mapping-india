@@ -29,3 +29,7 @@ jobs:
         run: npm run check:web
       - name: Build the new site
         run: npm run build:web
+      - name: Size budgets (app before the map engine, each era file)
+        run: npm run budgets
+      # Screenshots (npm run screenshots) join when Actions is turned back on (PLAN 4.3): the runner
+      # needs its own Linux baselines first, since text is drawn by the operating system.

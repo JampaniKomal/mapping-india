@@ -1,0 +1,91 @@
+// npm run budgets — checks the new site's download sizes against the budgets in STACK.md:
+//   1. the app before the map engine: everything the page loads except MapLibre (HTML, our JS and
+//      CSS, fonts.css and the two Latin font files) ≤ 250 KB;
+//   2. each era file in site/data/eras/ ≤ 150 KB.
+// Sizes are what a browser downloads: text files gzipped (as GitHub Pages sends them), fonts and
+// images as they are (already compressed). Other first-load files are listed for information.
+// Run it after `npm run build -- --staging` and `npm run build:web`. Exits 1 if a budget is broken.
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { dirname, join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const site = join(root, "site");
+const KB = 1024;
+
+/** What a browser downloads for this file, in bytes. */
+export function wireSize(file) {
+  const body = readFileSync(file);
+  return /\.(woff2|webp|png|jpg)$/.test(file) ? body.length : gzipSync(body).length;
+}
+
+/** The files the built page loads before the map engine, and the engine's own files. */
+export function startFiles(siteDir) {
+  const gl = join(siteDir, "gl");
+  const html = readFileSync(join(gl, "index.html"), "utf8");
+  const refs = [...html.matchAll(/<(?:script|link)\b[^>]*?(?:src|href)="([^"]+)"/g)].map((m) => join(gl, m[1]));
+  const engine = refs.filter((f) => /maplibre/.test(f));
+  // MapLibre starts its worker from its own chunk, so it counts as the engine too.
+  for (const f of readdirSync(join(gl, "assets"))) if (/^maplibre-gl-worker/.test(f)) engine.push(join(gl, "assets", f));
+  const app = [join(gl, "index.html"), ...refs.filter((f) => !/maplibre/.test(f))];
+  const fontsCss = app.find((f) => f.endsWith("fonts.css"));
+  if (fontsCss) {
+    // The Latin files always load; the Latin Extended ones only for letters such as ā (unicode-range).
+    for (const m of readFileSync(fontsCss, "utf8").matchAll(/url\(([^)]+)\)[^}]*unicode-range: U\+0000-/g))
+      app.push(join(dirname(fontsCss), m[1]));
+  }
+  return { app, engine };
+}
+
+/** Each budget's result: { name, kb, limit, ok, files }. */
+export function checkBudgets(siteDir) {
+  const { app } = startFiles(siteDir);
+  const sum = (files) => files.reduce((s, f) => s + wireSize(f), 0) / KB;
+  const results = [{ name: "app before the map engine", kb: sum(app), limit: 250, files: app }];
+  const eras = join(siteDir, "data", "eras");
+  const eraFiles = existsSync(eras) ? readdirSync(eras).filter((f) => /^e\d+\.topo\.json$/.test(f)) : [];
+  for (const f of eraFiles) results.push({ name: `era ${f.split(".")[0]}`, kb: sum([join(eras, f)]), limit: 150, files: [join(eras, f)] });
+  return results.map((r) => ({ ...r, ok: r.kb <= r.limit }));
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  if (!existsSync(join(site, "gl", "index.html"))) {
+    console.error("site/gl/ is missing: run `npm run build -- --staging` and `npm run build:web` first.");
+    process.exit(1);
+  }
+  const results = checkBudgets(site);
+  if (results.length < 2) {
+    console.error("No era files in site/data/eras/: run `npm run build -- --staging` first.");
+    process.exit(1);
+  }
+  const fmt = (kb) => `${kb.toFixed(1)} KB`;
+  console.log("Budget                          Size        Limit     ");
+  for (const r of results)
+    console.log(`${r.ok ? "ok  " : "OVER"} ${r.name.padEnd(28)} ${fmt(r.kb).padStart(9)}   ${String(r.limit).padStart(4)} KB`);
+
+  // For information: the rest of a first visit.
+  const { app, engine } = startFiles(site);
+  console.log("\nIn the app budget:");
+  for (const f of app) console.log(`  ${relative(site, f).split("\\").join("/").padEnd(48)} ${fmt(wireSize(f) / KB).padStart(9)}`);
+  const info = (label, files) =>
+    console.log(`${label.padEnd(36)} ${fmt(files.reduce((s, f) => s + wireSize(f), 0) / KB).padStart(9)}`);
+  console.log("\nAlso loaded on a first visit (no budget here):");
+  info("  the map engine (MapLibre JS + CSS)", engine.filter((f) => !/worker/.test(f)));
+  info("  its worker", engine.filter((f) => /worker/.test(f)));
+  info(
+    "  start data (index, polities, …)",
+    ["index.json", "polities.json", "events.json", "sources.json", "land.topo.json"]
+      .map((f) => join(site, "data", "eras", f))
+      .filter(existsSync),
+  );
+  info("  rivers and lakes", ["rivers.json", "lakes.json"].map((f) => join(site, "basemap", f)));
+  console.log("  relief tiles: about 250 KB on a phone, 360 KB on a desktop (spike 3)");
+
+  const over = results.filter((r) => !r.ok);
+  if (over.length) {
+    console.error(`\n${over.length} budget(s) broken: ${over.map((r) => r.name).join(", ")}.`);
+    process.exit(1);
+  }
+  console.log("\nAll budgets met.");
+}

@@ -33,6 +33,8 @@ Other commands:
 | `npm run check:web` | Type-checks the new site (`web/`) |
 | `npm run build` | Clips borders to the coastline, writes `site/data/atlas.json`; then cleans each era (no overlaps, thin gaps closed) into `site/data/eras/` for the new site, with a report in `out/build-report.md` |
 | `npm run build:web` | Builds the new site from `web/` into `site/gl/` |
+| `npm run budgets` | Checks download sizes after both builds: the app before the map engine ≤ 250 KB, each era file ≤ 150 KB |
+| `npm run screenshots` | Photographs the built new site at fixed years in Chrome and compares with `tests/screenshots/`; `-- --update` saves new baselines after you have looked at them (pictures and red difference images go to `out/screenshots/`) |
 
 Add `-- --staging` to `validate` or `build` to include the drafts. Without it they see only reviewed files in `data/polities/`, which is still empty.
 
