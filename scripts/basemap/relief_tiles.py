@@ -27,12 +27,12 @@ Image.MAX_IMAGE_PIXELS = None
 FLAT = 206.0
 # Region covered: the land layer's box (scripts/prepare-land.mjs), so the shading reaches as far as
 # the land does on wide screens and in the share previews (widened from 50-105 E, 2 S-45 N on 21 Dec 2026).
-WEST, EAST, SOUTH, NORTH = 40.0, 110.0, -5.0, 50.0
+WEST, EAST, SOUTH, NORTH = 25.0, 145.0, -15.0, 55.0
 SHADOW_RGB = (58, 45, 32)
 LIGHT_RGB = (255, 250, 236)
-SHADOW_MAX_ALPHA = 0.62  # alpha at the darkest value (0)
-LIGHT_MAX_ALPHA = 0.45   # alpha at the brightest value (255)
-GAMMA = 0.8              # < 1 lifts gentle slopes a little
+SHADOW_MAX_ALPHA = 0.92  # alpha at the darkest value (0)
+LIGHT_MAX_ALPHA = 0.62   # alpha at the brightest value (255)
+GAMMA = 0.55             # < 1 lifts gentle slopes (bold mountains, chosen 21 Dec 2026)
 
 
 def lonlat_to_tile(lon, lat, z):
@@ -104,12 +104,18 @@ def save(g, out_dir, z, x, y, levels):
 
 
 def main():
+    global SHADOW_MAX_ALPHA, LIGHT_MAX_ALPHA, GAMMA
     ap = argparse.ArgumentParser()
     ap.add_argument("source")
     ap.add_argument("out_dir")
     ap.add_argument("--zooms", default="3-6")
     ap.add_argument("--alpha-levels", type=int, default=32)
+    # how strong the shading is: the darkest shadow's and the brightest light's alpha, and the curve
+    ap.add_argument("--shadow", type=float, default=SHADOW_MAX_ALPHA)
+    ap.add_argument("--light", type=float, default=LIGHT_MAX_ALPHA)
+    ap.add_argument("--gamma", type=float, default=GAMMA)
     args = ap.parse_args()
+    SHADOW_MAX_ALPHA, LIGHT_MAX_ALPHA, GAMMA = args.shadow, args.light, args.gamma
     zmin, zmax = (int(v) for v in args.zooms.split("-"))
 
     src = load_source(args.source)

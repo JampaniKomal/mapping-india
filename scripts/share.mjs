@@ -124,9 +124,9 @@ export async function webp(p, png, quality) {
   return Buffer.from(b64, "base64");
 }
 
-// WebP quality of the posters. With the relief across the whole picture the biggest is 65 KB at 0.7;
-// 0.6 saved only 8 KB and looked softer (21 Dec 2026), so 0.7 stays.
-const POSTER_QUALITY = 0.7;
+// WebP quality of the posters. With the bold relief (21 Dec 2026) the biggest was 109 KB at 0.7, which
+// broke the 250 KB app budget; at 0.55 it is 94 KB. A poster shows only until the map has drawn.
+const POSTER_QUALITY = 0.55;
 
 const HIDE = `#app > :not(.map), .poster, .maplibregl-control-container { display: none !important; }
 #share-card { position: fixed; left: 28px; bottom: 28px; padding: 18px 26px 20px; border-radius: 14px;

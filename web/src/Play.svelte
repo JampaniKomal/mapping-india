@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Floating Play button: runs the year forward at PLAY_SPEED years a second, one step per frame.
+  // Play button, in the timeline's top row: runs the year forward at PLAY_SPEED years a second, one step per frame.
   // From the last year it starts again at the first. The parent stops it when the reader grabs the
   // timeline (bind:playing).
   import { untrack } from "svelte";
@@ -51,19 +51,18 @@
 
 <style>
   .play {
-    position: absolute;
-    right: 16px;
-    bottom: calc(15px + env(safe-area-inset-bottom));
     display: grid;
     place-items: center;
-    width: 44px;
-    height: 44px;
+    box-sizing: border-box;
+    width: 46px;
+    height: 46px;
     padding: 0;
-    border: 0;
+    border: 1px solid var(--line);
     border-radius: 50%;
-    background: rgba(255, 252, 245, 0.95);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-    color: #2b2118;
+    /* the same paper as the other pieces */
+    background: var(--grain), var(--paper);
+    box-shadow: var(--shadow);
+    color: var(--ink);
     cursor: pointer;
   }
   .play:focus-visible {

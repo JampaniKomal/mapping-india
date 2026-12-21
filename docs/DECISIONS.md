@@ -1,0 +1,118 @@
+# Decisions log
+
+Every choice we make about Mapping India goes here: what was asked, the options, what was picked, what was **not** picked, and why. The newest entries are at the top. The plan (`docs/PLAN.md`) says what to do next; this file says why things are the way they are, so nobody has to ask the same question twice.
+
+"Komal" is the owner and decides. "Claude" is the AI assistant that writes most of the code under Komal's direction. "Delegated" means Komal asked Claude to decide.
+
+---
+
+## 21 Dec 2026: the look and feel before going public
+
+Komal reviewed the site fullscreen (1920 px) and raised four things: the slider, India not being centred, whether the site fits every screen, and more texture. Komal also asked whether everything had been stress-tested.
+
+### Q: Has it been stress-tested? Is the backend strong?
+
+- **Answer (honest):** there is no backend. The site is static files (HTML, JS, map data, tiles) served by GitHub Pages, so there is no server to fall over and nothing to hack into. What exists: 59 automated tests of the data and code, screenshot comparisons of 5 fixed views, size budgets, a speed check on slow 4G, and the service worker for offline use. There was **no** stress test, and until this round not every screen size had been checked.
+- **Done about it:** a script now opens the site at 7 sizes (phones 375 and 412 wide, a phone held sideways, a portrait tablet, a 1280 laptop, 1920 fullscreen and a 2560 ultrawide) and measures where India lands. See "Fits every screen" below.
+
+### Slider: tape under a needle (chosen)
+
+| Option | What it was | Result |
+|---|---|---|
+| **Tape under a needle** | The years slide under a fixed red needle, like a tape measure, about 7–9 px per year, so a finger can land on any exact year even with all 1,947 years in | **Chosen.** Built and tried on the real map |
+| Ruler with century marks | The whole range on one solid bar with century labels, dynasty names on the bands, and finer steps if you drag upward | Built and tried; **not chosen** (Komal preferred the tape) and deleted |
+| Keep the old ribbon, polished | The floating colour ribbon from step 3.2, cleaned up | Kept in the try-out as "Old ribbon"; **not chosen** and deleted (`Timeline.svelte`) |
+
+How it was picked: instead of choosing from descriptions, Claude added a temporary "Try options" switcher (`?lab` in the address) so Komal could flip between designs on the real map. The switcher was removed once Komal chose.
+
+What the finished timeline does:
+- drag the tape, and a flick keeps it moving then settles on a whole year;
+- tap a spot or an event dot to go there;
+- scroll a wheel or trackpad over it;
+- use ← → (Shift for ten years), Home and End;
+- a thin strip above shows all 650 years, with a box marking the part on the tape; tap or drag it to jump far.
+
+### The tape is just a tape: no dynasty colours on it (Komal's call)
+
+- **Komal's point:** colouring the tape by the biggest state, and writing dynasty names on it, repeats what the "In power" panel already lists. Can't a tape just be a tape?
+- **Agreed.** The biggest state was being shown three times: the name in the dock's top row, the coloured band on the tape, and the first row of the panel. The coloured bands and names on the tape, and the name in the dock, were removed.
+- **Later the same day:** with the tape in a tube (below) there is no coloured strip at all; the timeline is only a tape. The coloured thermometer survives as one of the kept designs.
+
+### The timeline: tape in a tube, five pieces floating on the map (Komal's sketch, chosen)
+
+- **Komal's point:** the dock had blank space on the left and two rows. Komal sketched one row: ‹ [year box] › on the left, one long tube in the middle, Play/Pause on the right.
+- **Options built and tried on the real map** (`?lab`):
+
+| Option | What it was | Result |
+|---|---|---|
+| **Tape in a tube** | The sliding tape inside a rounded tube: exact years with a finger, about 60–150 years in view | **Chosen, the default** |
+| Thermometer | The whole history in one tube that fills with colour up to the year, with a bulb in the colour of the state holding most land | Kept in the code, not shown |
+| Both | A thin thermometer above the tape | Kept in the code, not shown |
+| Thermometer + fine drag | The thermometer; dragging upward off it moves 12× slower, with a magnifier of the nearby years | Kept in the code, not shown |
+
+- **Kept on purpose (Komal's call):** the three other designs stay in `web/src/Tape.svelte`, so changing later is one line: `TIMELINE` in `web/src/App.svelte`. Anyone can still compare them with `?lab` in the address.
+- **No box around the timeline (Komal's call):** five separate pieces float on the map, with the map showing between them: ‹, the year, ›, the tube, Play. On phones the tube takes its own row under the other four.
+- **The tube no longer grows and shrinks:** it did because the year's width changed with its digits ("7" vs "405"). The year card now has a fixed width (fits "1947 CE"). Checked: the tube is the same width at years 7, 99 and 405 on all 7 screen sizes.
+- **Old-paper look everywhere (Komal's call):** every piece (the timeline pieces, Play, the title card and the panel) uses the same paper as the map: paper colour with the map's fine grain. Play changed from a dark circle to paper.
+- **Blank before 1 CE:** on the tape it is hatched and says "No maps before 1 CE"; after the last year, "Maps after 649 CE are still being drawn".
+
+### Posters a little softer to stay in budget (delegated)
+
+- The bold mountains made the biggest poster (the picture shown while the map loads) 109 KB, which broke the 250 KB first-load budget. Poster quality went from 0.7 to 0.55: 94 KB, app 244 KB of 250. A poster shows only for a second or two before the live map replaces it. The paper grain was already left out of posters.
+
+### Year box: type a year and jump (Komal's idea, chosen)
+
+- **Komal's idea:** like the Play button, a box where you type a year and jump straight to it.
+- **How:** the big year in the middle of the timeline is the box. Tap "405", type 1526, press Enter. Escape cancels. A year outside the drawn range jumps to the nearest end and says "Borders are drawn for 1–649 CE so far".
+- The ‹ › buttons either side of it step one year.
+
+### Play button: moved into the timeline
+
+- It sat floating over the map in the bottom-right corner. It now sits at the right end of the timeline row, as its own round piece of paper. The old floating style was deleted.
+
+### Centring India on any screen (a bug fix)
+
+- **The bug:** at fullscreen 1920 px, India sat low and to the right, and Sri Lanka hid behind the timeline. Claude caused this the same day (commit `e6c6d1e`) by stopping the map at the edge of the land data (40–110° E), which forced wide screens to zoom in off-centre.
+- **Fix, chosen by Komal:** download Natural Earth's world land file (public domain, 10 MB, kept out of git) and widen the land, rivers, lakes and relief to 25–145° E and 15° S–55° N. Now India can sit in the middle of any screen.
+  - Not chosen: "no download", which would have left India slightly off-centre on wide screens.
+- **How the map centres now:** India is fitted into the space the title, the panel, the caption and the timeline leave free, not into the whole window. It re-centres when the window changes size, the panel opens or closes, or the timeline changes height, **until you move the map yourself**. After that, it leaves your view alone. A shared link with its own view also counts as moved.
+- **Cost of the wider box:** land 54 KB gzipped (was 53; small islands far from India are dropped and far coasts simplified more), rivers and lakes +21 KB gzipped (only big rivers far from India), relief tiles 454 instead of 230. A visitor's browser only downloads the tiles on screen.
+
+### Fits every screen
+
+Checked at 7 sizes. India's middle lands at 46–50% across and about 43–50% down the free space on all of them, and nothing overlaps. Changes found by those checks:
+- **Phones:** Play had slid on top of the year (fixed). The start view widened a little so Gujarat isn't cut at the left edge.
+- **Phones held sideways:** the timeline was too tall for a 375 px high screen, so it gets a compact form there.
+- **Portrait tablets (768 wide):** the open panel squeezed India into a strip. The panel now starts closed below 1000 px wide (tap to open), as on phones. A link to a state still opens it.
+
+### Texture: bold mountains + paper grain (chosen)
+
+| Option | What it was | Result |
+|---|---|---|
+| Stronger mountains: Current / Strong / **Bold** | The same relief tiles remade with darker shadows and brighter slopes. Strong: shadow 0.78, light 0.55, gamma 0.7. Bold: 0.92, 0.62, 0.55 | **Bold chosen.** Now the default tiles (`relief_tiles.py` defaults changed); 8.7 MB committed (was 6.1 for the wide box) |
+| **Paper grain** | A faint paper-fibre grain and blotchiness over the map, like a printed atlas page. Made by the browser from a few lines of SVG noise, so no image file | **Chosen.** On by default |
+| Waterlines on the coasts | Three thin lines in the sea following each coast, as on engraved maps | Built and tried; **not chosen**, deleted |
+| Soft faded edges | The map fading into paper at its outer edges | Offered; **not picked**, never built. Not needed any more: the wider box means the data's edge no longer shows |
+
+### Questions raised, not yet decided
+
+- **Is there a visual border editor, or do people edit code?** A visual editor was built and tested as spike 2 (16 Dec, `spikes/editor/`, 9 of 9 checks passed: drag points, draw, snap to neighbours, undo, save as our JSON). It is not in the site yet; that is plan step 5.5. Today a contributor edits the border's JSON file on GitHub ("Edit this border" opens it).
+- **Is the code base too complicated?** Komal asked for an audit and, if it is, a simplification. Proposed: once this design round is committed, so the audit sees the real code.
+
+---
+
+## 21 Dec 2026: relief edges on wide screens (delegated)
+
+- On screens 1366 px and wider, the edges of the relief and land layers showed at the sides. Komal said "you take the best decision".
+- Claude widened the relief to the land layer's box (40–110° E) and stopped the map at that box. That stopping caused the off-centre bug above, which was fixed the same day by widening everything to 25–145° E.
+
+---
+
+## 15–21 Dec 2026: earlier decisions
+
+- **D1–D9** (name, licences, GitHub-only contact, reviewers, when to go public, local git, vassals, historical outer lines, using it in applications): the table in `docs/PLAN.md`, "Decisions".
+- **The stack:** MapLibre GL, Vite, Svelte 5 and TypeScript, its own relief basemap from Natural Earth, era-split data files. The reasons are in `docs/research/STACK.md`, and the spike results in `docs/research/STACK_NOTES.md`.
+- **Contact:** GitHub only, no email anywhere (Komal: no issues in the inbox).
+- **Credit:** this repo credits Claude openly in every commit (`Co-Authored-By`).
+- **Downloads:** each new package or data file is asked about first. The accepted ones were the Natural Earth relief, rivers and lakes; the build packages (@turf/jsts, topojson-server, topojson-client); Vite, Svelte, TypeScript and svelte-check; @sveltejs/ts-content-mapper; the Fraunces and Inter fonts; and, on 21 Dec, Natural Earth's land file.
+- **Privacy:** the repo stays private until Komal says so. Nothing personal goes into it.

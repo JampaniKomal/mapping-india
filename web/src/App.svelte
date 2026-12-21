@@ -1,10 +1,10 @@
 <script lang="ts">
   // The app shell: the map, the title with the disclaimer, the side panel (states, a state's
-  // details, events), the About dialog, the event caption, the ribbon timeline and Play.
-  import { onMount } from "svelte";
+  // details, events), the About dialog, the event caption, and the timeline with Play.
+  import { onMount, tick } from "svelte";
   import { createAtlas, type Atlas, type Now } from "./map/index.ts";
-  import Timeline from "./Timeline.svelte";
-  import Play from "./Play.svelte";
+  import Tape from "./Tape.svelte";
+  import Lab from "./Lab.svelte";
   import Panel from "./Panel.svelte";
   import About from "./About.svelte";
   import { keyYear, segments, ticks } from "./timeline.ts";
@@ -34,14 +34,48 @@
   // the view goes into the address only once the reader has moved the map
   let view = $state<string | null>(params.get("view") && formatView(parseView(params.get("view"))!));
   // phones start with the panel folded, so the map shows
-  let panelOpen = $state(innerWidth >= NARROW || !!params.get("state"));
+  // open from the start where it leaves the map room beside it (not on phones or portrait tablets)
+  let panelOpen = $state(innerWidth >= 1000 || !!params.get("state"));
   let tab = $state<"states" | "events">("states");
   let aboutOpen = $state(false);
+  // how much of the bottom the timeline covers (measured once it is drawn)
+  let dockH = $state(130);
+  // "Try options" (?lab): timeline designs side by side, until one is chosen
+  const lab = params.has("lab");
+  type Variant = "thermo" | "tube" | "both" | "fine";
+  // The timeline design. "tube" chosen 21 Dec 2026; the others are kept and can be put back here.
+  const TIMELINE: Variant = "tube";
+  let variant = $state<Variant>((lab && (localStorage.getItem("lab-timeline") as Variant)) || TIMELINE);
+  // Until the reader moves the map, it keeps the subcontinent centred in the space the panels leave,
+  // whatever the window's size; a shared view counts as moved.
+  let userMoved = !!params.get("view");
 
   const data = $derived(atlas?.data);
   const ribbon = $derived(data ? segments(data.index) : []);
   const eventTicks = $derived(data ? ticks(data.events, data.first, data.last) : []);
   const caption = $derived(data && now ? recentEvent(data.events, now.year) : null);
+
+  /** The map's box less what the title, the panel, the event caption and the timeline cover. */
+  function freePadding() {
+    const W = container.clientWidth,
+      H = container.clientHeight;
+    const pad = { top: 20, left: 20, right: 20, bottom: dockH + 44 };
+    const panel = document.querySelector(".chrome .panel")?.getBoundingClientRect();
+    if (W >= NARROW) {
+      if (panel && panelOpen) pad.right = W - panel.left + 12;
+    } else {
+      // phones: the title and the folded panel sit across the top
+      const tops = [...document.querySelectorAll(".chrome > *")].map((e) => e.getBoundingClientRect().bottom);
+      pad.top = Math.max(20, ...tops) + 8;
+    }
+    pad.bottom = Math.min(pad.bottom, H * 0.45);
+    return pad;
+  }
+  async function home(animate = false) {
+    if (!atlas || userMoved) return;
+    await tick();
+    atlas.home(freePadding(), animate);
+  }
 
   const fail = (e: unknown) => (error = e instanceof Error ? e.message : String(e));
 
@@ -63,7 +97,15 @@
             panelOpen = true;
           }
         });
-        a.map.on("moveend", () => (view = formatView(a.view())));
+        // a move the reader made (drag, wheel, pinch, keys) has an originalEvent; ours do not
+        a.map.on("movestart", (e) => {
+          if ((e as { originalEvent?: Event }).originalEvent) userMoved = true;
+        });
+        a.map.on("moveend", () => {
+          if (userMoved) view = formatView(a.view());
+        });
+        new ResizeObserver(() => home()).observe(container);
+        home();
         (window as unknown as { atlas: Atlas }).atlas = a; // for checks from the browser console
         if (poster)
           a.map.once("idle", () => {
@@ -83,12 +125,21 @@
       .catch(fail);
   });
   $effect(() => atlas?.select(selected));
+  // the panel opening or closing, or the timeline changing height, re-centres the map
+  $effect(() => {
+    void panelOpen;
+    void dockH;
+    home(true);
+  });
   $effect(() => atlas?.hover(hovered));
 
   // Picking a state from the list flies to it; picking on the map does not (it is already in view).
   function choose(id: string | null) {
     selected = id;
-    if (id && atlas) atlas.fit(id, innerWidth >= NARROW ? 340 : 0);
+    if (id && atlas) {
+      userMoved = true; // the reader asked to look at this state: a resize should not jump back
+      atlas.fit(id, innerWidth >= NARROW ? 340 : 0);
+    }
   }
   function go(y: number) {
     playing = false;
@@ -151,13 +202,14 @@
 <svelte:window onkeydowncapture={onkeydown} />
 
 <div class="map" bind:this={container} aria-label="Map of South Asia"></div>
+<div class="grain" aria-hidden="true"></div>
 
 {#if error}
   <p class="note" role="alert">The map could not load: {error}</p>
 {:else if !atlas || !data || !now}
   <p class="note">Loading the map…</p>
 {:else}
-  <div class="chrome">
+  <div class="chrome" style:bottom="calc({dockH + 40}px + env(safe-area-inset-bottom))">
     <header class="card title">
       <div class="row">
         <h1>Mapping India</h1>
@@ -181,19 +233,16 @@
   </div>
 
   {#if caption}
-    <p class="caption" aria-live="polite"><b>{caption.year}</b> {caption.text}</p>
+    <p class="caption" aria-live="polite" style:bottom="calc({dockH + 12}px + env(safe-area-inset-bottom))">
+      <b>{caption.year}</b>
+      {caption.text}
+    </p>
   {/if}
 
-  <Timeline
-    bind:year
-    min={data.first}
-    max={data.last}
-    segments={ribbon}
-    ticks={eventTicks}
-    polities={data.polities}
-    ongrab={() => (playing = false)}
-  />
-  <Play bind:year bind:playing min={data.first} max={data.last} />
+  <div class="dockwrap" bind:clientHeight={dockH}>
+    <Tape bind:year bind:playing min={data.first} max={data.last} segments={ribbon} ticks={eventTicks} polities={data.polities} {variant} />
+  </div>
+  {#if lab}<Lab bind:variant />{/if}
   <About bind:open={aboutOpen} />
 {/if}
 
@@ -202,6 +251,23 @@
     position: absolute;
     inset: 0;
     z-index: 0; /* the poster's z-index stays inside the map's box, under the panels */
+  }
+  .dockwrap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+  }
+  /* Paper grain: fine fibres and a faint blotchiness, multiplied over the map (no image file). */
+  .grain {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+    opacity: 0.55;
+    background-image: var(--grain), var(--blotches);
   }
   .note {
     position: absolute;
@@ -220,7 +286,6 @@
     top: env(safe-area-inset-top);
     left: 0;
     right: 0;
-    bottom: calc(118px + env(safe-area-inset-bottom));
     padding: 16px;
     display: flex;
     justify-content: space-between;
@@ -273,7 +338,7 @@
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    bottom: calc(80px + env(safe-area-inset-bottom));
+    z-index: 1;
     width: max-content;
     max-width: min(600px, calc(100vw - 32px));
     box-sizing: border-box;

@@ -30,11 +30,6 @@ export function pct(year: number, min: number, max: number): number {
   return max > min ? ((year - min) / (max - min)) * 100 : 0;
 }
 
-/** How far to shift the year label left (in % of its width) so it stays on screen near both ends. */
-export function labelShift(p: number): number {
-  return p < 8 ? -15 : p > 92 ? -85 : -50;
-}
-
 /** Events that fall on the timeline, with their place along it. */
 export function ticks(events: HistEvent[], min: number, max: number): (HistEvent & { at: number })[] {
   return events.filter((e) => e.year >= min && e.year <= max).map((e) => ({ ...e, at: pct(e.year, min, max) }));

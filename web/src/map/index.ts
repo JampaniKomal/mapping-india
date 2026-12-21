@@ -42,6 +42,14 @@ export interface Now {
   shapes: Shape[];
 }
 
+/** Room in px the panels cover, from each side of the map's box. */
+export interface Padding {
+  top: number;
+  right: number;
+  bottom: number;
+  left: number;
+}
+
 export interface Atlas {
   map: maplibregl.Map;
   data: AtlasData;
@@ -53,6 +61,8 @@ export interface Atlas {
   hover(polity: string | null): void;
   /** Bring a state's shape in the current year into view (room left for a panel on the right). */
   fit(polity: string, padRight?: number): void;
+  /** The start view: the subcontinent fitted into the map's box less this padding (the panels). */
+  home(padding: Padding, animate?: boolean): void;
   view(): View;
   /** Called with the state clicked on the map, or null for a click on no state. */
   onPick(fn: (polity: string | null) => void): void;
@@ -69,12 +79,14 @@ async function getJson<T>(url: URL): Promise<T> {
   return (await r.json()) as T;
 }
 
-/** Tall phone screens fit the north–south extent and let the far west and east crop off. */
-/** The box the land and relief cover, west-south and east-north. */
-const MAP_BOX: [[number, number], [number, number]] = [[40, -5], [110, 50]];
+/** The box the land, rivers and relief cover (scripts/prepare-land.mjs), west-south and east-north:
+ * wide enough that India sits in the middle of a 21:9 screen with the panel open. */
+const MAP_BOX: [[number, number], [number, number]] = [[25, -15], [145, 55]];
 
+/** The subcontinent, which the start view fits into the space the panels leave free. Tall phone
+ * screens fit the north–south extent and let the far west and east crop off. */
 export function startBounds(width: number, height: number): [[number, number], [number, number]] {
-  return width / height < 0.8 ? [[70, 6], [90, 35]] : [[61, 5], [97, 36.5]];
+  return width / height < 0.8 ? [[67, 6], [93, 35.5]] : [[61, 5], [97, 36.5]];
 }
 
 /** `eraFolder` names the folder in data/ the era files come from: `eras` (what `npm run build` writes),
@@ -127,8 +139,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
           // title and the folded panel sit across the top (about 140 px).
           fitBoundsOptions: { padding: { top: (container.clientWidth || innerWidth) < 720 ? 140 : 20, left: 20, right: 20, bottom: 95 } },
         }),
-    // The land layer (scripts/prepare-land.mjs) and the relief tiles stop at this box, so the map
-    // never shows past it: a wide screen zooms in a little instead of showing the cut edges.
+    // The land, rivers and relief stop at this box, so the map never shows past it.
     maxBounds: MAP_BOX,
     minZoom: 2.5,
     maxZoom: 9,
@@ -366,6 +377,12 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       );
       if (!cam) return;
       map.easeTo({ center: cam.center, zoom: Math.min(cam.zoom ?? map.getZoom(), map.getZoom()), duration: 600 });
+    },
+    home(padding, animate = false) {
+      const { clientWidth: w, clientHeight: h } = container;
+      // bounds that do not fit the free space (a tiny window) would make MapLibre give up
+      if (w - padding.left - padding.right < 120 || h - padding.top - padding.bottom < 120) padding = { top: 0, left: 0, right: 0, bottom: 0 };
+      map.fitBounds(startBounds(w - padding.left - padding.right, h - padding.top - padding.bottom), { padding, duration: animate ? 500 : 0 });
     },
     view: () => {
       const b = map.getBounds();

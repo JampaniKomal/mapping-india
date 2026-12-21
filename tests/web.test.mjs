@@ -12,7 +12,7 @@ import { loadData } from "../scripts/lib/validate.mjs";
 import { decodeEra, sliceAt, targets, eraFor, hexA, bboxOf } from "../web/src/map/era.ts";
 import { REPO, changeText, editUrl, fileFor, fmtArea, fmtSpan, formatView, issueUrl, parseView, recentEvent } from "../web/src/panels.ts";
 import { place } from "../web/src/map/collide.ts";
-import { segments, pct, labelShift, ticks, keyYear, advance } from "../web/src/timeline.ts";
+import { segments, pct, ticks, keyYear, advance } from "../web/src/timeline.ts";
 import { ribbon } from "../scripts/lib/eras.mjs";
 
 const km = (pts) => turf.polygon([[...pts, pts[0]].map(fromPlane)]).geometry;
@@ -146,7 +146,6 @@ test("web: the timeline joins eras, fills years with no era, and places events",
   assert.equal(pct(1, 1, 649), 0);
   assert.equal(pct(649, 1, 649), 100);
   assert.equal(pct(325, 1, 649), 50);
-  assert.deepEqual([2, 50, 97].map(labelShift), [-15, -50, -85]);
   const t = ticks([{ year: 0, text: "too early" }, { year: 325, text: "middle" }, { year: 650, text: "too late" }], 1, 649);
   assert.deepEqual(t.map((e) => [e.text, e.at]), [["middle", 50]]);
 });
