@@ -6,6 +6,61 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 22 Dec 2026, later: the whole timeline drawn, joined and finished (Claude's calls, delegated)
+
+431 states, 1,759 borders and 208 events, from 1 to 1947. What was decided on the way, and why.
+
+### Rules for 1707 to 1858
+
+- **When a governor becomes a state:** Bengal, Awadh, Hyderabad and others are their own states from the year they stopped obeying in practice, with a strip of Mughal colour while they still owed the emperor loyalty.
+- **The Mughals leave the map in 1803,** when Delhi came under the Company. The emperor kept his title and palace until 1857, and the note says so. Not chosen: a dot-sized state until 1857.
+- **The Maratha houses** (Gwalior, Indore, Baroda, Nagpur) are inside one Maratha state until 1761 and its vassals after that.
+- **Durrani and Afghanistan** are two states, before and after 1823. Berar stays Hyderabad's until 1853. Sikkim comes back in 1793, east of the Tista; Nepal keeps Darjeeling until 1815.
+- **The Company and the Crown** are two states: `east-india-company` until 1858, then `british-raj`.
+- **Left empty on purpose,** because no state there is known well enough: Swat, Dir, Bajaur, Tirah, Waziristan, Kafiristan, the Naga, Lushai and Garo hills, the Khasi hills before 1765, Singhbhum before 1837, Hissar 1783-97, Darma 1790-1815, Okhamandal before 1817, Chumbi after 1792.
+
+### Joining the eras
+
+Seven eras were drawn apart, so at 1000, 1300, 1526, 1707 and 1858 the map jumped where nothing had happened. A script compared both sides and every difference was settled by hand:
+
+- **Real dates instead of joins.** Nagaur falls to Marwar in 1534 and Jalor in 1538, Mithila to Bengal in 1526, Chittagong goes to Arakan in 1532, Godwar stays with Mewar until about 1770 (Tod, read for this), Marwar comes back in 1707.
+- **States that go on.** Karauli, Khurda, Khaspur, Nawanagar, Dungarpur, Banswara, Partabgarh, Nalagarh, Kahlur, the Simla states, Chitral and Dharampur no longer vanish at a border between eras.
+- **Two states that shared one name** were split: the Bengal Sultanate and the later nawabs; the emirate of Multan and the Langah sultans.
+- **Short holes closed.** Where two uncertain dates left land empty for one to six years, the less certain one moved. Real gaps stay, such as Bengal before the first Pala king.
+- What is left at those years is true: Panipat in 1526, the Crown in 1858.
+
+### Names of their time
+
+- A border can carry its own `name` and its own map label, `short_name`: "Amber" before Jaipur was built, "Venad" before Travancore, "Mysore (under British commissioners)".
+- **A place through time** uses those names, so Delhi shows Mamluk, Khalji, Tughlaq, Sayyid and Lodi, not one long "Delhi Sultanate".
+- Not chosen: a separate state for every dynasty. It would break the colour and the history of one kingdom into pieces.
+
+### Colours and labels
+
+- **No two neighbours look alike.** A script measured every pair that ever touched and moved 42 colours. The princely states keep sandy shades, so the map of 1858-1947 reads as British land with a mosaic in it. A few pairs of sand stay close.
+- **Big names keep clear of the panels.** A big state has up to seven spare places for its label, so "Mughal" is no longer cut by the title, and still shows when you zoom into the Deccan. A name stays put from year to year while there is room.
+
+### One folder for the data
+
+- `data/staging/` is gone; every state is in `data/polities/`. A border says itself that it is a `draft`.
+- Not chosen: keeping drafts apart until someone has checked them. The public map would have been empty, and nobody can correct what they cannot see.
+
+### Honest texts
+
+- **All borders are drafts, and we say so** in the About dialog and the README: no person has checked them yet, and 738 rest on Wikipedia alone.
+- **[WEAK_SPOTS.md](WEAK_SPOTS.md)** lists what is guessed, missing or disputed, century by century.
+- **Who did what:** Komal leads and decides; Claude wrote most of the code, read the sources and drew the borders; Gemini, through Antigravity, prepared part of the early data. The old text said a person reviews every border, which was not true.
+- **Confidence says how good the evidence is, not how the map should look.** Thirteen borders of 1526-1707 had been moved a step (seven up, six down) to keep the colour steady; they went back.
+- **Captions** are one short sentence. For 1914 it says that British and Tibetan envoys agreed on a border line during the Simla conference, and nothing more.
+- Added: Guru Nanak's birth, the Company's charter, Akbar's death, the Taj Mahal, the Khalsa, the Lahore resolution of 1940.
+
+### Checked
+
+- The built site at all 726 years in which the map changes, on a desktop and a phone: no errors, and no two names on top of each other. One big state still has no name on a desktop, the Kushano-Sasanians (230-350), whose land lies behind the title.
+- All 594 Wikidata ids in Duet's packs exist. 31 are only spelled another way or carry today's name ("Calcutta", "Kolkata"). One for Diu is a sea battle, not the town; no data file uses it. Duet's final pack is filed in `docs/research/duet/`.
+
+---
+
 ## 22 Dec 2026: borders become lists of historical districts (Claude's call, delegated)
 
 Komal: "time to go all in … lets complete this project fully." To draw seven eras well, the way borders are made had to change first.
@@ -29,7 +84,7 @@ Komal: "time to go all in … lets complete this project fully." To draw seven e
 
 - **1-650 redrawn:** 63 states and 153 borders (29 and 59 before). Added after reading their articles: Indo-Greeks, Indo-Scythians, Sasanian provinces, Paratarajas, Yaudheyas, Kunindas, Malavas, Arjunayanas, Panchala, Nagas, Abhiras, Traikutakas, Chutus, Alupas, Ay, Salankayanas, Matharas, Eastern Gangas, Shailodbhavas, Nalas, Sharabhapuriyas, Panduvamshis, Kalachuris of Mahishmati, Aulikaras, Gurjaras of Lata and Bhinmal, Rais and Brahmins of Sindh, Nezak Huns, Kashmir, Patola Shahis, Vanga, Tibetan Empire, Mahameghavahanas. `licchavi` became `nepal` (one id per state).
 - **1858-1947 drawn:** British India and 113 princely states, plus Nepal, Bhutan, Sikkim, Afghanistan, Ceylon, Burma, and the Portuguese and French settlements.
-- **650-1707** is being drawn by four helpers, each from a brief, the research files and Wikipedia articles they read; Claude reviews. The maps at 1000, 1300, 1526 and 1707 were fixed first so the eras join.
+- **650-1707** was drawn by four helpers (Claude's own subagents), each from a brief, the research files and Wikipedia articles they read; Claude reviewed and joined them (the entry above).
 
 ### Three questions from the research
 
@@ -40,7 +95,7 @@ Komal: "time to go all in … lets complete this project fully." To draw seven e
 ### Merges and branches
 
 - Antigravity's four branches were merged, each with its own merge commit, and deleted. Three of its 13 Wikidata ids were wrong and were corrected.
-- Duet's pack 4 (308 rows; the points and ids for 1526-1947 filled in) is filed in `docs/research/duet/`. Its ids still need the check against Wikidata, which refused too many requests that day.
+- Duet's pack 4 (308 rows; the points and ids for 1526-1947 filled in) is filed in `docs/research/duet/`. Its ids were checked against Wikidata later that day.
 
 ---
 

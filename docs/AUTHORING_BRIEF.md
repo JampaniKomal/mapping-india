@@ -28,6 +28,7 @@ Mapping India shows, year by year from 1 to 1947 CE, which states held which lan
       "begin_change": "conquest",             // optional: why it begins and ends (below)
       "end_change": "conquest",
       "name": "Rashtrakuta Dynasty (…)",      // optional: another name for these years, e.g. a new dynasty
+      "short_name": "Rashtrakuta",            // optional: another map label for these years ("Amber" before Jaipur was built)
       "confidence": "medium",                 // high, medium or low
       "note": "Dantidurga overthrows the Chalukyas of Badami.",
       "method": "drawn from the sources' descriptions",

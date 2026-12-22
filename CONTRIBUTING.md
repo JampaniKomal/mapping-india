@@ -32,7 +32,7 @@ Each state is one file, `data/polities/<id>.json`. A border is a list of [histor
   "note": "Peak: the Western Satraps conquered; Gujarat, Malwa and Bengal held.",
   "sources": ["smith1914", "wikipedia"],
   "status": "draft",
-  "regions": "malwa kathiawar north-gujarat -idar …"
+  "regions": "malwa kathiawar north-gujarat upper-doab -dehra-dun …"
 }
 ```
 

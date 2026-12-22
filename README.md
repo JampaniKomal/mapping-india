@@ -1,104 +1,118 @@
 # Mapping India
 
-An open, year-by-year map of who ruled where in South Asia. Drag the slider and watch kingdoms rise and fall.
+**Who held which land in the Indian subcontinent, for every year from 1 CE to 1947.** Drag the tape, type a year or press play, and the map redraws.
 
-All the borders are plain JSON files in `data/`. Anyone can fix one by opening a pull request. When a PR is merged, GitHub Actions checks the data, and rebuilds the website.
+**[Open the map](https://jampanikomal.github.io/mapping-india/)**
 
-> **Prototype status:** covers **1–649 CE** with 29 states and 59 border snapshots (all `"status": "draft"`). Borders are drawn from published descriptions (primarily V. A. Smith's public-domain *Early History of India*, 1914, cross-checked against Wikipedia as the modern view where noted) and remain coarse pending river-by-river refinement. Treat shapes as approximate — fixing them is exactly what contributions are for.
+![The map in 1760: the Maratha Confederacy across the middle, Durrani lands in the north-west, Bengal in the east, and about 130 other states](docs/images/map-1760.jpg)
+
+431 states, 1,759 borders and 208 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
+
+| 400 | 1030 | 1605 | 1856 |
+|---|---|---|---|
+| ![400 CE](docs/images/year-400.jpg) | ![1030 CE](docs/images/year-1030.jpg) | ![1605 CE](docs/images/year-1605.jpg) | ![1856 CE](docs/images/year-1856.jpg) |
+
+## What you can do with it
+
+- **Go to any year.** The whole timeline loads at once (about 230 KB), so moving through the centuries never waits for anything.
+- **Click a place** to see everyone who held it, from 1 CE on. Delhi has 19 entries.
+- **Click a state** to read what it was, who its overlord was, how sure we are, and what the border is based on.
+- **See who served whom.** A vassal keeps its own shape and wears a strip of its overlord's colour; for a state that only paid tribute the strip is dashed.
+- **Suggest a change** with the editor on the map. Click the districts a state held, name your source, and GitHub opens with the form filled in.
+- **Share a year.** The address keeps the year, the view and the state, and every decade has its own preview picture.
+
+It works on phones, and offline after the first visit. Nothing on the page comes from another company, and nobody is tracked.
+
+## How sure is it?
+
+This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 738 borders rest on English Wikipedia alone; the other 1,021 also cite a book, mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories. The map shows doubt: the paler the colour, the less certain the land.
+
+[Where the map is weakest](docs/WEAK_SPOTS.md) lists, century by century, what is guessed, what is missing and where the sources disagree. If you know one of those subjects, that is where help counts most.
+
+## Fix something
+
+- **Easiest:** open the map, select the state, and choose **Suggest a border change** or **Report a mistake**. A free GitHub account is all you need.
+- **By hand:** a border is a line of words in a small file, so you can edit it right on GitHub. [CONTRIBUTING.md](CONTRIBUTING.md) shows how.
 
 ## Run it locally
 
-Needs Node 20+.
+Needs [Node](https://nodejs.org) 22.18 or newer.
 
 ```powershell
 npm install
-npm run build -- --staging   # the data, with the drafts in data/staging/ (all of e0 today)
-npm run build:web            # the site, from web/ into site/
-npm run serve                # http://localhost:5173
+npm run build        # checks the data and writes what the site reads (about 5 seconds)
+npm run build:web    # the site, from web/ into site/
+npm run serve        # http://localhost:5173
 ```
 
-To work on the site itself (source in `web/`), run `npm run dev` after the data build: http://localhost:5175, reloading as you edit.
-
-Other commands:
+To work on the site itself, run `npm run dev` after the data build: http://localhost:5175 reloads as you edit.
 
 | Command | What it does |
 |---|---|
-| `npm run validate` | Checks every data file and prints exact errors |
-| `npm test` | Unit tests for the validator, the formatter and the build |
-| `npm run check:web` | Type-checks the site (`web/`) |
-| `npm run build` | Clips borders to the coastline and cleans each era (no overlaps, thin gaps closed) into `site/data/eras/`, with a report in `out/build-report.md` |
-| `npm run build:web` | Builds the site from `web/` into `site/index.html` and `site/assets/` |
-| `npm run build:share` | After both builds: a page, a preview image for shared links and a poster per decade (`site/400/`, `site/share/`), photographed in Chrome; about a minute |
-| `npm run budgets` | Checks download sizes after both builds: the app before the map engine ≤ 250 KB, each era file ≤ 150 KB |
-| `npm run screenshots` | Photographs the built site at fixed years in Chrome and compares with `tests/screenshots/`; `-- --update` saves new baselines after you have looked at them (pictures and red difference images go to `out/screenshots/`) |
+| `npm run validate` | Checks every data file and says exactly what is wrong, and where |
+| `npm run format` | Puts the data files in the one layout |
+| `npm test` | Tests for the checks, the build and the map |
+| `npm run check:web` | Type-checks the site |
+| `npm run build:share` | After both builds: a page, a preview picture and a poster for every decade, photographed in Chrome (a few minutes) |
+| `npm run budgets` | Checks the download sizes: the app before the map engine at most 250 KB, the map data 300 KB, the notes 300 KB |
+| `npm run screenshots` | Photographs the site at fixed years and compares with `tests/screenshots/`; `-- --update` saves new pictures once you have looked at them |
 
-Add `-- --staging` to `validate` or `build` to include the drafts. Without it they see only reviewed files in `data/polities/`, which is still empty.
-
-Open `http://localhost:5173/?year=405` to jump to a year.
-
-Keys: `←` `→` step a year (hold Shift for 10), `Home` and `End`, `Space` play or pause, and `Escape` closes a state's details.
-
-The address keeps what is on screen, so a link shares it: `/400/?year=405&view=66,8,92,30&state=gupta` (the decade's page, the year, the map's box as west,south,east,north, and the selected state). After `npm run build:share` each decade's page carries its own preview image, so a shared link shows the right map. The built site also keeps itself in the browser (a service worker), so a second visit is quick and works offline.
+Keys: `←` `→` step a year (with Shift, ten), `Home` and `End` go to the first and last, `Space` plays or pauses, `Escape` closes what is open.
 
 ## How it fits together
 
+The trick is that borders are not drawings. One shared map holds **817 historical districts**, grown from their old towns over the terrain, so their edges follow rivers and ridges ([docs/REGIONS.md](docs/REGIONS.md)). A border is a list of districts. Neighbours always share the same edge, two states can never hold the same land unnoticed, and a change is one readable line. Moving to another year only recolours the districts.
+
 ```
-data/polities/*.json   one file per state: name, colour, capitals, territory snapshots
-data/events.json       dated events shown as captions and slider ticks
-data/sources.json      citations that borders refer to
-data/basemap/          simplified coastline used to clip borders
+data/polities/*.json   a file per state: names, colour, capitals, overlords, borders
+data/events.json       the captions and the dots on the tape
+data/sources.json      the works that borders cite
+data/regions/          the map of historical districts
         │
-        ▼  npm run build  (validate → clip to land → areas → per era: slices → overlaps and gaps cleaned → TopoJSON)
-site/data/eras/        out/build-report.md lists what was fixed
+        ▼  npm run build      checks everything, then writes the whole timeline
+site/data/atlas/
         │
-        ▼  npm run build:web  (web/: Svelte + MapLibre)
-site/                  index.html, assets/, sw.js, beside data/, basemap/ and fonts/
-        │
-        ▼  npm run build:share  (Chrome photographs each decade)
-site/<decade>/, site/share/, site/sitemap.xml                                  → GitHub Pages
+        ▼  npm run build:web  web/: Svelte and MapLibre
+site/                         a plain static site, for GitHub Pages
 ```
 
-Drafts live in `data/staging/<era>/`, in the same format, until a person has checked them against sources. Then they move into `data/polities/`. Today every state is still a draft, so `data/polities/` is empty.
-
-- **`.github/workflows/check.yml`** runs on every PR: validate, test, build. A broken border gets a red X with the exact error.
-- **`.github/workflows/publish.yml`** builds the site and deploys it to Pages. Until launch it runs only when started by hand, and it refuses to publish if the site ever loads Esri tiles, Google Fonts or unpkg again. Since step 3.4 every file a visitor's browser fetches comes from the site itself.
-
-## Data model (short version)
+A state's file, shortened:
 
 ```jsonc
 {
-  "id": "gupta",                       // must match the file name
+  "id": "gupta",                       // the file's name
   "name": "Gupta Empire",
+  "short_name": "Gupta",               // on the map
   "color": "#d4ac0d",
   "capitals": [{ "name": "Pataliputra", "coordinates": [85.14, 25.61], "from": 320, "to": 550 }],
   "territories": [
     {
-      "from": 405, "to": 467,          // shown when from <= year < to; negative years = BCE
-      "confidence": "medium",          // high | medium | low  (lower is paler)
-      "status": "draft",               // draft | reviewed
-      "note": "Peak: Western Satraps conquered...",
-      "sources": ["schwartzberg1978"], // keys in data/sources.json
-      "geometry": { "type": "Polygon", "coordinates": [[[lon, lat], ...]] }
+      "from": 401, "to": 455,          // shown from 401 until the year before 455
+      "confidence": "medium",          // high, medium or low (paler)
+      "note": "Peak: the Western Satraps conquered; Gujarat, Malwa and Bengal held.",
+      "sources": ["smith1914", "wikipedia"],
+      "status": "draft",               // draft until a person has checked it
+      "regions": "malwa kathiawar north-gujarat upper-doab -dehra-dun …"
     }
   ]
 }
 ```
 
-A state's borders change by adding another snapshot with a new `from`/`to`. Borders can run out to sea; the build trims them to the coast. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to draw one.
+On GitHub, [`check.yml`](.github/workflows/check.yml) tests every pull request and says in words and pictures what it changes on the map, [`issue-to-pr.yml`](.github/workflows/issue-to-pr.yml) turns an approved suggestion into a pull request, and [`publish.yml`](.github/workflows/publish.yml) builds the site.
 
 ## How this is built
 
-Mapping India is created and led by **Jampani Komal**. Komal sets the direction and makes the decisions: what to map, which sources count, how to show uncertainty, what the site looks like and when it goes public. Komal also reviews every change.
+Mapping India is created and led by **Jampani Komal**, who decides what the map covers, which sources count, how doubt is shown, what the site looks like and when it goes public.
 
-It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic, used through Claude Code. Under Komal's direction, Claude writes much of the code, runs the tests, and does much of the research into sources, tools and licences. [docs/PLAN.md](docs/PLAN.md) records each decision and who made it.
+It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic. Under Komal's direction Claude wrote most of the code, read the sources and drew the borders from them; a second Claude collected facts from old books ([docs/research/duet](docs/research/duet)). Google's **Gemini**, through Antigravity, prepared part of the early data ([docs/research/antigravity](docs/research/antigravity)). [docs/DECISIONS.md](docs/DECISIONS.md) records every choice, who made it, and what was not chosen.
 
-AI is never a source. Every border has to cite real historical sources, and a person checks them.
+AI is never a source. The works behind each border are listed with it, so anyone can check them.
 
 ## Disclaimer
 
-"India" here means the historical subcontinent, not the present-day Republic of India. Borders are approximate reconstructions from cited sources; paler areas are uncertain. The map shows no present-day borders, is not an official map of any country and makes no claim about any territory today. It ends on the eve of independence and partition in August 1947. The project is independent and takes no political side.
+"India" here means the historical subcontinent, not the present-day Republic of India. Borders are approximate reconstructions from cited sources. The map shows no present-day borders, is not an official map of any country, and makes no claim about any territory today. It ends on the eve of independence and partition in August 1947. The project is independent and takes no political side.
 
-Found a mistake? Open an issue with the **Report a mistake** form, or a pull request, with a source (see [CONTENT_POLICY.md](CONTENT_POLICY.md)). For anything else, use the **Report a concern** form. Issues are public; the project has no email address. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+For wording that seems offensive, or anything else that is not a border or a date, use the **Report a concern** form under Issues. Issues are public; the project has no email address. See [CONTENT_POLICY.md](CONTENT_POLICY.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [GOVERNANCE.md](GOVERNANCE.md).
 
 ## Licences
 
@@ -107,4 +121,4 @@ Found a mistake? Open an issue with the **Report a mistake** form, or a pull req
 - Relief, rivers, lakes and coastline: Natural Earth (public domain), served from `site/basemap/`.
 - Fonts: Fraunces and Inter, SIL Open Font License 1.1, served from `site/fonts/` with their licence texts.
 - Map library: MapLibre GL JS (BSD-3-Clause).
-- By opening a pull request you agree your contribution is licensed under these terms. Don't copy text from Wikipedia or trace copyrighted maps; cite them instead.
+- By opening a pull request you agree that your contribution is licensed under these terms. Don't copy text from Wikipedia or trace copyrighted maps; cite them instead.
