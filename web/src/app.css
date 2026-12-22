@@ -93,3 +93,10 @@ body {
 .lbl.gone {
   opacity: 0;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .poster,
+  .lbl {
+    transition: none;
+  }
+}

@@ -12,7 +12,13 @@ const TYPES = {
 
 export function startServer(siteDir, port = 5173) {
   const server = createServer(async (req, res) => {
-    const path = decodeURIComponent(new URL(req.url, "http://x").pathname);
+    let path;
+    try {
+      path = decodeURIComponent(new URL(req.url, "http://x").pathname);
+    } catch {
+      res.writeHead(400, { "Content-Type": "text/plain" }).end("Bad request");
+      return;
+    }
     const file = normalize(join(siteDir, path.endsWith("/") ? path + "index.html" : path));
     if (!file.startsWith(siteDir + sep) && file !== siteDir) { res.writeHead(403).end(); return; }
     try {
