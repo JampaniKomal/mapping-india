@@ -1,0 +1,49 @@
+name: Add an event
+description: Suggest an event for the timeline, such as a battle, a new capital or a treaty.
+title: "Event: "
+labels: ["event"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Events are one short, neutral line: what happened, not praise or blame.
+        Issues are public, so please don't include personal details.
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      description: Whole year CE, between 1 and 1947. If the year is uncertain, say so in the text.
+      placeholder: "230"
+    validations:
+      required: true
+  - type: input
+    id: text
+    attributes:
+      label: The event in one line
+      placeholder: Sasanians take Bactria from the Kushans
+    validations:
+      required: true
+  - type: input
+    id: states
+    attributes:
+      label: States involved
+      description: Names or ids, separated by commas.
+      placeholder: kushan
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source, with page
+      description: A published scholarly work with the page. AI-generated text doesn't count.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: The event happened between 1 CE and August 1947.
+          required: true
+        - label: My source is a published work, not AI-generated text.
+          required: true

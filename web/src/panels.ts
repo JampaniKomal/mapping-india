@@ -59,13 +59,16 @@ export function editUrl(p: Polity, era: string | null): string {
   return `https://github.com/${REPO}/edit/${BRANCH}/${fileFor(p, era)}`;
 }
 
-/** A new GitHub issue, filled in; `link` is the page as the reader sees it. */
+/** A new GitHub issue using the "Report a mistake" form, filled in; `link` is the page as the reader sees it. */
 export function issueUrl(p: Polity, t: Territory | undefined, year: number, link: string): string {
+  const years = t ? `${t.from}-${t.to - 1}` : String(year);
   const q = new URLSearchParams({
-    title: `Border fix: ${p.name} (${t ? `${t.from}-${t.to}` : year})`,
-    body:
-      `**State:** ${p.name} (\`${p.id}\`)\n**Year viewed:** ${year}\n` +
-      `**Link:** ${link}\n\n**What is wrong:**\n\n**Source (book and page, or plate):**\n`,
+    template: "1-report-a-mistake.yml",
+    title: `Mistake: ${p.name} (${years})`,
+    state_id: p.id,
+    state_name: p.name,
+    years,
+    whats_wrong: `Viewed year ${year}: ${link}\n\n`,
   });
   return `https://github.com/${REPO}/issues/new?${q}`;
 }

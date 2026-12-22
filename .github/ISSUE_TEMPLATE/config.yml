@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: About Mapping India
+    url: https://jampanikomal.github.io/mapping-india/
+    about: What the map shows, how it is sourced and how corrections work.
+  - name: Copyright takedown (GitHub's DMCA form)
+    url: https://github.com/contact/dmca
+    about: For copyright claims. GitHub handles these and publishes a redacted copy of each notice.
+  - name: Report abuse to GitHub
+    url: https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam
+    about: For content that breaks GitHub's rules, or anything that must stay private.

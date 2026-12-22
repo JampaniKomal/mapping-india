@@ -47,15 +47,29 @@
   </p>
   <h3>Sources and corrections</h3>
   <p>
-    Every border cites at least one scholarly source, listed with the border. If you think a border, name or date is
-    wrong, select the state and use "Report a mistake", or open an issue or pull request on
+    Every border cites its sources, listed with the border. If a border, name or date looks wrong, select the state and
+    use "Report a mistake", or open an issue or pull request on
     <a href="https://github.com/{REPO}" target="_blank" rel="noopener">GitHub</a> with a source. Corrections are judged
-    on sources, as set out in our content policy.
+    on sources, as set out in our
+    <a href="https://github.com/{REPO}/blob/main/CONTENT_POLICY.md" target="_blank" rel="noopener">content policy</a>.
+  </p>
+  <p>
+    For anything else, such as wording that seems offensive or a code-of-conduct concern, use the "Report a concern"
+    form in GitHub issues. Issues are public, so leave out private details; copyright claims go through
+    <a href="https://github.com/contact/dmca" target="_blank" rel="noopener">GitHub's DMCA form</a>, and anything that
+    must stay private can be reported to GitHub from the "..." menu on the content. All of these use GitHub; the
+    project has no email address.
   </p>
   <h3>Why it ends in 1947</h3>
   <p>
     The map ends with the subcontinent as it stood on the eve of independence and partition in August 1947. Later borders
     are present-day political questions that this project does not draw.
+  </p>
+  <h3>How it is built</h3>
+  <p>
+    Mapping India is led by Jampani Komal, who decides what the map shows and reviews every change. AI coding and
+    research assistants help write the code and find sources under that direction. AI is never a source: every border,
+    name and date cites a published work, and AI-generated text never counts as evidence.
   </p>
   <h3>Licences and credits</h3>
   <p>

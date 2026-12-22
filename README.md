@@ -4,7 +4,7 @@ An open, year-by-year map of who ruled where in South Asia. Drag the slider and 
 
 All the borders are plain JSON files in `data/`. Anyone can fix one by opening a pull request. When a PR is merged, GitHub Actions checks the data, and rebuilds the website.
 
-> **Prototype status:** covers **1–649 CE** with 29 states and 52 border snapshots. Every border is a **hand-drawn draft** (`"status": "draft"`) that hasn't yet been checked against an atlas plate. Treat shapes as rough. Fixing them is exactly what contributions are for.
+> **Prototype status:** covers **1–649 CE** with 29 states and 59 border snapshots (all `"status": "draft"`). Borders are drawn from published descriptions (primarily V. A. Smith's public-domain *Early History of India*, 1914, cross-checked against Wikipedia as the modern view where noted) and remain coarse pending river-by-river refinement. Treat shapes as approximate — fixing them is exactly what contributions are for.
 
 ## Run it locally
 
@@ -94,10 +94,17 @@ It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI 
 
 AI is never a source. Every border has to cite real historical sources, and a person checks them.
 
+## Disclaimer
+
+"India" here means the historical subcontinent, not the present-day Republic of India. Borders are approximate reconstructions from cited sources; paler areas are uncertain. The map shows no present-day borders, is not an official map of any country and makes no claim about any territory today. It ends on the eve of independence and partition in August 1947. The project is independent and takes no political side.
+
+Found a mistake? Open an issue with the **Report a mistake** form, or a pull request, with a source (see [CONTENT_POLICY.md](CONTENT_POLICY.md)). For anything else, use the **Report a concern** form. Issues are public; the project has no email address. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
 ## Licences
 
-- Code: MIT.
-- Data: CC BY 4.0 (decided 15 Dec 2026).
+- Code: [MIT](LICENSE).
+- Data (`data/`): [CC BY 4.0](data/LICENSE). Credit "Mapping India contributors" and say if you changed anything.
 - Relief, rivers, lakes and coastline: Natural Earth (public domain), served from `site/basemap/`.
 - Fonts: Fraunces and Inter, SIL Open Font License 1.1, served from `site/fonts/` with their licence texts.
 - Map library: MapLibre GL JS (BSD-3-Clause).
+- By opening a pull request you agree your contribution is licensed under these terms. Don't copy text from Wikipedia or trace copyrighted maps; cite them instead.
