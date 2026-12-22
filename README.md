@@ -4,9 +4,9 @@
 
 **[Open the map](https://jampanikomal.github.io/mapping-india/)**
 
-![The map in 1760: the Maratha Confederacy across the middle, Durrani lands in the north-west, Bengal in the east, and about 130 other states](docs/images/map-1760.jpg)
+![The map in 1760: the Maratha Confederacy across the middle, Durrani lands in the north-west, Bengal in the east, and about 150 other states](docs/images/map-1760.jpg)
 
-431 states, 1,759 borders and 208 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
+462 states, 1,830 borders and 208 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
 
 | 400 | 1030 | 1605 | 1856 |
 |---|---|---|---|
@@ -14,7 +14,7 @@
 
 ## What you can do with it
 
-- **Go to any year.** The whole timeline loads at once (about 230 KB), so moving through the centuries never waits for anything.
+- **Go to any year.** The whole timeline loads at once (about 245 KB), so moving through the centuries never waits for anything.
 - **Click a place** to see everyone who held it, from 1 CE on. Delhi has 19 entries.
 - **Click a state** to read what it was, who its overlord was, how sure we are, and what the border is based on.
 - **See who served whom.** A vassal keeps its own shape and wears a strip of its overlord's colour; for a state that only paid tribute the strip is dashed.
@@ -25,7 +25,7 @@ It works on phones, and offline after the first visit. Nothing on the page comes
 
 ## How sure is it?
 
-This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 738 borders rest on English Wikipedia alone; the other 1,021 also cite a book, mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories. The map shows doubt: the paler the colour, the less certain the land.
+This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 1,535 of the 1,830 borders cite a book, mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and most notes name the page. The other 295 rest on English Wikipedia alone and are marked low confidence. The map shows doubt: the paler the colour, the less certain the land.
 
 [Where the map is weakest](docs/WEAK_SPOTS.md) lists, century by century, what is guessed, what is missing and where the sources disagree. If you know one of those subjects, that is where help counts most.
 
@@ -61,7 +61,7 @@ Keys: `←` `→` step a year (with Shift, ten), `Home` and `End` go to the firs
 
 ## How it fits together
 
-The trick is that borders are not drawings. One shared map holds **817 historical districts**, grown from their old towns over the terrain, so their edges follow rivers and ridges ([docs/REGIONS.md](docs/REGIONS.md)). A border is a list of districts. Neighbours always share the same edge, two states can never hold the same land unnoticed, and a change is one readable line. Moving to another year only recolours the districts.
+The trick is that borders are not drawings. The land is cut once, like a jigsaw, into **860 pieces**. Each piece, a *historical district*, is grown from an old town over the terrain, so its edges follow rivers and ridges ([docs/REGIONS.md](docs/REGIONS.md)). A border is a list of pieces, and all 1,947 years use the same ones: when a king wins a town, its piece moves from one list to another. So neighbours always share the same edge, two states can never hold the same land unnoticed, a change is one readable line, and moving to another year only recolours the pieces.
 
 ```
 data/polities/*.json   a file per state: names, colour, capitals, overlords, borders
@@ -104,7 +104,7 @@ On GitHub, [`check.yml`](.github/workflows/check.yml) tests every pull request a
 
 Mapping India is created and led by **Jampani Komal**, who decides what the map covers, which sources count, how doubt is shown, what the site looks like and when it goes public.
 
-It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic. Under Komal's direction Claude wrote most of the code, read the sources and drew the borders from them; a second Claude collected facts from old books ([docs/research/duet](docs/research/duet)). Google's **Gemini**, through Antigravity, prepared part of the early data ([docs/research/antigravity](docs/research/antigravity)). [docs/DECISIONS.md](docs/DECISIONS.md) records every choice, who made it, and what was not chosen.
+It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic. Under Komal's direction Claude wrote most of the code, read the sources and drew the borders from them; a second Claude collected facts from old books ([docs/research/duet](docs/research/duet)). Google's **Gemini**, through Antigravity, prepared part of the early data, mended five things in the code, and checked sources, capitals, sizes and colours ([docs/research/antigravity](docs/research/antigravity)). [docs/DECISIONS.md](docs/DECISIONS.md) records every choice, who made it, and what was not chosen.
 
 AI is never a source. The works behind each border are listed with it, so anyone can check them.
 
@@ -120,5 +120,5 @@ For wording that seems offensive, or anything else that is not a border or a dat
 - Data (`data/`): [CC BY 4.0](data/LICENSE). Credit "Mapping India contributors" and say if you changed anything.
 - Relief, rivers, lakes and coastline: Natural Earth (public domain), served from `site/basemap/`.
 - Fonts: Fraunces and Inter, SIL Open Font License 1.1, served from `site/fonts/` with their licence texts.
-- Map library: MapLibre GL JS (BSD-3-Clause).
+- Map library: MapLibre GL JS (BSD-3-Clause). [CREDITS.md](CREDITS.md) lists everything else the project uses.
 - By opening a pull request you agree that your contribution is licensed under these terms. Don't copy text from Wikipedia or trace copyrighted maps; cite them instead.

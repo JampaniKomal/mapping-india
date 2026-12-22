@@ -6,6 +6,67 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 22 Dec 2026, evening: the helpers' research goes into the map (Claude's calls, delegated)
+
+Komal: "Antigravity cooked", and then "do all necessary steps, dont ask me always to commit and push do it". Now **462 states, 1,830 borders and 208 events on 860 pieces of land.**
+
+### What the helpers brought
+
+- **Duet** (Komal's cloud Claude): 62 fact files with 1,825 rows, each with a page and a short quote. **Antigravity** (Gemini): 15 packs of facts and checks, and five code fixes, which went in with `36e7b06`. [LAPTOP_CHECK.md](research/duet/LAPTOP_CHECK.md) says what was checked.
+- **Antigravity's 21 branches** were compared with `main` file by file, recorded with their last commits in `756ddaa`, and deleted. Only `main` is left, as Komal asked.
+- **A script held every fact with a place and a year against the map:** 1,124 agree, 294 do not. Each of those was read. Most are raids, trading posts, single forts or years that say "about". The rest led to the corrections below.
+
+### Small states get their own land
+
+- **43 new districts and 31 new states,** nearly all princely states that had been drawn together with a neighbour: Suket, Loharu, Limbdi, Wankaner, Bijawar, Charkhari, Maihar, Sandur, Benares and others. The smallest chiefs of Kathiawar, Mahi Kantha and Palanpur are three groups.
+- **True sizes.** `regions.txt` can give a district's area (`a=`), and the script that makes the map moves the edge until it fits. Antigravity had found tiny states drawn more than seven times too big. Now 102 of the 111 princely states with a known area are within 12%.
+- **Not chosen:** drawing all of the about 690 states of 1909. Most were a few villages.
+
+### Dates and holders corrected
+
+- **Before 1526:** Nepal from 350, paying tribute to the Guptas; Badami held by the Pallavas 642-655; Peshawar with Ghazni from 987; Multan paying Ghazni 1006-1010; Raichur with the Kakatiyas from 1294; Mandi from 1330, when it had split from Suket; Diu with Gujarat from 1407; Ranthambore with Malwa 1446-1519.
+- **After 1700:** Purnea with Bengal from 1717; Etawah with the Rohillas from 1761, the Marathas from 1770, Awadh from 1774; Sira with the Marathas 1766-1774; Salsette British from 1775; the first settlement in the Andamans 1789-1796; Ajaigarh lost 1792-1804; Dholera British 1802-1818; Tranquebar British 1808-1815; Bijapur and Pandharpur with Satara 1818-1848; Moulmein British from 1826.
+- **Eight states got the capital they lacked.** Two of the places had degrees and minutes written as decimals in the source and were 20 km off.
+
+### Left as it was, and why
+
+- **Arakan falls to Burma in 1785.** Older books say 1784; the campaign ended at the turn of the year, and what happens at the very end of a year is drawn from the next one.
+- **The Sirhind district stays with the Cis-Sutlej chiefs.** The town was Patiala's from 1764, but the whole district would make Patiala a third too large.
+- **Only in the notes:** forts held for a few years (Gwalior 1780-84), places two states shared (Sambhar), and tribute paid now and then (the Recherla chiefs to the Bahmanis).
+- **Chunda of Marwar** keeps Nagaur until 1428, now at `low` confidence: two books put his death, and the loss of Nagaur, in 1408-09.
+
+### A book behind the borders
+
+- **733 borders had rested on Wikipedia alone; 295 still do.** Of the 438 that now cite a book, 227 came from the helpers' facts and 211 were looked up one by one in old books whose text is free online. The page is in the note.
+- **Wikipedia alone means `low`.** The content policy said so, but 29 borders without a book still said `medium` or `high`. They went down, with six more where a book gives another date. The data check now refuses anything else.
+- **Page numbers are read from the head of each printed page.** The first page finder guessed between page heads and was up to six pages off in some volumes. All 1,360 page numbers in the notes were tested against the books; about 20 were corrected.
+- **Not chosen:** a separate evidence file. The reference stands in the note, where people read it, and the quotes are in the research files.
+
+### Colours
+
+- 161 pairs of neighbours looked too much alike (a colour distance under 14). Three pairs of sandy princely states are left. Antigravity's list of 71 swaps was the start; the nine fixed colours, such as Mughal green and British red, did not move.
+
+### Simpler
+
+- **`data/polities/*.json` is the only truth.** The kit that drew the first draft is retired; changes are made in the files or with the editor.
+- `scripts/build.mjs` lost a line that did nothing (Antigravity's find).
+- **Said more plainly:** the README and [REGIONS.md](REGIONS.md) call the districts "pieces of land", because "districts" had puzzled Komal: they are not the districts of any government.
+- **Standing rule:** finished and checked work in this repo is committed and pushed without asking. Going public is still a separate yes.
+
+### Open: Komal can overrule
+
+- **Delhi in 1857** stays with the Company, with an event and a note about the rising. It was held by the rebels for four months.
+- **Mysore, 1831-1881,** stays a state of its own, "Mysore (under British commissioners)", and is not coloured British.
+
+### Checked
+
+- 94 tests, the format check, the data check and the type check pass.
+- The built site at all 731 different maps, on a desktop and a phone: no errors, and no two names on top of each other. One big state has no name on a desktop, the Kushano-Sasanians (230-350), whose land lies behind the title; on a phone the Company has none in 1849-1852.
+- The seven test pictures and the README's pictures were looked at and taken again.
+- The size check (`npm run budgets`) had stopped working: it took the new tab icon, which is written into the page, for a missing file. Fixed, with a test.
+
+---
+
 ## 22 Dec 2026, later: the whole timeline drawn, joined and finished (Claude's calls, delegated)
 
 431 states, 1,759 borders and 208 events, from 1 to 1947. What was decided on the way, and why.

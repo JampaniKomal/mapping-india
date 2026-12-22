@@ -66,11 +66,11 @@ Mapping India shows, year by year from 1 to 1947 CE, which states held which lan
 | `medium` | the core and the rough limits are known from inscriptions, chronicles or coins |
 | `low` | sparse evidence, competing reconstructions, or a frontier that moved a lot within the span |
 
-Lower confidence is drawn paler. If good sources disagree, say what each says in the note.
+Lower confidence is drawn paler. If good sources disagree, say what each says in the note. A border that rests on Wikipedia alone is always `low`; the data check enforces it.
 
 ## Sources
 
-- Cite only what was read for this border, with the page in the note: "(Smith 1914 p.279)". A famous atlas nobody opened is not a source.
+- Cite only what was read for this border, with the page in the note: "(Smith 1914 p.279)", or "(for Multan: Imperial Gazetteer vol. 18 p.25)" when the book speaks of one place only. A famous atlas nobody opened is not a source.
 - Best: scholarly histories and atlases, inscriptions in print, the *Imperial Gazetteer of India* (1909) for the British period.
 - The key `wikipedia` means the state's own English article was read for facts and dates. It is a start, not proof: a better source is always welcome.
 - Never copy a sentence or trace a map that is under copyright.

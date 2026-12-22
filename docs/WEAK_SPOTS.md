@@ -2,12 +2,15 @@
 
 This is a list of what we are least sure of, so nobody has to guess, and so anyone who knows better can see where help counts most. If you have a good source for one of these, open the map, go to the year, select the state, and choose **Suggest a border change** or **Report a mistake**. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how.
 
-As of 22 December 2026: 431 states, 1,759 borders. **All of them are drafts**: no person has yet checked them against their sources.
+As of 22 December 2026: 462 states, 1,830 borders. **All of them are drafts**: no person has yet checked them against their sources.
 
 ## True of the whole map
 
-- **Wikipedia carries a lot.** 738 borders rest on English Wikipedia alone. The other 1,021 also cite a book, mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923). Those are old, and newer research has overtaken parts of them. Page or plate references to modern works would help everywhere.
-- **Confidence is a judgement.** 482 borders are `low`, 983 `medium` and 294 `high`. Paler land on the map means `low`.
+- **The books are old.** 1,535 borders cite a book, mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923), because those are free for all to read. Newer research has overtaken parts of them. Page or plate references to modern works would help everywhere.
+- **295 borders rest on English Wikipedia alone,** 271 of them before 1526. They stay `low` until someone adds a better source; the data check insists on it.
+- **A book named for a border often supports only a part of it:** one town, one year. The note says which place it was read for.
+- **Page numbers** were read from scans and checked against the page heads by a program. A few may be one page off.
+- **Confidence is a judgement.** 528 borders are `low`, 980 `medium` and 322 `high`. Paler land on the map means `low`.
 - **A border is made of whole districts** ([REGIONS.md](REGIONS.md)), so a state smaller than a district cannot be drawn, and a line can be off by half a district.
 - **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason.
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
@@ -15,7 +18,7 @@ As of 22 December 2026: 431 states, 1,759 borders. **All of them are drafts**: n
 
 ## 1 to 650
 
-- Outside the big empires, most limits come from where coins and inscriptions were found. 111 of the 160 borders are `low`.
+- Outside the big empires, most limits come from where coins and inscriptions were found. 114 of the 162 borders are `low`.
 - Large parts are empty: the middle Ganga plain before the Guptas, most of Rajasthan, the forests of central India, the south between the Krishna and the Kaveri before 300.
 - The dates of Kanishka (used here: from 127), Nahapana and the later Kushans are debated.
 
@@ -85,12 +88,14 @@ As of 22 December 2026: 431 states, 1,759 borders. **All of them are drafts**: n
 |---|---|---|
 | Warangal falls to Delhi | 1321 or 1322 (Imperial Gazetteer, Haig), 1323 (Wikipedia) | 1323 |
 | Mewar regains Chittor | 1326 (Wikipedia), towards the middle of the century (Imperial Gazetteer) | 1326 |
+| The Oiniwar kings of Mithila | 1324 to 1526 (Wikipedia), from about 1350 to 1556 (Imperial Gazetteer) | 1324-1526 |
+| Chunda of Marwar dies, Nagaur lost | 1428 (Wikipedia), 1408-09 (Imperial Gazetteer, Cambridge History) | 1428, marked low |
 | Shah Mir takes Kashmir | 1334 (Imperial Gazetteer), 1339 (Wikipedia) | 1339 |
 | Sammas replace Soomras | 1333 or about 1351 (Imperial Gazetteer, two volumes) | 1351 |
 | Sylhet to Bengal | 1303 (Wikipedia), 1384 (Imperial Gazetteer) | 1303 |
 | End of the Madurai Sultanate | 1358 to 1378 | 1371 |
 | Bahmanis take Warangal | 1422 or 1424 | 1424 |
-| Langahs take Multan | 1445 (Wikipedia), 1454 (Imperial Gazetteer) | 1445 |
+| Langahs take Multan | 1445 or 1454 (Imperial Gazetteer, two volumes) | 1445 |
 | Delhi takes Jaunpur | 1476 or 1488 (Imperial Gazetteer), 1479 (Wikipedia) | 1479 |
 | Berar on its own | 1484 (Imperial Gazetteer), 1490 (Wikipedia) | 1490 |
 | Golconda on its own | 1512 (Imperial Gazetteer), 1518 (Wikipedia) | 1512 |
@@ -115,14 +120,16 @@ As of 22 December 2026: 431 states, 1,759 borders. **All of them are drafts**: n
 | Peace with Mewar | 1614 (Imperial Gazetteer), 1615 (Wikipedia) | 1615 |
 | Shivaji's start | 1645 or 1647 (Wikipedia), 1648 (Imperial Gazetteer) | 1647 |
 | Nayaks of Madurai | 1529 (Wikipedia), about 1550 (Imperial Gazetteer) | 1529 |
-| Nayaks of Thanjavur | 1532 (Wikipedia), early 1600s (Imperial Gazetteer) | 1532 |
+| Nayaks of Thanjavur | 1532 (Wikipedia), early 1600s (Imperial Gazetteer) | 1532, marked low |
+| Cheros take Palamau | 1572 (Wikipedia), 1603 (Imperial Gazetteer) | 1572, marked low |
+| Kota apart from Bundi | about 1625 (Imperial Gazetteer), 1631 (Wikipedia) | 1631 |
 | Ahoms back in Gauhati | about 1664 (Imperial Gazetteer), 1667 (Wikipedia) | 1667 |
 
 </details>
 
 ## 1707 to 1858
 
-1. **Small states with approximate land.** Many states of Malwa, Bundelkhand, Gujarat and Orissa were scattered villages. The map gives each its main block, and very small ones share a district with a neighbour; the note says so.
+1. **Small states with approximate land.** Many states of Malwa, Bundelkhand, Gujarat and Orissa were scattered villages. The map gives each its main block, at about its true size where the Gazetteer names one.
 2. **Who really governed.** The Mughal emperor's name was used long after he had lost control. Here Bengal, Awadh, Hyderabad and others are their own states from the year their governors stopped obeying in practice, with a coloured strip while they still owed him loyalty. The Mughal state leaves the map in 1803, when Delhi came under the Company; the emperor kept his title and palace until 1857.
 3. **The Maratha houses** (Gwalior, Indore, Baroda, Nagpur) are part of one Maratha state until 1761 and its vassals after that. The real change was gradual.
 4. **The Punjab, 1750-1799.** The Sikh misls are drawn as one league; their own limits moved almost every year.
@@ -130,7 +137,7 @@ As of 22 December 2026: 431 states, 1,759 borders. **All of them are drafts**: n
 
 ## 1858 to 1947
 
-1. **About 400 tiny princely states are not drawn.** Their land is with the nearest drawn state or British district. 122 are drawn (the Khasi, Simla and Dewas states as one each), and most have the area the *Imperial Gazetteer* gives for 1909; Idar, Sangli and Kutch are the worst fits.
+1. **The tiniest princely states are not drawn one by one.** There were about 690 states in 1909, most of them a few villages. 154 are on the map. Seven of those stand for a group: the small states of Kathiawar, Mahi Kantha, Palanpur, Orissa, the Simla hills and the Khasi hills, and the two states of Dewas. The land of the rest is with the nearest drawn state or British district. The worst fits in size are Kutch, Sangli and Sikkim.
 2. **British provinces are not shown**, because they were not states. The partition of Bengal (1905-1912) is an event.
 3. **The tribal lands of the north-west frontier** are drawn as British from 1895, and the North-East Frontier Tracts from 1914. Both were claimed far more than they were administered; the notes say so.
 4. **Kharan** left Kalat in 1931, 1940 or 1941, depending on the source. The map uses 1940.

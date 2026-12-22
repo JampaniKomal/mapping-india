@@ -7,7 +7,7 @@ Mapping India draws history, not present-day politics. Contributions are judged 
 Every new or changed border, name or date cites at least one source in `data/sources.json`, with page or plate.
 
 - *Counts:* peer-reviewed books and articles; university-press histories; scholarly atlases (Schwartzberg, Habib); standard references (Cambridge History, Imperial Gazetteer); published inscriptions and their editions.
-- *Supporting only:* Wikipedia, encyclopedias, museum pages (must be checked against a scholarly source where possible). Some early drafts still rest on Wikipedia where no read scholarly source covered a state; those stay marked `low` confidence until a scholarly source is added.
+- *Supporting only:* Wikipedia, encyclopedias, museum pages (must be checked against a scholarly source where possible). Some drafts still rest on Wikipedia where no read scholarly source covered a state; those stay marked `low` confidence until a scholarly source is added, and the data check enforces this.
 - *Does not count:* blogs, social media, YouTube, political party or government publicity, religious tracts, self-published books, AI-generated text, other unsourced maps.
 
 **Public-domain maps.** We trace only maps that are in the public domain in both India and the United States (our reading of the rules, not legal advice; see `docs/research/POLICY.md`). From copyrighted maps we take facts only (which places a state held), never the drawn line.
