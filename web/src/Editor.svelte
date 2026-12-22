@@ -21,7 +21,7 @@
 
   const s = $derived(draft.state === null ? null : data.states[draft.state]!);
   const c = $derived(changes(data, draft, before));
-  const todo = $derived(missing(draft, c));
+  const todo = $derived(missing(draft, c, data));
   const names = (ids: number[]) => {
     const all = ids.map((i) => data.regions.districts[i]!.name);
     return all.length > 12 ? `${all.slice(0, 12).join(", ")} and ${all.length - 12} more` : all.join(", ");

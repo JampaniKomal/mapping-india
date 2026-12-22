@@ -70,13 +70,39 @@ export function changes(atlas: Atlas, draft: Draft, before: Border | null): Chan
   return { added, removed, taken, km2: km2Of([...draft.set], atlas.regions) };
 }
 
+/** Return a reason if the draft breaks the Himalayan frontier rule (POLICY.md B.1), or null. */
+export function frontierProblem(atlas: Atlas, draft: Draft): string | null {
+  const id =
+    draft.state !== null
+      ? atlas.states[draft.state]!.id
+      : draft.name
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "");
+  for (const i of draft.set) {
+    const d = atlas.regions.districts[i]!;
+    if (d.empty !== undefined && draft.last >= d.empty) {
+      return `${d.name} must stay empty from ${d.empty} CE under the frontier rule.`;
+    }
+    const since = id ? d.not?.[id] : undefined;
+    if (since !== undefined && draft.last >= since) {
+      return `${d.name} may not be shown under this state from ${since} CE under the frontier rule.`;
+    }
+  }
+  return null;
+}
+
 /** What still keeps a draft from being sent, in words, or null when it is ready. */
-export function missing(draft: Draft, c: Changes): string | null {
+export function missing(draft: Draft, c: Changes, atlas?: Atlas): string | null {
   if (draft.state === null && !draft.name.trim()) return "Give the state a name.";
   if (!Number.isInteger(draft.from) || !Number.isInteger(draft.last) || draft.from < 1 || draft.last > 1947) return "Years run from 1 to 1947.";
   if (draft.from > draft.last) return "The first year must come before the last.";
   if (!draft.set.size) return "Click the districts the state held.";
   if (draft.state !== null && !c.added.length && !c.removed.length) return "Click a district to add it or take it away.";
+  const rule = atlas ? frontierProblem(atlas, draft) : null;
+  if (rule) return rule;
   if (draft.source.trim().length < 8) return "Name a published source, with the page.";
   return null;
 }
