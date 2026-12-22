@@ -63,7 +63,7 @@ export function applyIssue(data, { kind, number, fields: f }) {
     if (data.polities.some((p) => p.data.id === id)) throw new Error(`There is already a state "${id}". If it is the same one, use "Propose a border"; if not, give another id.`);
     const name = line(f.name);
     const wikidata = /^Q[1-9]\d*$/.exec(line(f.wikidata ?? ""))?.[0];
-    data.polities.push({ file: `data/polities/${id}.json`, data: { id, name, short_name: name.slice(0, 20), color: freeColor(data.polities, from, to), ...(wikidata ? { wikidata } : {}), capitals: [], territories: [border] } });
+    data.polities.push({ file: `data/polities/${id}.json`, data: { id, name, short_name: name.slice(0, 20).trim(), color: freeColor(data.polities, from, to), ...(wikidata ? { wikidata } : {}), capitals: [], territories: [border] } });
   } else {
     const wanted = line(f.state_id || "") || data.polities.find((p) => p.data.name.toLowerCase() === line(f.state_name ?? "").toLowerCase())?.data.id;
     id = data.polities.find((p) => p.data.id === wanted)?.data.id;
