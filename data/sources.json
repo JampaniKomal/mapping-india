@@ -3,9 +3,53 @@
     "citation": "Aitchison, C. U. A Collection of Treaties, Engagements and Sanads relating to India and Neighbouring Countries. 4th ed. Calcutta: Superintendent of Government Printing, 1909 (public domain). Volume numbers in a border's note.",
     "url": null
   },
+  "aitchison1929": {
+    "citation": "Aitchison, C. U. A Collection of Treaties, Engagements and Sanads relating to India and Neighbouring Countries, vol. 14. 5th ed. Calcutta: Government of India, 1929 (public domain).",
+    "url": null
+  },
+  "beniprasad1922": {
+    "citation": "Beni Prasad. History of Jahangir. Oxford University Press, 1922. Page numbers in a border's note.",
+    "url": "https://archive.org/details/dli.csl.8208"
+  },
+  "bowring1893": {
+    "citation": "Bowring, Lewin B. Haidar Ali and Tipu Sultan. Rulers of India. Oxford: Clarendon Press, 1893 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/haidaralitipusul00bowriala"
+  },
+  "danvers1894": {
+    "citation": "Danvers, Frederick Charles. The Portuguese in India, vol. 2. London: W. H. Allen, 1894 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/in.ernet.dli.2015.277388"
+  },
+  "elliotdowson1877": {
+    "citation": "Elliot, H. M., and John Dowson (ed.). The History of India as Told by Its Own Historians, vol. 7. London: Trubner and Co., 1877 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/india.history.resource.309"
+  },
+  "francke1907": {
+    "citation": "Francke, A. H. A History of Western Tibet. London: S. W. Partridge, 1907 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/dli.pahar.1766"
+  },
+  "gait1906": {
+    "citation": "Gait, Edward Albert. A History of Assam. Calcutta: Thacker, Spink and Co., 1906 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/historyofassam00gait"
+  },
+  "goba1935": {
+    "citation": "Government of Burma Act 1935 (26 Geo. 5 and 1 Edw. 8 c. 3).",
+    "url": "https://en.wikisource.org/wiki/Government_of_Burma_Act,_1935"
+  },
+  "goia1935": {
+    "citation": "Government of India Act 1935 (26 Geo. 5 and 1 Edw. 8 c. 2), as enacted.",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5and1Edw8/26/2/enacted"
+  },
   "haig1907": {
     "citation": "Haig, T. W. Historic Landmarks of the Deccan. Allahabad: Pioneer Press, 1907 (public domain).",
     "url": "https://en.wikisource.org/wiki/Historic_Landmarks_of_the_Deccan"
+  },
+  "haig1928": {
+    "citation": "Haig, Wolseley (ed.). The Cambridge History of India, vol. 3: Turks and Afghans. Cambridge University Press, 1928 (public domain).",
+    "url": "https://archive.org/details/cambridgehistory03wols"
+  },
+  "hamilton1819": {
+    "citation": "Hamilton, Francis. An Account of the Kingdom of Nepal. Edinburgh: Archibald Constable, 1819 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/india.history.resource.18135"
   },
   "igi1909": {
     "citation": "Imperial Gazetteer of India, new edition. Oxford: Clarendon Press, 1907–1909 (public domain). Volume 2 for history, and the articles on each state. Volume and page numbers in a border's note.",
@@ -15,9 +59,33 @@
     "citation": "Imperial Gazetteer of India, Provincial Series: Hyderabad State. Calcutta: Superintendent of Government Printing, 1909 (public domain). Page numbers in a border's note.",
     "url": "https://archive.org/details/hyderabadstate00hydeuoft"
   },
+  "iia1947": {
+    "citation": "Indian Independence Act 1947 (10 and 11 Geo. 6 c. 30), as enacted.",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted"
+  },
+  "iyb1936": {
+    "citation": "Reed, Stanley, and Francis Low (ed.). The Indian Year Book 1935-36, vol. 22. Bombay: Bennett, Coleman and Co. For facts only.",
+    "url": "https://archive.org/details/in.ernet.dli.2015.83759"
+  },
   "oxford1923": {
     "citation": "Smith, Vincent A. The Oxford History of India, from the Earliest Times to the End of 1911. 2nd ed. Oxford: Clarendon Press, 1923 (public domain). Page numbers in a border's note.",
     "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Asia/India/_Texts/OXFHOI/home.html"
+  },
+  "phayre1883": {
+    "citation": "Phayre, Arthur Purves. History of Burma. London: Trubner and Co., 1883 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/historyofburma01phay"
+  },
+  "pieris1918": {
+    "citation": "Pieris, Paulus Edward. Ceylon and the Hollanders, 1658-1796. Tellippalai: American Ceylon Mission Press, 1918.",
+    "url": "https://archive.org/details/ceylonhollanders00pieruoft"
+  },
+  "sarkar1920": {
+    "citation": "Sarkar, Jadunath. Shivaji and His Times. 2nd ed. Calcutta and London: Longmans, Green and Co., 1920. Page numbers in a border's note.",
+    "url": "https://archive.org/details/cu31924024056750"
+  },
+  "sarkar1924": {
+    "citation": "Sarkar, Jadunath. History of Aurangzib, vol. 5: The Closing Years, 1689-1707. Calcutta: M. C. Sarkar and Sons, 1924. Page numbers in a border's note.",
+    "url": "https://archive.org/details/dli.ernet.1393"
   },
   "schwartzberg1978": {
     "citation": "Schwartzberg, Joseph E. (ed.). A Historical Atlas of South Asia. University of Chicago Press, 1978 (2nd impr. 1992).",
@@ -31,12 +99,28 @@
     "citation": "Smith, Vincent A. The Early History of India, from 600 B.C. to the Muhammadan Conquest. 3rd ed. Oxford: Clarendon Press, 1914 (public domain). Page numbers in a border's note.",
     "url": "https://archive.org/details/earlyhistoryofin00smit"
   },
+  "smith1917": {
+    "citation": "Smith, Vincent A. Akbar the Great Mogul, 1542-1605. Oxford: Clarendon Press, 1917 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/india.history.resource.91974"
+  },
+  "sykes1915": {
+    "citation": "Sykes, Percy Molesworth. A History of Persia. 2 vols. London: Macmillan, 1915 (public domain). Volume and page numbers in a border's note.",
+    "url": "https://archive.org/details/historyofpersia02sykeuoft"
+  },
+  "tennent1859": {
+    "citation": "Tennent, James Emerson. Ceylon: An Account of the Island. 2 vols. London: Longman, Green, Longman, and Roberts, 1859 (public domain). Volume and page numbers in a border's note.",
+    "url": "https://archive.org/details/ceylonanaccount01tenngoog"
+  },
   "tod1829": {
     "citation": "Tod, James. Annals and Antiquities of Rajasthan. 1829-1832; edited by William Crooke, 1920 (public domain). Chapters of the Annals of Mewar in a border's note.",
     "url": "https://www.ibiblio.org/britishraj/Tod1/index.html"
   },
   "wikipedia": {
     "citation": "English Wikipedia, the state's own article, for facts and dates only; read December 2026.",
+    "url": null
+  },
+  "wright1877": {
+    "citation": "Wright, Daniel (ed.). History of Nepal, translated from the Parbatiya by Munshi Shew Shunker Singh and Pandit Shri Gunanand. Cambridge University Press, 1877 (public domain). Page numbers in a border's note.",
     "url": null
   }
 }

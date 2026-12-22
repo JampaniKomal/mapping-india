@@ -1,0 +1,54 @@
+{
+  "id": "chang-bhakar",
+  "name": "Chang Bhakar State",
+  "short_name": "Chang Bhakar",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Changbhakar",
+  "wikidata": "Q932370",
+  "summary": "Hill and forest state on the edge of Rewah.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1848,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bharatpur",
+      "coordinates": [81.8, 23.73],
+      "from": 1848,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1848,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Until now counted as part of Korea; a separate settlement is made in 1848. Area in 1909: 904 square miles. (Imperial Gazetteer vol. 10 p.171)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chang-bhakar"
+    }
+  ]
+}

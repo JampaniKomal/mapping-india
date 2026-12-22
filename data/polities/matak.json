@@ -33,9 +33,10 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Recognised by the Ahom court in 1805; annexed by the British in 1839.",
+      "note": "Recognised by the Ahom court in 1805; annexed by the British in 1839. (Gait 1906 p.184, 286)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

@@ -59,7 +59,7 @@
   ],
   "territories": [
     {
-      "from": 1100,
+      "from": 1330,
       "to": 1948,
       "date_precision": {
         "from": "century",
@@ -67,7 +67,7 @@
       },
       "begin_change": "founding",
       "confidence": "low",
-      "note": "About 1100, by tradition, a younger son of the house of Suket went off to found the line of Mandi. The town of Mandi was founded about 1527. Suket, a state of its own, is drawn with it. Area in 1909: 1,200 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "note": "A branch of the house of Suket that became a state of its own about 1330 (Imperial Gazetteer vol. 23 p.118); family tradition puts the split earlier. The town of Mandi was founded about 1527. Area in 1909: 1,200 square miles (Imperial Gazetteer vol. 4 p.100).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

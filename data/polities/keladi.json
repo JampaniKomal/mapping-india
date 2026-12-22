@@ -43,9 +43,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Governors of the hills under Vijayanagara since about 1500, the Nayakas grew after 1565. The coast at Barkur was theirs too.",
+      "note": "Governors of the hills under Vijayanagara since about 1500, the Nayakas grew after 1565. The coast at Barkur was theirs too. (Imperial Gazetteer vol. 22 p.285)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -58,9 +59,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Venkatappa Nayaka (1582-1629) took the pepper ports of Gersoppa and the chiefs around Mangalore.",
+      "note": "Venkatappa Nayaka (1582-1629) took the pepper ports of Gersoppa and the chiefs around Mangalore. (Imperial Gazetteer vol. 22 p.285)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -73,9 +75,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shivappa Nayaka (1645-60) took the hills up to Hassan as Vijayanagara fell.",
+      "note": "Shivappa Nayaka (1645-60) took the hills up to Hassan as Vijayanagara fell. (Imperial Gazetteer vol. 22 p.285)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -88,9 +91,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shivappa took the coast down to Bekal. The Portuguese lost their last forts on it, Mangalore and Honavar among them, by 1654.",
+      "note": "Shivappa took the coast down to Bekal. The Portuguese lost their last forts on it, Mangalore and Honavar among them, by 1654. (Imperial Gazetteer vol. 22 p.285)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

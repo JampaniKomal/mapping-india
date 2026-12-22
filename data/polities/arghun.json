@@ -57,9 +57,10 @@
       "end_change": "conquest",
       "name": "Arghuns of Kandahar",
       "confidence": "medium",
-      "note": "Dhu'l-Nun Beg at Kandahar takes Pishin and Shal (Quetta). Sibi, seized in 1485, was soon won back by the Sammas of Sind.",
+      "note": "Dhu'l-Nun Beg at Kandahar takes Pishin and Shal (Quetta). Sibi, seized in 1485, was soon won back by the Sammas of Sind. (Imperial Gazetteer vol. 14 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -89,9 +90,10 @@
       "end_change": "conquest",
       "name": "Arghuns of Kandahar",
       "confidence": "medium",
-      "note": "Back to Kandahar. Babur took the city briefly in 1507.",
+      "note": "Back to Kandahar. Babur took the city briefly in 1507. (Imperial Gazetteer vol. 22 p.397)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -143,9 +145,10 @@
       "end_change": "conquest",
       "name": "Tarkhans of Thatta",
       "confidence": "medium",
-      "note": "When Shah Husain died the Tarkhans took lower Sindh, and Bukkur went its own way. Akbar's army conquered Thatta in 1591-93.",
+      "note": "When Shah Husain died the Tarkhans took lower Sindh, and Bukkur went its own way. Akbar's army conquered Thatta in 1591-93. (Imperial Gazetteer vol. 22 p.397)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

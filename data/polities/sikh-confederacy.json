@@ -22,9 +22,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Sikhs defeat the Afghan governor and take Sirhind in January 1764.",
+      "note": "The Sikhs defeat the Afghan governor and take Sirhind in January 1764. (Imperial Gazetteer vol. 23 p.21)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -53,9 +54,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "The Bhangi chiefs hold Multan.",
+      "note": "The Bhangi chiefs hold Multan. (for Lahore: Imperial Gazetteer vol. 16 p.111)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -68,9 +70,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Ahluwalia chief, Jassa Singh, makes Kapurthala his seat; it is drawn on its own from here.",
+      "note": "The Ahluwalia chief, Jassa Singh, makes Kapurthala his seat; it is drawn on its own from here. (for Lahore: Imperial Gazetteer vol. 16 p.111)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

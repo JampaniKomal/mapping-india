@@ -43,9 +43,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Mushika kings, now called Kolathiris; how and when the name changed is not recorded. They lived at Ezhimala and Valapattanam. The Portuguese fort at Cannanore, built in 1505, is not drawn.",
+      "note": "The Mushika kings, now called Kolathiris; how and when the name changed is not recorded. They lived at Ezhimala and Valapattanam. The Portuguese fort at Cannanore, built in 1505, is not drawn. (Imperial Gazetteer vol. 17 p.56)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

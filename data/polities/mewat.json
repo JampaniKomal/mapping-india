@@ -34,9 +34,11 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bahadur Nahar and his family act as they please once Delhi weakens. Mubarak Shah of Delhi laid the country waste in 1425-27.",
+      "note": "Bahadur Nahar and his family act as they please once Delhi weakens. Mubarak Shah of Delhi laid the country waste in 1425-27. (Cambridge History vol. 3 p.190; Imperial Gazetteer vol. 20 p.266)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

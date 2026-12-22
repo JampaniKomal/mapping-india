@@ -1,6 +1,6 @@
 // What the map knows, and what it looks like in any year.
 //
-// The shapes never change: 817 historical districts and the edges between them go to the graphics card
+// The shapes never change: 860 historical districts and the edges between them go to the graphics card
 // once, for all years. A year only says which state holds which district. From that follow the colour
 // of every district, and for every edge whether it is a border between two states, the outer edge of
 // one, or hidden inside one. The map shows these as feature-state values, faded from year to year.

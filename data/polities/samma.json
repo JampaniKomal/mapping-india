@@ -50,9 +50,10 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Sehwan goes to the Sammas after Delhi's collapse in 1398.",
+      "note": "Sehwan goes to the Sammas after Delhi's collapse in 1398. (for Thatta: Imperial Gazetteer vol. 2 p.370)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

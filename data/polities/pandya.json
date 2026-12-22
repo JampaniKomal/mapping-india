@@ -111,9 +111,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Varaguna I and Shrimara reach the Kaveri and beyond. Shrimara also sacks Anuradhapura.",
+      "note": "Varaguna I and Shrimara reach the Kaveri and beyond. Shrimara also sacks Anuradhapura. (for Madurai: Imperial Gazetteer vol. 2 p.214)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -193,9 +194,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maravarman Sundara Pandya throws off the Cholas and takes part of Kongu.",
+      "note": "Maravarman Sundara Pandya throws off the Cholas and takes part of Kongu. (for Madurai: Imperial Gazetteer vol. 2 p.340)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

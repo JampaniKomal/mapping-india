@@ -2,7 +2,7 @@
   "id": "mysore",
   "name": "Kingdom of Mysore",
   "short_name": "Mysore",
-  "color": "#e8cc8c",
+  "color": "#e9d3a0",
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore",
   "wikidata": "Q266923",
   "summary": "Kingdom of the Wodeyars in southern Karnataka, a great power under Haidar Ali and Tipu Sultan.",
@@ -100,9 +100,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Raja Wodeyar took Srirangapatna in 1610 and moved his seat there.",
+      "note": "Raja Wodeyar took Srirangapatna in 1610 and moved his seat there. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -118,9 +119,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Channapatna is shown with Mysore from the end of Vijayanagara. The true date is not clear; its own chiefs are listed until 1669.",
+      "note": "Channapatna is shown with Mysore from the end of Vijayanagara. The true date is not clear; its own chiefs are listed until 1669. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -136,9 +138,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Dodda Devaraja (1659-73) won Erode and Dharapuram from Madurai. The year is approximate.",
+      "note": "Dodda Devaraja (1659-73) won Erode and Dharapuram from Madurai. The year is approximate. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -154,9 +157,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Mughals took Bangalore in July 1687 and passed it to Chikka Devaraja for money.",
+      "note": "The Mughals took Bangalore in July 1687 and passed it to Chikka Devaraja for money. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -169,9 +173,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. The kingdom built up by Chikka Devaraja Wodeyar, who had died in 1704.",
+      "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. The kingdom built up by Chikka Devaraja Wodeyar, who had died in 1704. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -200,9 +205,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Dindigul is taken from the wreck of the Madurai kingdom; Haidar Ali later commands there.",
+      "note": "Dindigul is taken from the wreck of the Madurai kingdom; Haidar Ali later commands there. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -215,9 +221,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Haidar Ali, the army's commander, takes control of the state and wins Sira; the Wodeyar kings keep the throne only.",
+      "note": "Haidar Ali, the army's commander, takes control of the state and wins Sira; the Wodeyar kings keep the throne only. (for Sira: Bowring 1893 p.34; for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bowring1893",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -261,14 +269,14 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Malabar conquered; it rises again within two years. (Imperial Gazetteer vol. 17 on Malabar)",
+      "note": "Malabar conquered; it rises again within two years. (Imperial Gazetteer vol. 17 on Malabar) Sira goes back to the Marathas until 1774. (Imperial Gazetteer vol. 23 p.16)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1768,
@@ -284,7 +292,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul wynad palghat"
+      "regions": "tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul wynad palghat"
     },
     {
       "from": 1774,
@@ -309,9 +317,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gooty, held by the Maratha chief Murari Rao, and Bellary are taken.",
+      "note": "Gooty, held by the Maratha chief Murari Rao, and Bellary are taken. (for Chetwai: Imperial Gazetteer vol. 10 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -356,9 +365,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "At its largest. Haidar Ali invades the Carnatic and beats a British force at Pollilur; he dies in 1782 and Tipu Sultan follows him.",
+      "note": "At its largest. Haidar Ali invades the Carnatic and beats a British force at Pollilur; he dies in 1782 and Tipu Sultan follows him. (for Chetwai: Imperial Gazetteer vol. 10 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -410,7 +420,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "dharwar savanur gooty penukonda cuddapah siddhavatam madanapalle bellary-region -sandur nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1792,
@@ -426,7 +436,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gooty penukonda bellary-region nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu -salem -dharmapuri -krishnagiri wynad"
+      "regions": "gooty penukonda bellary-region -sandur nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu -salem -dharmapuri -krishnagiri wynad"
     },
     {
       "from": 1799,

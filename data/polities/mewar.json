@@ -2,7 +2,7 @@
   "id": "mewar",
   "name": "Mewar (Udaipur)",
   "short_name": "Mewar",
-  "color": "#d0a04b",
+  "color": "#c98f3c",
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar",
   "wikidata": "Q17319155",
   "summary": "Kingdom of the Guhilas, later the Sisodias, in southern Rajasthan.",
@@ -160,9 +160,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Independent under Allata and his successors. Munja of Malwa plundered Ahar later in the century. The Guhila kingdom around Ahar. Chittor may already have been in Paramara hands.",
+      "note": "Independent under Allata and his successors. Munja of Malwa plundered Ahar later in the century. The Guhila kingdom around Ahar. Chittor may already have been in Paramara hands. (for Chittorgarh: Imperial Gazetteer vol. 2 p.312)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -256,9 +257,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kshetra Singh (1364-82) takes Ajmer and Mandalgarh; the year is an estimate within his reign.",
+      "note": "Kshetra Singh (1364-82) takes Ajmer and Mandalgarh; the year is an estimate within his reign. (for Mewar: Cambridge History vol. 3 p.526)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -266,18 +268,35 @@
     },
     {
       "from": 1438,
+      "to": 1446,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rana Kumbha holds Mandore, the seat of Marwar, for fifteen years, and claims Ranthambore and other forts taken from Malwa and Nagaur. (Imperial Gazetteer vol. 24 p.88)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur pali godwar tonk ranthambore ajmer kishangarh mewar-region"
+    },
+    {
+      "from": 1446,
       "to": 1453,
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Rana Kumbha holds Mandore, the seat of Marwar, for fifteen years, and claims Ranthambore and other forts taken from Malwa and Nagaur.",
+      "note": "Ranthambore is in the hands of Malwa. (Cambridge History of India vol. 3, 1928) (Imperial Gazetteer vol. 24 p.88)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jodhpur pali godwar tonk ranthambore ajmer kishangarh mewar-region"
+      "regions": "jodhpur pali godwar tonk ajmer kishangarh mewar-region"
     },
     {
       "from": 1453,
@@ -293,7 +312,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region"
+      "regions": "godwar tonk ajmer kishangarh mewar-region"
     },
     {
       "from": 1519,
@@ -312,7 +331,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur neemuch bhanpura raisen bhilsa sironj sheopur guna chanderi"
+      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura raisen bhilsa sironj sheopur guna chanderi"
     },
     {
       "from": 1528,
@@ -321,13 +340,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sanga lost to Babur at Khanwa in 1527 and died in 1528. Babur took Chanderi, and Raisen went its own way.",
+      "note": "Sanga lost to Babur at Khanwa in 1527 and died in 1528. Babur took Chanderi, and Raisen went its own way. (Imperial Gazetteer vol. 9 p.339; Imperial Gazetteer vol. 21 p.96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur neemuch bhanpura sheopur"
+      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura sheopur"
     },
     {
       "from": 1532,
@@ -339,9 +359,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bahadur Shah of Gujarat took the Malwa forts, Ranthambore and Ajmer in 1532-33 and besieged Chittor.",
+      "note": "Bahadur Shah of Gujarat took the Malwa forts, Ranthambore and Ajmer in 1532-33 and besieged Chittor. (Imperial Gazetteer vol. 5 p.141; Imperial Gazetteer vol. 21 p.96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -424,9 +445,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Pratap had won back most of Mewar by the late 1580s, but not Chittor.",
+      "note": "Pratap had won back most of Mewar by the late 1580s, but not Chittor. (for Udaipur: Imperial Gazetteer vol. 21 p.97)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

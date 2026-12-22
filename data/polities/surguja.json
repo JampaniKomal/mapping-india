@@ -2,15 +2,25 @@
   "id": "surguja",
   "name": "Surguja State",
   "short_name": "Surguja",
-  "color": "#bf9a62",
+  "color": "#b3854a",
   "wikipedia": "https://en.wikipedia.org/wiki/Surguja_State",
   "wikidata": "Q2368545",
   "summary": "Large forest state between Chota Nagpur and Rewa.",
   "overlords": [
     {
-      "overlord": "nagpur",
+      "overlord": "maratha",
       "relation": "tributary",
       "from": 1758,
+      "to": 1761,
+      "note": "A Maratha army made it pay in 1758. (Imperial Gazetteer vol. 23 on Surguja)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
       "to": 1818,
       "note": "A Maratha army made it pay in 1758. (Imperial Gazetteer vol. 23 on Surguja)",
       "sources": [
@@ -63,7 +73,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "surguja jashpur korea"
+      "regions": "surguja jashpur korea chang-bhakar"
     },
     {
       "from": 1741,
@@ -79,7 +89,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "surguja jashpur korea dharamjaigarh"
+      "regions": "surguja jashpur korea chang-bhakar dharamjaigarh"
     },
     {
       "from": 1818,

@@ -22,9 +22,10 @@
       "begin_change": "succession",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Rival kings and strong ministers shared power. The Chinese admiral Zheng He carried the ruler off to China in 1411.",
+      "note": "Rival kings and strong ministers shared power. The Chinese admiral Zheng He carried the ruler off to China in 1411. (Cambridge History vol. 3 p.564)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

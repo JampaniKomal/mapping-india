@@ -29,12 +29,28 @@
   "territories": [
     {
       "from": 1733,
-      "to": 1800,
+      "to": 1791,
       "date_precision": "circa",
       "begin_change": "independence",
-      "end_change": "annexation",
+      "end_change": "treaty",
       "confidence": "medium",
       "note": "Tegh Bakht Khan, the governor, becomes independent. The Company takes over the government in 1800.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "surat sachin"
+    },
+    {
+      "from": 1791,
+      "to": 1800,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Sachin becomes a small state of its own.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

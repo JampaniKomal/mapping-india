@@ -22,26 +22,42 @@
     {
       "name": "Banda",
       "coordinates": [80.34, 25.48],
-      "from": 1790,
+      "from": 1792,
       "to": 1804
     }
   ],
   "territories": [
     {
       "from": 1790,
-      "to": 1804,
+      "to": 1792,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "treaty",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ali Bahadur and the warrior monk Himmat Bahadur conquer Bundelkhand. In 1803-04 the British take the land and pension the family.",
+      "note": "Ali Bahadur and the warrior monk Himmat Bahadur invade Bundelkhand. (Imperial Gazetteer vol. 5 p.129)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mahoba banda"
+      "regions": "mahoba"
+    },
+    {
+      "from": 1792,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Bakht Singh of Ajaigarh is driven out in 1792 and lives on a small allowance. In 1803-04 the British take the land and pension Ali Bahadur's family. (Imperial Gazetteer vol. 5 p.129)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba banda ajaigarh"
     }
   ]
 }

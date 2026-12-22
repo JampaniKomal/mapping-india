@@ -44,9 +44,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "First set up as vassals of the Rashtrakutas. In 997 Aparajita still regretted their fall; historians differ on whether he obeyed the Chalukyas. The coast from Bassein to Janjira. Bhoja of Malwa held it for a few years around 1020.",
+      "note": "First set up as vassals of the Rashtrakutas. In 997 Aparajita still regretted their fall; historians differ on whether he obeyed the Chalukyas. The coast from Bassein to Janjira. Bhoja of Malwa held it for a few years around 1020. (Imperial Gazetteer vol. 23 p.292; Imperial Gazetteer vol. 8 p.281)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -62,9 +63,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The coast to the south added after the southern Shilaharas fell. The Seunas annexed the kingdom about 1265.",
+      "note": "The coast to the south added after the southern Shilaharas fell. The Seunas annexed the kingdom about 1265. (Imperial Gazetteer vol. 23 p.292; Imperial Gazetteer vol. 8 p.281)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

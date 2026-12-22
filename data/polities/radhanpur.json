@@ -2,7 +2,7 @@
   "id": "radhanpur",
   "name": "Radhanpur State",
   "short_name": "Radhanpur",
-  "color": "#d0a04b",
+  "color": "#cbb27d",
   "wikipedia": "https://en.wikipedia.org/wiki/Radhanpur_State",
   "wikidata": "Q18164260",
   "summary": "State of the Babi nawabs in north Gujarat.",
@@ -52,9 +52,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Jawan Mard Khan Babi gives up Ahmedabad to the Marathas and keeps the north as his own.",
+      "note": "Jawan Mard Khan Babi gives up Ahmedabad to the Marathas and keeps the north as his own. (Imperial Gazetteer vol. 21 p.23)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

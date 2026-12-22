@@ -40,9 +40,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Parakramabahu VI becomes king about 1412 and settles at Kotte by 1415.",
+      "note": "Parakramabahu VI becomes king about 1412 and settles at Kotte by 1415. (Cambridge History vol. 3 p.565)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -58,9 +59,10 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "His adopted son Sapumal takes Jaffna about 1450, and one king rules the whole island.",
+      "note": "His adopted son Sapumal takes Jaffna about 1450, and one king rules the whole island. (Cambridge History vol. 3 p.566)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -73,9 +75,10 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Jaffna breaks away on the king's death.",
+      "note": "Jaffna breaks away on the king's death. (Cambridge History vol. 3 p.566)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -91,9 +94,10 @@
       "begin_change": "independence",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "The hill country goes its own way. In 1521 three brothers divided the kingdom into Kotte, Sitawaka and Raigama; the three shares are drawn together until 1527.",
+      "note": "The hill country goes its own way. In 1521 three brothers divided the kingdom into Kotte, Sitawaka and Raigama; the three shares are drawn together until 1527. (Cambridge History vol. 3 p.567)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -109,9 +113,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mayadunne held Sitawaka from 1521, in the hills to the east.",
+      "note": "Mayadunne held Sitawaka from 1521, in the hills to the east. (Tennent 1859 vol. 2 p.13)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",
@@ -124,9 +129,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Portuguese left the city of Kotte for Colombo in 1565, and Sitawaka held almost all the lowlands.",
+      "note": "The Portuguese left the city of Kotte for Colombo in 1565, and Sitawaka held almost all the lowlands. (Tennent 1859 vol. 2 p.17)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",
@@ -139,9 +145,10 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Sitawaka broke up by 1594, and the Portuguese took its land in the name of Kotte. When Dharmapala died in 1597 Kotte passed to the crown of Portugal.",
+      "note": "Sitawaka broke up by 1594, and the Portuguese took its land in the name of Kotte. When Dharmapala died in 1597 Kotte passed to the crown of Portugal. (Danvers 1894 vol. 2 p.99)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "danvers1894",
         "wikipedia"
       ],
       "status": "draft",

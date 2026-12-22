@@ -45,7 +45,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jind haryana -gurgaon -narnaul bhatner"
+      "regions": "jind haryana -gurgaon -narnaul -loharu bhatner"
     },
     {
       "from": 200,
@@ -60,7 +60,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region -ferozepore bahawalnagar haryana -narnaul bhatner saharanpur muzaffarnagar"
+      "regions": "sirhind-region -ferozepore bahawalnagar haryana -narnaul -loharu bhatner saharanpur muzaffarnagar"
     },
     {
       "from": 350,
@@ -76,7 +76,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region -ferozepore bahawalnagar haryana -narnaul bhatner"
+      "regions": "sirhind-region -ferozepore bahawalnagar haryana -narnaul -loharu bhatner"
     }
   ]
 }

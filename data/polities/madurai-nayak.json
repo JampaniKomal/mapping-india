@@ -80,9 +80,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Sethupati chiefs were set over the Ramnad coast about 1604-05.",
+      "note": "The Sethupati chiefs were set over the Ramnad coast about 1604-05. (for Tiruchirappalli: Imperial Gazetteer vol. 16 p.405)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -98,9 +99,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Madurai took Thanjavur in 1673. The Coimbatore country passes to Mysore at about this time.",
+      "note": "Madurai took Thanjavur in 1673. The Coimbatore country passes to Mysore at about this time. (for Madurai: Imperial Gazetteer vol. 16 p.389)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -113,9 +115,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ekoji, a half-brother of Shivaji, took Thanjavur in 1675.",
+      "note": "Ekoji, a half-brother of Shivaji, took Thanjavur in 1675. (for Madurai: Imperial Gazetteer vol. 16 p.389)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

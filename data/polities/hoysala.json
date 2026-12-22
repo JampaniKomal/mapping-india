@@ -110,9 +110,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ballala II takes the fort of Uchchangi and Nolambavadi.",
+      "note": "Ballala II takes the fort of Uchchangi and Nolambavadi. (for Halebidu: Imperial Gazetteer vol. 2 p.337)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -175,9 +176,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Kaveri lands lost to the Pandyas. The kingdom was divided between two brothers from 1254 to 1292.",
+      "note": "The Kaveri lands lost to the Pandyas. The kingdom was divided between two brothers from 1254 to 1292. (for Halebidu: Oxford History 1923 p.203)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -205,7 +207,7 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "The northern edge goes to Kampili.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -240,9 +242,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The north passes to the founders of Vijayanagara. Ballala III is killed fighting the sultan of Madurai about 1343; a son is named until 1346.",
+      "note": "The north passes to the founders of Vijayanagara. Ballala III is killed fighting the sultan of Madurai about 1343; a son is named until 1346. (Imperial Gazetteer vol. 13 p.63)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

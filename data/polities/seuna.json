@@ -112,7 +112,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandesh akola buldana basim devagiri paithan jalna bir parbhani desh -satara -phaltan -pandharpur -sholapur"
+      "regions": "khandesh akola buldana basim devagiri paithan jalna bir parbhani nasik junnar ahmadnagar sangamner poona bhor karmala"
     },
     {
       "from": 1187,
@@ -129,7 +129,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandesh berar marathwada desh -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary vijayanagara"
+      "regions": "khandesh berar marathwada desh -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary-region -harpanahalli"
     },
     {
       "from": 1192,
@@ -162,7 +162,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -belgaum -mudhol ratnagiri rajapur gulbarga-region raichur-doab"
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -belgaum -mudhol -jamkhandi ratnagiri rajapur gulbarga-region raichur-doab"
     },
     {
       "from": 1238,
@@ -182,13 +182,10 @@
     },
     {
       "from": 1265,
-      "to": 1313,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1294,
+      "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "annexation",
+      "end_change": "conquest",
       "confidence": "medium",
       "note": "North Konkan annexed about 1265. Ramachandra (from 1271) rules from the Tapti to the Tungabhadra; Ellichpur was ceded to Ala ud-Din after his attack. Delhi takes direct control in 1313; a last king rose after 1316 and was killed in 1317 or 1318. (Imperial Gazetteer vol. 2 p.342-343; Smith 1914 p.435)",
       "method": "drawn from the sources' descriptions",
@@ -199,6 +196,23 @@
       ],
       "status": "draft",
       "regions": "burhanpur khandesh berar nagpur wardha bhandara marathwada desh south-maratha north-konkan south-konkan -goa -goa-new-conquests gulbarga-region raichur-doab"
+    },
+    {
+      "from": 1294,
+      "to": 1313,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Raichur is lost to the Kakatiyas of Warangal. (Haig 1907 p.67)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh berar nagpur wardha bhandara marathwada desh south-maratha north-konkan south-konkan -goa -goa-new-conquests gulbarga-region raichur-doab -raichur"
     }
   ]
 }

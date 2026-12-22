@@ -5,7 +5,7 @@
   "color": "#939139",
   "wikipedia": "https://en.wikipedia.org/wiki/Jaitpur_State",
   "wikidata": "Q1678787",
-  "summary": "Bundela state of Chhatrasal's second son, Jagat Raj.",
+  "summary": "Bundela state of Chhatrasal's third son, Jagat Raj.",
   "overlords": [
     {
       "overlord": "maratha",
@@ -28,18 +28,51 @@
   "territories": [
     {
       "from": 1731,
-      "to": 1790,
+      "to": 1765,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Banda, Mahoba, Ajaigarh, Charkhari and Bijawar: the share of Jagat Raj, Chhatrasal's third son. (Imperial Gazetteer vol. 5 p.129, vol. 10 p.177)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba charkhari banda ajaigarh bijawar"
+    },
+    {
+      "from": 1765,
+      "to": 1769,
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Banda, Mahoba and the country between. Its later chiefs lost most of it in family wars before Ali Bahadur's conquest.",
+      "note": "After a family quarrel Banda goes to one nephew and Charkhari to another. (Imperial Gazetteer vol. 10 p.177)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mahoba banda"
+      "regions": "mahoba bijawar"
+    },
+    {
+      "from": 1769,
+      "to": 1790,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bijawar goes to Bir Singh Deo, a son of Jagat Raj. (Imperial Gazetteer vol. 8 p.189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba"
     }
   ]
 }

@@ -27,9 +27,19 @@
       ]
     },
     {
-      "overlord": "nagpur",
+      "overlord": "maratha",
       "relation": "tributary",
       "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 on Orissa)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
       "to": 1803,
       "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 on Orissa)",
       "sources": [
@@ -40,7 +50,17 @@
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1803,
-      "to": 1848,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely states under the British Crown.",
       "sources": [
         "igi1909"
       ]
@@ -90,13 +110,13 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "The larger states sign treaties with the Company and are drawn on their own from here. (Imperial Gazetteer vol. 19 on Orissa)",
+      "note": "The larger states sign treaties with the Company and are drawn on their own from here. The others stay together. (Imperial Gazetteer vol. 19 on Orissa)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
       ],
       "status": "draft",
-      "regions": "angul bamra bonai gangpur ghumsur"
+      "regions": "orissa-hills -mayurbhanj -keonjhar -dhenkanal -baudh -khondmals -nayagarh ghumsur"
     },
     {
       "from": 1818,
@@ -111,7 +131,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "angul ghumsur"
+      "regions": "talcher angul rairakhol athmallik khandpara daspalla ghumsur"
     },
     {
       "from": 1836,
@@ -120,14 +140,31 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "high",
-      "note": "Ghumsur is annexed after a rising. Angul alone is left; its raja is deposed in 1848.",
+      "note": "Ghumsur is annexed after a rising. The raja of Angul is deposed in 1848.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "angul"
+      "regions": "talcher angul rairakhol athmallik khandpara daspalla"
+    },
+    {
+      "from": 1848,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Talcher, Rairakhol, Daspalla, Khandpara, Athmallik, Ranpur, Hindol and other small states, drawn as one. Angul itself becomes British. (Imperial Gazetteer vol. 21 p.61 and others)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "talcher rairakhol athmallik khandpara daspalla"
     }
   ]
 }

@@ -195,11 +195,14 @@ class Grid:
         return lab
 
 
-def fit_areas(grid, regions, land, rounds=9):
+def fit_areas(grid, regions, land, rounds=12):
     """Move the edges of districts with a known area (a=) until they have about that area. A small one
-    never shrinks so far that a neighbour takes its own town: `floor` holds the least head start it needs."""
+    never shrinks so far that a neighbour takes its own town: `floor` holds the least head start it needs.
+    Each district finds its own step: in the hills an edge moves little for the same push, so `push` grows
+    while the edge is slow to follow and halves when it goes too far."""
     want = [i for i, r in enumerate(regions) if "a" in r]
     floor = {i: -BASE * 0.9 for i in want}
+    push, last = dict.fromkeys(want, 1.3), {}
     for k in range(rounds):
         lab = grid.grow(regions)
         area = np.bincount(lab[land & (lab >= 0)], grid.area[land & (lab >= 0)], len(regions))
@@ -216,7 +219,12 @@ def fit_areas(grid, regions, land, rounds=9):
                 r["lead"] = floor[i]
             elif k < rounds - 1:
                 miss = math.sqrt(r["a"] / math.pi) - math.sqrt(max(area[i], 1) / math.pi)
-                r["lead"] = float(np.clip(lead + 1.3 * miss, floor[i], BASE * 0.9))
+                if i in last and miss * last[i] < 0:
+                    push[i] = max(0.5, push[i] / 2)
+                elif i in last and abs(miss) > 0.6 * abs(last[i]):
+                    push[i] = min(9.0, push[i] * 1.6)
+                last[i] = miss
+                r["lead"] = float(np.clip(lead + push[i] * miss, floor[i], BASE * 0.9))
     return lab
 
 

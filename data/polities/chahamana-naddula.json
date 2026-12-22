@@ -49,9 +49,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Wars with Munja of Malwa for southern Marwar. Nadol, Pali and the edge of the Aravalli hills. Jalor fort may have been in the hands of a Paramara family for part of this time.",
+      "note": "Wars with Munja of Malwa for southern Marwar. Nadol, Pali and the edge of the Aravalli hills. Jalor fort may have been in the hands of a Paramara family for part of this time. (Imperial Gazetteer vol. 18 p.283)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

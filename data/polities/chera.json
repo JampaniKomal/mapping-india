@@ -87,9 +87,10 @@
       "end_change": "conquest",
       "name": "Chera Perumals of Kerala",
       "confidence": "low",
-      "note": "Sthanu Ravi is the first dated king. Local chiefs held much of the power, and the kings may have ruled little beyond the capital. The Perumals of Mahodayapuram in central Kerala.",
+      "note": "Sthanu Ravi is the first dated king. Local chiefs held much of the power, and the kings may have ruled little beyond the capital. The Perumals of Mahodayapuram in central Kerala. (for Tiruvanjikkalam: Smith 1914 p.457)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

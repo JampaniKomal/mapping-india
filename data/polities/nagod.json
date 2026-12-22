@@ -2,7 +2,7 @@
   "id": "nagod",
   "name": "Nagod State",
   "short_name": "Nagod",
-  "color": "#c79452",
+  "color": "#7f6236",
   "wikipedia": "https://en.wikipedia.org/wiki/Nagod_State",
   "wikidata": "Q1963593",
   "summary": "Parihar Rajput state around Satna.",
@@ -48,20 +48,17 @@
     {
       "from": 1720,
       "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "date_precision": "circa",
       "begin_change": "founding",
       "confidence": "low",
-      "note": "The chiefs of Unchahara move their seat to Nagod about 1720. One of the smaller states; its land is approximate. Drawn with Maihar, Sohawal and other small states around Satna.",
+      "note": "The chiefs of Unchahara move their seat to Nagod about 1720. Area in 1909: about 501 square miles. (Imperial Gazetteer vol. 18 p.300)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "satna"
+      "regions": "nagod"
     }
   ]
 }

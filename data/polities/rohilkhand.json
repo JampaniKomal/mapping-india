@@ -76,12 +76,44 @@
     },
     {
       "from": 1757,
-      "to": 1774,
+      "to": 1761,
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Najib-ud-Daula, another Rohilla chief, holds Bijnor for himself. Awadh, with British troops, conquers Rohilkhand in 1774. (Imperial Gazetteer vol. 2 p.411)",
+      "note": "Najib-ud-Daula, another Rohilla chief, holds Bijnor for himself.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohilkhand -bijnor"
+    },
+    {
+      "from": 1761,
+      "to": 1770,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rahmat Khan, the Rohilla chief, is granted Etawah for his part in the battle of Panipat and wins it from the Marathas. (Imperial Gazetteer vol. 21 p.307)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mainpuri etawah rohilkhand -bijnor"
+    },
+    {
+      "from": 1770,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Marathas annex Etawah and the central Doab and harry Rohilkhand. Awadh, with British troops, conquers it in 1774. (Imperial Gazetteer vol. 21 pp.307-308, vol. 2 p.411)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -26,10 +26,11 @@
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "medium",
-      "note": "They moved their seat several times. Nusrat Shah of Bengal had the last ruler killed, in 1526 or 1527.",
+      "confidence": "low",
+      "note": "They moved their seat several times. Nusrat Shah of Bengal had the last ruler killed, in 1526 or 1527. (the Imperial Gazetteer, vol. 11 p.153, has this line from the mid-14th century to 1556)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

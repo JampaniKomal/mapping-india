@@ -33,10 +33,11 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "annexation",
-      "confidence": "medium",
-      "note": "Bhagwant Rai drove out the Raksels in 1572 and founded the Chero line. The governor of Bihar took the forts in 1661.",
+      "confidence": "low",
+      "note": "Bhagwant Rai drove out the Raksels in 1572 and founded the Chero line. The governor of Bihar took the forts in 1661. (the Imperial Gazetteer, vol. 19 p.337, dates this to 1603)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

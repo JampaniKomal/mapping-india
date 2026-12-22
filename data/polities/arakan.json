@@ -44,9 +44,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Min Saw Mon returns from exile in Bengal and founds Mrauk U.",
+      "note": "Min Saw Mon returns from exile in Bengal and founds Mrauk U. (Imperial Gazetteer vol. 5 p.391)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -62,9 +63,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The whole coast comes under one king, who also takes Ramu in the north.",
+      "note": "The whole coast comes under one king, who also takes Ramu in the north. (Phayre 1883 p.78)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "phayre1883",
         "wikipedia"
       ],
       "status": "draft",
@@ -77,9 +79,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ba Saw Phyu takes Chittagong in 1459 and puts down a revolt there in 1481.",
+      "note": "Ba Saw Phyu takes Chittagong in 1459 and puts down a revolt there in 1481. (Phayre 1883 p.78)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "phayre1883",
         "wikipedia"
       ],
       "status": "draft",
@@ -127,9 +130,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Mughals took Chittagong in January 1666. Arakan is drawn as keeping Ramu, though some accounts make the Naf river, south of it, the border.",
+      "note": "The Mughals took Chittagong in January 1666. Arakan is drawn as keeping Ramu, though some accounts make the Naf river, south of it, the border. (Imperial Gazetteer vol. 10 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -80,10 +80,11 @@
       "begin_change": "founding",
       "end_change": "treaty",
       "name": "Nayaks of Thanjavur",
-      "confidence": "medium",
-      "note": "Sevappa Nayak was given the Kaveri delta in 1532.",
+      "confidence": "low",
+      "note": "Sevappa Nayak was given the Kaveri delta in 1532. (the Imperial Gazetteer, vol. 23 p.228, puts the start of the line in the early 17th century)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

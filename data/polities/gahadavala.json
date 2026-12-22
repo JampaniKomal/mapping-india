@@ -44,9 +44,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Govindachandra's kingdom at its widest; a grant of 1124 comes from Maner, near Patna. How far it reached in Rohilkhand is uncertain.",
+      "note": "Govindachandra's kingdom at its widest; a grant of 1124 comes from Maner, near Patna. How far it reached in Rohilkhand is uncertain. (for Kannauj: Oxford History 1923 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -62,9 +63,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Patna and Monghyr return to the Palas. Vijayachandra and Jayachandra rule from the Ganga plain to the Son river.",
+      "note": "Patna and Monghyr return to the Palas. Vijayachandra and Jayachandra rule from the Ganga plain to the Son river. (for Kannauj: Oxford History 1923 p.195; for Kanauj: Smith 1914 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

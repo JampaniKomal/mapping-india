@@ -63,9 +63,10 @@
       },
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Banavasi and Hangal. Ballala II besieged Hangal in 1196.",
+      "note": "Banavasi and Hangal. Ballala II besieged Hangal in 1196. (Imperial Gazetteer vol. 13 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

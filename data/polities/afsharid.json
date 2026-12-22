@@ -15,9 +15,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nadir has himself crowned Shah of Iran.",
+      "note": "Nadir has himself crowned Shah of Iran. (Imperial Gazetteer vol. 5 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -2,7 +2,7 @@
   "id": "datia",
   "name": "Datia State",
   "short_name": "Datia",
-  "color": "#dcc199",
+  "color": "#e9d3a0",
   "wikipedia": "https://en.wikipedia.org/wiki/Datia_State",
   "wikidata": "Q1172600",
   "summary": "Bundela Rajput state near Gwalior.",
@@ -57,11 +57,27 @@
   "territories": [
     {
       "from": 1626,
-      "to": 1948,
+      "to": 1785,
       "date_precision": "exact",
       "begin_change": "founding",
+      "end_change": "independence",
       "confidence": "high",
       "note": "Founded for Bhagwan Rao, a son of Bir Singh Deo of Orchha. A branch of Orchha since 1626. Area in 1909: 911 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "datia samthar"
+    },
+    {
+      "from": 1785,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "high",
+      "note": "Samthar breaks away; the year is not known.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

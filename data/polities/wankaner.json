@@ -1,0 +1,67 @@
+{
+  "id": "wankaner",
+  "name": "Wankaner State",
+  "short_name": "Wankaner",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wankaner_State",
+  "wikidata": "Q2548416",
+  "summary": "Jhala Rajput state in the hills of central Kathiawar.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "Engagement of 1807. (Imperial Gazetteer vol. 24 p.354)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Wankaner",
+      "coordinates": [70.95, 22.61],
+      "from": 1730,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1730,
+      "to": 1948,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "Founded in the early 1600s by Sartanji, a grandson of the ruler of Dhrangadhra; drawn from the years when Mughal rule faded here. Area in 1909: 415 square miles. (Imperial Gazetteer vol. 24 p.354)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "wankaner"
+    }
+  ]
+}

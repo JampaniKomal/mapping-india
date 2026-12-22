@@ -41,9 +41,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rajahmundry taken from the Reddis by 1448.",
+      "note": "Rajahmundry taken from the Reddis by 1448. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -56,9 +57,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kondavidu and the Guntur country taken from Vijayanagara in 1453-54. Kapilendra's son beat the Bahmanis at Devarakonda in 1458.",
+      "note": "Kondavidu and the Guntur country taken from Vijayanagara in 1453-54. Kapilendra's son beat the Bahmanis at Devarakonda in 1458. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -71,9 +73,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Udayagiri and Chandragiri taken between 1460 and 1463. An army went as far as Tiruchirappalli in 1464; that was a raid and is not drawn.",
+      "note": "Udayagiri and Chandragiri taken between 1460 and 1463. An army went as far as Tiruchirappalli in 1464; that was a raid and is not drawn. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -105,9 +108,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Purushottama Deva has recovered the coast as far as the Guntur country by 1484.",
+      "note": "Purushottama Deva has recovered the coast as far as the Guntur country by 1484. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -120,9 +124,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Saluva Narasimha of Vijayanagara, taken prisoner, gives up Udayagiri for his freedom.",
+      "note": "Saluva Narasimha of Vijayanagara, taken prisoner, gives up Udayagiri for his freedom. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -172,9 +177,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Golconda took Kondapalli and Ellore in 1531.",
+      "note": "Golconda took Kondapalli and Ellore in 1531. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

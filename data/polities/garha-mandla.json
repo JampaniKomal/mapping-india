@@ -87,9 +87,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sangram Shah extends the kingdom of the upper Narmada to fifty-two forts, by the family's own account.",
+      "note": "Sangram Shah extends the kingdom of the upper Narmada to fifty-two forts, by the family's own account. (Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -121,9 +122,10 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The new Gond kingdom of Deogarh took the south-west.",
+      "note": "The new Gond kingdom of Deogarh took the south-west. (for Mandla: Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

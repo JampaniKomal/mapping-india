@@ -37,9 +37,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Queen Chennabhairadevi ruled from 1552 to 1606 and fought the Portuguese in 1559 and 1570. Keladi then took her lands.",
+      "note": "Queen Chennabhairadevi ruled from 1552 to 1606 and fought the Portuguese in 1559 and 1570. Keladi then took her lands. (Imperial Gazetteer vol. 12 p.212)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

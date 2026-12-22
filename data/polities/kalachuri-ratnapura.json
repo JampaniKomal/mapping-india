@@ -56,13 +56,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Jajalladeva I calls himself independent in an inscription of 1114, after defeating the Naga king of Bastar. His successors fight the Eastern Gangas.",
+      "note": "Jajalladeva I calls himself independent in an inscription of 1114, after defeating the Naga king of Bastar. His successors fight the Eastern Gangas. (for Ratanpur: Smith 1914 p.390)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chhattisgarh -surguja -jashpur -korea -dharamjaigarh sambalpur patna-state sonpur kalahandi khariar"
+      "regions": "chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh sambalpur patna-state sonpur kalahandi khariar"
     },
     {
       "from": 1220,
@@ -100,7 +101,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chhattisgarh -surguja -jashpur -korea"
+      "regions": "chhattisgarh -surguja -jashpur -korea -chang-bhakar"
     }
   ]
 }

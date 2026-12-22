@@ -18,7 +18,14 @@
       ]
     }
   ],
-  "capitals": [],
+  "capitals": [
+    {
+      "name": "Rohtasgarh",
+      "coordinates": [83.917, 24.617],
+      "from": 1150,
+      "to": 1226
+    }
+  ],
   "territories": [
     {
       "from": 1150,

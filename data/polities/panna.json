@@ -72,7 +72,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "khajuraho panna"
+      "regions": "khajuraho bijawar panna"
     },
     {
       "from": 1680,
@@ -88,16 +88,16 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "mahoba banda kalinjar khajuraho panna saugor damoh"
+      "regions": "bundelkhand -datia -jhansi -samthar -orchha -lalitpur -kalpi -baoni saugor damoh"
     },
     {
       "from": 1731,
-      "to": 1765,
+      "to": 1785,
       "date_precision": "exact",
       "begin_change": "succession",
-      "end_change": "succession",
+      "end_change": "independence",
       "confidence": "high",
-      "note": "Chhatrasal's lands are divided: Panna for his eldest son, Jaitpur for the second, and a third for the Peshwa, who had saved him in 1729. (Imperial Gazetteer vol. 19 on Panna)",
+      "note": "Chhatrasal's lands are divided: Panna for his eldest son, Jaitpur for the third, and a share for the Peshwa, who had saved him in 1729. Kalinjar went with Panna. (Imperial Gazetteer vol. 19 on Panna; vol. 14 p.312)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -107,30 +107,28 @@
       "regions": "kalinjar khajuraho panna"
     },
     {
-      "from": 1765,
-      "to": 1785,
+      "from": 1785,
+      "to": 1812,
       "date_precision": "circa",
-      "begin_change": "succession",
-      "end_change": "independence",
-      "confidence": "medium",
-      "note": "Ajaigarh separates.",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Chhatarpur separates after a civil war. Area in 1909: 2,492 square miles (Imperial Gazetteer vol. 4 p.93).",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khajuraho panna"
+      "regions": "kalinjar panna"
     },
     {
-      "from": 1785,
+      "from": 1812,
       "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
-      "begin_change": "independence",
+      "date_precision": "exact",
+      "begin_change": "conquest",
       "confidence": "high",
-      "note": "Chhatarpur separates after a civil war. Area in 1909: 2,492 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "note": "Kalinjar, long in the hands of the Chaubes, a dependent family, is taken by the British. Area in 1909: 2,492 square miles. (Imperial Gazetteer vol. 14 p.312; vol. 4 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

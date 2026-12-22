@@ -2,7 +2,7 @@
   "id": "dharampur",
   "name": "Dharampur State",
   "short_name": "Dharampur",
-  "color": "#bf9a62",
+  "color": "#d8b48c",
   "wikipedia": "https://en.wikipedia.org/wiki/Dharampur_State",
   "wikidata": "Q5269129",
   "summary": "Rajput state of the forests between Surat and Nasik, once called Ramnagar.",
@@ -48,14 +48,27 @@
   "territories": [
     {
       "from": 1299,
-      "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1720,
+      "date_precision": "circa",
       "begin_change": "independence",
+      "end_change": "independence",
       "confidence": "low",
       "note": "The family dates its state to 1262. Little else is known of it in these centuries. An old hill state between the coast and the Deccan. An old hill state; its capital was moved and named Dharampur in 1766. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dharampur bansda"
+    },
+    {
+      "from": 1720,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Bansda is drawn on its own from here.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

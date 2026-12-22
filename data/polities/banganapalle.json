@@ -1,0 +1,67 @@
+{
+  "id": "banganapalle",
+  "name": "Banganapalle State",
+  "short_name": "Banganapalle",
+  "color": "#c98f3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Banganapalle_State",
+  "wikidata": "Q13389050",
+  "summary": "Small state of a Muslim family inside Kurnool District.",
+  "overlords": [
+    {
+      "overlord": "hyderabad",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1800,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1800,
+      "to": 1858,
+      "note": "The Nizam hands his control to the Company in 1800. (Imperial Gazetteer vol. 6 p.373)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Banganapalle",
+      "coordinates": [78.23, 15.32],
+      "from": 1761,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The oldest title-deed of the family: the Nizam names Husain Ali Khan commandant of the fort. Mysore's Haidar and Tipu held it for some years. Area in 1909: 255 square miles. (Imperial Gazetteer vol. 6 pp.371-373)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "banganapalle"
+    }
+  ]
+}

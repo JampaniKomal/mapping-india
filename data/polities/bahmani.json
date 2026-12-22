@@ -72,7 +72,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal golconda medak indur"
+      "regions": "berar wardha marathwada desh kolhapur sangli jath mudhol jamkhandi bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal golconda medak indur"
     },
     {
       "from": 1424,
@@ -89,7 +89,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal telangana -bhadrachalam -nalgonda -panagal -nagarkurnool"
+      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol jamkhandi bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal telangana -bhadrachalam -nalgonda -panagal -nagarkurnool"
     },
     {
       "from": 1435,
@@ -101,13 +101,15 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rachakonda taken from the Recherla chiefs.",
+      "note": "Rachakonda taken from the Recherla chiefs. (for Bidar: Imperial Gazetteer vol. 8 p.170; for Warangal: Haig 1907 p.79-84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1907",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal telangana -bhadrachalam"
+      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol jamkhandi bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal telangana -bhadrachalam"
     },
     {
       "from": 1443,
@@ -126,7 +128,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region shorapur telangana -bhadrachalam"
+      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol jamkhandi bijapur kolaba janjira mahad dabhol gulbarga-region shorapur telangana -bhadrachalam"
     },
     {
       "from": 1470,
@@ -204,9 +206,11 @@
       "end_change": "conquest",
       "name": "Bahmani (outer provinces)",
       "confidence": "low",
-      "note": "The west coast goes to Bijapur. Two brothers, Malik Ashraf and his elder, hold Daulatabad as Bahmani officers.",
+      "note": "The west coast goes to Bijapur. Two brothers, Malik Ashraf and his elder, hold Daulatabad as Bahmani officers. (for Golconda: Imperial Gazetteer vol. 12 p.309; for Warangal: Haig 1907 p.79-84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -223,9 +227,11 @@
       "end_change": "independence",
       "name": "Bahmani (outer provinces)",
       "confidence": "low",
-      "note": "Telangana, under its governor Sultan Quli, and the Gulbarga country still name the king at Bidar.",
+      "note": "Telangana, under its governor Sultan Quli, and the Gulbarga country still name the king at Bidar. (for Golconda: Imperial Gazetteer vol. 12 p.309; for Warangal: Haig 1907 p.79-84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1907",
         "wikipedia"
       ],
       "status": "draft",

@@ -1,0 +1,54 @@
+{
+  "id": "loharu",
+  "name": "Loharu State",
+  "short_name": "Loharu",
+  "color": "#c98f3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Loharu_State",
+  "wikidata": "Q3258086",
+  "summary": "Small state of a nawab's family between Shekhawati and Hissar.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Loharu",
+      "coordinates": [75.81, 28.43],
+      "from": 1803,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Ahmad Bakhsh Khan, who served as go-between for Alwar and the British general Lake, is given Loharu by both. Area in 1909: 222 square miles. (Imperial Gazetteer vol. 16 p.169)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "loharu"
+    }
+  ]
+}

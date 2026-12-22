@@ -2,7 +2,7 @@
   "id": "baudh",
   "name": "Baudh State",
   "short_name": "Baudh",
-  "color": "#dcc199",
+  "color": "#e9d3a0",
   "wikipedia": "https://en.wikipedia.org/wiki/Baudh_State",
   "wikidata": "Q894995",
   "summary": "Hill state of Orissa on the middle Mahanadi.",
@@ -61,7 +61,7 @@
       },
       "begin_change": "annexation",
       "confidence": "medium",
-      "note": "The Khondmals, home of the Khond people, are placed under British officers. One of the smaller states; its land is approximate.",
+      "note": "The Khondmals, home of the Khond people, are placed under British officers; its chief had given up trying to control them in 1835. (Imperial Gazetteer vol. 7 p.134) One of the smaller states; its land is approximate.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

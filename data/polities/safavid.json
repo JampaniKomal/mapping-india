@@ -15,9 +15,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Persia took Kandahar from the Mughals in 1558. Herat and Sistan are drawn with it; the rest of Iran is outside this map.",
+      "note": "Persia took Kandahar from the Mughals in 1558. Herat and Sistan are drawn with it; the rest of Iran is outside this map. (Oxford History 1923 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -30,9 +31,11 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Shah Abbas retook Kandahar in 1622. A later governor handed it to Shah Jahan in 1638.",
+      "note": "Shah Abbas retook Kandahar in 1622. A later governor handed it to Shah Jahan in 1638. (for Kandahar: Beni Prasad 1922 p.31; Oxford History 1923 p.385)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "beniprasad1922",
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -48,9 +51,11 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "medium",
-      "note": "Persia took Kandahar again in 1649 and kept it.",
+      "note": "Persia took Kandahar again in 1649 and kept it. (for Kandahar: Imperial Gazetteer vol. 2 p.401; Oxford History 1923 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -66,9 +71,10 @@
       "begin_change": "unknown",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Kandahar, Herat and Sistan, each under its own governor. Quetta and Pishin pass to Kalat at about this time; the true date is not known.",
+      "note": "Kandahar, Herat and Sistan, each under its own governor. Quetta and Pishin pass to Kalat at about this time; the true date is not known. (for Kandahar: Imperial Gazetteer vol. 2 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -81,9 +87,10 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Mirwais Hotak rises at Kandahar in 1709.",
+      "note": "Mirwais Hotak rises at Kandahar in 1709. (Imperial Gazetteer vol. 14 p.376)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -96,9 +103,10 @@
       "begin_change": "independence",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "The Abdali Afghans hold Herat; five years later the Hotaks take Isfahan itself, and with it the empire.",
+      "note": "The Abdali Afghans hold Herat; five years later the Hotaks take Isfahan itself, and with it the empire. (Imperial Gazetteer vol. 5 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -126,9 +134,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Nadir takes Herat from the Abdalis for the Safavid king, whom he deposes four years later.",
+      "note": "Nadir takes Herat from the Abdalis for the Safavid king, whom he deposes four years later. (Imperial Gazetteer vol. 13 p.115, which gives 1730)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

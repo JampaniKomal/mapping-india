@@ -1,0 +1,73 @@
+{
+  "id": "sailana",
+  "name": "Sailana State",
+  "short_name": "Sailana",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sailana_State",
+  "wikidata": "Q1400780",
+  "summary": "Rathor Rajput state in western Malwa, split off from Ratlam.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1732,
+      "to": 1761,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1819,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1819,
+      "to": 1858,
+      "note": "Sindhia gives up any say in the state in return for a yearly tribute. (Imperial Gazetteer vol. 21 p.385)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sailana",
+      "coordinates": [74.92, 23.46],
+      "from": 1736,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1732,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "high",
+      "note": "Jai Singh, of the Ratlam family, sets up his own state in 1730; he builds Sailana in 1736. Its land lay mixed with Ratlam's. (Imperial Gazetteer vol. 21 p.385)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sailana"
+    }
+  ]
+}

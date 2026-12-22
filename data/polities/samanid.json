@@ -37,9 +37,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Sabuktigin of Ghazni, still a Samanid governor in name, takes Bost and Kandahar.",
+      "note": "Sabuktigin of Ghazni, still a Samanid governor in name, takes Bost and Kandahar. (Cambridge History vol. 3 p.11)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -52,9 +53,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Khurasan and the lands south of the Oxus given to Sabuktigin for his help. The Karakhanids take Bukhara in 999.",
+      "note": "Khurasan and the lands south of the Oxus given to Sabuktigin for his help. The Karakhanids take Bukhara in 999. (Cambridge History vol. 3 p.12)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

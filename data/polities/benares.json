@@ -1,0 +1,39 @@
+{
+  "id": "benares",
+  "name": "Benares State",
+  "short_name": "Benares State",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benares_State",
+  "wikidata": "Q1375154",
+  "summary": "The youngest princely state, made in 1911 from the raja's own estates.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1911,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1911,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The Maharaja of Benares, until now a great landholder, is given ruling powers over his estates of Bhadohi and Chakia (Indian Year Book 1935-36), 988 square miles in 1909 (Imperial Gazetteer vol. 7 p.187).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "iyb1936",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bhadohi"
+    }
+  ]
+}

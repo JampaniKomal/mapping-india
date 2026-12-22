@@ -88,9 +88,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Hammiradeva takes the country around, as far as Kota and Shahpura. The last year of Hammira, who had raided widely in Malwa and Mewar; he died when Delhi took the fort in July 1301.",
+      "note": "Hammiradeva takes the country around, as far as Kota and Shahpura. The last year of Hammira, who had raided widely in Malwa and Mewar; he died when Delhi took the fort in July 1301. (Cambridge History vol. 3 p.516)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

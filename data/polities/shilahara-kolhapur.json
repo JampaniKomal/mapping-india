@@ -76,9 +76,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "With part of the south Konkan. Bhoja II, the last king, built or repaired Panhala and other forts. The Seunas took the kingdom about 1216.",
+      "note": "With part of the south Konkan. Bhoja II, the last king, built or repaired Panhala and other forts. The Seunas took the kingdom about 1216. (Imperial Gazetteer vol. 2 p.335)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

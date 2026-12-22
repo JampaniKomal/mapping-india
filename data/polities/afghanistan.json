@@ -30,9 +30,10 @@
       "name": "Principality of Kabul",
       "short_name": "Kabul",
       "confidence": "medium",
-      "note": "The Barakzai brothers rule Kabul and Peshawar; Dost Mohammad is master of Kabul from 1826. His brothers at Peshawar pay tribute to the Sikhs.",
+      "note": "The Barakzai brothers rule Kabul and Peshawar; Dost Mohammad is master of Kabul from 1826. His brothers at Peshawar pay tribute to the Sikhs. (Imperial Gazetteer vol. 5 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -47,9 +48,10 @@
       "name": "Emirate of Kabul",
       "short_name": "Kabul",
       "confidence": "medium",
-      "note": "Ranjit Singh takes Peshawar. Dost Mohammad calls himself emir.",
+      "note": "Ranjit Singh takes Peshawar. Dost Mohammad calls himself emir. (Imperial Gazetteer vol. 5 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -64,9 +66,10 @@
       "name": "Emirate of Kabul",
       "short_name": "Kabul",
       "confidence": "medium",
-      "note": "Dost Mohammad returns after the First Afghan War.",
+      "note": "Dost Mohammad returns after the First Afghan War. (Imperial Gazetteer vol. 5 p.39)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -81,9 +84,10 @@
       "name": "Emirate of Kabul",
       "short_name": "Kabul",
       "confidence": "medium",
-      "note": "Balkh, north of the Hindu Kush, is brought under Kabul.",
+      "note": "Balkh, north of the Hindu Kush, is brought under Kabul. (Imperial Gazetteer vol. 5 p.39)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -112,9 +116,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kunduz, the last independent khanate north of the Hindu Kush, is taken.",
+      "note": "Kunduz, the last independent khanate north of the Hindu Kush, is taken. (Imperial Gazetteer vol. 6 p.175)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

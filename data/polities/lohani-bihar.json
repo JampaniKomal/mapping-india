@@ -38,9 +38,10 @@
       "end_change": "independence",
       "name": "Lohanis of Bihar",
       "confidence": "medium",
-      "note": "Bahar Khan takes the title of Sultan Muhammad. Farid Khan, later Sher Shah, served him.",
+      "note": "Bahar Khan takes the title of Sultan Muhammad. Farid Khan, later Sher Shah, served him. (Cambridge History vol. 3 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -68,9 +69,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mughal troops pushed them out of Kannauj, Lucknow and Jaunpur in 1527.",
+      "note": "Mughal troops pushed them out of Kannauj, Lucknow and Jaunpur in 1527. (Imperial Gazetteer vol. 7 p.212)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -86,9 +88,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Babur beat them on the Ghaghra in May 1529. A young Lohani prince kept Bihar as a tributary, with Sher Khan as his guardian.",
+      "note": "Babur beat them on the Ghaghra in May 1529. A young Lohani prince kept Bihar as a tributary, with Sher Khan as his guardian. (Imperial Gazetteer vol. 7 p.212)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

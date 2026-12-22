@@ -15,9 +15,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Herat and Balkh taken from the Ghurids after 1206.",
+      "note": "Herat and Balkh taken from the Ghurids after 1206. (Imperial Gazetteer vol. 12 p.235)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -30,9 +31,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ghor, Ghazni and Peshawar taken in 1215. The Mongols defeat Jalal al-Din on the Indus in 1221; he crosses the river and fights on for a time in the Punjab and Sindh.",
+      "note": "Ghor, Ghazni and Peshawar taken in 1215. The Mongols defeat Jalal al-Din on the Indus in 1221; he crosses the river and fights on for a time in the Punjab and Sindh. (Imperial Gazetteer vol. 12 p.235; Imperial Gazetteer vol. 5 p.35)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

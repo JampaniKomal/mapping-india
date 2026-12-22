@@ -85,9 +85,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Khem Sawant I held Sawantwadi from 1627.",
+      "note": "Khem Sawant I held Sawantwadi from 1627. (Imperial Gazetteer vol. 22 p.151)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -100,9 +101,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The land around Goa was gained while the Marathas were hard pressed. The year is approximate. The Savants of Wadi hold the coast hills on both sides of Goa's border.",
+      "note": "The land around Goa was gained while the Marathas were hard pressed. The year is approximate. The Savants of Wadi hold the coast hills on both sides of Goa's border. (Imperial Gazetteer vol. 22 p.151)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

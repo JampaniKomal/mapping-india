@@ -2,7 +2,7 @@
   "id": "chamba",
   "name": "Chamba State",
   "short_name": "Chamba",
-  "color": "#d6a878",
+  "color": "#bf9a62",
   "wikipedia": "https://en.wikipedia.org/wiki/Chamba_State",
   "wikidata": "Q1060520",
   "summary": "Hill state of the upper Ravi valley.",
@@ -98,9 +98,10 @@
       "begin_change": "unknown",
       "end_change": "unknown",
       "confidence": "medium",
-      "note": "Part of Lahaul came under Chamba; when is not recorded. The upper Ravi valley, with some hold over Lahaul.",
+      "note": "Part of Lahaul came under Chamba; when is not recorded. The upper Ravi valley, with some hold over Lahaul. (Imperial Gazetteer vol. 10 p.130)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

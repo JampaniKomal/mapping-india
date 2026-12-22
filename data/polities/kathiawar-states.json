@@ -1,0 +1,74 @@
+{
+  "id": "kathiawar-states",
+  "name": "Small states of Kathiawar",
+  "short_name": "Kathiawar states",
+  "color": "#7f6236",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kathiawar_Agency",
+  "wikidata": "Q1139314",
+  "summary": "The many small chiefs between the larger states of Kathiawar, drawn as one.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "Engagements of 1807; an Agency from 1822. (Imperial Gazetteer vol. 15 p.164)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1730,
+      "to": 1761,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Lakhtar, Sayla, Chuda, Muli, Bajana and others: small chiefs of the north-east, each on its own.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "lakhtar"
+    },
+    {
+      "from": 1761,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "The Kathi chiefs around Jetpur and Jasdan and the Gohel house of Vala are drawn with them from here. In 1909 the Kathiawar Agency counted 193 separate states, most of them tiny. (Imperial Gazetteer vol. 15 p.164)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "vala lakhtar jetpur"
+    }
+  ]
+}

@@ -11,21 +11,40 @@
       "name": "Tranquebar",
       "coordinates": [79.85, 11.03],
       "from": 1620,
+      "to": 1808
+    },
+    {
+      "name": "Tranquebar",
+      "coordinates": [79.85, 11.03],
+      "from": 1815,
       "to": 1845
     }
   ],
   "territories": [
     {
       "from": 1620,
-      "to": 1845,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1808,
+      "date_precision": "exact",
       "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Nayak of Thanjavur let the Danes settle at Tranquebar in 1620. Serampore near Calcutta, from 1755, is too small to draw. (Imperial Gazetteer vol. 2 p.464)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tranquebar"
+    },
+    {
+      "from": 1815,
+      "to": 1845,
+      "date_precision": "circa",
+      "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "The Nayak of Thanjavur let the Danes settle at Tranquebar in 1620. Serampore near Calcutta, from 1755, is too small to draw. Denmark sold both to the Company in 1845. (Imperial Gazetteer vol. 2 p.464)",
+      "note": "Given back at the peace. Denmark sells it, with Serampore, to the Company in 1845. (Imperial Gazetteer vol. 2 pp.464-465)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

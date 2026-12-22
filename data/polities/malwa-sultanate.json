@@ -98,13 +98,10 @@
     },
     {
       "from": 1436,
-      "to": 1467,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1446,
+      "date_precision": "exact",
       "begin_change": "succession",
-      "end_change": "treaty",
+      "end_change": "conquest",
       "name": "Malwa Sultanate (Khalji dynasty)",
       "confidence": "medium",
       "note": "Mahmud Khalji, the strongest sultan of Malwa, fights Mewar, Gujarat, the Bahmanis and Jaunpur. The eastern limit is uncertain. (Imperial Gazetteer vol. 2 p.379-380)",
@@ -115,6 +112,24 @@
       ],
       "status": "draft",
       "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda"
+    },
+    {
+      "from": 1446,
+      "to": 1467,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "name": "Malwa Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Mahmud Khalji puts his son Fidai Khan in charge of Ranthambore and the Hada country. (Cambridge History of India vol. 3, 1928)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1928",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ranthambore jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda"
     },
     {
       "from": 1467,
@@ -131,7 +146,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda betul"
+      "regions": "ranthambore jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda betul"
     },
     {
       "from": 1505,
@@ -141,13 +156,14 @@
       "end_change": "conquest",
       "name": "Malwa Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "The Bundelas take over the country east of Chanderi.",
+      "note": "The Bundelas take over the country east of Chanderi. (for Mandu: Imperial Gazetteer vol. 17 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi saugor damoh hoshangabad harda betul"
+      "regions": "ranthambore jhalawar malwa bhopal-region nimar -burhanpur guna chanderi saugor damoh hoshangabad harda betul"
     },
     {
       "from": 1513,
@@ -157,13 +173,14 @@
       "end_change": "conquest",
       "name": "Malwa Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "Civil war: Medini Rai governs in Mahmud Khalji II's name, and Garha takes the south-east.",
+      "note": "Civil war: Medini Rai governs in Mahmud Khalji II's name, and Garha takes the south-east. (for Ranthambore Fort: Imperial Gazetteer vol. 21 p.235)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jhalawar malwa bhopal-region -bhopal nimar -burhanpur guna chanderi harda"
+      "regions": "ranthambore jhalawar malwa bhopal-region -bhopal nimar -burhanpur guna chanderi harda"
     },
     {
       "from": 1519,
@@ -179,7 +196,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "malwa -mandsaur -neemuch -bhanpura sehore khandwa harda"
+      "regions": "malwa -mandsaur -sitamau -neemuch -bhanpura sehore khandwa harda"
     },
     {
       "from": 1536,
@@ -189,9 +206,10 @@
       "end_change": "conquest",
       "name": "Qadir Shah",
       "confidence": "medium",
-      "note": "A former officer of the sultans, Mallu Khan, took the title Qadir Shah when the Mughals left. Sher Shah removed him in 1542.",
+      "note": "A former officer of the sultans, Mallu Khan, took the title Qadir Shah when the Mughals left. Sher Shah removed him in 1542. (Imperial Gazetteer vol. 17 p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -208,9 +226,10 @@
       "end_change": "conquest",
       "name": "Baz Bahadur",
       "confidence": "medium",
-      "note": "Baz Bahadur, son of the Sur governor, made himself king as Sur rule broke up. Akbar's army beat him in March 1561.",
+      "note": "Baz Bahadur, son of the Sur governor, made himself king as Sur rule broke up. Akbar's army beat him in March 1561. (Imperial Gazetteer vol. 2 p.380)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

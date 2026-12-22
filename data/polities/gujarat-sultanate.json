@@ -66,7 +66,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal somnath wadhwan dhrangadhra north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+      "regions": "bhinmal somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1407,
@@ -75,14 +75,14 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Zafar Khan is crowned as Muzaffar Shah in 1407. His grandson Ahmad Shah founds Ahmedabad in 1411. (Imperial Gazetteer vol. 2 p.376; vol. 8 Bombay)",
+      "note": "Zafar Khan is crowned as Muzaffar Shah in 1407. His grandson Ahmad Shah founds Ahmedabad in 1411. (Imperial Gazetteer vol. 2 p.376; vol. 8 Bombay) The island of Diu was occupied in 1402. (Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal somnath wadhwan dhrangadhra north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+      "regions": "bhinmal somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner diu north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1414,
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal somnath bhavnagar palitana wadhwan dhrangadhra morvi north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+      "regions": "bhinmal kathiawar -okhamandal -nawanagar -porbandar -junagadh -amreli -rajkot -dhrol -gondal -jetpur north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1472,
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal kathiawar north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+      "regions": "bhinmal kathiawar north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1484,
@@ -130,7 +130,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal kathiawar north-gujarat -idar central-gujarat rewa-kantha lata -dharampur bassein thana bombay"
+      "regions": "bhinmal kathiawar north-gujarat -danta -idar -malpur central-gujarat rewa-kantha -sunth lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1520,
@@ -149,7 +149,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal kathiawar north-gujarat central-gujarat rewa-kantha lata -dharampur bassein thana bombay"
+      "regions": "bhinmal kathiawar north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1531,
@@ -168,7 +168,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "bhinmal kathiawar north-gujarat central-gujarat rewa-kantha lata -dharampur malwa -mandsaur -neemuch -bhanpura sehore khandwa harda bassein thana bombay"
+      "regions": "bhinmal kathiawar north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda malwa -mandsaur -sitamau -neemuch -bhanpura sehore khandwa harda bassein thana salsette bombay"
     },
     {
       "from": 1532,
@@ -180,13 +180,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "He took Raisen in 1532 and then Ranthambore and Ajmer from Mewar. This is the widest reach of Gujarat.",
+      "note": "He took Raisen in 1532 and then Ranthambore and Ajmer from Mewar. This is the widest reach of Gujarat. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal ranthambore ajmer kishangarh jhalawar kathiawar north-gujarat central-gujarat rewa-kantha lata -dharampur malwa bhopal-region -bhopal khandwa sheopur harda bassein thana bombay"
+      "regions": "bhinmal ranthambore ajmer kishangarh jhalawar kathiawar north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda malwa bhopal-region -bhopal khandwa sheopur harda bassein thana salsette bombay"
     },
     {
       "from": 1535,
@@ -195,13 +196,14 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Humayun overran the mainland in 1535. Bahadur Shah kept the peninsula and gave Bassein and Diu to the Portuguese in return for help.",
+      "note": "Humayun overran the mainland in 1535. Bahadur Shah kept the peninsula and gave Bassein and Diu to the Portuguese in return for help. (Imperial Gazetteer vol. 17 p.104; Imperial Gazetteer vol. 2 p.380)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -diu"
+      "regions": "kathiawar -dhandhuka -diu"
     },
     {
       "from": 1536,
@@ -213,13 +215,14 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Bahadur Shah recovered Gujarat in 1536 but not Malwa. He was killed off Diu in 1537.",
+      "note": "Bahadur Shah recovered Gujarat in 1536 but not Malwa. He was killed off Diu in 1537. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -diu north-gujarat central-gujarat rewa-kantha lata -dharampur"
+      "regions": "kathiawar -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda"
     },
     {
       "from": 1540,
@@ -231,13 +234,14 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nawanagar was founded in 1540 by Jam Rawal, who came from Kutch.",
+      "note": "Nawanagar was founded in 1540 by Jam Rawal, who came from Kutch. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -nawanagar -diu north-gujarat central-gujarat rewa-kantha lata -dharampur"
+      "regions": "kathiawar -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda"
     },
     {
       "from": 1559,
@@ -253,7 +257,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kathiawar -nawanagar -diu north-gujarat central-gujarat rewa-kantha lata -dharampur -daman"
+      "regions": "kathiawar -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda -daman"
     },
     {
       "from": 1573,
@@ -265,14 +269,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Sorath (Ghori nobles of Junagadh)",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "The mainland was Mughal from 1573. Amin Khan Ghori and his son kept Sorath until 1591-92, and sheltered the last sultan, Muzaffar Shah.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal -nawanagar -wadhwan -dhrangadhra -morvi -diu"
+      "regions": "porbandar junagadh somnath amreli bhavnagar palitana vala rajkot gondal jetpur"
     }
   ]
 }

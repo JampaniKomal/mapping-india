@@ -14,7 +14,8 @@ function fakeSite({ dataKB = 10, notesKB = 10, appKB = 10 } = {}) {
   const blob = (kb) => randomBytes(kb * 1024).toString("latin1");
   writeFileSync(
     join(dir, "index.html"),
-    `<link rel="stylesheet" href="./fonts/fonts.css" >
+    `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E">
+<link rel="stylesheet" href="./fonts/fonts.css" >
 <script type="module" crossorigin src="./assets/index-a.js"></script>
 <link rel="modulepreload" crossorigin href="./assets/maplibre-b.js">
 <link rel="stylesheet" crossorigin href="./assets/maplibre-c.css">

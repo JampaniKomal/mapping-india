@@ -21,9 +21,10 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "confidence": "medium",
-      "note": "The khan of Kalat let a fugitive prince of Muscat have Gwadar; he became sultan and kept it. Only this possession is drawn. It stayed Omani until 1958.",
+      "note": "The khan of Kalat let a fugitive prince of Muscat have Gwadar; he became sultan and kept it. Only this possession is drawn. It stayed Omani until 1958. (Imperial Gazetteer vol. 14 p.299)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

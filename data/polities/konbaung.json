@@ -52,9 +52,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Alaungpaya, a village headman, rises after the fall of the old Burmese kingdom of Ava.",
+      "note": "Alaungpaya, a village headman, rises after the fall of the old Burmese kingdom of Ava. (Imperial Gazetteer vol. 21 p.214)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -67,9 +68,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Alaungpaya takes Pegu and unites the Irrawaddy valley.",
+      "note": "Alaungpaya takes Pegu and unites the Irrawaddy valley. (for Pegu: Phayre 1883 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "phayre1883",
         "wikipedia"
       ],
       "status": "draft",
@@ -82,9 +84,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Arakan conquered at the turn of 1784-85; many Arakanese flee into Bengal.",
+      "note": "Arakan conquered at the turn of 1784-85 (older books say 1784); many Arakanese flee into Bengal. (for Arakan: Imperial Gazetteer vol. 9 p.123)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -145,7 +148,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "By the treaty of Yandabo, 24 February 1826, Burma gives up Assam, Manipur, Arakan and Tenasserim. (Imperial Gazetteer vol. 2 p.498)",
+      "note": "By the treaty of Yandabo, 24 February 1826, Burma gives up Assam, Manipur, Arakan and Tenasserim. (Imperial Gazetteer vol. 2 p.497)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",
@@ -153,7 +156,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "upper-burma shan -karenni lower-burma -tavoy -mergui"
+      "regions": "upper-burma shan -karenni lower-burma -moulmein -tavoy -mergui"
     },
     {
       "from": 1853,

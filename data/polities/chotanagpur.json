@@ -78,9 +78,10 @@
       "begin_change": "founding",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Family tradition goes back much further, but their history is only clear from the 15th century. The Mughals counted the Ranchi plateau with Bihar from 1615, and governors marched in for tribute, but the family ruled on. Under the Company from 1771, first as a tributary.",
+      "note": "Family tradition goes back much further, but their history is only clear from the 15th century. The Mughals counted the Ranchi plateau with Bihar from 1615, and governors marched in for tribute, but the family ruled on. Under the Company from 1771, first as a tributary. (Imperial Gazetteer vol. 21 p.200)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

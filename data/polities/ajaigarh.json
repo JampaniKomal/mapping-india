@@ -11,7 +11,7 @@
       "overlord": "maratha",
       "relation": "tributary",
       "from": 1765,
-      "to": 1803,
+      "to": 1792,
       "sources": [
         "wikipedia"
       ]
@@ -36,25 +36,51 @@
       ]
     }
   ],
-  "capitals": [],
+  "capitals": [
+    {
+      "name": "Ajaigarh",
+      "coordinates": [80.27, 24.9],
+      "from": 1765,
+      "to": 1792
+    },
+    {
+      "name": "Ajaigarh",
+      "coordinates": [80.27, 24.9],
+      "from": 1809,
+      "to": 1948
+    }
+  ],
   "territories": [
     {
       "from": 1765,
-      "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1792,
+      "date_precision": "circa",
       "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Founded by Guman Singh, of Chhatrasal's family. Ali Bahadur of Banda held it from 1793 to 1802. One of the smaller states; its land is approximate. Drawn with other small states of Bundelkhand.",
+      "note": "Guman Singh gets Banda with the fort of Ajaigarh in a family settlement of 1764-65. (Imperial Gazetteer vol. 5 p.129, vol. 10 p.177)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banda ajaigarh"
+    },
+    {
+      "from": 1804,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "The country is in the hands of the freebooter Lachhman Daowa until the British take the fort in 1809 and give it to Bakht Singh, who had a first grant in 1807. Area in 1909: 771 square miles. (Imperial Gazetteer vol. 5 pp.129-130)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kalinjar"
+      "regions": "ajaigarh"
     }
   ]
 }

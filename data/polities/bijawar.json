@@ -1,0 +1,65 @@
+{
+  "id": "bijawar",
+  "name": "Bijawar State",
+  "short_name": "Bijawar",
+  "color": "#c98f3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bijawar_State",
+  "wikidata": "Q7905915",
+  "summary": "Bundela Rajput state in the hills south of Chhatarpur.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1793,
+      "to": 1804,
+      "note": "Ali Bahadur's side gives the state back to Kesri Singh. (Imperial Gazetteer vol. 8 p.189)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1811,
+      "to": 1858,
+      "note": "Grant of 1811. (Imperial Gazetteer vol. 8 p.189)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bijawar",
+      "coordinates": [79.49, 24.65],
+      "from": 1769,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1769,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "high",
+      "note": "Guman Singh gives Bijawar to his uncle Bir Singh Deo, who widens it by force of arms and is killed fighting Ali Bahadur in 1793. Area in 1909: 973 square miles. (Imperial Gazetteer vol. 8 pp.188-189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bijawar"
+    }
+  ]
+}

@@ -49,14 +49,14 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "collapse",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Shivakara I conquers Kongoda. The land runs from Ganjam to the Midnapore coast.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ganjam utkala mayurbhanj keonjhar dhenkanal angul nayagarh midnapore tamluk"
+      "regions": "ganjam utkala mayurbhanj keonjhar dhenkanal talcher angul nayagarh khandpara daspalla midnapore tamluk"
     },
     {
       "from": 895,
@@ -71,7 +71,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ganjam utkala keonjhar dhenkanal nayagarh"
+      "regions": "ganjam utkala keonjhar dhenkanal nayagarh khandpara daspalla"
     }
   ]
 }

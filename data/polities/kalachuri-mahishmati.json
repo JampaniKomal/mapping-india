@@ -36,14 +36,14 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "succession",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Shankaragana holds Ujjain by 597.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach ujjain indore dewas dhar ratlam jhabua ali-rajpur nimar khandesh devagiri jalna nasik junnar sangamner north-konkan"
+      "regions": "lata -broach ujjain indore dewas dhar ratlam sailana jhabua ali-rajpur nimar khandesh devagiri jalna nasik junnar sangamner north-konkan"
     },
     {
       "from": 600,
@@ -51,14 +51,14 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Buddharaja issues a grant from Vidisha in 608.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach ujjain indore dewas dhar ratlam shajapur jhabua ali-rajpur bhopal-region nimar khandesh devagiri jalna nasik junnar sangamner north-konkan"
+      "regions": "lata -broach ujjain indore dewas dhar ratlam sailana shajapur jhabua ali-rajpur bhopal-region nimar khandesh devagiri jalna nasik junnar sangamner north-konkan"
     },
     {
       "from": 612,

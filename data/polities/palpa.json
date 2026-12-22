@@ -24,9 +24,10 @@
       },
       "end_change": "succession",
       "confidence": "medium",
-      "note": "The first ruler with firm dates is Mukunda Sen (1518-53), who led the hill states of the Gandaki country and raided the Kathmandu valley in 1524. Those smaller states are drawn with it.",
+      "note": "The first ruler with firm dates is Mukunda Sen (1518-53), who led the hill states of the Gandaki country and raided the Kathmandu valley in 1524. Those smaller states are drawn with it. (Hamilton 1819 p.170)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",
@@ -39,9 +40,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "After Mukunda Sen the country broke into about two dozen small states, drawn as one. Kaski was among them. Palpa, Kaski, Parbat, Pyuthan and others, each a few valleys wide, drawn together.",
+      "note": "After Mukunda Sen the country broke into about two dozen small states, drawn as one. Kaski was among them. Palpa, Kaski, Parbat, Pyuthan and others, each a few valleys wide, drawn together. (Hamilton 1819 p.239)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",
@@ -54,9 +56,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The other kingdoms are annexed by Nepal; Palpa stays its ally for some years, then is absorbed.",
+      "note": "The other kingdoms are annexed by Nepal; Palpa stays its ally for some years, then is absorbed. (Hamilton 1819 p.174)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",

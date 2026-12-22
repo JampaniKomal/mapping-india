@@ -1,0 +1,67 @@
+{
+  "id": "baoni",
+  "name": "Baoni State",
+  "short_name": "Baoni",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baoni_State",
+  "wikidata": "Q807069",
+  "summary": "State of 52 villages near Kalpi under descendants of the first Nizam.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1784,
+      "to": 1804,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1806,
+      "to": 1858,
+      "note": "The grant is recognised in 1806. (Imperial Gazetteer vol. 6 p.414)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kadaura",
+      "coordinates": [79.84, 25.98],
+      "from": 1784,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1784,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Ghazi-ud-din, once chief minister at Delhi and a grandson of the first Nizam, receives 52 villages from the Peshwa. Area in 1909: 122 square miles. (Imperial Gazetteer vol. 6 pp.413-414)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baoni"
+    }
+  ]
+}

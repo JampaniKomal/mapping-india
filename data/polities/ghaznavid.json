@@ -79,15 +79,16 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Laghman and the upper Kabul valley taken from Jayapala of the Hindu Shahis. (Schwartzberg 1978 p.189; Oxford History 1923 p.189-190)",
+      "note": "Laghman, the upper Kabul valley and Peshawar are taken from Jayapala of the Hindu Shahis, in 988 by the Gazetteer or about 991 by the Oxford History. (Imperial Gazetteer vol. 20 p.114; Oxford History 1923 p.189-190)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "schwartzberg1978",
         "oxford1923",
+        "igi1909",
+        "schwartzberg1978",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region"
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region peshawar"
     },
     {
       "from": 994,
@@ -96,13 +97,14 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Khurasan was added in 994. Mahmud became ruler in 998 and was independent of the Samanids from 999. He held the Afghan highlands, Herat, Khurasan and Balkh; his lands farther west lie outside this map.",
+      "note": "Khurasan was added in 994. Mahmud became ruler in 998 and was independent of the Samanids from 999. He held the Afghan highlands, Herat, Khurasan and Balkh; his lands farther west lie outside this map. (for Ghazni: Imperial Gazetteer vol. 12 p.232)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region khurasan balkh-region tokharistan -khuttal"
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region khurasan balkh-region tokharistan -khuttal peshawar"
     },
     {
       "from": 1002,
@@ -111,7 +113,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Peshawar and the land west of the Indus, after Mahmud defeated Jayapala in November 1001. Sistan was taken in 1002. (Oxford History 1923 p.191)",
+      "note": "The land west of the Indus, after Mahmud defeated Jayapala in November 1001. Sistan was taken in 1002. (Oxford History 1923 p.191)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",
@@ -143,9 +145,11 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "The Salt Range after the fall of Nandana in 1014. The Shahi kings still held the land east of the Jhelum.",
+      "note": "The Salt Range after the fall of Nandana in 1014. The Shahi kings still held the land east of the Jhelum. (for Ghazni: Imperial Gazetteer vol. 2 p.353; for Nandana: Cambridge History vol. 3 p.17)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -194,9 +198,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Herat, Khurasan and Balkh go to the Seljuks after the battle of Dandanaqan. Hansi and Thanesar, taken in 1037, were lost again in 1043. From 1117 the sultans were under Seljuk overlordship.",
+      "note": "Herat, Khurasan and Balkh go to the Seljuks after the battle of Dandanaqan. Hansi and Thanesar, taken in 1037, were lost again in 1043. From 1117 the sultans were under Seljuk overlordship. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -209,9 +214,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The land beyond the Sutlej goes to the Chahamanas of Ajmer about this time. Ghazni itself had been burnt by the Ghurids in 1151.",
+      "note": "The land beyond the Sutlej goes to the Chahamanas of Ajmer about this time. Ghazni itself had been burnt by the Ghurids in 1151. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

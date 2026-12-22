@@ -2,7 +2,7 @@
   "id": "bonai",
   "name": "Bonai State",
   "short_name": "Bonai",
-  "color": "#c2a24e",
+  "color": "#7f6236",
   "wikipedia": "https://en.wikipedia.org/wiki/Bonai_State",
   "wikidata": "Q892061",
   "summary": "Small forest state on the Brahmani.",
@@ -27,7 +27,14 @@
       ]
     }
   ],
-  "capitals": [],
+  "capitals": [
+    {
+      "name": "Bonaigarh",
+      "coordinates": [84.96, 21.82],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
   "territories": [
     {
       "from": 1818,

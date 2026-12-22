@@ -33,9 +33,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Murari Rao Ghorpade, who had held Trichinopoly for the Marathas from 1741 to 1743, rules here until Haidar Ali takes the fort in 1776.",
+      "note": "Murari Rao Ghorpade, who had held Trichinopoly for the Marathas from 1741 to 1743, rules here until Haidar Ali takes the fort in 1776. (Imperial Gazetteer vol. 12 p.328)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

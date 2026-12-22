@@ -10,7 +10,7 @@
     {
       "overlord": "hyderabad",
       "relation": "vassal",
-      "from": 1723,
+      "from": 1724,
       "to": 1737,
       "sources": [
         "wikipedia"
@@ -62,9 +62,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Dost Mohammad Khan, a soldier of fortune in Mughal service, builds a state between 1709 and 1723 and makes Bhopal his seat.",
+      "note": "Dost Mohammad Khan, a soldier of fortune in Mughal service, builds a state between 1709 and 1723 and makes Bhopal his seat. (for Bhopal: Imperial Gazetteer vol. 8 p.128)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

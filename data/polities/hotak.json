@@ -22,9 +22,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mirwais Hotak expels the Safavid governor. His son took Isfahan in 1722, but Nadir drove the Hotaks out of Iran in 1729 and took Kandahar in 1738. Only the lands around Kandahar are drawn.",
+      "note": "Mirwais Hotak expels the Safavid governor. His son took Isfahan in 1722, but Nadir drove the Hotaks out of Iran in 1729 and took Kandahar in 1738. Only the lands around Kandahar are drawn. (Imperial Gazetteer vol. 14 p.376; Imperial Gazetteer vol. 5 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

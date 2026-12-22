@@ -48,7 +48,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna poona phaltan pandharpur sholapur karmala south-maratha -kolhapur -belgaum -savanur -gadag gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool adoni gooty bellary-region"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum -savanur -gadag gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region"
     },
     {
       "from": 977,
@@ -64,7 +64,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna poona phaltan pandharpur sholapur karmala south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool adoni gooty bellary-region banavasi-region chikmagalur"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region banavasi-region chikmagalur"
     },
     {
       "from": 998,
@@ -80,7 +80,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna poona phaltan pandharpur sholapur karmala south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool adoni gooty penukonda bellary-region nolambavadi banavasi-region chikmagalur"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary-region nolambavadi banavasi-region chikmagalur"
     },
     {
       "from": 1026,
@@ -100,7 +100,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna poona phaltan pandharpur sholapur karmala jath dharwar gadag badami bijapur gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary-region nolambavadi"
     },
     {
       "from": 1117,
@@ -109,13 +109,15 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Vengi taken from the Cholas about 1118 and held for some fifteen years.",
+      "note": "Vengi taken from the Cholas about 1118 and held for some fifteen years. (for Basavakalyan: Imperial Gazetteer vol. 2 p.336; Oxford History 1923 p.202)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna poona phaltan pandharpur sholapur karmala jath dharwar gadag badami bijapur gulbarga-region raichur-doab telangana -asifabad -elgandal -ramgir -warangal golugonda vengi palnad kurnool cumbum adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab telangana -asifabad -elgandal -ramgir -warangal golugonda vengi palnad kurnool banganapalle cumbum adoni gooty penukonda bellary-region nolambavadi"
     },
     {
       "from": 1133,
@@ -131,7 +133,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna poona phaltan pandharpur sholapur karmala jath dharwar gadag badami bijapur gulbarga-region raichur-doab golconda medak indur adilabad nalgonda panagal nagarkurnool kurnool adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab golconda medak indur adilabad nalgonda panagal nagarkurnool kurnool banganapalle adoni gooty penukonda bellary-region nolambavadi"
     },
     {
       "from": 1157,
@@ -164,7 +166,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan pandharpur sholapur jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary vijayanagara"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary-region -harpanahalli"
     }
   ]
 }

@@ -34,9 +34,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shams al-Din Kart and his successors at Herat, vassals of the Mongol Ilkhans of Persia from the 1260s to 1335 and then independent, until Timur takes Herat in 1381.",
+      "note": "Shams al-Din Kart and his successors at Herat, vassals of the Mongol Ilkhans of Persia from the 1260s to 1335 and then independent, until Timur takes Herat in 1381. (for Herat: Sykes 1915 vol. 2 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",

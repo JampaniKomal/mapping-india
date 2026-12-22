@@ -30,7 +30,7 @@
   <h3>Borders are approximate</h3>
   <p>
     Before modern surveys, most frontiers were zones, not lines, and much of what we know comes from inscriptions, coins
-    and chronicles. Every shape is a reconstruction. It is made of whole historical districts, 817 in all, so no line here
+    and chronicles. Every shape is a reconstruction. It is made of whole historical districts, 860 in all, so no line here
     is finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians.
     Empty land means no state is known to have held it, or that the frontier was not defined at the time.
   </p>
@@ -47,9 +47,9 @@
   </p>
   <h3>Sources and corrections</h3>
   <p>
-    Every border lists the sources it was drawn from. This is a first version: about four in ten borders rest on English
-    Wikipedia alone, the others also on older reference works, such as the Imperial Gazetteer of India (1907-1909). A
-    border stays marked "draft" until a person has checked it against its sources, and so far all of them are drafts. The
+    Every border lists the sources it was drawn from. This is a first version: about one in six borders rests on English
+    Wikipedia alone and is drawn paler, as low confidence; the others also rest on older reference works, such as the
+    Imperial Gazetteer of India (1907-1909). A border stays marked "draft" until a person has checked it against its sources, and so far all of them are drafts. The
     weakest parts are listed
     <a href="https://github.com/{REPO}/blob/main/docs/WEAK_SPOTS.md" target="_blank" rel="noopener">on GitHub</a>.
   </p>

@@ -28,9 +28,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Baliraja, who married the last Khasa king's daughter, rules from about 1404. About twenty-two small states (Baisi) followed the old Khasa kingdom, led by the Kalyal kings of Jumla, and are drawn as one. Nepal annexed Jumla in 1789.",
+      "note": "Baliraja, who married the last Khasa king's daughter, rules from about 1404. About twenty-two small states (Baisi) followed the old Khasa kingdom, led by the Kalyal kings of Jumla, and are drawn as one. Nepal annexed Jumla in 1789. (Hamilton 1819 p.239)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",

@@ -94,9 +94,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gangavadi (southern Karnataka) and the upper Kongu country.",
+      "note": "Gangavadi (southern Karnataka) and the upper Kongu country. (for Gangavadi: Imperial Gazetteer vol. 18 pp.169-170)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -160,9 +161,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kolar goes to the Banas, who beat the Gangas and Nolambas at Soremati about 874.",
+      "note": "Kolar goes to the Banas, who beat the Gangas and Nolambas at Soremati about 874. (for Talakadu: Imperial Gazetteer vol. 2 p.330)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -175,9 +177,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A Ganga prince, Prithvipati II, receives the Bana title and country from Parantaka I of the Cholas.",
+      "note": "A Ganga prince, Prithvipati II, receives the Bana title and country from Parantaka I of the Cholas. (for Talakadu: Imperial Gazetteer vol. 2 p.330)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

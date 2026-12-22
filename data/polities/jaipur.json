@@ -2,7 +2,7 @@
   "id": "jaipur",
   "name": "Jaipur (Amber)",
   "short_name": "Jaipur",
-  "color": "#dcc199",
+  "color": "#e9d3a0",
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Amber",
   "wikidata": "Q6124144",
   "summary": "Kachwaha kingdom of Amber, whose rajas were among the first to join Akbar.",
@@ -133,9 +133,10 @@
       "end_change": "unknown",
       "short_name": "Amber",
       "confidence": "low",
-      "note": "Grows a little after Delhi's collapse.",
+      "note": "Grows a little after Delhi's collapse. (for Amber: Imperial Gazetteer vol. 13 p.385)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -149,13 +150,14 @@
       "end_change": "conquest",
       "short_name": "Amber",
       "confidence": "low",
-      "note": "Raja Prithviraj (1503-27) held the Kachwaha lands around Amber and the salt lake of Sambhar. Shekhawati, held by a younger branch since Rao Shekha (1445-88), is drawn with them.",
+      "note": "Raja Prithviraj (1503-27) held the Kachwaha lands around Amber and the salt lake of Sambhar. Shekhawati, held by a younger branch since Rao Shekha (1445-88), is drawn with them. (for Amber: Imperial Gazetteer vol. 13 p.385)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dhundhar -tonk -ranthambore sambhar"
+      "regions": "loharu dhundhar -tonk -ranthambore sambhar"
     },
     {
       "from": 1535,
@@ -172,7 +174,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "dhundhar -tonk -ranthambore"
+      "regions": "loharu dhundhar -tonk -ranthambore"
     },
     {
       "from": 1708,
@@ -189,7 +191,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dhundhar -tonk -ranthambore sambhar"
+      "regions": "loharu dhundhar -tonk -ranthambore sambhar"
     },
     {
       "from": 1729,
@@ -201,10 +203,11 @@
       "note": "Sawai Jai Singh II's son Madho Singh receives Rampura in Malwa from his uncle, the Rana of Mewar. (Imperial Gazetteer vol. 8 on Bhanpura)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dhundhar -tonk -ranthambore sambhar bhanpura"
+      "regions": "loharu dhundhar -tonk -ranthambore sambhar bhanpura"
     },
     {
       "from": 1740,
@@ -220,7 +223,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "narnaul dhundhar -ranthambore sambhar bhanpura"
+      "regions": "narnaul loharu dhundhar -ranthambore sambhar bhanpura"
     },
     {
       "from": 1754,
@@ -236,7 +239,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "narnaul dhundhar -ranthambore sambhar"
+      "regions": "narnaul loharu dhundhar -ranthambore sambhar"
     },
     {
       "from": 1765,
@@ -251,16 +254,32 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "narnaul dhundhar sambhar"
+      "regions": "narnaul loharu dhundhar sambhar"
     },
     {
       "from": 1785,
-      "to": 1806,
+      "to": 1803,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "treaty",
       "confidence": "low",
       "note": "Narnaul passes to Sindhia.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "loharu dhundhar sambhar"
+    },
+    {
+      "from": 1803,
+      "to": 1806,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Loharu is given to Ahmad Bakhsh Khan. (Imperial Gazetteer vol. 16 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

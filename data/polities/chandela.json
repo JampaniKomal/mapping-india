@@ -55,7 +55,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mahoba khajuraho panna"
+      "regions": "mahoba charkhari khajuraho bijawar panna"
     },
     {
       "from": 925,
@@ -71,7 +71,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mahoba banda kalinjar khajuraho panna"
+      "regions": "bundelkhand -datia -jhansi -samthar -orchha -lalitpur -kalpi -baoni"
     },
     {
       "from": 950,
@@ -103,7 +103,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "datia jhansi orchha lalitpur"
+      "regions": "datia jhansi samthar orchha lalitpur"
     },
     {
       "from": 1070,
@@ -134,7 +134,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bundelkhand rewa satna saugor damoh"
+      "regions": "bundelkhand rewa satna maihar nagod saugor damoh"
     },
     {
       "from": 1158,
@@ -166,7 +166,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bundelkhand -kalpi saugor damoh"
+      "regions": "bundelkhand -kalpi -baoni saugor damoh"
     },
     {
       "from": 1212,
@@ -181,7 +181,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bundelkhand -kalpi rewa satna saugor damoh katni"
+      "regions": "bundelkhand -kalpi -baoni rewa satna maihar nagod saugor damoh katni"
     },
     {
       "from": 1250,
@@ -197,7 +197,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bundelkhand -kalpi saugor damoh katni"
+      "regions": "bundelkhand -kalpi -baoni saugor damoh katni"
     },
     {
       "from": 1299,
@@ -205,14 +205,14 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "The north-west goes to Delhi. Hammiravarman's last inscription is of 1308; the next year a record near Damoh names the sultan of Delhi instead.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bundelkhand -datia -jhansi -kalpi saugor damoh katni"
+      "regions": "bundelkhand -datia -jhansi -samthar -kalpi -baoni saugor damoh katni"
     },
     {
       "from": 1309,
@@ -231,7 +231,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kalinjar khajuraho panna"
+      "regions": "kalinjar baraundha ajaigarh khajuraho bijawar panna"
     }
   ]
 }

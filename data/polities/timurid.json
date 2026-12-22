@@ -22,9 +22,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Timur takes Herat in 1381. The heart of his empire, around Samarkand, lies outside this map.",
+      "note": "Timur takes Herat in 1381. The heart of his empire, around Samarkand, lies outside this map. (Sykes 1915 vol. 2 p.202)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",
@@ -37,9 +38,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Kandahar taken in 1383. Timur's grandson Pir Muhammad governed Kabul, Ghazni and Kandahar; the hold on the valleys down to the Indus was loose.",
+      "note": "Kandahar taken in 1383. Timur's grandson Pir Muhammad governed Kabul, Ghazni and Kandahar; the hold on the valleys down to the Indus was loose. (Imperial Gazetteer vol. 14 p.375; Imperial Gazetteer vol. 5 p.36; the Gazetteer gives 1389 for Kandahar)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -53,9 +55,10 @@
       "end_change": "independence",
       "name": "Timurid princes (Herat and Kabul)",
       "confidence": "medium",
-      "note": "After Abu Sa'id's death two branches rule separately: Husayn Bayqara at Herat and Ulugh Beg II at Kabul and Ghazni. The Peshawar valley is left to Pashtun tribes.",
+      "note": "After Abu Sa'id's death two branches rule separately: Husayn Bayqara at Herat and Ulugh Beg II at Kabul and Ghazni. The Peshawar valley is left to Pashtun tribes. (Imperial Gazetteer vol. 5 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -69,9 +72,10 @@
       "end_change": "conquest",
       "name": "Timurid princes (Herat and Kabul)",
       "confidence": "medium",
-      "note": "Kandahar passes to the Arghun governor, who soon acts on his own.",
+      "note": "Kandahar passes to the Arghun governor, who soon acts on his own. (Imperial Gazetteer vol. 14 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -85,9 +89,10 @@
       "end_change": "conquest",
       "name": "Timurid princes (Herat)",
       "confidence": "medium",
-      "note": "Kabul is lost after Ulugh Beg II's death (1502), and the Uzbeks take Herat in 1507.",
+      "note": "Kabul is lost after Ulugh Beg II's death (1502), and the Uzbeks take Herat in 1507. (Sykes 1915 vol. 2 p.222)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",

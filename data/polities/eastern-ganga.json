@@ -65,9 +65,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Ganjam falls to them as the Bhauma-Karas disappear.",
+      "note": "Ganjam falls to them as the Bhauma-Karas disappear. (for Mukhalingam: Smith 1914 p.475)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -128,7 +129,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Anangabhima III takes the upper Mahanadi from the Kalachuris of Ratnapura.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -144,9 +145,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Narasimha I defeats the governor of Bengal in 1243-44 and holds south-west Bengal. He built the Sun temple at Konark.",
+      "note": "Narasimha I defeats the governor of Bengal in 1243-44 and holds south-west Bengal. He built the Sun temple at Konark. (Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -162,9 +164,10 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "South-west Bengal goes back to Delhi's governors. From the mouth of the Hooghly to the hills north of the Godavari, with the chiefs of the interior under it.",
+      "note": "South-west Bengal goes back to Delhi's governors. From the mouth of the Hooghly to the hills north of the Godavari, with the chiefs of the interior under it. (Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -28,9 +28,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Five Barakzai brothers take Kandahar as the Durrani empire breaks up.",
+      "note": "Five Barakzai brothers take Kandahar as the Durrani empire breaks up. (Imperial Gazetteer vol. 5 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -43,9 +44,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The brothers return after the British leave; Dost Mohammad of Kabul takes the city in 1855 (1856 in some accounts).",
+      "note": "The brothers return after the British leave; Dost Mohammad of Kabul takes the city in 1855 (1856 in some accounts). (Imperial Gazetteer vol. 5 p.39)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

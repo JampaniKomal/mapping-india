@@ -77,9 +77,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kondapalli and Ellore were taken from the Gajapatis in 1531.",
+      "note": "Kondapalli and Ellore were taken from the Gajapatis in 1531. (for Golconda: Imperial Gazetteer vol. 13 p.238; for Warangal: Haig 1907 p.85-86)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -137,7 +139,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema -kurnool -adoni -penukonda kanchipuram pulicat"
+      "regions": "telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema -kurnool -banganapalle -adoni -penukonda kanchipuram pulicat"
     }
   ]
 }

@@ -32,10 +32,11 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "medium",
-      "note": "Ame Pal makes Lo independent about 1380 and builds the walled town. Lo and Dolpo, held by his kin, lay on the salt road from Tibet. Jumla took tribute from them at times; Nepal took over about 1790, and the king of Lo kept his title.",
+      "confidence": "low",
+      "note": "Ame Pal makes Lo independent about 1380 and builds the walled town. Lo and Dolpo, held by his kin, lay on the salt road from Tibet. Jumla took tribute from them at times; Nepal took over about 1790, and the king of Lo kept his title. (Hamilton 1819 p.272 for its raja in 1802)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",

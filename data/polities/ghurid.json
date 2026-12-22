@@ -43,9 +43,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ala al-Din Husayn makes Ghor independent of Ghazni; his capital is Firuzkoh.",
+      "note": "Ala al-Din Husayn makes Ghor independent of Ghazni; his capital is Firuzkoh. (Imperial Gazetteer vol. 5 p.35; Imperial Gazetteer vol. 12 p.234)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -90,9 +91,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Peshawar taken from the Ghaznavids in 1179.",
+      "note": "Peshawar taken from the Ghaznavids in 1179. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -128,7 +130,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind bhatner upper-doab -dehra-dun aligarh"
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu upper-sind bhatner upper-doab -dehra-dun aligarh"
     },
     {
       "from": 1194,
@@ -190,9 +192,10 @@
       "end_change": "conquest",
       "name": "Ghurids of Firuzkoh",
       "confidence": "medium",
-      "note": "After Muhammad of Ghor was killed in 1206 his officers kept India and Ghazni. The family's last rulers held Firuzkoh and Bamiyan until 1215.",
+      "note": "After Muhammad of Ghor was killed in 1206 his officers kept India and Ghazni. The family's last rulers held Firuzkoh and Bamiyan until 1215. (Imperial Gazetteer vol. 12 p.235)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

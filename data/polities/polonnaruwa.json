@@ -38,7 +38,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "collapse",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Vijayabahu I takes Polonnaruwa in 1070 and unites the island.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -87,9 +87,10 @@
       "end_change": "conquest",
       "name": "Kalinga Magha at Polonnaruwa",
       "confidence": "medium",
-      "note": "Magha, from Kalinga, lands with soldiers from Kerala and takes the north; Sinhala kings move to the south-west.",
+      "note": "Magha, from Kalinga, lands with soldiers from Kerala and takes the north; Sinhala kings move to the south-west. (Cambridge History vol. 3 p.559)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

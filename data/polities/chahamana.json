@@ -66,9 +66,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Sapadalaksha, the country between Sambhar and Nagaur.",
+      "note": "Sapadalaksha, the country between Sambhar and Nagaur. (for Sambhar: Imperial Gazetteer vol. 22 p.22)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -103,7 +104,7 @@
         "smith1914"
       ],
       "status": "draft",
-      "regions": "nagaur merta didwana jaipur jhunjhunu sikar tonk ajmer-region"
+      "regions": "loharu nagaur merta didwana jaipur jhunjhunu sikar tonk ajmer-region"
     },
     {
       "from": 1113,
@@ -119,7 +120,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "churu nagaur merta didwana dhundhar -bairat -dausa ajmer-region"
+      "regions": "loharu churu nagaur merta didwana dhundhar -bairat -dausa ajmer-region"
     },
     {
       "from": 1152,
@@ -139,7 +140,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region -jind hissar sirsa bikaner-region -pugal nagaur merta didwana dhundhar -jaipur -dausa alwar ajmer-region bhilwara shahpura bundi"
+      "regions": "sirhind-region -jind hissar sirsa loharu bikaner-region -pugal nagaur merta didwana dhundhar -jaipur -dausa alwar ajmer-region bhilwara shahpura bundi"
     },
     {
       "from": 1192,
@@ -155,7 +156,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nagaur merta didwana dhundhar -jaipur -dausa alwar ajmer-region bundi"
+      "regions": "loharu nagaur merta didwana dhundhar -jaipur -dausa alwar ajmer-region bundi"
     }
   ]
 }

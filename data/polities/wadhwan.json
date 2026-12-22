@@ -49,13 +49,10 @@
     {
       "from": 1730,
       "to": 1948,
-      "date_precision": {
-        "from": "decade",
-        "to": "exact"
-      },
+      "date_precision": "decade",
       "begin_change": "independence",
       "confidence": "low",
-      "note": "An offshoot of Halvad, founded in 1630. One of the smaller states; its land is approximate.",
+      "note": "An offshoot of Halvad, founded in 1630. Area in 1909: 236 square miles. (Imperial Gazetteer vol. 15 p.167)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

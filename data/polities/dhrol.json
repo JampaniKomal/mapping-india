@@ -1,0 +1,76 @@
+{
+  "id": "dhrol",
+  "name": "Dhrol State",
+  "short_name": "Dhrol",
+  "color": "#7f6236",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dhrol_State",
+  "wikidata": "Q18111824",
+  "summary": "Jadeja Rajput state beside Nawanagar.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1730,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "Engagement of 1807. (Imperial Gazetteer vol. 11 p.335)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dhrol",
+      "coordinates": [70.41, 22.57],
+      "from": 1540,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1540,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded by Hardolji, a brother of Jam Rawal, the founder of Nawanagar; drawn from the same year. Area in 1909: 283 square miles. (Imperial Gazetteer vol. 11 p.335)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dhrol"
+    }
+  ]
+}

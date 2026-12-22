@@ -25,7 +25,6 @@ export function buildAtlas({ polities, events, sources, regions: R }) {
   const list = polities.map((p) => p).sort((a, b) => (a.data.id < b.data.id ? -1 : 1));
   const borders = list.flatMap(({ data: p }, state) => p.territories.map((t) => ({ state, t, set: expand(t.regions, R).set })));
   borders.sort((a, b) => a.t.from - b.t.from || a.state - b.state);
-  const pieces = R.districts.map(({ i, km2 }) => ({ i, km2, geometry: outline([i], R) }));
   const labels = new Map(); // the same land often comes back; its label points are worked out once
   const last = new Map(); // where each state's name hung last
   const labelOf = (state, set) => {

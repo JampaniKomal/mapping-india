@@ -62,9 +62,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Herat falls after a long siege.",
+      "note": "Herat falls after a long siege. (Imperial Gazetteer vol. 13 p.115)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -109,9 +110,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Marathas and Sikhs drive the Afghans out of the Punjab for about a year.",
+      "note": "The Marathas and Sikhs drive the Afghans out of the Punjab for about a year. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -140,9 +142,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Sikhs take Sirhind.",
+      "note": "The Sikhs take Sirhind. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -171,9 +174,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ahmad Shah dies; Sikh chiefs hold Multan for eight years.",
+      "note": "Ahmad Shah dies; Sikh chiefs hold Multan for eight years. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -186,9 +190,10 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "Timur Shah, ruling from Kabul, wins back Multan.",
+      "note": "Timur Shah, ruling from Kabul, wins back Multan. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -201,9 +206,10 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Timur Shah dies and his sons fight over the throne; the lands north of the Hindu Kush fall to local rulers.",
+      "note": "Timur Shah dies and his sons fight over the throne; the lands north of the Hindu Kush fall to local rulers. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -216,9 +222,10 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "Attock, the crossing of the Indus, is lost to Ranjit Singh.",
+      "note": "Attock, the crossing of the Indus, is lost to Ranjit Singh. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -263,9 +270,10 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "A puppet king at Kabul until 1823, when the Barakzai brothers rule openly.",
+      "note": "A puppet king at Kabul until 1823, when the Barakzai brothers rule openly. (Imperial Gazetteer vol. 5 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

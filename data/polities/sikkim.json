@@ -65,9 +65,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Phuntsog Namgyal was crowned at Yuksom in 1642. Early Sikkim is said to have reached into Limbuwan and the Chumbi valley.",
+      "note": "Phuntsog Namgyal was crowned at Yuksom in 1642. Early Sikkim is said to have reached into Limbuwan and the Chumbi valley. (Imperial Gazetteer vol. 22 p.367)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

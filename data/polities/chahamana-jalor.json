@@ -34,9 +34,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kirtipala, a prince of Nadol, takes Jalor from the Paramaras.",
+      "note": "Kirtipala, a prince of Nadol, takes Jalor from the Paramaras. (Imperial Gazetteer vol. 14 p.30)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -49,9 +50,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Udayasimha takes Nadol, Bhinmal and Mandore while Delhi is weak.",
+      "note": "Udayasimha takes Nadol, Bhinmal and Mandore while Delhi is weak. (Imperial Gazetteer vol. 14 p.30)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -64,9 +66,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mandore lost to Iltutmish. Udayasimha rules until 1257.",
+      "note": "Mandore lost to Iltutmish. Udayasimha rules until 1257. (Imperial Gazetteer vol. 14 p.30)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -79,9 +82,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Rathores settle at Pali.",
+      "note": "The Rathores settle at Pali. (Imperial Gazetteer vol. 14 p.30)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -97,9 +101,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Samantasimha and then Kanhadadeva rule from Jalor. The army of Delhi crosses their land on the way to Gujarat in 1299, takes Siwana from a neighbour in 1308 and Jalor itself in 1311.",
+      "note": "Samantasimha and then Kanhadadeva rule from Jalor. The army of Delhi crosses their land on the way to Gujarat in 1299, takes Siwana from a neighbour in 1308 and Jalor itself in 1311. (Imperial Gazetteer vol. 14 p.30)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

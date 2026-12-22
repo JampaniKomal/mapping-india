@@ -44,9 +44,10 @@
       "begin_change": "unknown",
       "end_change": "annexation",
       "confidence": "low",
-      "note": "The Paranda country is shown with Ahmadnagar from about now; the true date is earlier or later by some years. Bijapur annexed Bidar in 1619.",
+      "note": "The Paranda country is shown with Ahmadnagar from about now; the true date is earlier or later by some years. Bijapur annexed Bidar in 1619. (for Bidar: Imperial Gazetteer vol. 8 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

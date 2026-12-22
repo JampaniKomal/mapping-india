@@ -15,9 +15,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Divya, an official of the Palas, takes north Bengal; his nephew Bhima loses it to Ramapala. The revolt is dated about 1070-75.",
+      "note": "Divya, an official of the Palas, takes north Bengal; his nephew Bhima loses it to Ramapala. The revolt is dated about 1070-75. (Smith 1914 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

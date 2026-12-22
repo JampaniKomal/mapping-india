@@ -54,9 +54,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Saadatullah Khan, deputy for the south, makes his post hereditary at Arcot.",
+      "note": "Saadatullah Khan, deputy for the south, makes his post hereditary at Arcot. (Imperial Gazetteer vol. 5 p.419)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -165,9 +166,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The country around Madras is granted to the Company as a jagir. From 1768 the nawab himself lives in Madras, close to his bankers.",
+      "note": "The country around Madras is granted to the Company as a jagir. From 1768 the nawab himself lives in Madras, close to his bankers. (Imperial Gazetteer vol. 24 p.29)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -180,9 +182,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The nawab's troops, with British help, take Ramnad and Sivaganga.",
+      "note": "The nawab's troops, with British help, take Ramnad and Sivaganga. (Imperial Gazetteer vol. 23 p.63)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

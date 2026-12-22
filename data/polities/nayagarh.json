@@ -39,13 +39,10 @@
     {
       "from": 1803,
       "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "date_precision": "circa",
       "begin_change": "treaty",
       "confidence": "medium",
-      "note": "British protection from 1803. Its land is approximate; its small neighbours Daspalla, Khandpara and Ranpur are drawn with it.",
+      "note": "British protection from 1803. Area in 1909: 588 square miles. (Imperial Gazetteer vol. 18 p.430)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

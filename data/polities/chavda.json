@@ -43,13 +43,14 @@
       "begin_change": "founding",
       "end_change": "founding",
       "confidence": "low",
-      "note": "Chiefs at Panchasar in later chronicles. The Navsari inscription of 739 lists them among the peoples attacked by an Arab army.",
+      "note": "Chiefs at Panchasar in later chronicles. The Navsari inscription of 739 lists them among the peoples attacked by an Arab army. (for Patan: Imperial Gazetteer vol. 20 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "patan radhanpur"
+      "regions": "patan tharad radhanpur"
     },
     {
       "from": 765,
@@ -64,7 +65,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "wagad patan radhanpur mehsana viramgam"
+      "regions": "wagad dhandhuka patan tharad radhanpur mehsana viramgam"
     }
   ]
 }

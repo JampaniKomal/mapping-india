@@ -25,9 +25,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Raghudev ruled the lands east of the Sankosh. The Mughals beat his son Parikshit in 1612-13 and the Ahoms took the east.",
+      "note": "Raghudev ruled the lands east of the Sankosh. The Mughals beat his son Parikshit in 1612-13 and the Ahoms took the east. (for Koch Hajo: Gait 1906 p.55)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

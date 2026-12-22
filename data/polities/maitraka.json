@@ -51,7 +51,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal kaira cambay"
+      "regions": "kathiawar -okhamandal -dhandhuka kaira cambay"
     },
     {
       "from": 550,
@@ -67,7 +67,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat lunawada"
+      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat lunawada balasinor sunth"
     },
     {
       "from": 612,
@@ -83,7 +83,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat rewa-kantha -rajpipla dhar ratlam jaora jhabua ali-rajpur"
+      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat rewa-kantha -rajpipla dhar ratlam sailana jaora jhabua ali-rajpur"
     },
     {
       "from": 690,
@@ -102,7 +102,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kutch kathiawar idar mehsana central-gujarat rewa-kantha -rajpipla"
+      "regions": "kutch kathiawar danta idar malpur mehsana central-gujarat rewa-kantha -rajpipla"
     },
     {
       "from": 735,
@@ -111,13 +111,15 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Weakened by raids from Arab Sindh. The Saindhavas settle in the west of the peninsula.",
+      "note": "Weakened by raids from Arab Sindh. The Saindhavas settle in the west of the peninsula. (for Valabhi: Smith 1914 p.314; for Vallabhi: Imperial Gazetteer vol. 2 p.312)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal -nawanagar -porbandar -morvi -rajkot ahmedabad viramgam kaira cambay"
+      "regions": "kathiawar -okhamandal -nawanagar -porbandar -morvi -rajkot -dhrol ahmedabad viramgam kaira cambay"
     },
     {
       "from": 765,
@@ -134,7 +136,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal -nawanagar -porbandar -dhrangadhra -morvi -rajkot"
+      "regions": "kathiawar -okhamandal -nawanagar -porbandar -dhandhuka -dhrangadhra -morvi -wankaner -rajkot -dhrol"
     }
   ]
 }

@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Yaqub ibn al-Layth takes over Sistan and its frontier town Bost.",
+      "note": "Yaqub ibn al-Layth takes over Sistan and its frontier town Bost. (Sykes 1915 vol. 2 p.84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",
@@ -67,7 +68,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Reduced to Sistan and Bost after the Samanids take Khurasan. The Samanids end the state in 911-12; a later line returned to Sistan alone.",
       "method": "drawn from the sources' descriptions",
       "sources": [

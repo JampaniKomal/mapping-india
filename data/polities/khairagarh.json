@@ -1,0 +1,66 @@
+{
+  "id": "khairagarh",
+  "name": "Khairagarh State",
+  "short_name": "Khairagarh",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khairagarh_State",
+  "wikidata": "Q11929746",
+  "summary": "Small state on the western edge of Chhattisgarh.",
+  "overlords": [
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1818,
+      "to": 1853,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1853,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Khairagarh",
+      "coordinates": [80.98, 21.42],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "An old chiefship under Nagpur, on its own once Nagpur came under British control. Area in 1909: 931 square miles. (Imperial Gazetteer vol. 15 p.207)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "khairagarh"
+    }
+  ]
+}

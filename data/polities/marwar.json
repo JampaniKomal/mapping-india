@@ -2,7 +2,7 @@
   "id": "marwar",
   "name": "Marwar (Jodhpur)",
   "short_name": "Marwar",
-  "color": "#a97c43",
+  "color": "#a08a55",
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar",
   "wikidata": "Q6207845",
   "summary": "Rathor kingdom of western Rajputana, with its capital at Jodhpur.",
@@ -169,9 +169,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rao Chunda makes Mandore his capital in 1395 and beats off a siege from Gujarat the next year.",
+      "note": "Rao Chunda makes Mandore his capital in 1395 and beats off a siege from Gujarat the next year. (Imperial Gazetteer vol. 14 p.183; Cambridge History vol. 3 p.522)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -183,10 +185,12 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
-      "note": "Chunda takes Nagaur in 1408 and lives there until he is killed in 1428.",
+      "confidence": "low",
+      "note": "Chunda takes Nagaur in 1408 and lives there until he is killed in 1428. (the Imperial Gazetteer, vol. 14 p.183, and the Cambridge History, vol. 3 p.522, put his death in 1408-09)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -199,9 +203,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nagaur is lost. Rao Ranmal rules from Mandore and is also the power behind the young rana of Mewar.",
+      "note": "Nagaur is lost. Rao Ranmal rules from Mandore and is also the power behind the young rana of Mewar. (Imperial Gazetteer vol. 14 p.183; Cambridge History vol. 3 p.523)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -232,9 +238,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Jodha regains Mandore in 1453 and founds Jodhpur in 1459. Rao Ganga (1515-1531) is an ally of Rana Sanga of Mewar. The Rathor lands around Jodhpur, with Merta. Maldeo became ruler in 1532.",
+      "note": "Jodha regains Mandore in 1453 and founds Jodhpur in 1459. Rao Ganga (1515-1531) is an ally of Rana Sanga of Mewar. The Rathor lands around Jodhpur, with Merta. Maldeo became ruler in 1532. (Imperial Gazetteer vol. 14 p.183)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -250,9 +257,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maldeo drove the khan of Nagaur out in 1534 and took Ajmer soon after; Tonk followed by 1539.",
+      "note": "Maldeo drove the khan of Nagaur out in 1534 and took Ajmer soon after; Tonk followed by 1539. (Imperial Gazetteer vol. 14 p.183; Imperial Gazetteer vol. 5 p.141)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -268,9 +276,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Siwana, Jalor and Bhinmal were taken in 1538.",
+      "note": "Siwana, Jalor and Bhinmal were taken in 1538. (Imperial Gazetteer vol. 14 p.183)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -283,9 +292,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maldeo conquered Bikaner in 1542, the widest reach of Marwar.",
+      "note": "Maldeo conquered Bikaner in 1542, the widest reach of Marwar. (Imperial Gazetteer vol. 8 p.205)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -298,9 +308,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "After Sammel (January 1544) Sher Shah held Jodhpur, Ajmer and Nagaur. Maldeo kept the desert forts.",
+      "note": "After Sammel (January 1544) Sher Shah held Jodhpur, Ajmer and Nagaur. Maldeo kept the desert forts. (Imperial Gazetteer vol. 14 p.183)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -313,9 +324,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maldeo won back Jodhpur in July 1545, but not Ajmer or Nagaur.",
+      "note": "Maldeo won back Jodhpur in July 1545, but not Ajmer or Nagaur. (Imperial Gazetteer vol. 14 p.184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -328,9 +340,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Akbar's officers took Merta in 1562 and Jodhpur in 1564. Chandrasen fought on from Siwana until it fell in 1576; he died in 1581.",
+      "note": "Akbar's officers took Merta in 1562 and Jodhpur in 1564. Chandrasen fought on from Siwana until it fell in 1576; he died in 1581. (Imperial Gazetteer vol. 14 p.184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -346,9 +359,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Akbar gave Jodhpur back to Udai Singh in August 1583.",
+      "note": "Akbar gave Jodhpur back to Udai Singh in August 1583. (Imperial Gazetteer vol. 14 p.184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -364,9 +378,10 @@
       "begin_change": "treaty",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Sur Singh was given half of Merta in 1604 and Phalodi in 1613. By his death in 1619 he also held Jalor.",
+      "note": "Sur Singh was given half of Merta in 1604 and Phalodi in 1613. By his death in 1619 he also held Jalor. (Imperial Gazetteer vol. 14 p.184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -379,9 +394,10 @@
       "begin_change": "annexation",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "After Jaswant Singh's death the state was put under Mughal officers. His infant son Ajit Singh was hidden and his nobles, led by Durgadas, fought on. The desert district of Mallani is drawn as the land still held.",
+      "note": "After Jaswant Singh's death the state was put under Mughal officers. His infant son Ajit Singh was hidden and his nobles, led by Durgadas, fought on. The desert district of Mallani is drawn as the land still held. (Imperial Gazetteer vol. 14 p.184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -410,9 +426,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nagaur is Rathor land again, for part of the time as a fief of its own.",
+      "note": "Nagaur is Rathor land again, for part of the time as a fief of its own. (Imperial Gazetteer vol. 14 p.185)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -425,9 +442,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Ajmer, the old Mughal seat in Rajputana, is held until the Marathas take it.",
+      "note": "Ajmer, the old Mughal seat in Rajputana, is held until the Marathas take it. (Imperial Gazetteer vol. 5 p.142)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -440,9 +458,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Ajmer is given up to the Marathas in payment for the murder of Jayappa Sindhia at Nagaur.",
+      "note": "Ajmer is given up to the Marathas in payment for the murder of Jayappa Sindhia at Nagaur. (Imperial Gazetteer vol. 5 p.142)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -471,9 +490,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ajmer is won back for four years while Sindhia is busy in the north.",
+      "note": "Ajmer is won back for four years while Sindhia is busy in the north. (Imperial Gazetteer vol. 5 p.142)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

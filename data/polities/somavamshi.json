@@ -49,7 +49,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "raipur raigarh sirpur sarangarh angul baudh khondmals sambalpur patna-state sonpur kalahandi khariar"
+      "regions": "raipur raigarh sirpur sarangarh talcher angul baudh athmallik khondmals sambalpur patna-state sonpur kalahandi khariar"
     },
     {
       "from": 945,
@@ -73,7 +73,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "The west is lost to the Kalachuris of Ratnapura. The upper and lower Mahanadi, from Sambalpur to the coast. A Chola army passed through in 1021-22.",
       "method": "drawn from the sources' descriptions",
       "sources": [

@@ -32,10 +32,11 @@
       "to": 1948,
       "date_precision": "circa",
       "begin_change": "independence",
-      "confidence": "medium",
-      "note": "Before 1940 part of Kalat's lands, under its own Nausherwani chiefs.",
+      "confidence": "low",
+      "note": "Before 1940 part of Kalat's lands, under its own Nausherwani chiefs. (the Imperial Gazetteer, vol. 14 p.300, calls it quasi-independent in 1908)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

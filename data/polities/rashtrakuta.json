@@ -50,7 +50,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajpipla lata burhanpur chhindwara betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "rajpipla lata burhanpur chhindwara betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 765,
@@ -66,7 +66,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajpipla lata burhanpur chhindwara betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "rajpipla lata burhanpur chhindwara betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 788,
@@ -83,7 +83,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajpipla lata burhanpur chhindwara betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool adoni gooty bellary-region chitradurga tumkur banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+      "regions": "rajpipla lata burhanpur chhindwara betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga tumkur banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 800,
@@ -101,7 +101,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "malwa nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool adoni gooty cuddapah bellary-region chitradurga tumkur banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+      "regions": "malwa nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool banganapalle adoni gooty cuddapah bellary-region chitradurga tumkur banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 816,
@@ -118,7 +118,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
+      "regions": "nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool banganapalle adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
     },
     {
       "from": 860,
@@ -134,7 +134,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
+      "regions": "nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -khammam -bhadrachalam kurnool banganapalle adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
     },
     {
       "from": 890,
@@ -150,7 +150,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad kaira cambay baroda rajpipla lata nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -warangal -khammam -bhadrachalam kurnool adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
+      "regions": "ahmedabad kaira cambay baroda rajpipla lata nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
     },
     {
       "from": 940,
@@ -159,13 +159,15 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Krishna III comes to the throne. Kolhapur is held by a Shilahara vassal.",
+      "note": "Krishna III comes to the throne. Kolhapur is held by a Shilahara vassal. (for Manyakheta: Imperial Gazetteer vol. 2 p.202; Smith 1914 p.429)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad kaira cambay baroda rajpipla lata nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner -satara south-maratha -kolhapur gulbarga-region raichur-doab telangana -indur -elgandal -warangal -khammam -bhadrachalam kurnool adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
+      "regions": "ahmedabad kaira cambay baroda rajpipla lata nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner -satara south-maratha -kolhapur gulbarga-region raichur-doab telangana -indur -elgandal -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty cuddapah bellary-region banavasi-region chikmagalur"
     },
     {
       "from": 949,
@@ -203,7 +205,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad kaira cambay baroda rajpipla lata nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner -satara south-maratha -kolhapur -savanur -gadag gulbarga-region raichur-doab telangana -indur -elgandal -warangal -khammam -bhadrachalam kurnool adoni gooty cuddapah bellary-region"
+      "regions": "ahmedabad kaira cambay baroda rajpipla lata nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner -satara south-maratha -kolhapur -savanur -gadag gulbarga-region raichur-doab telangana -indur -elgandal -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty cuddapah bellary-region"
     }
   ]
 }

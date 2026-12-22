@@ -25,9 +25,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Drabya Shah took the hill fort of Gorkha in 1559. The kingdom stayed small until the 1740s. One of about two dozen small kingdoms of the Gandaki hills.",
+      "note": "Drabya Shah took the hill fort of Gorkha in 1559. The kingdom stayed small until the 1740s. One of about two dozen small kingdoms of the Gandaki hills. (Wright 1877 p.292)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "wright1877",
         "wikipedia"
       ],
       "status": "draft",
@@ -40,9 +41,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Prithvi Narayan Shah takes Nuwakot, the first step of his conquests.",
+      "note": "Prithvi Narayan Shah takes Nuwakot, the first step of his conquests. (Imperial Gazetteer vol. 19 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -55,9 +57,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Makwanpur and the plains below it are taken. In 1768 the kings move to Kathmandu.",
+      "note": "Makwanpur and the plains below it are taken. In 1768 the kings move to Kathmandu. (Imperial Gazetteer vol. 19 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -2,7 +2,7 @@
   "id": "gwalior",
   "name": "Gwalior State",
   "short_name": "Gwalior",
-  "color": "#c79452",
+  "color": "#7f6236",
   "wikipedia": "https://en.wikipedia.org/wiki/Gwalior_State",
   "wikidata": "Q1557792",
   "summary": "The Sindhia state, in its day the strongest power of north India.",
@@ -213,7 +213,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -karnal -delhi dholpur ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra"
+      "regions": "hissar sirsa rohtak gurgaon narnaul dholpur ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra"
     },
     {
       "from": 1803,

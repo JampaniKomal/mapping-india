@@ -43,9 +43,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Senasammata Vikramabahu makes the hills independent about 1469. The dry lowlands to the east had chiefs of their own who looked to him. The hill kingdom with the dry plains to its north and east.",
+      "note": "Senasammata Vikramabahu makes the hills independent about 1469. The dry lowlands to the east had chiefs of their own who looked to him. The hill kingdom with the dry plains to its north and east. (Tennent 1859 vol. 2 p.18)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",
@@ -61,9 +62,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kandy was a kingdom of its own again under Vimaladharmasuriya, who beat a Portuguese army in 1594. Ports on the east coast had Portuguese and then Dutch forts at times.",
+      "note": "Kandy was a kingdom of its own again under Vimaladharmasuriya, who beat a Portuguese army in 1594. Ports on the east coast had Portuguese and then Dutch forts at times. (Danvers 1894 vol. 2 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "danvers1894",
         "wikipedia"
       ],
       "status": "draft",
@@ -76,9 +78,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kandy and the Dutch had fought the Portuguese together. When they fell out in 1656 Kandy kept the inland districts and the Vanni looked to it.",
+      "note": "Kandy and the Dutch had fought the Portuguese together. When they fell out in 1656 Kandy kept the inland districts and the Vanni looked to it. (Tennent 1859 vol. 2 p.47)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",
@@ -94,9 +97,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "The Dutch took Trincomalee and Batticaloa in 1665, and Kandy lost its ports. The hills and the dry plains of the north and east, with a few small ports.",
+      "note": "The Dutch took Trincomalee and Batticaloa in 1665, and Kandy lost its ports. The hills and the dry plains of the north and east, with a few small ports. (Pieris 1918 on 1665)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "pieris1918",
         "wikipedia"
       ],
       "status": "draft",
@@ -109,9 +113,11 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Cut off from the sea by a treaty with the Dutch. A British attack fails in 1803; in 1815 the chiefs depose the king and accept British rule.",
+      "note": "Cut off from the sea by a treaty with the Dutch. A British attack fails in 1803; in 1815 the chiefs depose the king and accept British rule. (Tennent 1859 vol. 2 p.89; Imperial Gazetteer vol. 4 p.99)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

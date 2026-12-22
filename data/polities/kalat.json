@@ -2,7 +2,7 @@
   "id": "kalat",
   "name": "Khanate of Kalat",
   "short_name": "Kalat",
-  "color": "#cbb27d",
+  "color": "#d3bd94",
   "wikipedia": "https://en.wikipedia.org/wiki/Khanate_of_Kalat",
   "wikidata": "Q139948",
   "summary": "Baloch and Brahui khanate of the Baluchistan plateau.",
@@ -75,9 +75,10 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Samandar Khan (1697-1714) widened the khanate, a league of Brahui and Baloch tribes, from Quetta to Makran. The dates of these gains are uncertain, and Kachhi was firmly held only later.",
+      "note": "Samandar Khan (1697-1714) widened the khanate, a league of Brahui and Baloch tribes, from Quetta to Makran. The dates of these gains are uncertain, and Kachhi was firmly held only later. (Imperial Gazetteer vol. 6 p.277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -106,9 +107,10 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Las Bela has its own ruler, the Jam. Nasir Khan I (1749-1794) makes the khanate its strongest.",
+      "note": "Las Bela has its own ruler, the Jam. Nasir Khan I (1749-1794) makes the khanate its strongest. (Imperial Gazetteer vol. 6 p.276)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -121,9 +123,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gwadar is given to the Sultan of Muscat, then a guest of the khan.",
+      "note": "Gwadar is given to the Sultan of Muscat, then a guest of the khan. (Imperial Gazetteer vol. 14 p.299)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

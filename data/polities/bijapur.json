@@ -45,7 +45,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur sangli jath mudhol bijapur shorapur"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot sangli jath mudhol jamkhandi bijapur shorapur"
     },
     {
       "from": 1493,
@@ -64,7 +64,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur sangli jath badami mudhol bijapur raichur-doab -koppal"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot sangli jath badami mudhol jamkhandi bijapur raichur-doab -koppal"
     },
     {
       "from": 1496,
@@ -80,7 +80,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur south-maratha -dharwar -savanur -gadag south-konkan -mahad raichur-doab -koppal"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad raichur-doab -koppal"
     },
     {
       "from": 1503,
@@ -92,13 +92,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gulbarga and Kalyani added, about 1504, from what was left of the Bahmani lands.",
+      "note": "Gulbarga and Kalyani added, about 1504, from what was left of the Bahmani lands. (for Old Goa: Imperial Gazetteer vol. 12 p.251)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur south-maratha -dharwar -savanur -gadag south-konkan -mahad gulbarga-region -bidar raichur-doab -koppal"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad gulbarga-region -bidar raichur-doab -koppal"
     },
     {
       "from": 1510,
@@ -114,7 +115,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab -koppal"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab -koppal"
     },
     {
       "from": 1520,
@@ -131,7 +132,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar shorapur"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar shorapur"
     },
     {
       "from": 1565,
@@ -143,13 +144,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The four sultanates beat Vijayanagara near Talikota in January 1565, and Bijapur took the Raichur country for good. It had held it for some years after 1530 too.",
+      "note": "The four sultanates beat Vijayanagara near Talikota in January 1565, and Bijapur took the Raichur country for good. It had held it for some years after 1530 too. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab"
     },
     {
       "from": 1575,
@@ -161,13 +163,14 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Adoni, Dharwar and Bankapur were taken between 1568 and 1575.",
+      "note": "Adoni, Dharwar and Bankapur were taken between 1568 and 1575. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur south-maratha south-konkan -mahad -goa gulbarga-region -bidar raichur-doab adoni bellary-region"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha south-konkan -mahad -goa gulbarga-region -bidar raichur-doab adoni bellary-region"
     },
     {
       "from": 1619,
@@ -179,13 +182,14 @@
       "begin_change": "annexation",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Bidar was annexed in 1619.",
+      "note": "Bidar was annexed in 1619. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander udgir satara phaltan pandharpur sholapur south-maratha south-konkan -mahad -goa gulbarga-region raichur-doab adoni bellary-region"
+      "regions": "nander udgir satara phaltan aundh pandharpur sholapur akalkot south-maratha south-konkan -mahad -goa gulbarga-region raichur-doab adoni bellary-region"
     },
     {
       "from": 1627,
@@ -197,13 +201,14 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Khem Sawant held Sawantwadi, still as a Bijapur vassal.",
+      "note": "Khem Sawant held Sawantwadi, still as a Bijapur vassal. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander udgir satara phaltan pandharpur sholapur south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga-region raichur-doab adoni bellary-region"
+      "regions": "nander udgir satara phaltan aundh pandharpur sholapur akalkot south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga-region raichur-doab adoni bellary-region"
     },
     {
       "from": 1636,
@@ -231,13 +236,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ranadulla Khan and Shahji took Bangalore in 1638, then Sira and Kolar. Kurnool, taken by a Bijapur officer some time in the early 1600s, is shown from the same year.",
+      "note": "Ranadulla Khan and Shahji took Bangalore in 1638, then Sira and Kolar. Kurnool, taken by a Bijapur officer some time in the early 1600s, is shown from the same year. (for Sinhagad: Imperial Gazetteer vol. 23 p.12)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool adoni bellary-region sira tumkur bangalore kolar"
+      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni bellary-region sira tumkur bangalore kolar"
     },
     {
       "from": 1646,
@@ -249,13 +255,14 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "As Vijayanagara fell Bijapur took Penukonda, Vellore and the Baramahal, and Golconda the east.",
+      "note": "As Vijayanagara fell Bijapur took Penukonda, Vellore and the Baramahal, and Golconda the east. (for Sinhagad: Imperial Gazetteer vol. 23 p.12)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar vellore dharmapuri krishnagiri"
+      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore dharmapuri krishnagiri"
     },
     {
       "from": 1647,
@@ -264,13 +271,14 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shivaji took the fort of Torna and held the Poona country, in name for Bijapur.",
+      "note": "Shivaji took the fort of Torna and held the Poona country, in name for Bijapur. (for Bijapur: Imperial Gazetteer vol. 2 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad satara phaltan pandharpur sholapur karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar vellore dharmapuri krishnagiri"
+      "regions": "osmanabad satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore dharmapuri krishnagiri"
     },
     {
       "from": 1649,
@@ -279,13 +287,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gingee surrendered at the end of 1648. This is the widest reach of Bijapur.",
+      "note": "Gingee surrendered at the end of 1648. This is the widest reach of Bijapur. (for Bijapur: Imperial Gazetteer vol. 2 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad satara phaltan pandharpur sholapur karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
+      "regions": "osmanabad satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1657,
@@ -304,7 +313,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "satara phaltan pandharpur sholapur karmala south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga malkhed raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1659,
@@ -313,13 +322,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shivaji killed the general Afzal Khan in November 1659 and took the hills and coast down to Ratnagiri.",
+      "note": "Shivaji killed the general Afzal Khan in November 1659 and took the hills and coast down to Ratnagiri. (Imperial Gazetteer vol. 20 p.217)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "phaltan pandharpur sholapur karmala south-maratha goa-new-conquests gulbarga malkhed raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
+      "regions": "phaltan aundh pandharpur sholapur akalkot karmala south-maratha goa-new-conquests gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1674,
@@ -331,13 +341,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shivaji took Panhala in 1673 and Ponda in 1675. Pondicherry was granted to the French.",
+      "note": "Shivaji took Panhala in 1673 and Ponda in 1675. Pondicherry was granted to the French. (Sarkar 1920 p.227, 237)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pandharpur sholapur karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
+      "regions": "pandharpur sholapur akalkot karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1677,
@@ -346,13 +357,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shivaji took Gingee and Vellore in 1677-78. Aurangzeb took the city of Bijapur in September 1686.",
+      "note": "Shivaji took Gingee and Vellore in 1677-78. Aurangzeb took the city of Bijapur in September 1686. (Imperial Gazetteer vol. 11 p.306)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pandharpur sholapur karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar"
+      "regions": "pandharpur sholapur akalkot karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar"
     }
   ]
 }

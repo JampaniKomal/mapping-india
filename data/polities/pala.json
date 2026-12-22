@@ -64,9 +64,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Midnapore coast is added as the Bhauma-Karas weaken. The south-east goes to the Chandras.",
+      "note": "The Midnapore coast is added as the Bhauma-Karas weaken. The south-east goes to the Chandras. (for Vikramashila: Oxford History 1923 p.185)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -79,9 +80,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Eastern Bengal lost to Srichandra of the Chandras.",
+      "note": "Eastern Bengal lost to Srichandra of the Chandras. (for Vikramashila: Oxford History 1923 p.185)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -94,9 +96,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "West Bengal lost to the Kamboja kings. Chandelas and Kalachuris also raid.",
+      "note": "West Bengal lost to the Kamboja kings. Chandelas and Kalachuris also raid. (for Vikramashila: Oxford History 1923 p.185)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -148,7 +151,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ghazipur ballia benares magadha tirhut anga varendra -rangpur radha"
+      "regions": "ghazipur ballia benares bhadohi magadha tirhut anga varendra -rangpur radha"
     },
     {
       "from": 1034,
@@ -173,9 +176,10 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "North Bengal lost in the Kaivarta revolt.",
+      "note": "North Bengal lost in the Kaivarta revolt. (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -188,9 +192,10 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Ramapala wins north Bengal back with the help of many allied chiefs.",
+      "note": "Ramapala wins north Bengal back with the help of many allied chiefs. (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -203,9 +208,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Tirhut lost to Nanyadeva and Radha to the first Senas. Ramapala died about 1120.",
+      "note": "Tirhut lost to Nanyadeva and Radha to the first Senas. Ramapala died about 1120. (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -218,9 +224,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Patna plain is held by the Gahadavalas.",
+      "note": "The Patna plain is held by the Gahadavalas. (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -233,9 +240,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Madanapala regains Patna from the Gahadavalas.",
+      "note": "Madanapala regains Patna from the Gahadavalas. (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -248,9 +256,10 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "North Bengal lost to Vijayasena.",
+      "note": "North Bengal lost to Vijayasena. (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

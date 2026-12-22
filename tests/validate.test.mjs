@@ -69,6 +69,13 @@ test("unknown source and missing source are rejected", () => {
   assert.match(run([polity({}, { sources: [] })]).errors.join(), /at least one source/);
 });
 
+test("a border that rests on Wikipedia alone is low confidence", () => {
+  const errs = (terr) => validate({ polities: [polity({}, terr)], sources: { ...sources, wikipedia: { citation: "Wikipedia" } }, events: [], regions }).errors.join();
+  assert.match(errs({ sources: ["wikipedia"], confidence: "medium" }), /rests on Wikipedia alone/);
+  assert.equal(errs({ sources: ["wikipedia"], confidence: "low" }), "");
+  assert.equal(errs({ sources: ["s1", "wikipedia"], confidence: "medium" }), "");
+});
+
 test("time ranges of one polity may not overlap", () => {
   const p = polity();
   p.data.territories.push({ ...p.data.territories[0], from: 150, to: 250 });

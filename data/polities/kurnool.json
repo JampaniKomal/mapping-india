@@ -37,12 +37,28 @@
   "territories": [
     {
       "from": 1724,
-      "to": 1839,
+      "to": 1761,
       "date_precision": "circa",
       "begin_change": "independence",
-      "end_change": "annexation",
+      "end_change": "treaty",
       "confidence": "medium",
       "note": "Mughal governors who made the post their own. The last nawab was found with a secret store of arms and deposed by the British in 1839.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kurnool banganapalle"
+    },
+    {
+      "from": 1761,
+      "to": 1839,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Banganapalle is given to a family of its own. (Imperial Gazetteer vol. 6 p.372)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

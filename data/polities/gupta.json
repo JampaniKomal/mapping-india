@@ -67,7 +67,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dholpur karauli gwalior bhind sabalgarh narwar bundelkhand rewa satna sidhi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum varendra -pabna -rangpur radha"
+      "regions": "dholpur karauli gwalior bhind sabalgarh narwar bundelkhand baghelkhand -singrauli -sohagpur -bandhogarh upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum varendra -pabna -rangpur radha"
     },
     {
       "from": 375,
@@ -83,7 +83,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana dhundhar mewat bhopal-region gird bundelkhand rewa satna sidhi saugor damoh upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum varendra radha"
+      "regions": "haryana dhundhar mewat bhopal-region gird bundelkhand baghelkhand -singrauli -sohagpur -bandhogarh saugor damoh upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum varendra radha"
     },
     {
       "from": 401,
@@ -147,7 +147,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kalpi mahoba banda kalinjar baghelkhand mainpuri etawah farrukhabad kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh ranchi varendra radha vanga"
+      "regions": "kalpi baoni mahoba charkhari banda kalinjar baraundha ajaigarh baghelkhand mainpuri etawah farrukhabad kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh ranchi varendra radha vanga"
     },
     {
       "from": 525,

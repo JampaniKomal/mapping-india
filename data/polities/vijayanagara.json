@@ -62,9 +62,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "The Hoysala lands join on the death of Ballala III. By 1346 Harihara is called ruler of the country between the eastern and western seas.",
+      "note": "The Hoysala lands join on the death of Ballala III. By 1346 Harihara is called ruler of the country between the eastern and western seas. (for Vijayanagara: Imperial Gazetteer vol. 2 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -81,9 +82,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Prince Kampana defeats the Sambuvaraya chiefs of the Kanchi country (inscription of 1363-64).",
+      "note": "Prince Kampana defeats the Sambuvaraya chiefs of the Kanchi country (inscription of 1363-64). (for Vijayanagara: Imperial Gazetteer vol. 2 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -117,9 +119,11 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Lands south of the Krishna taken from the Reddis under Harihara II.",
+      "note": "Lands south of the Krishna taken from the Reddis under Harihara II. (for Vijayanagara: Oxford History 1923 p.302; for Old Goa: Imperial Gazetteer vol. 12 p.251)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -133,9 +137,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Kondavidu annexed. Deva Raya II (1423-46) also fought in Kerala, whose rulers kept their states.",
+      "note": "Kondavidu annexed. Deva Raya II (1423-46) also fought in Kerala, whose rulers kept their states. (for Old Goa: Imperial Gazetteer vol. 12 p.251)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -169,9 +174,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Kondavidu lost to Orissa. On the west coast the old Alupa family has gone and governors rule alone.",
+      "note": "Kondavidu lost to Orissa. On the west coast the old Alupa family has gone and governors rule alone. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -185,9 +191,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Udayagiri and Chandragiri lost to Orissa. Chiefs beyond the Kaveri stop obeying from 1463 until about 1497; their lands are still drawn here.",
+      "note": "Udayagiri and Chandragiri lost to Orissa. Chiefs beyond the Kaveri stop obeying from 1463 until about 1497; their lands are still drawn here. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -221,9 +228,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Saluva dynasty)",
       "confidence": "medium",
-      "note": "Saluva Narasimha takes the throne in 1485 or 1486.",
+      "note": "Saluva Narasimha takes the throne in 1485 or 1486. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -237,9 +245,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Saluva dynasty)",
       "confidence": "medium",
-      "note": "Udayagiri lost to Orissa.",
+      "note": "Udayagiri lost to Orissa. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -276,9 +285,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Saluva, then Tuluva dynasty)",
       "confidence": "medium",
-      "note": "The Pandya rulers of Tenkasi submit. Narasa's family takes the crown about 1505, and Krishnadevaraya comes to the throne in 1509.",
+      "note": "The Pandya rulers of Tenkasi submit. Narasa's family takes the crown about 1505, and Krishnadevaraya comes to the throne in 1509. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -366,9 +376,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Thanjavur and Gingee also became hereditary nayak lands. All of them still paid the emperor.",
+      "note": "Thanjavur and Gingee also became hereditary nayak lands. All of them still paid the emperor. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -404,9 +415,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bijapur took Adoni, Dharwar and Bankapur by about 1575.",
+      "note": "Bijapur took Adoni, Dharwar and Bankapur by about 1575. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -441,9 +453,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The nayaks of Chitradurga acted more and more on their own.",
+      "note": "The nayaks of Chitradurga acted more and more on their own. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -459,9 +472,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Raja Wodeyar of Mysore took Srirangapatna, the seat of the emperor's viceroy, in 1610.",
+      "note": "Raja Wodeyar of Mysore took Srirangapatna, the seat of the emperor's viceroy, in 1610. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -477,13 +491,14 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Bijapur took Bangalore, Sira and Kolar from about 1638.",
+      "note": "Bijapur took Bangalore, Sira and Kolar from about 1638. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nellore-region rayalaseema -kurnool -cumbum -adoni halebidu chikmagalur channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+      "regions": "nellore-region rayalaseema -kurnool -banganapalle -cumbum -adoni halebidu chikmagalur channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
     },
     {
       "from": 1640,
@@ -502,7 +517,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "nellore-region rayalaseema -kurnool -cumbum -adoni halebidu chikmagalur channapatna kanchipuram vellore pulicat dharmapuri krishnagiri"
+      "regions": "nellore-region rayalaseema -kurnool -banganapalle -cumbum -adoni halebidu chikmagalur channapatna kanchipuram vellore pulicat dharmapuri krishnagiri"
     }
   ]
 }

@@ -50,9 +50,10 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Saadat Khan is made governor of Awadh and founds a line of hereditary rulers.",
+      "note": "Saadat Khan is made governor of Awadh and founds a line of hereditary rulers. (for Faizabad: Imperial Gazetteer vol. 19 p.280)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -65,9 +66,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The country around Benares is added; its rajas collect the revenue for the nawab.",
+      "note": "The country around Benares is added; its rajas collect the revenue for the nawab. (for Faizabad: Imperial Gazetteer vol. 19 p.280)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -96,9 +98,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Safdar Jang becomes governor of Allahabad as well.",
+      "note": "Safdar Jang becomes governor of Allahabad as well. (for Gorakhpur: Imperial Gazetteer vol. 12 p.334)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -111,14 +114,14 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "After Panipat, Shuja-ud-Daulah takes the Doab as far as Etawah; for some years he reaches towards Aligarh. (Imperial Gazetteer vol. 2 p.411)",
+      "note": "After Panipat, Shuja-ud-Daulah pushes into the lower Doab; Etawah goes to the Rohillas. (Imperial Gazetteer vol. 21 p.307)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mainpuri etawah kannauj-region awadh purvanchal"
+      "regions": "kannauj-region awadh purvanchal"
     },
     {
       "from": 1765,
@@ -134,7 +137,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mainpuri etawah kannauj cawnpore awadh purvanchal"
+      "regions": "kannauj cawnpore awadh purvanchal"
     },
     {
       "from": 1773,
@@ -150,7 +153,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mainpuri etawah kannauj-region awadh purvanchal"
+      "regions": "kannauj-region awadh purvanchal"
     },
     {
       "from": 1774,
@@ -159,7 +162,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "With a hired British brigade the nawab conquers Rohilkhand. (Imperial Gazetteer vol. 2 p.411)",
+      "note": "With a hired British brigade the nawab conquers Rohilkhand; Etawah and the central Doab are his too. (Imperial Gazetteer vol. 2 p.411)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -175,9 +178,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Benares and its country pass to the Company; the capital moves to Lucknow.",
+      "note": "Benares and its country pass to the Company; the capital moves to Lucknow. (for Bareilly: Imperial Gazetteer vol. 21 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

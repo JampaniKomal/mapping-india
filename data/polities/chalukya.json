@@ -51,7 +51,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara pandharpur sholapur south-maratha south-konkan gulbarga-region -bidar raichur-doab adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "satara pandharpur sholapur akalkot south-maratha south-konkan gulbarga-region -bidar raichur-doab adoni bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 610,
@@ -103,19 +103,35 @@
     },
     {
       "from": 624,
-      "to": 655,
+      "to": 642,
       "date_precision": "circa",
       "begin_change": "independence",
-      "end_change": "independence",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Vengi becomes the Eastern Chalukya kingdom in 624. The Pallavas take Vatapi in 642 and hold it for 13 years, with no Chalukya king recognised until 655; the shape shows the claim, not firm rule. (Smith 1914 p.424-427)",
+      "note": "Vengi becomes the Eastern Chalukya kingdom in 624. (Smith 1914 p.424-427)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni bellary-region chitradurga banavasi-region chikmagalur"
+    },
+    {
+      "from": 642,
+      "to": 655,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Pallavas take Vatapi, the capital, in 642. No Chalukya king is recognised until 655; the rest of the shape shows the claim, not firm rule. (Smith 1914 p.424-427)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha -badami north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 655,
@@ -136,7 +152,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 668,
@@ -153,7 +169,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik south-maratha south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik south-maratha south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 740,
@@ -170,7 +186,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajpipla lata burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "rajpipla lata burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 753,
@@ -191,7 +207,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "south-maratha south-konkan raichur-doab kurnool adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "south-maratha south-konkan raichur-doab kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
     }
   ]
 }

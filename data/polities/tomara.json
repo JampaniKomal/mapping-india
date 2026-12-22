@@ -68,7 +68,7 @@
         "smith1914"
       ],
       "status": "draft",
-      "regions": "jind haryana -sirsa meerut"
+      "regions": "jind haryana -sirsa -loharu meerut"
     },
     {
       "from": 1152,
@@ -86,7 +86,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jind haryana -hissar -sirsa meerut"
+      "regions": "jind haryana -hissar -sirsa -loharu meerut"
     }
   ]
 }

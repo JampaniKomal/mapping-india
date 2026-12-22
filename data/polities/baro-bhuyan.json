@@ -25,9 +25,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "A league of landholders held the delta and Sylhet. Isa Khan died in 1599; Musa Khan gave in in 1611 and Usman was killed in Sylhet in 1612. Their lands are drawn as one.",
+      "note": "A league of landholders held the delta and Sylhet. Isa Khan died in 1599; Musa Khan gave in in 1611 and Usman was killed in Sylhet in 1612. Their lands are drawn as one. (Imperial Gazetteer vol. 18 p.152)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -93,9 +93,10 @@
       "end_change": "conquest",
       "name": "Kingdom of Kabul (Babur)",
       "confidence": "medium",
-      "note": "Babur, a Timurid prince driven out of Fergana, takes Kabul and Ghazni in 1504.",
+      "note": "Babur, a Timurid prince driven out of Fergana, takes Kabul and Ghazni in 1504. (Oxford History 1923 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -109,9 +110,10 @@
       "end_change": "conquest",
       "name": "Kingdom of Kabul (Babur)",
       "confidence": "medium",
-      "note": "Campaigns of 1519 in Bajaur, Peshawar and across the Indus. Badakhshan and Kunduz were held by his kinsmen under him.",
+      "note": "Campaigns of 1519 in Bajaur, Peshawar and across the Indus. Badakhshan and Kunduz were held by his kinsmen under him. (Oxford History 1923 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -125,9 +127,10 @@
       "end_change": "conquest",
       "name": "Kingdom of Kabul (Babur)",
       "confidence": "medium",
-      "note": "Kandahar surrenders in 1522 after a long siege. From here Babur marches on Delhi in the winter of 1525-26.",
+      "note": "Kandahar surrenders in 1522 after a long siege. From here Babur marches on Delhi in the winter of 1525-26. (Imperial Gazetteer vol. 22 p.397)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -147,7 +150,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur gwalior bhind sabalgarh narwar kalpi upper-doab braj rohilkhand"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur dholpur gwalior bhind sabalgarh narwar kalpi baoni upper-doab braj rohilkhand"
     },
     {
       "from": 1527,
@@ -166,7 +169,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand hardoi lucknow unao rae-bareli sultanpur partabgarh-oudh jaunpur"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu mewat -karauli gwalior bhind sabalgarh narwar kalpi baoni upper-doab braj kannauj-region rohilkhand hardoi lucknow unao rae-bareli sultanpur partabgarh-oudh jaunpur"
     },
     {
       "from": 1528,
@@ -178,13 +181,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Babur took Chanderi in January 1528. Multan fell to the Arghuns that year and passed to the Mughals by 1530.",
+      "note": "Babur took Chanderi in January 1528. Multan fell to the Arghuns that year and passed to the Mughals by 1530. (for Agra: Imperial Gazetteer vol. 2 p.394)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gird -sheopur kalpi upper-doab braj kannauj-region rohilkhand hardoi lucknow unao rae-bareli sultanpur partabgarh-oudh jaunpur"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli gird -sheopur kalpi baoni upper-doab braj kannauj-region rohilkhand hardoi lucknow unao rae-bareli sultanpur partabgarh-oudh jaunpur"
     },
     {
       "from": 1529,
@@ -193,13 +197,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The battle of the Ghaghra (May 1529) brought in the land up to the Bihar border. Badakhshan had its own prince from about now and is left out.",
+      "note": "The battle of the Ghaghra (May 1529) brought in the land up to the Bihar border. Badakhshan had its own prince from about now and is left out. (for Agra: Imperial Gazetteer vol. 2 p.394)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gird -sheopur kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli gird -sheopur kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1535,
@@ -215,7 +220,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli jhalawar north-gujarat central-gujarat rewa-kantha lata -dharampur malwa bhopal-region -bhopal khandwa gird -sheopur kalpi harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli jhalawar dhandhuka north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda malwa bhopal-region -bhopal khandwa gird -sheopur kalpi baoni harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1536,
@@ -224,13 +229,14 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gujarat and Malwa were lost again within about a year.",
+      "note": "Gujarat and Malwa were lost again within about a year. (for Agra: Imperial Gazetteer vol. 2 p.394)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli gwalior bhind sabalgarh narwar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1538,
@@ -246,7 +252,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra tirhut -saran -champaran anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli gwalior bhind sabalgarh narwar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra tirhut -saran -champaran anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
     },
     {
       "from": 1539,
@@ -262,7 +268,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj rohilkhand"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli gwalior bhind sabalgarh narwar kalpi baoni upper-doab braj rohilkhand"
     },
     {
       "from": 1540,
@@ -329,7 +335,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region quetta gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli kalpi upper-doab braj rohilkhand"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region quetta gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli kalpi baoni upper-doab braj rohilkhand"
     },
     {
       "from": 1556,
@@ -341,13 +347,14 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Akbar succeeded in 1556 and Kabul went to his half-brother. Hemu held Delhi for a month before the second battle of Panipat (5 November 1556).",
+      "note": "Akbar succeeded in 1556 and Kabul went to his half-brother. Hemu held Delhi for a month before the second battle of Panipat (5 November 1556). (for Delhi: Imperial Gazetteer vol. 2 p.397)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kandahar-region quetta attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli kalpi upper-doab braj rohilkhand"
+      "regions": "kandahar-region quetta attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu mewat -karauli kalpi baoni upper-doab braj rohilkhand"
     },
     {
       "from": 1558,
@@ -366,7 +373,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana nagaur tonk mewat -karauli ajmer-region gird -guna -chanderi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu nagaur tonk mewat -karauli ajmer-region gird -guna -chanderi kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1561,
@@ -382,7 +389,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana nagaur tonk mewat -karauli ajmer-region jhalawar malwa bhopal-region -bhopal khandwa gird kalpi harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu nagaur tonk mewat -karauli ajmer-region jhalawar malwa bhopal-region -bhopal khandwa gird kalpi baoni harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1564,
@@ -391,13 +398,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rani Durgavati of Garha was beaten in 1564. Garha was later handed back in return for forts, shown here as Bhopal, Saugor and Damoh. Jodhpur was taken the same year.",
+      "note": "Rani Durgavati of Garha was beaten in 1564. Garha was later handed back in return for forts, shown here as Bhopal, Saugor and Damoh. Jodhpur was taken the same year. (for Mandu: Imperial Gazetteer vol. 2 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali tonk mewat -karauli ajmer-region jhalawar malwa bhopal-region khandwa gird kalpi saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu jodhpur nagaur merta didwana pali tonk mewat -karauli ajmer-region jhalawar malwa bhopal-region khandwa gird kalpi baoni saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1568,
@@ -413,7 +421,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali godwar tonk mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar malwa bhopal-region khandwa gird kalpi saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu jodhpur nagaur merta didwana pali godwar tonk mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar malwa bhopal-region khandwa gird kalpi baoni saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1569,
@@ -429,7 +437,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1573,
@@ -445,7 +453,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar dhandhuka wadhwan lakhtar dhrangadhra limbdi morvi wankaner north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1574,
@@ -461,7 +469,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana upper-sind jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -loharu upper-sind jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar dhandhuka wadhwan lakhtar dhrangadhra limbdi morvi wankaner north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
     },
     {
       "from": 1576,
@@ -470,13 +478,14 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Daud Karrani was beaten and killed at Rajmahal in July 1576, but chiefs kept the eastern delta. In the west Siwana, Jalor and Kumbhalgarh were taken.",
+      "note": "Daud Karrani was beaten and killed at Rajmahal in July 1576, but chiefs kept the eastern delta. In the west Siwana, Jalor and Kumbhalgarh were taken. (for Bihar: Imperial Gazetteer vol. 8 p.171)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind marwar-region -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu upper-sind marwar-region -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar dhandhuka wadhwan lakhtar dhrangadhra limbdi morvi wankaner north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
     },
     {
       "from": 1583,
@@ -485,13 +494,14 @@
       "begin_change": "treaty",
       "end_change": "succession",
       "confidence": "high",
-      "note": "Akbar gave Jodhpur back to Udai Singh of Marwar in August 1583.",
+      "note": "Akbar gave Jodhpur back to Udai Singh of Marwar in August 1583. (for Gaur: Imperial Gazetteer vol. 2 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar dhandhuka wadhwan lakhtar dhrangadhra limbdi morvi wankaner north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
     },
     {
       "from": 1585,
@@ -500,13 +510,15 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Mirza Hakim died in 1585 and Kabul was joined to the empire.",
+      "note": "Mirza Hakim died in 1585 and Kabul was joined to the empire. (for Peshawar: Imperial Gazetteer vol. 19 p.152; for Kabul: Smith 1917 p.230)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "smith1917",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan gandhara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar dhandhuka wadhwan lakhtar dhrangadhra limbdi morvi wankaner north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
     },
     {
       "from": 1586,
@@ -525,7 +537,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar dhandhuka wadhwan lakhtar dhrangadhra limbdi morvi wankaner north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
     },
     {
       "from": 1592,
@@ -544,7 +556,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
     },
     {
       "from": 1595,
@@ -560,7 +572,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
     },
     {
       "from": 1596,
@@ -576,7 +588,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
     },
     {
       "from": 1600,
@@ -592,7 +604,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
     },
     {
       "from": 1601,
@@ -601,13 +613,15 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Asirgarh, the last fort of Khandesh, surrendered in January 1601.",
+      "note": "Asirgarh, the last fort of Khandesh, surrendered in January 1601. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229; for Asirgarh: Oxford History 1923 p.347)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
     },
     {
       "from": 1610,
@@ -625,7 +639,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
     },
     {
       "from": 1612,
@@ -637,13 +651,15 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Islam Khan had subdued the chiefs of eastern Bengal and Sylhet by 1612, and took western Kamrup from the Koch in 1612-13.",
+      "note": "Islam Khan had subdued the chiefs of eastern Bengal and Sylhet by 1612, and took western Kamrup from the Koch in 1612-13. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229; for Koch Hajo: Gait 1906 p.64)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1615,
@@ -659,7 +675,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind phalodi nagaur merta didwana jalor bhinmal tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind phalodi nagaur merta didwana jalor bhinmal tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1617,
@@ -668,13 +684,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Prince Khurram took back Ahmadnagar in 1617. By 1619 the raja of Marwar held Merta, Phalodi and Jalor again, as grants for service.",
+      "note": "Prince Khurram took back Ahmadnagar in 1617. By 1619 the raja of Marwar held Merta, Phalodi and Jalor again, as grants for service. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1622,
@@ -683,13 +700,14 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Persia retook Kandahar in 1622. The Dun valley passes to Garhwal at about this time.",
+      "note": "Persia retook Kandahar in 1622. The Dun valley passes to Garhwal at about this time. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1631,
@@ -698,13 +716,14 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Shah Jahan made Kota a state of its own in 1631; Jhalawar is drawn with it.",
+      "note": "Shah Jahan made Kota a state of its own in 1631; Jhalawar is drawn with it. (for Hooghly: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1633,
@@ -713,13 +732,15 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Daulatabad, then the seat of the Ahmadnagar kings, was taken in 1633.",
+      "note": "Daulatabad, then the seat of the Ahmadnagar kings, was taken in 1633. (for Daulatabad: Imperial Gazetteer vol. 11 p.201; Elliot and Dowson vol. 7 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "elliotdowson1877",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha marathwada -nander -osmanabad -udgir ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha marathwada -nander -osmanabad -udgir ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1636,
@@ -735,7 +756,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1638,
@@ -751,7 +772,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1646,
@@ -767,7 +788,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region balkh-region tokharistan faizabad-badakhshan kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region balkh-region tokharistan faizabad-badakhshan kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1647,
@@ -783,7 +804,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1649,
@@ -799,7 +820,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1657,
@@ -815,7 +836,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
     },
     {
       "from": 1658,
@@ -831,7 +852,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara"
     },
     {
       "from": 1661,
@@ -840,13 +861,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Palamau was taken from the Cheros in 1661.",
+      "note": "Palamau was taken from the Cheros in 1661. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara"
     },
     {
       "from": 1662,
@@ -862,7 +884,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati darrang"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati darrang"
     },
     {
       "from": 1665,
@@ -871,13 +893,15 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "By the treaty of Purandar (June 1665) Shivaji gave up 23 forts around Poona and Kalyan.",
+      "note": "By the treaty of Purandar (June 1665) Shivaji gave up 23 forts around Poona and Kalyan. (for Purandar: Sarkar 1920 p.139; for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati darrang"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona bhor thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati darrang"
     },
     {
       "from": 1666,
@@ -886,13 +910,15 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "The governor of Bengal took Chittagong from Arakan in January 1666.",
+      "note": "The governor of Bengal took Chittagong from Arakan in January 1666. (for Purandar: Sarkar 1920 p.139; for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati darrang"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona bhor thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati darrang"
     },
     {
       "from": 1667,
@@ -908,7 +934,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona bhor thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1669,
@@ -917,13 +943,14 @@
       "begin_change": "annexation",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "The Gond kingdom of Deogarh was put under direct Mughal rule in August 1669.",
+      "note": "The Gond kingdom of Deogarh was put under direct Mughal rule in August 1669. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner poona bhor thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1670,
@@ -935,13 +962,14 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "high",
-      "note": "Shivaji won back the forts he had given up.",
+      "note": "Shivaji won back the forts he had given up. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -samthar -orchha -lalitpur saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1675,
@@ -960,7 +988,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi mahoba banda kalinjar saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni mahoba charkhari banda kalinjar baraundha ajaigarh saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1679,
@@ -979,7 +1007,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi mahoba banda kalinjar saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni mahoba charkhari banda kalinjar baraundha ajaigarh saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati"
     },
     {
       "from": 1680,
@@ -991,13 +1019,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chhatrasal held Mahoba, Kalinjar and the Saugor country by about 1680.",
+      "note": "Chhatrasal held Mahoba, Kalinjar and the Saugor country by about 1680. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati"
     },
     {
       "from": 1682,
@@ -1006,13 +1035,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "The battle of Itakhuli in 1682 ended Mughal rule in Kamrup.",
+      "note": "The battle of Itakhuli in 1682 ended Mughal rule in Kamrup. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1686,
@@ -1028,7 +1058,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -poona -satara -phaltan south-maratha -kolhapur gulbarga-region raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -poona -bhor -satara -phaltan -aundh south-maratha -kolhapur gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1687,
@@ -1044,7 +1074,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -poona -satara -phaltan south-maratha -kolhapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -poona -bhor -satara -phaltan -aundh south-maratha -kolhapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1689,
@@ -1053,20 +1083,21 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Sambhaji was executed in March 1689 and Raigad was taken. Poona and Kalyan were Mughal; the Marathas kept most hill and sea forts.",
+      "note": "Sambhaji was executed in March 1689 and Raigad was taken. Poona and Kalyan were Mughal; the Marathas kept most hill and sea forts. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1690,
-      "to": 1698,
+      "to": 1695,
       "date_precision": "exact",
       "begin_change": "treaty",
-      "end_change": "conquest",
+      "end_change": "founding",
       "confidence": "medium",
       "note": "The English settled at Calcutta in August 1690 and the French at Chandernagore. (Imperial Gazetteer vol. 2 p.460)",
       "method": "drawn from the sources' descriptions",
@@ -1075,7 +1106,23 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1695,
+      "to": 1698,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sitamau is granted to a branch of the Ratlam family.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1698,
@@ -1091,7 +1138,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1700,
@@ -1103,13 +1150,15 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Satara was taken in 1700 and Panhala in 1701, in Aurangzeb's last campaigns.",
+      "note": "Satara was taken in 1700 and Panhala in 1701, in Aurangzeb's last campaigns. (for Daulatabad: Imperial Gazetteer vol. 11 p.201; for Satara: Sarkar, Aurangzib vol. 5 p.170-175)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "sarkar1924",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh south-maratha thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh south-maratha thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1706,
@@ -1128,7 +1177,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1707,
@@ -1144,7 +1193,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1708,
@@ -1160,7 +1209,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1709,
@@ -1176,7 +1225,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1710,
@@ -1192,7 +1241,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1714,
@@ -1208,7 +1257,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1715,
@@ -1224,7 +1273,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat -palanpur central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1717,
@@ -1240,7 +1289,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat -palanpur central-gujarat rewa-kantha -sunth broach surat sachin navsari songadh malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada desh -satara -phaltan -aundh south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1719,
@@ -1256,7 +1305,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat -palanpur central-gujarat rewa-kantha -sunth broach surat sachin navsari malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1721,
@@ -1272,7 +1321,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat -palanpur central-gujarat rewa-kantha -sunth broach surat sachin navsari malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun awadh purvanchal magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1722,
@@ -1281,13 +1330,14 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Saadat Khan makes Awadh his own; Badan Singh, a Jat chief, founds Bharatpur.",
+      "note": "Saadat Khan makes Awadh his own; Badan Singh, a Jat chief, founds Bharatpur. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -dhrol -diu north-gujarat -palanpur central-gujarat rewa-kantha -sunth broach surat sachin navsari malwa -sitamau bhopal-region nimar gird kalpi baoni harda khandesh berar wardha marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1723,
@@ -1303,7 +1353,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa bhilsa sironj nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -vala -dhrol -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha -sunth broach surat sachin navsari malwa -sitamau bhilsa sironj nimar gird kalpi baoni harda khandesh berar wardha marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1724,
@@ -1319,7 +1369,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -vala -dhrol -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha -sunth broach surat sachin navsari malwa -sitamau bhilsa sironj khargone barwani gird kalpi baoni harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1728,
@@ -1335,7 +1385,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -vala -dhrol -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha -sunth broach surat sachin navsari malwa -sitamau bhilsa sironj khargone barwani gird kalpi baoni harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1729,
@@ -1351,7 +1401,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa -bhanpura bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -vala -dhrol -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha -sunth broach surat sachin navsari malwa -sitamau -bhanpura bhilsa sironj khargone barwani gird kalpi baoni harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1730,
@@ -1367,7 +1417,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli rajkot north-gujarat -palanpur central-gujarat -champaner -dohad chhota-udaipur broach surat navsari malwa -bhanpura bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli dhandhuka rajkot jetpur north-gujarat -palanpur central-gujarat -champaner -dohad chhota-udaipur broach surat sachin navsari malwa -sitamau -bhanpura bhilsa sironj khargone barwani gird kalpi baoni harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1731,
@@ -1383,7 +1433,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli rajkot patan radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach surat navsari malwa -bhanpura bhilsa sironj khargone barwani gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli dhandhuka rajkot jetpur patan tharad radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach surat sachin navsari malwa -sitamau -bhanpura bhilsa sironj khargone barwani gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1732,
@@ -1399,7 +1449,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach surat navsari jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach surat sachin navsari jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut -purnea anga palamau hazaribagh manbhum"
     },
     {
       "from": 1733,
@@ -1415,7 +1465,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach navsari jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach navsari jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
     },
     {
       "from": 1734,
@@ -1431,7 +1481,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur broach jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur broach jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
     },
     {
       "from": 1735,
@@ -1447,7 +1497,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur broach jaora mandsaur neemuch bhilsa sironj gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur broach jaora mandsaur neemuch bhilsa sironj gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
     },
     {
       "from": 1736,
@@ -1463,7 +1513,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur jaora mandsaur neemuch bhilsa sironj gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur jaora mandsaur neemuch bhilsa sironj gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
     },
     {
       "from": 1737,
@@ -1479,7 +1529,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
     },
     {
       "from": 1738,
@@ -1494,7 +1544,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+      "regions": "gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
     },
     {
       "from": 1739,
@@ -1510,7 +1560,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
     },
     {
       "from": 1740,
@@ -1526,7 +1576,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -bhind -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul -loharu rajauri punch bhimber kashmir-valley ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -bhind -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
     },
     {
       "from": 1742,
@@ -1542,7 +1592,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad bijnor"
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul -loharu rajauri punch bhimber kashmir-valley ranthambore alwar dholpur ajmer amreli dhandhuka jetpur patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad bijnor"
     },
     {
       "from": 1743,
@@ -1558,7 +1608,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur patan radhanpur mehsana ahmedabad viramgam kaira cambay gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad bijnor"
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul -loharu rajauri punch bhimber kashmir-valley ranthambore alwar dholpur dhandhuka patan tharad radhanpur mehsana ahmedabad viramgam kaira cambay gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad bijnor"
     },
     {
       "from": 1748,
@@ -1574,7 +1624,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur patan radhanpur mehsana ahmedabad viramgam kaira gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah"
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region haryana -narnaul -loharu rajauri punch bhimber kashmir-valley ranthambore alwar dholpur dhandhuka patan tharad radhanpur mehsana ahmedabad viramgam kaira gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah"
     },
     {
       "from": 1752,
@@ -1590,7 +1640,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana -narnaul ranthambore alwar dholpur patan radhanpur mehsana ahmedabad viramgam kaira gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra"
+      "regions": "sirhind-region haryana -narnaul -loharu ranthambore alwar dholpur dhandhuka patan tharad radhanpur mehsana ahmedabad viramgam kaira gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra"
     },
     {
       "from": 1753,
@@ -1606,7 +1656,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana -narnaul ranthambore alwar dholpur gird -bhind -chanderi upper-doab -dehra-dun agra"
+      "regions": "sirhind-region haryana -narnaul -loharu ranthambore alwar dholpur gird -bhind -chanderi upper-doab -dehra-dun agra"
     },
     {
       "from": 1755,
@@ -1622,7 +1672,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana -narnaul ranthambore alwar dholpur upper-doab -dehra-dun agra"
+      "regions": "sirhind-region haryana -narnaul -loharu ranthambore alwar dholpur upper-doab -dehra-dun agra"
     },
     {
       "from": 1756,
@@ -1638,7 +1688,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana -narnaul ranthambore dholpur upper-doab -dehra-dun agra"
+      "regions": "sirhind-region haryana -narnaul -loharu ranthambore dholpur upper-doab -dehra-dun agra"
     },
     {
       "from": 1757,
@@ -1654,7 +1704,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -narnaul ranthambore dholpur bulandshahr agra"
+      "regions": "haryana -thanesar -narnaul -loharu ranthambore dholpur bulandshahr agra"
     },
     {
       "from": 1761,
@@ -1670,7 +1720,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -gurgaon -narnaul ranthambore"
+      "regions": "karnal hissar sirsa rohtak delhi ranthambore"
     },
     {
       "from": 1764,

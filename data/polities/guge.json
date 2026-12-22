@@ -63,9 +63,10 @@
       "end_change": "succession",
       "name": "Guge and Purang",
       "confidence": "medium",
-      "note": "The share of a younger son when the kingdom was divided about 930. Rudok is given to Ladakh by its chronicle. The united kingdom of the monk-king Yeshe-O and his heirs, who built Tholing and Tabo.",
+      "note": "The share of a younger son when the kingdom was divided about 930. Rudok is given to Ladakh by its chronicle. The united kingdom of the monk-king Yeshe-O and his heirs, who built Tholing and Tabo. (Francke 1907 p.63)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",

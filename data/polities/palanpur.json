@@ -2,7 +2,7 @@
   "id": "palanpur",
   "name": "Palanpur State",
   "short_name": "Palanpur",
-  "color": "#c79452",
+  "color": "#7f6236",
   "wikipedia": "https://en.wikipedia.org/wiki/Palanpur_State",
   "wikidata": "Q7126720",
   "summary": "State of the Jhalori family on the edge of Marwar.",
@@ -92,7 +92,7 @@
       "end_change": "conquest",
       "name": "Khans of Jalor",
       "short_name": "Jalor",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Bhinmal is taken to be theirs once Gujarat falls apart. Maldeo of Marwar took Jalor in 1538 and led its ruler, Sikandar Khan, to Jodhpur as a prisoner.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -110,7 +110,7 @@
       },
       "begin_change": "founding",
       "confidence": "medium",
-      "note": "The Jhaloris, driven from Jalor, settle at Palanpur. (Imperial Gazetteer vol. 8 on Bombay) Area in 1909: 3,177 square miles (Imperial Gazetteer vol. 4 p.97). Drawn with the small states around it.",
+      "note": "The Jhaloris, driven from Jalor, settle at Palanpur. (Imperial Gazetteer vol. 8 on Bombay) Area in 1909: 1,766 square miles. (Imperial Gazetteer vol. 19 p.346)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

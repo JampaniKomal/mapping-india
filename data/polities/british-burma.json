@@ -21,9 +21,10 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "Separated from British India on 1 April 1937. Mostly held by Japan from 1942 to 1945.",
+      "note": "Separated from British India on 1 April 1937. Mostly held by Japan from 1942 to 1945. (Government of Burma Act 1935)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "goba1935",
         "wikipedia"
       ],
       "status": "draft",

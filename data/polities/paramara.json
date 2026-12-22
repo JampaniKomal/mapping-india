@@ -77,14 +77,14 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "independence",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Siyaka II takes over Malwa. His first plates, of 949, were found in Gujarat and show him as a Rashtrakuta vassal.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "vagad hadoti champaner dohad bariya lunawada malwa bhopal-region"
+      "regions": "vagad hadoti champaner dohad rewa-kantha -chhota-udaipur -rajpipla malwa bhopal-region"
     },
     {
       "from": 973,
@@ -100,7 +100,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "vagad hadoti champaner dohad bariya lunawada malwa bhopal-region nimar hoshangabad harda"
+      "regions": "vagad hadoti champaner dohad rewa-kantha -chhota-udaipur -rajpipla malwa bhopal-region nimar hoshangabad harda"
     },
     {
       "from": 985,
@@ -116,7 +116,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal sirohi vagad hadoti champaner dohad bariya lunawada malwa bhopal-region nimar hoshangabad harda"
+      "regions": "bhinmal sirohi vagad hadoti champaner dohad rewa-kantha -chhota-udaipur -rajpipla malwa bhopal-region nimar hoshangabad harda"
     },
     {
       "from": 1018,
@@ -203,9 +203,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Vindhyavarman regains Malwa by about 1192. An inscription of 1257 at Atru shows rule in Hadoti. Iltutmish sacked Bhilsa and Ujjain in 1234-35.",
+      "note": "Vindhyavarman regains Malwa by about 1192. An inscription of 1257 at Atru shows rule in Hadoti. Iltutmish sacked Bhilsa and Ujjain in 1234-35. (Cambridge History vol. 3 p.516)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

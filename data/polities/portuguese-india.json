@@ -57,7 +57,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "diu bassein bombay goa"
+      "regions": "diu bassein salsette bombay goa"
     },
     {
       "from": 1559,
@@ -73,7 +73,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "diu daman bassein bombay goa"
+      "regions": "diu daman bassein salsette bombay goa"
     },
     {
       "from": 1597,
@@ -82,13 +82,14 @@
       "begin_change": "annexation",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "The kingdom of Kotte passed to Portugal when its last king died. Its lowlands were not firmly held until about 1620.",
+      "note": "The kingdom of Kotte passed to Portugal when its last king died. Its lowlands were not firmly held until about 1620. (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "diu daman bassein bombay goa puttalam maya-rata matara"
+      "regions": "diu daman bassein salsette bombay goa puttalam maya-rata matara"
     },
     {
       "from": 1619,
@@ -97,13 +98,14 @@
       "begin_change": "annexation",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Jaffna was annexed in 1619. Trincomalee and Batticaloa, fortified in the 1620s, are drawn with Kandy.",
+      "note": "Jaffna was annexed in 1619. Trincomalee and Batticaloa, fortified in the 1620s, are drawn with Kandy. (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "diu daman bassein bombay goa jaffna-region puttalam maya-rata matara"
+      "regions": "diu daman bassein salsette bombay goa jaffna-region puttalam maya-rata matara"
     },
     {
       "from": 1640,
@@ -112,13 +114,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Dutch took Galle and Negombo in 1640. Hooghly, a Portuguese town in Bengal, had been lost to the Mughals in 1632.",
+      "note": "The Dutch took Galle and Negombo in 1640. Hooghly, a Portuguese town in Bengal, had been lost to the Mughals in 1632. (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "diu daman bassein bombay goa jaffna-region puttalam kurunegala kotte ratnapura"
+      "regions": "diu daman bassein salsette bombay goa jaffna-region puttalam kurunegala kotte ratnapura"
     },
     {
       "from": 1656,
@@ -127,13 +130,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Colombo fell to the Dutch in May 1656.",
+      "note": "Colombo fell to the Dutch in May 1656. (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "diu daman bassein bombay goa jaffna mannar"
+      "regions": "diu daman bassein salsette bombay goa jaffna mannar"
     },
     {
       "from": 1658,
@@ -142,13 +146,14 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Mannar and Jaffna, the last Portuguese posts in Ceylon, fell in 1658.",
+      "note": "Mannar and Jaffna, the last Portuguese posts in Ceylon, fell in 1658. (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "diu daman bassein bombay goa"
+      "regions": "diu daman bassein salsette bombay goa"
     },
     {
       "from": 1665,
@@ -167,7 +172,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "diu daman bassein goa"
+      "regions": "diu daman bassein salsette goa"
     },
     {
       "from": 1739,
@@ -192,9 +197,11 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "The Marathas grant Nagar Haveli, inland from Daman, as payment for a captured ship; Dadra is bought in 1785.",
+      "note": "The Marathas grant Nagar Haveli, inland from Daman, as payment for a captured ship; Dadra is bought in 1785. (for Nagar Haveli: Danvers 1894 vol. 2 p.465; for Old Goa: Imperial Gazetteer vol. 2 p.448)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "danvers1894",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -209,9 +216,10 @@
       },
       "begin_change": "conquest",
       "confidence": "high",
-      "note": "The New Conquests, the hill country around Goa, are complete: taken between 1746 and 1788 from local chiefs. Goa with the New Conquests, Daman with Nagar Haveli, and Diu.",
+      "note": "The New Conquests, the hill country around Goa, are complete: taken between 1746 and 1788 from local chiefs. Goa with the New Conquests, Daman with Nagar Haveli, and Diu. (for Old Goa: Imperial Gazetteer vol. 2 p.448)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

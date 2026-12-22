@@ -2,7 +2,7 @@
   "id": "baroda",
   "name": "Baroda State",
   "short_name": "Baroda",
-  "color": "#b3854a",
+  "color": "#b7855c",
   "wikipedia": "https://en.wikipedia.org/wiki/Baroda_State",
   "wikidata": "Q808575",
   "summary": "State of the Gaekwads, in four separate blocks in Gujarat and Kathiawar.",
@@ -82,9 +82,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Damaji Gaekwad takes Patan and the north from the Babi nawabs.",
+      "note": "Damaji Gaekwad takes Patan and the north from the Babi nawabs. (for Baroda: Imperial Gazetteer vol. 2 p.443)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

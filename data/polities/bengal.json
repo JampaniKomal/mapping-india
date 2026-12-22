@@ -118,9 +118,10 @@
       "end_change": "conquest",
       "name": "Lakhnauti under Bughra Khan and his sons",
       "confidence": "medium",
-      "note": "Bughra Khan, son of Balban, and his successors rule Bengal as independent sultans. Ruled from Lakhnauti by sultans who no longer took orders from Delhi.",
+      "note": "Bughra Khan, son of Balban, and his successors rule Bengal as independent sultans. Ruled from Lakhnauti by sultans who no longer took orders from Delhi. (Imperial Gazetteer vol. 2 p.372)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -208,9 +209,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
       "confidence": "medium",
-      "note": "The house of Ilyas returns with Mahmud Shah.",
+      "note": "The house of Ilyas returns with Mahmud Shah. (for Gaur: Imperial Gazetteer vol. 2 p.372)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -227,9 +229,10 @@
       "end_change": "succession",
       "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
       "confidence": "medium",
-      "note": "Arakan takes Chittagong in 1459. Officers of Abyssinian origin ruled Bengal from 1487 to 1494.",
+      "note": "Arakan takes Chittagong in 1459. Officers of Abyssinian origin ruled Bengal from 1487 to 1494. (for Gaur: Imperial Gazetteer vol. 2 pp.372-373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -263,9 +266,10 @@
       "end_change": "independence",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "The Khen kingdom of Kamata is taken in 1498, and Bengal's governor reaches Hajo by 1502.",
+      "note": "The Khen kingdom of Kamata is taken in 1498, and Bengal's governor reaches Hajo by 1502. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -279,9 +283,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "Local chiefs drive the garrison out of Kamata about 1505. From 1512 to 1516 Bengal fought Tripura and Arakan over Chittagong.",
+      "note": "Local chiefs drive the garrison out of Kamata about 1505. From 1512 to 1516 Bengal fought Tripura and Arakan over Chittagong. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -298,9 +303,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "Chittagong is won in the war of 1512-1516 with Arakan and Tripura.",
+      "note": "Chittagong is won in the war of 1512-1516 with Arakan and Tripura. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -314,9 +320,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "Nusrat Shah took Tirhut when its last king was killed, in 1526 or 1527. He also held Chittagong.",
+      "note": "Nusrat Shah took Tirhut when its last king was killed, in 1526 or 1527. He also held Chittagong. (Imperial Gazetteer vol. 7 p.212)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -329,7 +336,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Min Bin of Arakan took Chittagong in the war of 1532.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -346,9 +353,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "Sher Khan beat the Bengal army in 1534 and took the land around Monghyr.",
+      "note": "Sher Khan beat the Bengal army in 1534 and took the land around Monghyr. (Imperial Gazetteer vol. 2 p.395)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -362,9 +370,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "Gaur fell to Sher Khan in 1538 and then for some months to Humayun. The east is shown with the old kingdom until the Surs held all of it.",
+      "note": "Gaur fell to Sher Khan in 1538 and then for some months to Humayun. The east is shown with the old kingdom until the Surs held all of it. (Imperial Gazetteer vol. 2 p.395)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -378,9 +387,11 @@
       "end_change": "succession",
       "name": "Muhammad Shahi dynasty",
       "confidence": "medium",
-      "note": "The Sur governor of Bengal made himself king when Islam Shah died.",
+      "note": "The Sur governor of Bengal made himself king when Islam Shah died. (Imperial Gazetteer vol. 2 p.373; Smith 1917 p.122)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "smith1917",
         "wikipedia"
       ],
       "status": "draft",
@@ -394,9 +405,10 @@
       "end_change": "conquest",
       "name": "Karrani dynasty",
       "confidence": "medium",
-      "note": "Taj Khan Karrani took Bengal in 1564 and joined it to Bihar.",
+      "note": "Taj Khan Karrani took Bengal in 1564 and joined it to Bihar. (Smith 1917 p.123)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1917",
         "wikipedia"
       ],
       "status": "draft",
@@ -427,9 +439,10 @@
       "end_change": "conquest",
       "name": "Karrani dynasty",
       "confidence": "medium",
-      "note": "Daud Khan lost Patna and Tanda in 1574 and fought on from Orissa and the east. He was killed at Rajmahal in July 1576.",
+      "note": "Daud Khan lost Patna and Tanda in 1574 and fought on from Orissa and the east. He was killed at Rajmahal in July 1576. (Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

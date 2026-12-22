@@ -75,9 +75,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Magha, then the Malay prince Chandrabhanu and his son, then the Aryacakravartis, a family of Pandya ministers. At its height in the 1350s and 1360s it also took taxes down the west coast, until its men were driven from Chilaw and Negombo in 1369.",
+      "note": "Magha, then the Malay prince Chandrabhanu and his son, then the Aryacakravartis, a family of Pandya ministers. At its height in the 1350s and 1360s it also took taxes down the west coast, until its men were driven from Chilaw and Negombo in 1369. (Cambridge History vol. 3 p.562)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -90,9 +91,10 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "King Kanakasooriya wins the country back from Kotte. The kings at Nallur held the Jaffna peninsula, Mannar and the Vanni. The Portuguese annexed the kingdom in 1619.",
+      "note": "King Kanakasooriya wins the country back from Kotte. The kings at Nallur held the Jaffna peninsula, Mannar and the Vanni. The Portuguese annexed the kingdom in 1619. (Tennent 1859 vol. 2 p.28; there the Portuguese take Jaffna in 1617)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",

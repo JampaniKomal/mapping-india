@@ -100,9 +100,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The southernmost Konkan added when the southern Shilaharas fell.",
+      "note": "The southernmost Konkan added when the southern Shilaharas fell. (Imperial Gazetteer vol. 12 p.251)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -151,6 +152,7 @@
       "note": "The Imperial Gazetteer ends the dynasty in 1312; other accounts keep it going until about 1345.",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

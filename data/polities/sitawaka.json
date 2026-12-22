@@ -6,7 +6,14 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Sitawaka",
   "wikidata": "Q3136850",
   "summary": "Kingdom of the western hills of Ceylon that fought Kotte and the Portuguese, 1521-1594.",
-  "capitals": [],
+  "capitals": [
+    {
+      "name": "Sitawaka (Avissawella)",
+      "coordinates": [80.218, 6.953],
+      "from": 1565,
+      "to": 1594
+    }
+  ],
   "territories": [
     {
       "from": 1527,
@@ -18,9 +25,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mayadunne ruled from Sitawaka (Avissawella), just west of the land drawn. The kingdom began in 1521.",
+      "note": "Mayadunne ruled from Sitawaka (Avissawella), just west of the land drawn. The kingdom began in 1521. (Tennent 1859 vol. 2 p.13)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",
@@ -33,9 +41,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mayadunne and his son Rajasinha held the lowlands from about 1565, except Colombo.",
+      "note": "Mayadunne and his son Rajasinha held the lowlands from about 1565, except Colombo. (Tennent 1859 vol. 2 p.17)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",
@@ -51,9 +60,10 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Rajasinha took Kandy in 1582 and ruled most of the island.",
+      "note": "Rajasinha took Kandy in 1582 and ruled most of the island. (Tennent 1859 vol. 2 p.18)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tennent1859",
         "wikipedia"
       ],
       "status": "draft",
@@ -69,9 +79,10 @@
       "begin_change": "independence",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "Kandy broke away in 1592. Rajasinha died soon after (1592 or 1593) and his kingdom fell apart by 1594.",
+      "note": "Kandy broke away in 1592. Rajasinha died soon after (1592 or 1593) and his kingdom fell apart by 1594. (Danvers 1894 vol. 2 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "danvers1894",
         "wikipedia"
       ],
       "status": "draft",

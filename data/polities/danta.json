@@ -1,0 +1,77 @@
+{
+  "id": "danta",
+  "name": "Danta State",
+  "short_name": "Danta",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danta_State",
+  "wikidata": "Q17513023",
+  "summary": "Rajput hill state between Palanpur and Idar.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1753,
+      "to": 1761,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1820,
+      "note": "Every two or three years a Maratha army came to collect tribute. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "The British took over the management of Mahi Kantha in 1820. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Danta",
+      "coordinates": [72.77, 24.19],
+      "from": 1731,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1731,
+      "to": 1948,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Said to have been founded in 809. What is recorded of it is mainly a long struggle with Idar. Area in 1909: 347 square miles. (Imperial Gazetteer vol. 17 pp.13, 16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "danta"
+    }
+  ]
+}

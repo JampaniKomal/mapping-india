@@ -2,7 +2,7 @@
   "id": "cochin",
   "name": "Kingdom of Cochin",
   "short_name": "Cochin",
-  "color": "#d9b26f",
+  "color": "#c2a24e",
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Cochin",
   "wikidata": "Q150056",
   "summary": "Small kingdom of central Kerala.",
@@ -105,7 +105,7 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "name": "Perumpadappu (Cochin)",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Ponnani goes to the Zamorins of Calicut. The family that later ruled from Cochin, with its seat at Mahodayapuram near the old port of Kodungallur.",
       "method": "drawn from the sources' descriptions",
       "sources": [

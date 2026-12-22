@@ -1,0 +1,82 @@
+{
+  "id": "sitamau",
+  "name": "Sitamau State",
+  "short_name": "Sitamau",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sitamau_State",
+  "wikidata": "Q2290502",
+  "summary": "Rathor Rajput state in western Malwa, related to Ratlam.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1695,
+      "to": 1737,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1737,
+      "to": 1761,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1820,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "Confirmed through Malcolm's mediation, with a yearly tribute to Sindhia. (Imperial Gazetteer vol. 23 p.52)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sitamau",
+      "coordinates": [75.36, 24.01],
+      "from": 1695,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1695,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Kesho Das, a grandson of Ratan Singh of Ratlam, receives a grant from Aurangzeb. Part of it was later seized by Gwalior and Dewas. Area in 1909: about 350 square miles. (Imperial Gazetteer vol. 23 p.52)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sitamau"
+    }
+  ]
+}

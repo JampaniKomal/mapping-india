@@ -2,7 +2,7 @@
   "id": "sirmur",
   "name": "Sirmur State",
   "short_name": "Sirmur",
-  "color": "#b3854a",
+  "color": "#a97c43",
   "wikipedia": "https://en.wikipedia.org/wiki/Sirmur_State",
   "wikidata": "Q1541353",
   "summary": "Hill state between the Yamuna and the Sutlej.",
@@ -82,9 +82,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nahan was founded as the capital in 1621. The small states of the Simla hills are drawn on their own from about this time.",
+      "note": "Nahan was founded as the capital in 1621. The small states of the Simla hills are drawn on their own from about this time. (for Nahan: Imperial Gazetteer vol. 23 p.23)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

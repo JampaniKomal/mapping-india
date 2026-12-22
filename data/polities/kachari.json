@@ -75,9 +75,10 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "After the Ahoms took Dimapur in 1536 the kings moved into the hills.",
+      "note": "After the Ahoms took Dimapur in 1536 the kings moved into the hills. (Imperial Gazetteer vol. 6 p.29; Imperial Gazetteer vol. 9 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

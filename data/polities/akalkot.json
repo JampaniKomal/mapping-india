@@ -1,0 +1,64 @@
+{
+  "id": "akalkot",
+  "name": "Akalkot State",
+  "short_name": "Akalkot",
+  "color": "#c98f3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Akkalkot_State",
+  "wikidata": "Q3963975",
+  "summary": "Maratha state between Sholapur and the Nizam's lands.",
+  "overlords": [
+    {
+      "overlord": "satara",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1848,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1848,
+      "to": 1858,
+      "note": "A feudatory of the British once Satara is annexed. (Imperial Gazetteer vol. 5 p.178)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Akalkot",
+      "coordinates": [76.2, 17.53],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Granted by Shahu of Satara in the early 1700s; under the Raja of Satara from 1818. Area in 1909: 498 square miles. (Imperial Gazetteer vol. 5 p.178)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "akalkot"
+    }
+  ]
+}

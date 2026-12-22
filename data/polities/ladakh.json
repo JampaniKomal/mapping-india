@@ -78,9 +78,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Sengge Namgyal conquered Guge in western Tibet in 1630, with Rudok and Spiti.",
+      "note": "Sengge Namgyal conquered Guge in western Tibet in 1630, with Rudok and Spiti. (Imperial Gazetteer vol. 23 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -96,9 +97,10 @@
       "begin_change": "treaty",
       "end_change": "unknown",
       "confidence": "medium",
-      "note": "A war with Tibet and its allies ended with the treaty of Tingmosgang in 1684. Ladakh lost Guge and Rudok, and Spiti went to Kullu. The kingdom inside the limits agreed with Tibet in 1684.",
+      "note": "A war with Tibet and its allies ended with the treaty of Tingmosgang in 1684. Ladakh lost Guge and Rudok, and Spiti went to Kullu. The kingdom inside the limits agreed with Tibet in 1684. (Francke 1907 p.112)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -111,9 +113,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The same kingdom. The high desert of the north-east never had a settled frontier and is left empty from 1800.",
+      "note": "The same kingdom. The high desert of the north-east never had a settled frontier and is left empty from 1800. (Francke 1907 p.139)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",

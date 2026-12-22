@@ -72,9 +72,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Tikka, Manumasiddhi and their successors, often also masters of Kanchi, between Kakatiyas, Cholas and Pandyas.",
+      "note": "Tikka, Manumasiddhi and their successors, often also masters of Kanchi, between Kakatiyas, Cholas and Pandyas. (Imperial Gazetteer vol. 19 p.9)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -55,7 +55,7 @@
   "territories": [
     {
       "from": 1724,
-      "to": 1743,
+      "to": 1728,
       "date_precision": "exact",
       "begin_change": "independence",
       "end_change": "conquest",
@@ -68,7 +68,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandwa burhanpur khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni gooty penukonda bellary-region sira kolar"
+      "regions": "khandwa burhanpur khandesh berar wardha marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni gooty penukonda bellary-region sira kolar"
+    },
+    {
+      "from": 1728,
+      "to": 1743,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Sandur is seized by the Maratha chief Siddoji Ghorpade.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur khandesh berar wardha marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni gooty penukonda bellary-region -sandur sira kolar"
     },
     {
       "from": 1743,
@@ -84,7 +101,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandwa burhanpur khandesh berar marathwada desh -junnar -poona -satara -phaltan jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni gooty penukonda bellary-region sira kolar"
+      "regions": "khandwa burhanpur khandesh berar marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni gooty penukonda bellary-region -sandur sira kolar"
     },
     {
       "from": 1746,
@@ -100,7 +117,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandwa burhanpur khandesh berar marathwada desh -junnar -poona -satara -phaltan jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni bellary-region sira kolar"
+      "regions": "khandwa burhanpur khandesh berar marathwada nasik ahmadnagar sangamner pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni bellary-region -sandur sira kolar"
     },
     {
       "from": 1752,
@@ -116,7 +133,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni bellary-region sira kolar"
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni bellary-region -sandur sira kolar"
     },
     {
       "from": 1753,
@@ -132,7 +149,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana cumbum adoni bellary-region sira kolar"
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana cumbum adoni bellary-region -sandur sira kolar"
     },
     {
       "from": 1757,
@@ -148,7 +165,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana cumbum adoni bellary-region"
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana cumbum adoni bellary-region -sandur"
     },
     {
       "from": 1759,
@@ -163,7 +180,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana kalinga vengi -masulipatam -yanam guntur cumbum adoni bellary-region"
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur akalkot karmala jath bijapur gulbarga-region raichur-doab telangana kalinga vengi -masulipatam -yanam guntur cumbum adoni bellary-region -sandur"
     },
     {
       "from": 1760,
@@ -179,7 +196,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar marathwada gulbarga-region raichur-doab telangana kalinga vengi -masulipatam -yanam guntur cumbum adoni bellary-region"
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana kalinga vengi -masulipatam -yanam guntur cumbum adoni bellary-region -sandur"
     },
     {
       "from": 1766,
@@ -195,7 +212,7 @@
         "igihyd1909"
       ],
       "status": "draft",
-      "regions": "berar marathwada gulbarga-region raichur-doab telangana guntur cumbum adoni bellary-region"
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana guntur cumbum adoni bellary-region -sandur"
     },
     {
       "from": 1776,
@@ -258,7 +275,7 @@
         "igihyd1909"
       ],
       "status": "draft",
-      "regions": "berar marathwada gulbarga-region raichur-doab telangana rayalaseema -kurnool -chandragiri -chittoor bellary-region"
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana rayalaseema -kurnool -banganapalle -chandragiri -chittoor bellary-region -sandur"
     },
     {
       "from": 1800,

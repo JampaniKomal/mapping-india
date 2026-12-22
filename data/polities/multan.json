@@ -8,6 +8,16 @@
   "summary": "Multan and the lower Punjab under rulers of their own: Arab amirs, then Ismailis and, after Timur, Khizr Khan.",
   "overlords": [
     {
+      "overlord": "ghaznavid",
+      "relation": "tributary",
+      "from": 1006,
+      "to": 1010,
+      "note": "Abul Fateh Daud submitted to Mahmud in 1006, then rebelled. (Imperial Gazetteer vol. 18 p.25)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
       "overlord": "timurid",
       "relation": "vassal",
       "from": 1398,

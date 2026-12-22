@@ -86,9 +86,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Tapti valley between Malwa and the Deccan, with the great fort of Asirgarh, and southern Nimar once Malwa collapses. Akbar took Burhanpur in 1599 and Asirgarh in January 1601.",
+      "note": "The Tapti valley between Malwa and the Deccan, with the great fort of Asirgarh, and southern Nimar once Malwa collapses. Akbar took Burhanpur in 1599 and Asirgarh in January 1601. (for Burhanpur: Imperial Gazetteer vol. 2 p.392)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

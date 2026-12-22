@@ -162,12 +162,12 @@ Ludhiana 30.85 75.80
 Sirhind 30.64 76.45
 Patiala 30.28 76.35 a=4200
 Ferozepore 30.90 74.65
-Faridkot 30.67 74.76 a=1660
+Faridkot 30.66 74.77 a=1660
 Bhatinda 30.15 75.00 a=7000
 Nabha 30.38 76.15 a=2400
 Jind 29.32 76.32 a=3260
 Ambala 30.30 76.85
-Malerkotla 30.53 75.88 a=430
+Malerkotla 30.53 75.88 r=12
 == bahawalpur-region | Bahawalpur
 Bahawalpur 29.35 71.70 a=9000
 Rahim Yar Khan 28.42 70.35 a=10500
@@ -182,12 +182,14 @@ Rohtak 28.90 76.55
 Gurgaon 28.15 76.95
 Delhi 28.63 77.18
 Narnaul 28.04 76.11 a=3000
+Loharu 28.43 75.80 a=575
 == kangra-hills | Kangra and the western hills
 Kangra 32.10 76.27
-Chamba 32.60 76.20 a=8330
+Chamba 32.60 76.20 32.45 76.35 a=8330
 Nurpur 32.27 75.85
 Kullu 31.90 77.15
-Mandi 31.65 76.93
+Mandi 31.76 76.97 a=3110
+Suket 31.52 76.90 a=1090
 Lahaul 32.60 77.05
 Spiti 32.20 78.07
 == simla-hills | Simla hills
@@ -196,7 +198,7 @@ Simla 31.05 77.10
 Bashahr 31.45 77.70 a=4200
 Kinnaur 31.55 78.35 a=5700
 Sirmur 30.62 77.40 a=3100
-Nalagarh 31.05 76.72
+Nalagarh 31.05 76.72 a=663
 == jammu-region | Jammu hills
 Jammu 32.73 74.86
 Jasrota 32.50 75.50
@@ -268,11 +270,11 @@ Jalor 25.35 72.62
 Bhinmal 24.95 72.10
 Mallani 25.75 71.39
 Godwar 25.30 73.35
-Sirohi 24.75 72.80 a=5090
+Sirohi 24.75 72.80 24.50 72.77 a=5090
 == dhundhar | Dhundhar and Shekhawati
 Jaipur 26.92 75.80
 Jhunjhunu 28.13 75.45
-Sikar 27.55 75.18
+Sikar 27.55 75.18 27.99 74.95
 Tonk 26.10 75.82 a=4000
 Ranthambore 26.10 76.45
 Bairat 27.55 76.10
@@ -299,7 +301,7 @@ Partabgarh 24.03 74.75 a=2300
 == hadoti | Hadoti
 Bundi 25.50 75.60 a=5750
 Kota 25.05 76.00
-Jhalawar 24.45 76.20 a=2100
+Jhalawar 24.53 76.19 a=2100
 Baran 25.05 76.70
 
 == kutch | Kutch
@@ -311,22 +313,32 @@ Rann 24.05 70.00
 Okhamandal 22.30 69.05 a=700
 Nawanagar 22.35 70.00 22.05 69.85 a=9820
 Porbandar 21.64 69.65 a=1660
-Junagadh 21.45 70.40
-Somnath 20.98 70.45
-Amreli 21.50 71.20 a=5000
-Bhavnagar 21.60 72.00 21.90 71.95
+Junagadh 21.52 70.45 a=5000
+Somnath 20.98 70.55 a=3500
+Amreli 21.60 71.22 21.05 71.10 a=2530
+Bhavnagar 21.60 72.00 21.90 72.10 21.15 71.75 a=7410
+Dhandhuka 22.35 72.00 a=3360
 Palitana 21.52 71.83 a=750
-Wadhwan 22.60 71.65
-Dhrangadhra 23.05 71.40
-Morvi 22.85 70.80
-Rajkot 22.35 70.85
-Gondal 21.92 70.75 a=2650
+Vala 21.89 71.87 21.73 71.40 a=900
+Wadhwan 22.72 71.68 a=611
+Lakhtar 22.86 71.80 22.55 71.45 23.03 71.74
+Dhrangadhra 23.02 71.47 23.02 71.18 a=2990
+Limbdi 22.55 71.82 a=632
+Morvi 22.85 70.80 a=2130
+Wankaner 22.60 70.97 a=1075
+Rajkot 22.27 70.80 a=730
+Dhrol 22.57 70.42 a=733
+Gondal 21.93 70.78 a=2650
+Jetpur 21.77 70.66 22.03 71.20 22.42 71.18
 Diu 20.71 70.96 r=6
 == north-gujarat | North Gujarat
 Patan 23.85 72.10
-Palanpur 24.20 72.30 a=8230
-Radhanpur 23.83 71.55
-Idar 23.80 73.10
+Palanpur 24.18 72.45 a=4570
+Danta 24.20 72.78 a=900
+Tharad 24.35 71.62 24.05 71.70 23.78 71.18 a=9000
+Radhanpur 23.80 71.62 23.47 71.80 a=2980
+Idar 23.85 73.02 a=4920
+Malpur 23.36 73.45 23.22 73.15 a=2270
 Mehsana 23.55 72.45
 == central-gujarat | Central Gujarat
 Ahmedabad 22.98 72.55
@@ -337,36 +349,43 @@ Baroda 22.25 73.25
 Champaner 22.75 73.55
 Dohad 22.95 74.15
 == rewa-kantha | Rewa Kantha
-Chhota Udaipur 22.30 74.00
-Rajpipla 21.80 73.55
-Bariya 22.65 73.95
-Lunawada 23.15 73.75
+Chhota Udaipur 22.32 74.05 a=2260
+Rajpipla 21.78 73.55 a=3930
+Bariya 22.70 73.90 a=2110
+Lunawada 23.13 73.62 a=1005
+Balasinor 22.96 73.33 a=490
+Sunth 23.26 73.90 a=1020
 == lata | Lata (South Gujarat)
 Broach 21.75 72.95
-Surat 21.22 72.90
+Surat 21.22 72.90 20.56 72.98
+Sachin 21.07 72.89 r=6
 Navsari 20.95 73.05
 Songadh 21.15 73.55
 Dangs 20.78 73.70
-Dharampur 20.52 73.20
+Dharampur 20.55 73.25 a=1820
+Bansda 20.77 73.42 a=557
 Daman 20.41 72.88 r=9
 Nagar Haveli 20.20 73.08 r=11
 
 == malwa | Malwa
 Ujjain 23.20 75.75
 Indore 22.70 75.85 a=7500
-Dewas 22.97 76.10
-Dhar 22.55 75.30
-Ratlam 23.35 75.05
+Dewas 22.97 76.07 a=2300
+Dhar 22.55 75.30 a=4600
+Ratlam 23.33 75.05 a=2340
+Sailana 23.46 74.92 a=1165
 Jaora 23.70 75.05 a=1470
 Mandsaur 24.05 75.10
+Sitamau 24.01 75.36 a=907
 Neemuch 24.47 74.95
 Bhanpura 24.50 75.65
 Shajapur 23.42 76.35
 Agar 23.75 75.95
-Rajgarh 24.05 76.65
-Narsinghgarh 23.75 77.05
-Jhabua 22.85 74.65
-Ali Rajpur 22.30 74.45
+Rajgarh 24.02 76.75 a=2435
+Khilchipur 24.04 76.56 a=707
+Narsinghgarh 23.71 77.09 a=1920
+Jhabua 22.75 74.62 a=3460
+Ali Rajpur 22.32 74.38 a=2530
 == bhopal-region | Bhopal and Vidisha
 Bhopal 23.25 77.45 a=5600
 Sehore 22.95 77.00 a=6400
@@ -375,7 +394,7 @@ Bhilsa 23.60 77.80
 Sironj 24.10 77.65 a=2600
 == nimar | Nimar
 Khargone 21.90 75.65 a=11500
-Barwani 21.95 74.90
+Barwani 22.00 74.90 a=3050
 Khandwa 21.95 76.45
 Burhanpur 21.35 76.25
 == gird | Gwalior country
@@ -389,17 +408,25 @@ Chanderi 24.60 77.95
 == bundelkhand | Bundelkhand
 Datia 25.70 78.50 a=2360
 Jhansi 25.45 78.57 25.45 78.95
-Orchha 24.85 78.85 25.33 78.66
+Samthar 25.84 78.91 a=461
+Orchha 24.75 78.83 25.35 78.64 a=5390
 Lalitpur 24.65 78.45
 Kalpi 26.05 79.45
-Mahoba 25.55 79.75
+Baoni 26.02 79.80 r=10
+Mahoba 25.28 79.90 25.80 79.80
+Charkhari 25.42 79.77 25.08 80.06 a=1930
 Banda 25.45 80.45
-Kalinjar 25.05 80.60
+Kalinjar 25.00 80.48 25.20 80.75
+Baraundha 25.02 80.68 a=565
+Ajaigarh 24.88 80.27 a=2000
 Khajuraho 24.85 79.70 a=2890
+Bijawar 24.65 79.45 a=2520
 Panna 24.60 80.10 a=6450
 == baghelkhand | Baghelkhand
 Rewa 24.55 81.35
-Satna 24.45 80.80
+Satna 24.62 80.95
+Maihar 24.24 80.75 a=1055
+Nagod 24.56 80.60 a=1300
 Sidhi 24.35 81.95
 Singrauli 24.05 82.55 a=4500
 Sohagpur 23.35 81.45 a=9500
@@ -421,19 +448,21 @@ Betul 21.90 77.85
 Raipur 21.25 81.70
 Ratanpur 22.15 82.10
 Durg 21.10 81.30
-Nandgaon 21.10 80.85
-Kawardha 22.05 81.20
-Raigarh 21.95 83.35
+Nandgaon 21.10 80.98 a=2256
+Khairagarh 21.43 80.97 a=2410
+Kawardha 22.05 81.22 a=2067
+Raigarh 21.93 83.38 a=3850
 Sirpur 21.25 82.30
-Sarangarh 21.60 83.05
+Sarangarh 21.60 83.05 a=1400
 Surguja 23.12 83.15 a=15680
 Jashpur 22.88 84.00
-Korea 23.35 82.45
-Dharamjaigarh 22.45 83.20
+Korea 23.25 82.50 a=4224
+Chang Bhakar 23.72 81.90 a=2340
+Dharamjaigarh 22.47 83.21 a=2725
 Korba 22.45 82.65
 Dhamtari 20.70 81.70
 == bastar | Bastar
-Kanker 20.25 81.40
+Kanker 20.27 81.47 a=3700
 Jagdalpur 19.10 81.95
 Barsur 18.90 81.35
 Konta 18.10 81.20
@@ -477,26 +506,31 @@ Junnar 19.15 73.90
 Ahmadnagar 19.15 74.80
 Sangamner 19.60 74.30
 Poona 18.50 73.95
+Bhor 18.14 73.83 18.35 73.45 a=2396
 Satara 17.70 74.05
-Phaltan 17.90 74.60
+Phaltan 17.99 74.44 a=1028
+Aundh 17.45 74.93 a=1158
 Pandharpur 17.65 75.25
 Sholapur 17.70 75.90
+Akalkot 17.53 76.20 a=1290
 Karmala 18.35 75.10
 == south-maratha | Kuntala (southern Maratha country)
 Kolhapur 16.65 74.15 a=7390
 Sangli 16.95 74.60 a=5000
-Jath 17.05 75.25
+Jath 17.05 75.24 a=2540
 Belgaum 15.85 74.55
 Dharwar 15.45 74.95
 Savanur 14.90 75.40
 Gadag 15.40 75.65
 Badami 15.95 75.75
-Mudhol 16.35 75.25
+Mudhol 16.31 75.28 a=955
+Jamkhandi 16.52 75.30 a=1357
 Bijapur 16.80 75.75
 == north-konkan | North Konkan
 Bassein 19.60 72.85
 Thana 19.25 73.20
-Jawhar 19.95 73.20
+Jawhar 19.91 73.23 a=803
+Salsette 19.20 72.90 r=14
 Bombay 19.02 72.86 r=11
 Kolaba 18.65 73.05
 Janjira 18.30 73.02 a=840
@@ -557,6 +591,7 @@ Udayagiri 14.95 79.40
 Venkatagiri 13.95 79.70
 == rayalaseema | Rayalaseema
 Kurnool 15.75 78.05
+Banganapalle 15.31 78.23 a=660
 Cumbum 15.55 78.95
 Adoni 15.65 77.25
 Gooty 15.10 77.65
@@ -569,6 +604,7 @@ Chittoor 13.22 79.05
 
 == bellary-region | Bellary
 Bellary 15.10 77.00
+Sandur 15.07 76.56 a=417
 Vijayanagara 15.25 76.45
 Harpanahalli 14.80 76.00
 == nolambavadi | Nolambavadi
@@ -669,7 +705,7 @@ Puttalam 8.05 79.90
 Kurunegala 7.50 80.30
 Negombo 7.25 79.90
 Kotte 6.90 79.95
-Ratnapura 6.70 80.42
+Ratnapura 6.70 80.42 6.95 80.25
 Galle 6.12 80.25
 == kandy-region | Kandyan highlands
 Kandy 7.25 80.68
@@ -728,6 +764,7 @@ Jaunpur 25.75 82.65
 Ghazipur 25.60 83.55
 Ballia 25.85 84.10
 Benares 25.35 83.00
+Bhadohi 25.40 82.50 25.02 83.23 a=2560
 Mirzapur 24.95 82.60
 Sonbhadra 24.45 83.10
 == kumaon | Kumaon
@@ -777,12 +814,17 @@ Puri 19.90 85.90
 Mayurbhanj 21.90 86.50 a=10980
 Keonjhar 21.55 85.60 a=8020
 Dhenkanal 20.75 85.50 a=3790
+Talcher 20.97 85.22 21.42 85.18 20.62 85.20 a=3010
 Angul 20.90 85.00
-Baudh 20.75 84.35
+Baudh 20.72 84.33 a=3270
+Rairakhol 21.08 84.33 a=2157
+Athmallik 20.86 84.53 a=1890
 Khondmals 20.35 84.20
-Nayagarh 20.15 85.10
-Bamra 21.45 84.65
-Bonai 21.80 85.00
+Nayagarh 20.13 85.09 a=1523
+Khandpara 20.27 85.17 20.08 85.34 20.45 85.10 20.42 85.35 a=2020
+Daspalla 20.32 84.85 a=1470
+Bamra 21.50 84.70 a=5150
+Bonai 21.83 84.97 a=3357
 Gangpur 22.20 84.20 a=6520
 == west-orissa | Western Orissa
 Sambalpur 21.45 83.80
@@ -866,7 +908,7 @@ Mokokchung 26.35 94.50
 Tuensang 26.25 94.95
 Tirap 27.00 95.60
 == manipur-region | Manipur
-Imphal 24.75 93.95
+Imphal 24.75 93.95 24.35 93.70 24.70 94.30 a=21900
 == lushai-hills | Lushai hills
 Aijal 23.75 92.80
 Lunglei 22.85 92.80
@@ -969,7 +1011,8 @@ Pegu 17.50 96.50
 Rangoon 16.80 96.10
 Prome 18.70 95.20
 Irrawaddy Delta 16.80 95.00
-Martaban 16.70 97.70
+Martaban 16.95 97.35
+Moulmein 16.38 97.80 15.75 98.05
 Salween 18.00 97.40
 Tavoy 14.20 98.25
 Mergui 12.00 98.90

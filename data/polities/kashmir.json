@@ -63,6 +63,7 @@
       "note": "Durlabhavardhana founds the Karkota line. Xuanzang found Taxila, Urasa (Hazara), Simhapura and the southern hills subject to Kashmir. Its kings accepted titles from China in 720 and 733. (Smith 1914 p.354; Oxford History 1923 p.174)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "smith1914",
         "wikipedia"
       ],
@@ -214,9 +215,10 @@
       "end_change": "succession",
       "name": "Kashmir (Lohara dynasty)",
       "confidence": "medium",
-      "note": "The valley and the western passes. The hill chiefs of Rajauri act on their own in most reigns.",
+      "note": "The valley and the western passes. The hill chiefs of Rajauri act on their own in most reigns. (for Kashmir valley: Smith 1914 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -280,9 +282,10 @@
       "end_change": "unknown",
       "name": "Kashmir Sultanate (Shah Mir dynasty)",
       "confidence": "low",
-      "note": "Shihabuddin (about 1354-73) takes Pakhli and makes the southern hill rajas submit. The chronicles also claim Swat, Gilgit and Ladakh; these are not drawn.",
+      "note": "Shihabuddin (about 1354-73) takes Pakhli and makes the southern hill rajas submit. The chronicles also claim Swat, Gilgit and Ladakh; these are not drawn. (for Kashmir valley: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -336,9 +339,10 @@
       "end_change": "succession",
       "name": "Kashmir Sultanate (Shah Mir dynasty)",
       "confidence": "medium",
-      "note": "The old line came back in name, with the Chak nobles behind the throne.",
+      "note": "The old line came back in name, with the Chak nobles behind the throne. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

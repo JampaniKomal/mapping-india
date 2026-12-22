@@ -43,9 +43,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A branch of the Keladi family ruled from Haleri by about 1600; before that Coorg had many local chiefs. Haidar Ali of Mysore takes it over in 1780.",
+      "note": "A branch of the Keladi family ruled from Haleri by about 1600; before that Coorg had many local chiefs. Haidar Ali of Mysore takes it over in 1780. (for Madikeri: Imperial Gazetteer vol. 17 p.292)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

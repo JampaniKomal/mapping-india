@@ -2,7 +2,7 @@
   "id": "orchha",
   "name": "Orchha State",
   "short_name": "Orchha",
-  "color": "#d0a04b",
+  "color": "#a08a55",
   "wikipedia": "https://en.wikipedia.org/wiki/Orchha_State",
   "wikidata": "Q668415",
   "summary": "Bundela kingdom on the Betwa river.",
@@ -103,13 +103,14 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Rudra Pratap (from 1501) moves the capital to Orchha on the Betwa. The Bundela chiefs moved their seat to Orchha in 1531.",
+      "note": "Rudra Pratap (from 1501) moves the capital to Orchha on the Betwa. The Bundela chiefs moved their seat to Orchha in 1531. (for Orchha: Imperial Gazetteer vol. 19 p.243)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "datia jhansi orchha lalitpur"
+      "regions": "datia jhansi samthar orchha lalitpur"
     },
     {
       "from": 1626,

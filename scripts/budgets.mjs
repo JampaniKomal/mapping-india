@@ -25,7 +25,8 @@ export function wireSize(file) {
 /** The files the built page loads before the map engine, and the engine's own files. */
 export function startFiles(siteDir) {
   const html = readFileSync(join(siteDir, "index.html"), "utf8");
-  const refs = [...html.matchAll(/<(?:script|link)\b[^>]*?(?:src|href)="([^"]+)"/g)].map((m) => join(siteDir, m[1]));
+  // The tab icon is written into the page itself (data:), so it is no file of its own.
+  const refs = [...html.matchAll(/<(?:script|link)\b[^>]*?(?:src|href)="(?!data:)([^"]+)"/g)].map((m) => join(siteDir, m[1]));
   const engine = refs.filter((f) => /maplibre/.test(f));
   // MapLibre starts its worker from its own chunk, so it counts as the engine too.
   for (const f of readdirSync(join(siteDir, "assets"))) if (/^maplibre-gl-worker/.test(f)) engine.push(join(siteDir, "assets", f));

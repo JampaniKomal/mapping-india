@@ -95,7 +95,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region haryana kangra nurpur jammu-region -kishtwar -bhadarwah kashmir-valley mewat upper-doab -dehra-dun braj"
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region haryana -loharu kangra nurpur jammu-region -kishtwar -bhadarwah kashmir-valley mewat upper-doab -dehra-dun braj"
     },
     {
       "from": 127,
@@ -111,7 +111,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region tokharistan faizabad-badakhshan gandhara yaghistan bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana kangra chamba nurpur jammu-region kashmir-valley mewat gwalior bhind kalpi mahoba banda upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur -ballia -sonbhadra"
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region tokharistan faizabad-badakhshan gandhara yaghistan bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -loharu kangra chamba nurpur jammu-region kashmir-valley mewat gwalior bhind kalpi baoni mahoba charkhari banda upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur -ballia -sonbhadra"
     },
     {
       "from": 200,

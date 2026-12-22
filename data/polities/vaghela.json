@@ -28,9 +28,10 @@
       "begin_change": "succession",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Visaladeva takes the throne from the last Chaulukya king. Inscriptions reach from Abu to Saurashtra and eastern Kutch.",
+      "note": "Visaladeva takes the throne from the last Chaulukya king. Inscriptions reach from Abu to Saurashtra and eastern Kutch. (Cambridge History vol. 3 p.517)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -52,7 +53,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "wagad somnath wadhwan dhrangadhra diu north-gujarat central-gujarat rewa-kantha lata"
+      "regions": "wagad somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner diu north-gujarat central-gujarat rewa-kantha lata"
     }
   ]
 }

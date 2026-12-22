@@ -1,0 +1,77 @@
+{
+  "id": "sunth",
+  "name": "Sunth State",
+  "short_name": "Sunth",
+  "color": "#c98f3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sant_State",
+  "wikidata": "Q17198610",
+  "summary": "Rajput forest state between the Mahi and the Banswara hills.",
+  "overlords": [
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "tributary",
+      "from": 1443,
+      "to": 1573,
+      "note": "Tributary from 1443. (Imperial Gazetteer vol. 23 p.147)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1573,
+      "to": 1730,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1819,
+      "to": 1858,
+      "note": "Overrun by Sindhia's troops in 1819 and saved by British mediation. (Imperial Gazetteer vol. 23 p.147)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rampur (Sunth)",
+      "coordinates": [73.89, 23.19],
+      "from": 1730,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1299,
+      "to": 1948,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "By tradition its own dynasty began in 1255; drawn from the fall of the Vaghelas. It paid tribute to the sultans of Ahmedabad from 1443. Area in 1909: 394 square miles. (Imperial Gazetteer vol. 23 pp.146-147)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sunth"
+    }
+  ]
+}

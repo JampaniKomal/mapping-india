@@ -28,7 +28,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhilsa sironj gird -sheopur -chanderi datia jhansi"
+      "regions": "bhilsa sironj gird -sheopur -chanderi datia jhansi samthar"
     },
     {
       "from": 270,
@@ -43,7 +43,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dholpur bhilsa sironj gird -sheopur -chanderi datia jhansi braj -farrukhabad"
+      "regions": "dholpur bhilsa sironj gird -sheopur -chanderi datia jhansi samthar braj -farrukhabad"
     }
   ]
 }

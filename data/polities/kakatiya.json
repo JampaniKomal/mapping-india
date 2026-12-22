@@ -87,9 +87,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Prola II adds land to the north, still under the Chalukyas.",
+      "note": "Prola II adds land to the north, still under the Chalukyas. (for Hanamkonda: Haig 1907 p.66; Imperial Gazetteer vol. 2 p.340)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1907",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -109,7 +111,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "telangana -asifabad -khammam -bhadrachalam kurnool"
+      "regions": "telangana -asifabad -khammam -bhadrachalam kurnool banganapalle"
     },
     {
       "from": 1195,
@@ -118,13 +120,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Orugallu (Warangal) becomes the capital. The Krishna valley is taken from the Velanati chiefs.",
+      "note": "Orugallu (Warangal) becomes the capital. The Krishna valley is taken from the Velanati chiefs. (for Warangal: Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "telangana -asifabad palnad kurnool cumbum"
+      "regions": "telangana -asifabad palnad kurnool banganapalle cumbum"
     },
     {
       "from": 1216,
@@ -149,9 +152,11 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "The Godavari delta added in the 1230s, by about 1240. Ganapati marries his daughter Rudrama to a Chalukya prince of the delta.",
+      "note": "The Godavari delta added in the 1230s, by about 1240. Ganapati marries his daughter Rudrama to a Chalukya prince of the delta. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1907",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -164,9 +169,11 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Rudrama Devi's early reign. No Kakatiya record is known from Vengi in these years: local chiefs ruled there, and the Eastern Ganga king invaded about 1274.",
+      "note": "Rudrama Devi's early reign. No Kakatiya record is known from Vengi in these years: local chiefs ruled there, and the Eastern Ganga king invaded about 1274. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1907",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -179,25 +186,60 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Vengi regained by about 1278. The chief Ambadeva, in revolt from 1273, holds the Cuddapah country on his own.",
+      "note": "Vengi regained by about 1278. The chief Ambadeva, in revolt from 1273, holds the Cuddapah country on his own. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1907",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "telangana vengi guntur-region kurnool cumbum adoni gooty"
+      "regions": "telangana vengi guntur-region kurnool banganapalle cumbum adoni gooty"
     },
     {
       "from": 1291,
-      "to": 1323,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1294,
+      "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Prataparudra defeats Ambadeva and retakes Nellore. Haig has Kakatiya rule reach Raichur in 1294, which is not drawn. An army from Delhi was beaten off in 1303; another took Warangal in 1323, or 1321-22 in older books. (Haig 1907 p.67, 72; Imperial Gazetteer vol. 2 p.382)",
+      "note": "Prataparudra defeats Ambadeva and retakes Nellore. An army from Delhi was beaten off in 1303; another took Warangal in 1323, or 1321-22 in older books. (Haig 1907 p.67, 72; Imperial Gazetteer vol. 2 p.382)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia",
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "telangana vengi guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    },
+    {
+      "from": 1294,
+      "to": 1313,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raichur is reached in 1294, the year its great fort was built for them. (Haig 1907 p.67)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia",
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "raichur telangana vengi guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    },
+    {
+      "from": 1313,
+      "to": 1323,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raichur goes to the new chiefs of Kampili. An army from Delhi took Warangal in 1323, or 1321-22 in older books. (Haig 1907 p.72; Imperial Gazetteer vol. 2 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1907",

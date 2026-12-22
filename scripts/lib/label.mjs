@@ -33,7 +33,7 @@ function centroid(r) {
     x += (r[i - 1][0] + r[i][0]) * c;
     y += (r[i - 1][1] + r[i][1]) * c;
   }
-  return [x / (3 * a), y / (3 * a)];
+  return a ? [x / (3 * a), y / (3 * a)] : r[0]; // a ring without area has no middle: take a corner
 }
 
 const polygonsOf = (geometry) => (geometry.type === "Polygon" ? [geometry.coordinates] : geometry.coordinates);

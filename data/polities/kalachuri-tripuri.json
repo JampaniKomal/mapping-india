@@ -56,7 +56,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kalinjar panna satna jubbulpore katni"
+      "regions": "kalinjar baraundha ajaigarh panna satna maihar nagod jubbulpore katni"
     },
     {
       "from": 750,
@@ -103,7 +103,7 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "The kings of Tripuri spread over Baghelkhand and fight the Pratiharas and Chandelas.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -135,13 +135,15 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gangeyadeva holds Benares by 1034.",
+      "note": "Gangeyadeva holds Benares by 1034. (Smith 1914 p.392; Cambridge History vol. 3 p.510)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baghelkhand dahala -hoshangabad -harda ghazipur benares mirzapur"
+      "regions": "baghelkhand dahala -hoshangabad -harda ghazipur benares bhadohi mirzapur"
     },
     {
       "from": 1041,
@@ -157,7 +159,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baghelkhand dahala -hoshangabad -harda allahabad jaunpur ghazipur benares mirzapur"
+      "regions": "baghelkhand dahala -hoshangabad -harda allahabad jaunpur ghazipur benares bhadohi mirzapur"
     },
     {
       "from": 1055,
@@ -173,7 +175,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bundelkhand -datia -jhansi -orchha -lalitpur baghelkhand dahala -hoshangabad -harda fatehpur allahabad jaunpur ghazipur benares mirzapur"
+      "regions": "bundelkhand -datia -jhansi -samthar -orchha -lalitpur baghelkhand dahala -hoshangabad -harda fatehpur allahabad jaunpur ghazipur benares bhadohi mirzapur"
     },
     {
       "from": 1070,
@@ -188,7 +190,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baghelkhand dahala -hoshangabad -harda allahabad jaunpur ghazipur benares mirzapur"
+      "regions": "baghelkhand dahala -hoshangabad -harda allahabad jaunpur ghazipur benares bhadohi mirzapur"
     },
     {
       "from": 1089,
@@ -218,7 +220,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baghelkhand -rewa -satna dahala -saugor -damoh -hoshangabad -harda"
+      "regions": "sidhi singrauli sohagpur bandhogarh dahala -saugor -damoh -hoshangabad -harda"
     },
     {
       "from": 1158,

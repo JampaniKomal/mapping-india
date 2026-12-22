@@ -2,7 +2,7 @@
   "id": "idar",
   "name": "Idar State",
   "short_name": "Idar",
-  "color": "#dcc199",
+  "color": "#a08a55",
   "wikipedia": "https://en.wikipedia.org/wiki/Idar_State",
   "wikidata": "Q649310",
   "summary": "Rajput state of the hills of north-east Gujarat.",
@@ -75,7 +75,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "idar"
+      "regions": "danta idar malpur"
     },
     {
       "from": 1731,
@@ -86,7 +86,7 @@
       },
       "begin_change": "conquest",
       "confidence": "medium",
-      "note": "Two brothers of the ruler of Jodhpur take Idar between 1729 and 1731. Area in 1909: 1,900 square miles (Imperial Gazetteer vol. 4 p.97). Drawn with the small states of the Mahi Kantha Agency.",
+      "note": "Two brothers of the ruler of Jodhpur take Idar between 1729 and 1731. Area in 1909: 1,669 square miles. (Imperial Gazetteer vol. 13 p.325)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

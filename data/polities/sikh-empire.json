@@ -50,9 +50,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Amritsar is added; Ranjit Singh was crowned Maharaja in 1801.",
+      "note": "Amritsar is added; Ranjit Singh was crowned Maharaja in 1801. (for Lahore: Imperial Gazetteer vol. 2 p.503)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -129,9 +130,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "The country between the Jhelum and the Indus, and the Derajat beyond it, are added.",
+      "note": "The country between the Jhelum and the Indus, and the Derajat beyond it, are added. (for Kashmir valley: Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -144,9 +146,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bannu pays tribute, collected by armies sent every few years.",
+      "note": "Bannu pays tribute, collected by armies sent every few years. (for Kashmir valley: Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -182,7 +185,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi rajauri punch bhimber kashmir-valley"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi -suket rajauri punch bhimber kashmir-valley"
     },
     {
       "from": 1842,
@@ -198,7 +201,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi rajauri punch bhimber kashmir-valley gilgit astor"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi -suket rajauri punch bhimber kashmir-valley gilgit astor"
     },
     {
       "from": 1846,

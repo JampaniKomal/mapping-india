@@ -1,0 +1,64 @@
+{
+  "id": "charkhari",
+  "name": "Charkhari State",
+  "short_name": "Charkhari",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charkhari_State",
+  "wikidata": "Q2624304",
+  "summary": "Bundela Rajput state, one of the shares of Jaitpur.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1765,
+      "to": 1804,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1804,
+      "to": 1858,
+      "note": "Confirmed by grants of 1804 and 1811. (Imperial Gazetteer vol. 10 p.177)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Charkhari",
+      "coordinates": [79.75, 25.4],
+      "from": 1765,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1765,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "high",
+      "note": "In a family settlement Khuman Singh, a grandson of Jagat Raj of Jaitpur, gets Charkhari and his brother Guman Singh gets Banda. Area in 1909: 745 square miles. (Imperial Gazetteer vol. 10 pp.176-177)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "charkhari"
+    }
+  ]
+}

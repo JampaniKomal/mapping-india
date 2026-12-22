@@ -100,9 +100,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Aditya I is rewarded with the whole delta after the battle of Tiruppurambiyam.",
+      "note": "Aditya I is rewarded with the whole delta after the battle of Tiruppurambiyam. (Smith 1914 p.463)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -169,9 +170,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sundara Chola and Uttama Chola win back the north after the death of Krishna III.",
+      "note": "Sundara Chola and Uttama Chola win back the north after the death of Krishna III. (for Thanjavur: Smith 1914 p.464; Oxford History 1923 p.206)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -241,9 +244,10 @@
       "end_change": "conquest",
       "name": "Chola Empire",
       "confidence": "medium",
-      "note": "Rajendra I takes the rest of Ceylon. His marches to the Ganga (about 1023) and across the sea to Srivijaya (1025) added no lasting land.",
+      "note": "Rajendra I takes the rest of Ceylon. His marches to the Ganga (about 1023) and across the sea to Srivijaya (1025) added no lasting land. (for Gangaikonda Cholapuram: Oxford History 1923 p.212)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -286,7 +290,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khammam bhadrachalam golugonda vengi palnad ongole nellore-region rayalaseema -kurnool -adoni -gooty -penukonda coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu trivandrum nagercoil"
+      "regions": "khammam bhadrachalam golugonda vengi palnad ongole nellore-region cumbum cuddapah siddhavatam madanapalle chandragiri chittoor coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu trivandrum nagercoil"
     },
     {
       "from": 1101,
@@ -303,7 +307,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khammam bhadrachalam golugonda vengi palnad ongole nellore-region rayalaseema -kurnool -adoni -gooty -penukonda coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam trivandrum nagercoil"
+      "regions": "khammam bhadrachalam golugonda vengi palnad ongole nellore-region cumbum cuddapah siddhavatam madanapalle chandragiri chittoor coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam trivandrum nagercoil"
     },
     {
       "from": 1117,
@@ -313,9 +317,11 @@
       "end_change": "conquest",
       "name": "Chola Empire",
       "confidence": "medium",
-      "note": "Gangavadi lost to the Hoysalas and Vengi to the Western Chalukyas.",
+      "note": "Gangavadi lost to the Hoysalas and Vengi to the Western Chalukyas. (Imperial Gazetteer vol. 23 p.208; Cambridge History vol. 3 p.471)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -346,9 +352,10 @@
       "end_change": "conquest",
       "name": "Chola Kingdom",
       "confidence": "medium",
-      "note": "Maravarman Sundara Pandya burns Thanjavur and makes the Chola king a vassal; Hoysala help keeps him on his throne.",
+      "note": "Maravarman Sundara Pandya burns Thanjavur and makes the Chola king a vassal; Hoysala help keeps him on his throne. (Cambridge History vol. 3 p.481)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

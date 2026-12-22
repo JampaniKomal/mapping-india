@@ -44,14 +44,14 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Murshid Quli Khan is governor of Bengal and Orissa and moves the capital to Murshidabad. (Imperial Gazetteer vol. 2 p.474)",
+      "note": "Murshid Quli Khan is governor of Bengal and Orissa and moves the capital to Murshidabad. (Imperial Gazetteer vol. 2 p.474) Purnea and its frontier army come under Murshidabad too; Saif Khan, governor from 1722, pushes the border with Nepal back north. (Imperial Gazetteer vol. 20 p.414)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+      "regions": "purnea dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
     },
     {
       "from": 1733,
@@ -59,7 +59,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Bihar is added to the nawab's charge.",
       "method": "drawn from the sources' descriptions",
       "sources": [

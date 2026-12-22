@@ -110,12 +110,46 @@
     },
     {
       "from": 616,
+      "to": 642,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Pallavas hold the north Tamil plain and the Kaveri delta and fight the Chalukyas: (Smith 1914 p.462, 471-474; Oxford History 1923 p.200)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "oxford1923"
+      ],
+      "status": "draft",
+      "regions": "nellore venkatagiri chandragiri chittoor tondaimandalam nadu-naadu cholamandalam"
+    },
+    {
+      "from": 642,
+      "to": 655,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Narasimhavarman I takes Vatapi, the Chalukya capital, and holds it for thirteen years. (Smith 1914 p.426-427)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "oxford1923"
+      ],
+      "status": "draft",
+      "regions": "badami nellore venkatagiri chandragiri chittoor tondaimandalam nadu-naadu cholamandalam"
+    },
+    {
+      "from": 655,
       "to": 700,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "medium",
-      "note": "The Pallavas hold the north Tamil plain and the Kaveri delta and fight the Chalukyas: Narasimhavarman I takes Vatapi in 642, and Kanchi is lost for a time in 674. (Smith 1914 p.462, 471-474; Oxford History 1923 p.200)",
+      "note": "Vatapi is won back by the Chalukyas. Kanchi, the Pallava capital, is lost for a time in 674. (Smith 1914 p.427, 474)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
@@ -167,9 +201,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Nandivarman III beats the Pandyas at Tellaru, dated between 830 and 850, and recovers the coast. Nellore goes to Vengi.",
+      "note": "Nandivarman III beats the Pandyas at Tellaru, dated between 830 and 850, and recovers the coast. Nellore goes to Vengi. (for Kanchipuram: Oxford History 1923 p.207)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",

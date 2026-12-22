@@ -22,9 +22,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Bactria and the Kabul valley under Sasanian princes. Smith 1914 (p.273) found no record of a Sasanian invasion in the 3rd century; this is the modern view from coins.",
+      "note": "Bactria and the Kabul valley under Sasanian princes. Smith 1914 (p.273) found no record of a Sasanian invasion in the 3rd century; this is the modern view from coins. (for Balkh: Smith 1914 p.273)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -37,9 +38,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Gandhara added; the Kushans keep the Punjab.",
+      "note": "Gandhara added; the Kushans keep the Punjab. (for Balkh: Smith 1914 p.273)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

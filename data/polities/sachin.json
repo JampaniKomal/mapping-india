@@ -1,0 +1,54 @@
+{
+  "id": "sachin",
+  "name": "Sachin State",
+  "short_name": "Sachin",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sachin_State",
+  "wikidata": "Q1476723",
+  "summary": "A few scattered villages near Surat, given to a branch of the Sidis of Janjira.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1800,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sachin",
+      "coordinates": [72.88, 21.08],
+      "from": 1791,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1791,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The Peshwa gives Sachin to Balu Mia Sidi in return for his claim to Janjira, which the Peshwa never manages to take. Area in 1909: about 42 square miles in 21 villages. (Imperial Gazetteer vol. 21 p.345)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sachin"
+    }
+  ]
+}

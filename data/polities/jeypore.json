@@ -52,9 +52,10 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "The kings of Nandapur had served the Gajapatis and acted alone once that family fell in 1541. The seat moved to Jeypore about 1675. The British destroyed its fort in 1775; it ended as a great landed estate under the Company.",
+      "note": "The kings of Nandapur had served the Gajapatis and acted alone once that family fell in 1541. The seat moved to Jeypore about 1675. The British destroyed its fort in 1775; it ended as a great landed estate under the Company. (Imperial Gazetteer vol. 14 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

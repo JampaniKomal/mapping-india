@@ -69,7 +69,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "salt-range jhelum chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner jodhpur nagaur merta didwana pali godwar jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
+      "regions": "salt-range jhelum chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner jodhpur nagaur merta didwana pali godwar jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
     },
     {
       "from": 1211,
@@ -86,7 +86,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana bhatner nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
+      "regions": "sirhind-region haryana bhatner nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
     },
     {
       "from": 1217,
@@ -96,13 +96,14 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Lahore taken from Qabacha in the winter of 1216-17.",
+      "note": "Lahore taken from Qabacha in the winter of 1216-17. (for Delhi: Imperial Gazetteer vol. 2 p.357)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
+      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
     },
     {
       "from": 1226,
@@ -119,7 +120,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
+      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
     },
     {
       "from": 1228,
@@ -136,7 +137,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
     },
     {
       "from": 1232,
@@ -156,7 +157,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region gwalior bhind sabalgarh kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
     },
     {
       "from": 1241,
@@ -173,7 +174,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat muzaffargarh jhang montgomery mailsi multan jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad"
+      "regions": "derajat muzaffargarh jhang montgomery mailsi multan jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad"
     },
     {
       "from": 1266,
@@ -183,13 +184,14 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "low",
-      "note": "Balban rebuilds Lahore and holds the Punjab with forts and garrisons. Bengal's governor Tughral rebels in the late 1270s.",
+      "note": "Balban rebuilds Lahore and holds the Punjab with forts and garrisons. Bengal's governor Tughral rebels in the late 1270s. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad"
     },
     {
       "from": 1281,
@@ -199,13 +201,15 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Balban defeats Tughral about 1281 and makes his son Bughra Khan governor of Bengal.",
+      "note": "Balban defeats Tughral about 1281 and makes his son Bughra Khan governor of Bengal. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442; for Lakhnauti: Cambridge History vol. 3 p.80-81)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk nadia twenty-four-parganas jessore khulna"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk nadia twenty-four-parganas jessore khulna"
     },
     {
       "from": 1287,
@@ -215,13 +219,14 @@
       "end_change": "succession",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Bengal becomes a separate kingdom under Bughra Khan after Balban's death.",
+      "note": "Bengal becomes a separate kingdom under Bughra Khan after Balban's death. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1290,
@@ -238,7 +243,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1299,
@@ -255,7 +260,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari gwalior bhind sabalgarh narwar datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat broach surat sachin navsari gwalior bhind sabalgarh narwar datia jhansi samthar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1301,
@@ -265,13 +270,14 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "Ranthambore taken from the Chahamanas in July 1301, and with it the country along the Chambal.",
+      "note": "Ranthambore taken from the Chahamanas in July 1301, and with it the country along the Chambal. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region shahpura hadoti -jhalawar somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari gird -guna -chanderi datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region shahpura hadoti -jhalawar somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat broach surat sachin navsari gird -guna -chanderi datia jhansi samthar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1303,
@@ -288,7 +294,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti -jhalawar somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari gird -guna -chanderi datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti -jhalawar somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat broach surat sachin navsari gird -guna -chanderi datia jhansi samthar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1305,
@@ -305,7 +311,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari malwa bhopal-region -bhilsa nimar -burhanpur gird datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat broach surat sachin navsari malwa bhopal-region -bhilsa nimar -burhanpur gird datia jhansi samthar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1309,
@@ -315,13 +321,14 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "Most of Bundelkhand: a 1309 inscription near Damoh names Alauddin as sovereign, where Chandela kings were named before. Malik Kafur's march to Warangal in 1309-10 brought tribute, not land.",
+      "note": "Most of Bundelkhand: a 1309 inscription near Damoh names Alauddin as sovereign, where Chandela kings were named before. Malik Kafur's march to Warangal in 1309-10 brought tribute, not land. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari malwa bhopal-region -bhilsa nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat broach surat sachin navsari malwa bhopal-region -bhilsa nimar -burhanpur gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1311,
@@ -338,7 +345,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat broach surat sachin navsari malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1313,
@@ -359,7 +366,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1320,
@@ -376,7 +383,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1323,
@@ -395,7 +402,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
     },
     {
       "from": 1324,
@@ -412,7 +419,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
     },
     {
       "from": 1326,
@@ -422,13 +429,14 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Hammir Singh wins back Chittor about 1326.",
+      "note": "Hammir Singh wins back Chittor about 1326. (for Achalpur: Imperial Gazetteer vol. 15 p.228)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
     },
     {
       "from": 1327,
@@ -445,7 +453,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor bellary-region nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor bellary-region nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
     },
     {
       "from": 1330,
@@ -455,13 +463,14 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Local chiefs drive the governors out of coastal Andhra about 1330.",
+      "note": "Local chiefs drive the governors out of coastal Andhra about 1330. (for Achalpur: Imperial Gazetteer vol. 15 p.228)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana -bhadrachalam nellore-region kurnool adoni gooty cuddapah siddhavatam bellary-region nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana -bhadrachalam nellore-region kurnool banganapalle adoni gooty cuddapah siddhavatam bellary-region nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
     },
     {
       "from": 1335,
@@ -478,7 +487,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana -bhadrachalam nellore-region kurnool adoni gooty cuddapah siddhavatam bellary-region upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana -bhadrachalam nellore-region kurnool banganapalle adoni gooty cuddapah siddhavatam bellary-region upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
     },
     {
       "from": 1336,
@@ -496,7 +505,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha -dharwar -savanur -gadag -badami north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab -koppal indur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha -dharwar -savanur -gadag -badami north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab -koppal indur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
     },
     {
       "from": 1338,
@@ -513,7 +522,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha -dharwar -savanur -gadag -badami north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab -koppal indur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha -dharwar -savanur -gadag -badami north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab -koppal indur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
     },
     {
       "from": 1347,
@@ -533,7 +542,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat -karauli ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat -karauli ajmer-region jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan bassein thana salsette bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
     },
     {
       "from": 1372,
@@ -543,13 +552,14 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Mewat is left to its own chief in 1372; Ajmer goes to Mewar under Kshetra Singh (1364-82) and Jalor to an Afghan family about 1373.",
+      "note": "Mewat is left to its own chief in 1372; Ajmer goes to Mewar under Kshetra Singh (1364-82) and Jalor to an Afghan family about 1373. (for Hisar: Imperial Gazetteer vol. 2 p.364)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal dhundhar -jaipur -dausa bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal dhundhar -jaipur -dausa bharatpur dholpur sambhar jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh khandesh -baglan bassein thana salsette bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
     },
     {
       "from": 1382,
@@ -559,13 +569,14 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Khandesh goes its own way under Malik Raja (by 1382).",
+      "note": "Khandesh goes its own way under Malik Raja (by 1382). (for Hisar: Imperial Gazetteer vol. 2 p.364)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal dhundhar -jaipur -dausa bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal dhundhar -jaipur -dausa bharatpur dholpur sambhar jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh bassein thana salsette bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
     },
     {
       "from": 1384,
@@ -578,13 +589,14 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "The Kaimkhani nawabs at Fatehpur and Jhunjhunu date their own rule from 1384.",
+      "note": "The Kaimkhani nawabs at Fatehpur and Jhunjhunu date their own rule from 1384. (for Hisar: Imperial Gazetteer vol. 2 p.364)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal tonk ranthambore bairat bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon -loharu upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal tonk ranthambore bairat bharatpur dholpur sambhar jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh bassein thana salsette bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
     },
     {
       "from": 1392,
@@ -594,13 +606,14 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Four sultans in as many years after Firuz Shah's death in 1388. Dilawar Khan governs Malwa almost as a king from 1392.",
+      "note": "Four sultans in as many years after Firuz Shah's death in 1388. Dilawar Khan governs Malwa almost as a king from 1392. (for Jaunpur: Imperial Gazetteer vol. 2 p.374)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal tonk ranthambore bairat bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur gird -guna -chanderi bundelkhand -lalitpur -kalinjar -khajuraho -panna saugor damoh bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon -loharu upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal tonk ranthambore bairat bharatpur dholpur sambhar jhalawar baran somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat central-gujarat lata -dharampur -bansda gird -guna -chanderi bundelkhand -lalitpur -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh bassein thana salsette bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
     },
     {
       "from": 1394,
@@ -617,7 +630,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna -sialkot bari -lahore jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali tonk ranthambore bairat bharatpur sambhar jhalawar baran sheopur bundelkhand -lalitpur -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj cawnpore rohilkhand"
+      "regions": "derajat sind-sagar chaj rechna -sialkot bari -lahore jullundur-region sirhind-region bahawalpur-region haryana -gurgaon -loharu upper-sind sehwan bhatner jodhpur nagaur merta didwana pali tonk ranthambore bairat bharatpur sambhar jhalawar baran sheopur bundelkhand -lalitpur -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh upper-doab braj kannauj cawnpore rohilkhand"
     },
     {
       "from": 1395,
@@ -634,7 +647,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat sind-sagar chaj rechna -sialkot bari -lahore jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner nagaur merta didwana tonk ranthambore bairat bharatpur sambhar jhalawar baran sheopur bundelkhand -lalitpur -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj cawnpore rohilkhand"
+      "regions": "derajat sind-sagar chaj rechna -sialkot bari -lahore jullundur-region sirhind-region bahawalpur-region haryana -gurgaon -loharu upper-sind sehwan bhatner nagaur merta didwana tonk ranthambore bairat bharatpur sambhar jhalawar baran sheopur bundelkhand -lalitpur -kalinjar -baraundha -ajaigarh -khajuraho -bijawar -panna saugor damoh upper-doab braj kannauj cawnpore rohilkhand"
     },
     {
       "from": 1398,
@@ -651,7 +664,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -gurgaon upper-doab aligarh mathura agra etah moradabad budaun"
+      "regions": "haryana -gurgaon -loharu upper-doab aligarh mathura agra etah moradabad budaun"
     },
     {
       "from": 1414,
@@ -671,7 +684,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "derajat bhakkar muzaffargarh shahpur rechna -sialkot bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -gurgaon upper-sind bharatpur upper-doab braj moradabad rampur bareilly budaun"
+      "regions": "derajat bhakkar muzaffargarh shahpur rechna -sialkot bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -gurgaon -loharu upper-sind bharatpur upper-doab braj moradabad rampur bareilly budaun"
     },
     {
       "from": 1445,
@@ -688,7 +701,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -gurgaon bharatpur upper-doab braj moradabad rampur bareilly budaun"
+      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -gurgaon -loharu bharatpur upper-doab braj moradabad rampur bareilly budaun"
     },
     {
       "from": 1451,
@@ -708,7 +721,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur upper-doab braj rohilkhand -shahjahanpur -pilibhit"
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur upper-doab braj rohilkhand -shahjahanpur -pilibhit"
     },
     {
       "from": 1479,
@@ -725,7 +738,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur kalpi mahoba banda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur kalpi baoni mahoba charkhari banda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     },
     {
       "from": 1495,
@@ -742,7 +755,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur kalpi mahoba banda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur kalpi baoni mahoba charkhari banda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
     },
     {
       "from": 1504,
@@ -759,7 +772,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur dholpur kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
     },
     {
       "from": 1508,
@@ -769,13 +782,14 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Lodi dynasty)",
       "confidence": "medium",
-      "note": "Narwar taken from the Tomaras of Gwalior in 1508.",
+      "note": "Narwar taken from the Tomaras of Gwalior in 1508. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur dholpur narwar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
     },
     {
       "from": 1518,
@@ -785,13 +799,14 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Lodi dynasty)",
       "confidence": "medium",
-      "note": "Ibrahim Lodi takes Gwalior about 1518. In the same years he lost battles to Rana Sanga of Mewar at Khatoli and Dholpur.",
+      "note": "Ibrahim Lodi takes Gwalior about 1518. In the same years he lost battles to Rana Sanga of Mewar at Khatoli and Dholpur. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur dholpur gwalior bhind sabalgarh narwar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
     },
     {
       "from": 1523,
@@ -804,13 +819,14 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Lodi dynasty)",
       "confidence": "medium",
-      "note": "Bihar breaks away under the Lohani governors. The nobles of the Punjab invite Babur, who meets Ibrahim at Panipat in April 1526.",
+      "note": "Bihar breaks away under the Lohani governors. The nobles of the Punjab invite Babur, who meets Ibrahim at Panipat in April 1526. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -loharu bharatpur dholpur gwalior bhind sabalgarh narwar kalpi baoni upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
     }
   ]
 }

@@ -42,9 +42,10 @@
       "begin_change": "founding",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Muhammad Khan Bangash, a Mughal commander, founds the town of Farrukhabad and rules the country around it.",
+      "note": "Muhammad Khan Bangash, a Mughal commander, founds the town of Farrukhabad and rules the country around it. (Imperial Gazetteer vol. 12 p.64)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -57,9 +58,10 @@
       "begin_change": "treaty",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Half the state is lost to the Marathas after a war with Awadh. The Company takes over the rest in 1802 and pensions the nawab.",
+      "note": "Half the state is lost to the Marathas after a war with Awadh. The Company takes over the rest in 1802 and pensions the nawab. (Imperial Gazetteer vol. 12 p.65)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

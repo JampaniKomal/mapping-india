@@ -208,6 +208,9 @@ export function validate({ polities, sources, events, regions: R }) {
         if (t[key] != null && !CHANGE.includes(t[key])) errors.push(`${w}: "${key}" must be one of ${CHANGE.join(", ")}`);
       }
       checkSources(t.sources, sources, w, "every border needs at least one source", errors);
+      if (t.sources?.length && t.confidence !== "low" && t.sources.every((s) => s === "wikipedia")) {
+        errors.push(`${w}: a border that rests on Wikipedia alone is "low" confidence until a better source is added (CONTENT_POLICY.md)`);
+      }
       if (t.geometry) errors.push(`${w}: borders are lists of districts now ("regions"), not "geometry"`);
       const { set, problems } = expand(t.regions, R);
       for (const x of problems) errors.push(`${w}: "regions": ${x}`);

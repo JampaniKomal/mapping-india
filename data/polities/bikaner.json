@@ -71,9 +71,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bika, a son of Rao Jodha, leaves Jodhpur in 1465 and wins over the Jat and Bhati chiefs of the desert.",
+      "note": "Bika, a son of Rao Jodha, leaves Jodhpur in 1465 and wins over the Jat and Bhati chiefs of the desert. (for Bikaner: Imperial Gazetteer vol. 8 p.204)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -89,9 +90,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The city of Bikaner is founded in 1488. The hold on Bhatner in the north came and went. The desert kingdom founded by a branch of the Jodhpur family.",
+      "note": "The city of Bikaner is founded in 1488. The hold on Bhatner in the north came and went. The desert kingdom founded by a branch of the Jodhpur family. (for Bikaner: Imperial Gazetteer vol. 8 p.205)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -104,9 +106,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maldeo of Marwar took Bikaner in 1542. The family held on in the north-west.",
+      "note": "Maldeo of Marwar took Bikaner in 1542. The family held on in the north-west. (Imperial Gazetteer vol. 8 p.205)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

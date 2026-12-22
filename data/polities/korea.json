@@ -2,7 +2,7 @@
   "id": "korea",
   "name": "Korea State",
   "short_name": "Korea",
-  "color": "#c2a24e",
+  "color": "#e8cc8c",
   "wikipedia": "https://en.wikipedia.org/wiki/Korea_State",
   "wikidata": "Q1784316",
   "summary": "Forest state on the edge of Rewa.",
@@ -38,14 +38,27 @@
   "territories": [
     {
       "from": 1818,
-      "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1848,
+      "date_precision": "circa",
       "begin_change": "treaty",
+      "end_change": "treaty",
       "confidence": "medium",
       "note": "Ceded by Nagpur in 1818; a British agreement followed on 24 December 1819. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "korea chang-bhakar"
+    },
+    {
+      "from": 1848,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Chang Bhakar gets a settlement of its own. (Imperial Gazetteer vol. 10 p.171)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

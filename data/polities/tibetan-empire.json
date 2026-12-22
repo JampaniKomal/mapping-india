@@ -22,9 +22,11 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Songtsen Gampo unites central Tibet.",
+      "note": "Songtsen Gampo unites central Tibet. (Smith 1914 p.361; Oxford History 1923 p.174)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",

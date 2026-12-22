@@ -1,0 +1,93 @@
+{
+  "id": "suket",
+  "name": "Suket State",
+  "short_name": "Suket",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Suket_State",
+  "wikidata": "Q3503368",
+  "summary": "Old Rajput hill state on the middle Sutlej, from which Mandi split off.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1752,
+      "note": "Tributary of the Mughals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1809,
+      "to": 1846,
+      "note": "It fell under Sikh supremacy. (Imperial Gazetteer vol. 23 p.118)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1846,
+      "to": 1858,
+      "note": "Full rights granted to Raja Ugar Sen in 1846.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Suket",
+      "coordinates": [76.9, 31.53],
+      "from": 1330,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1100,
+      "to": 1330,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Family tradition makes the state far older than this. It held the land of Mandi too until about 1330. (Imperial Gazetteer vol. 23 p.118)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mandi suket"
+    },
+    {
+      "from": 1330,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Mandi becomes a state of its own; frequent wars between the two follow. Area in 1909: 420 square miles. (Imperial Gazetteer vol. 23 p.118)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "suket"
+    }
+  ]
+}

@@ -50,9 +50,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Silhadi's son Puran Mal held the forts again, and Chanderi with them. Sher Shah took Raisen in 1543.",
+      "note": "Silhadi's son Puran Mal held the forts again, and Chanderi with them. Sher Shah took Raisen in 1543. (Imperial Gazetteer vol. 21 p.63)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

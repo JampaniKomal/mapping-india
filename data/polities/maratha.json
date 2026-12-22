@@ -2,7 +2,7 @@
   "id": "maratha",
   "name": "Maratha Confederacy",
   "short_name": "Maratha",
-  "color": "#e67e22",
+  "color": "#d35400",
   "wikipedia": "https://en.wikipedia.org/wiki/Maratha_Empire",
   "wikidata": "Q83618",
   "summary": "Shivaji's Maratha state, which under the Peshwas of Poona grew into the largest power of 18th-century India.",
@@ -92,7 +92,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "poona"
+      "regions": "poona bhor"
     },
     {
       "from": 1657,
@@ -102,13 +102,14 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "He took Javli in 1656, with the hill later called Raigad, and Kalyan and the coast below it in 1657.",
+      "note": "He took Javli in 1656, with the hill later called Raigad, and Kalyan and the coast below it in 1657. (Sarkar 1920 p.50; there Javli is taken in 1655 and Kalyan by 1648)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "poona thana kolaba mahad"
+      "regions": "poona bhor thana kolaba mahad"
     },
     {
       "from": 1659,
@@ -128,7 +129,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "poona satara thana kolaba mahad dabhol ratnagiri rajapur"
+      "regions": "poona bhor satara thana kolaba mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1665,
@@ -138,9 +139,11 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "high",
-      "note": "By the treaty of Purandar he gave 23 forts to the Mughals and kept 12.",
+      "note": "By the treaty of Purandar he gave 23 forts to the Mughals and kept 12. (for Raigad: Sarkar 1920 p.139; for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -157,13 +160,15 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "He took the forts back in 1670. Surat was raided in 1664 and 1670 but never held.",
+      "note": "He took the forts back in 1670. Surat was raided in 1664 and 1670 but never held. (for Wai: Imperial Gazetteer vol. 24 p.348; for Purandar: Sarkar 1920 p.187)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "sarkar1920",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "poona satara thana kolaba mahad dabhol ratnagiri rajapur"
+      "regions": "poona bhor satara thana kolaba mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1674,
@@ -183,7 +188,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "poona satara phaltan kolhapur thana kolaba south-konkan -savantvadi -goa"
+      "regions": "poona bhor satara phaltan aundh kolhapur thana kolaba south-konkan -savantvadi -goa"
     },
     {
       "from": 1677,
@@ -193,13 +198,14 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "In 1677-78 he took Gingee, Vellore and the Baramahal in the far south. This is the widest reach before 1707.",
+      "note": "In 1677-78 he took Gingee, Vellore and the Baramahal in the far south. This is the widest reach before 1707. (for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "poona satara phaltan kolhapur thana kolaba south-konkan -savantvadi -goa vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
+      "regions": "poona bhor satara phaltan aundh kolhapur thana kolaba south-konkan -savantvadi -goa vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1689,
@@ -212,9 +218,10 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "Sambhaji was executed and Raigad taken in 1689. Rajaram went to Gingee; at home the hill and sea forts held out.",
+      "note": "Sambhaji was executed and Raigad taken in 1689. Rajaram went to Gingee; at home the hill and sea forts held out. (for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -231,9 +238,10 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "The Baramahal went to Mysore about 1690.",
+      "note": "The Baramahal went to Mysore about 1690. (for Gingee: Imperial Gazetteer vol. 8 p.289)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -267,9 +275,10 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "Satara was lost in 1700 and Panhala in 1701. Tarabai carried on the war, with the coast as the safest base.",
+      "note": "Satara was lost in 1700 and Panhala in 1701. Tarabai carried on the war, with the coast as the safest base. (Sarkar, Aurangzib vol. 5 p.164, 173)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1924",
         "wikipedia"
       ],
       "status": "draft",
@@ -290,7 +299,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "satara phaltan kolhapur sangli kolaba mahad dabhol ratnagiri rajapur"
+      "regions": "satara phaltan aundh kolhapur sangli kolaba mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1710,
@@ -307,7 +316,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan sangli kolaba mahad dabhol ratnagiri rajapur"
+      "regions": "satara phaltan aundh sangli kolaba mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1713,
@@ -317,13 +326,14 @@
       "end_change": "treaty",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "Kanhoji Angre, admiral of the fleet, rules Kolaba on his own under Shahu.",
+      "note": "Kanhoji Angre, admiral of the fleet, rules Kolaba on his own under Shahu. (for Satara: Imperial Gazetteer vol. 2 p.440)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan sangli mahad dabhol ratnagiri rajapur"
+      "regions": "satara phaltan aundh sangli mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1719,
@@ -340,7 +350,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "songadh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+      "regions": "songadh junnar poona bhor satara phaltan aundh sangli thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1723,
@@ -356,7 +366,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "champaner dohad songadh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+      "regions": "champaner dohad songadh junnar poona bhor satara phaltan aundh sangli thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1731,
@@ -372,7 +382,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "champaner dohad songadh kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+      "regions": "champaner dohad songadh kalpi baoni saugor damoh junnar poona bhor satara phaltan aundh sangli thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1732,
@@ -388,7 +398,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "champaner dohad songadh ujjain indore dewas dhar shajapur agar khargone kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+      "regions": "champaner dohad songadh ujjain indore dewas dhar shajapur agar khargone kalpi baoni saugor damoh junnar poona bhor satara phaltan aundh sangli thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1734,
@@ -404,7 +414,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baroda champaner dohad navsari songadh ujjain indore dewas dhar shajapur agar khargone kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+      "regions": "baroda champaner dohad navsari songadh ujjain indore dewas dhar shajapur agar khargone kalpi baoni saugor damoh junnar poona bhor satara phaltan aundh sangli thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1737,
@@ -420,7 +430,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baroda champaner dohad navsari songadh malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+      "regions": "baroda champaner dohad navsari songadh ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone kalpi baoni saugor damoh junnar poona bhor satara phaltan aundh sangli thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1739,
@@ -435,7 +445,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "baroda champaner dohad navsari songadh malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "baroda champaner dohad navsari songadh ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone kalpi baoni saugor damoh junnar poona bhor satara phaltan aundh sangli bassein thana salsette mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1740,
@@ -451,7 +461,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone kalpi baoni saugor damoh junnar poona bhor satara phaltan aundh sangli bassein thana salsette mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1741,
@@ -467,7 +477,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh chhattisgarh -surguja -jashpur -korea -dharamjaigarh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur uraiyur ariyalur madurai theni"
+      "regions": "baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone kalpi baoni saugor damoh chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh junnar poona bhor satara phaltan aundh sangli bassein thana salsette mahad dabhol ratnagiri rajapur uraiyur ariyalur madurai theni"
     },
     {
       "from": 1742,
@@ -483,7 +493,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi saugor damoh harda chhattisgarh -surguja -jashpur -korea -dharamjaigarh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur uraiyur ariyalur madurai theni"
+      "regions": "baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone jhansi kalpi baoni saugor damoh harda chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh junnar poona bhor satara phaltan aundh sangli bassein thana salsette mahad dabhol ratnagiri rajapur uraiyur ariyalur madurai theni"
     },
     {
       "from": 1743,
@@ -499,7 +509,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh nagpur wardha bhandara junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "amreli jetpur baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh nagpur wardha bhandara junnar poona bhor satara phaltan aundh sangli bassein thana salsette mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1747,
@@ -515,7 +525,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh nagpur wardha bhandara junnar poona satara phaltan sangli belgaum bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "amreli jetpur baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh nagpur wardha bhandara junnar poona bhor satara phaltan aundh sangli belgaum bassein thana salsette mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1751,
@@ -531,7 +541,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh nagpur-region junnar poona satara phaltan sangli belgaum bassein thana mahad dabhol ratnagiri rajapur balasore jajpur cuttack"
+      "regions": "amreli jetpur baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh nagpur-region junnar poona bhor satara phaltan aundh sangli belgaum bassein thana salsette mahad dabhol ratnagiri rajapur balasore jajpur cuttack"
     },
     {
       "from": 1752,
@@ -540,13 +550,14 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Hyderabad cedes Khandesh and the country around Nasik; in the north the Marathas take part of the Doab as payment for help.",
+      "note": "Hyderabad cedes Khandesh and the country around Nasik; in the north the Marathas take part of the Doab as payment for help. (for Sironj: Imperial Gazetteer vol. 23 p.39)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "amreli jetpur baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -akalkot -karmala sangli belgaum bassein thana salsette mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1753,
@@ -562,7 +573,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "amreli dhandhuka jetpur central-gujarat -cambay navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -akalkot -karmala sangli belgaum bassein thana salsette mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1754,
@@ -578,7 +589,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "amreli dhandhuka jetpur central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -sailana -sitamau -rajgarh -khilchipur -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -akalkot -karmala sangli belgaum bassein thana salsette mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1755,
@@ -594,7 +605,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "amreli dhandhuka jetpur central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -sailana -sitamau -rajgarh -khilchipur -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -akalkot -karmala sangli belgaum bassein thana salsette mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1756,
@@ -610,7 +621,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "ajmer amreli dhandhuka jetpur central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -sailana -sitamau -rajgarh -khilchipur -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -akalkot -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana salsette mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1757,
@@ -626,7 +637,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "ajmer amreli dhandhuka jetpur central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -sailana -sitamau -rajgarh -khilchipur -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -akalkot -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana salsette mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1758,
@@ -635,13 +646,14 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The widest reach: Maratha horsemen take Lahore and Attock and hold the Punjab for about a year, with a local governor.",
+      "note": "The widest reach: Maratha horsemen take Lahore and Attock and hold the Punjab for about a year, with a local governor. (for Bagalkot: Imperial Gazetteer vol. 6 p.182)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock rawalpindi salt-range jhelum chaj rechna bari jullundur-region sirhind-region thanesar ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "attock rawalpindi salt-range jhelum chaj rechna bari jullundur-region sirhind-region thanesar ajmer amreli dhandhuka jetpur central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -sailana -sitamau -rajgarh -khilchipur -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -akalkot -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana salsette mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1760,
@@ -657,14 +669,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj nimar -barwani gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh south-maratha -kolhapur -savanur bassein thana mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
+      "regions": "ajmer amreli dhandhuka jetpur central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -sailana -sitamau -rajgarh -khilchipur -narsinghgarh -jhabua -ali-rajpur bhilsa sironj nimar -barwani gird -bhind -chanderi jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh khandesh nagpur-region desh south-maratha -kolhapur -savanur bassein thana salsette mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
     },
     {
       "from": 1761,
-      "to": 1778,
+      "to": 1766,
       "date_precision": "exact",
       "begin_change": "succession",
-      "end_change": "conquest",
+      "end_change": "treaty",
       "confidence": "high",
       "note": "The defeat at Panipat, on 14 January 1761 (13 January in the Gazetteer), ends the Peshwa's hold over his generals. From here Sindhia, Holkar, the Gaekwad and the Bhonsles are drawn as states of their own. (Imperial Gazetteer vol. 2 p.411, 441)",
       "method": "drawn from the sources' descriptions",
@@ -673,7 +685,71 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad viramgam nagar-haveli khandwa burhanpur jhansi kalpi saugor damoh khandesh desh south-maratha -kolhapur -savanur bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "dhandhuka ahmedabad viramgam nagar-haveli khandwa burhanpur jhansi kalpi baoni saugor damoh khandesh desh south-maratha -kolhapur -savanur bassein thana salsette mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1766,
+      "to": 1770,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sira, on the plateau of Mysore, is given up to them by Haidar Ali's brother-in-law. (Imperial Gazetteer vol. 23 p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhandhuka ahmedabad viramgam nagar-haveli khandwa burhanpur jhansi kalpi baoni saugor damoh khandesh desh south-maratha -kolhapur -savanur bassein thana salsette mahad dabhol ratnagiri rajapur sira"
+    },
+    {
+      "from": 1770,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Marathas annex Etawah and the central Doab. (Imperial Gazetteer vol. 21 p.307)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhandhuka ahmedabad viramgam nagar-haveli khandwa burhanpur jhansi kalpi baoni saugor damoh khandesh desh south-maratha -kolhapur -savanur bassein thana salsette mahad dabhol ratnagiri rajapur sira mainpuri etawah"
+    },
+    {
+      "from": 1774,
+      "to": 1775,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Etawah and the central Doab pass to Awadh, and Sira back to Mysore. (Imperial Gazetteer vol. 21 p.308, vol. 23 p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhandhuka ahmedabad viramgam nagar-haveli khandwa burhanpur jhansi kalpi baoni saugor damoh khandesh desh south-maratha -kolhapur -savanur bassein thana salsette mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1775,
+      "to": 1778,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Salsette, beside Bombay, is lost to the British in December 1774. (Imperial Gazetteer vol. 21 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhandhuka ahmedabad viramgam nagar-haveli khandwa burhanpur jhansi kalpi baoni saugor damoh khandesh desh south-maratha -kolhapur -savanur bassein thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1778,
@@ -689,7 +765,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad viramgam nagar-haveli jhansi kalpi saugor damoh khandesh desh sangli jath belgaum mudhol bijapur bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "dhandhuka ahmedabad viramgam nagar-haveli jhansi kalpi baoni saugor damoh khandesh desh sangli jath belgaum mudhol jamkhandi bijapur bassein thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1781,
@@ -705,11 +781,11 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad viramgam nagar-haveli jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh sangli jath belgaum mudhol bijapur bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "dhandhuka ahmedabad viramgam nagar-haveli jhansi kalpi baoni saugor damoh jubbulpore katni narsinghpur mandla khandesh desh sangli jath belgaum mudhol jamkhandi bijapur bassein thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1783,
-      "to": 1787,
+      "to": 1784,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "treaty",
@@ -721,7 +797,23 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh sangli jath belgaum mudhol bijapur bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "dhandhuka ahmedabad viramgam jhansi kalpi baoni saugor damoh jubbulpore katni narsinghpur mandla khandesh desh sangli jath belgaum mudhol jamkhandi bijapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1784,
+      "to": 1787,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Baoni is granted to Ghazi-ud-din.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhandhuka ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh sangli jath belgaum mudhol jamkhandi bijapur bassein thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1787,
@@ -737,7 +829,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh south-maratha -kolhapur -dharwar -savanur bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "dhandhuka ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh south-maratha -kolhapur -dharwar -savanur bassein thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1792,
@@ -746,22 +838,39 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "A share of Tipu Sultan's northern lands, after the war fought together with the British and the Nizam.",
+      "note": "A share of Tipu Sultan's northern lands, after the war fought together with the British and the Nizam. (for Mandla: Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh south-maratha -kolhapur bassein thana mahad dabhol ratnagiri rajapur"
+      "regions": "dhandhuka ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh south-maratha -kolhapur bassein thana mahad dabhol ratnagiri rajapur"
     },
     {
       "from": 1799,
-      "to": 1804,
+      "to": 1802,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
       "note": "Lost part of Dahala to Nagpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhandhuka ahmedabad viramgam jhansi kalpi saugor damoh khandesh desh south-maratha -kolhapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1802,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Dholera and its neighbours are ceded to the British. (Imperial Gazetteer vol. 5 p.96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

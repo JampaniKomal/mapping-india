@@ -30,7 +30,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan pandharpur sholapur jath badami bijapur gulbarga-region raichur-doab"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath badami bijapur gulbarga-region raichur-doab"
     },
     {
       "from": 1163,
@@ -39,13 +39,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "After Taila III's death Bijjala and his sons rule the Kannada country as far as the Tungabhadra and beyond.",
+      "note": "After Taila III's death Bijjala and his sons rule the Kannada country as far as the Tungabhadra and beyond. (for Basavakalyan: Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan pandharpur sholapur jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty penukonda bellary-region nolambavadi"
     },
     {
       "from": 1177,
@@ -54,13 +55,14 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "The Hoysalas take Uchchangi and Nolambavadi; the last sons of Bijjala lose Kalyani.",
+      "note": "The Hoysalas take Uchchangi and Nolambavadi; the last sons of Bijjala lose Kalyani. (for Basavakalyan: Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan pandharpur sholapur jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary vijayanagara"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary-region -harpanahalli"
     }
   ]
 }

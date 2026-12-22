@@ -6,7 +6,14 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Qaimkhani",
   "wikidata": "Q7265858",
   "summary": "Nawabs of Fatehpur and Jhunjhunu in northern Rajasthan.",
-  "capitals": [],
+  "capitals": [
+    {
+      "name": "Fatehpur",
+      "coordinates": [74.962, 27.999],
+      "from": 1384,
+      "to": 1503
+    }
+  ],
   "territories": [
     {
       "from": 1384,
@@ -21,7 +28,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jhunjhunu sikar"
+      "regions": "loharu jhunjhunu sikar"
     }
   ]
 }

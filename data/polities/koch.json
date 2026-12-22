@@ -25,9 +25,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Biswa Singha, at war with the Bhuyan chiefs since about 1509, calls himself king of Kamata in 1515, from the Karatoya to the Barnadi.",
+      "note": "Biswa Singha, at war with the Bhuyan chiefs since about 1509, calls himself king of Kamata in 1515, from the Karatoya to the Barnadi. (Imperial Gazetteer vol. 10 p.381)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -40,9 +41,11 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Chilarai, brother of King Nara Narayan, led armies through Assam in 1562-63 and took the north bank of the Brahmaputra. The Ahoms soon recovered the upper valley.",
+      "note": "Chilarai, brother of King Nara Narayan, led armies through Assam in 1562-63 and took the north bank of the Brahmaputra. The Ahoms soon recovered the upper valley. (Imperial Gazetteer vol. 10 p.381; Gait 1906 p.99)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

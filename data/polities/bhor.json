@@ -1,0 +1,63 @@
+{
+  "id": "bhor",
+  "name": "Bhor State",
+  "short_name": "Bhor",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhor_State",
+  "wikidata": "Q855058",
+  "summary": "Lands of the Pant Sachiv, a minister of the Maratha kings, in the hills of the Western Ghats.",
+  "overlords": [
+    {
+      "overlord": "satara",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1848,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1848,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bhor",
+      "coordinates": [73.84, 18.15],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Granted to Shankraji Narayan in 1697 for his services; under the Raja of Satara from 1818, with a British treaty of 1820. Area in 1909: 925 square miles. (Imperial Gazetteer vol. 8 p.147)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bhor"
+    }
+  ]
+}

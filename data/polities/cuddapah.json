@@ -33,9 +33,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "A Mughal officer's family rules here under the Nizam; Haidar Ali of Mysore conquers the state in 1779.",
+      "note": "A Mughal officer's family rules here under the Nizam; Haidar Ali of Mysore conquers the state in 1779. (Imperial Gazetteer vol. 11 p.60)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

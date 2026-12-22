@@ -34,14 +34,14 @@
       "begin_change": "founding",
       "end_change": "annexation",
       "confidence": "high",
-      "note": "The Raja of Satara, a prisoner of the Peshwas, is given a state of his own. It is annexed in 1848 when he dies without a son. (Imperial Gazetteer vol. 2 p.444)",
+      "note": "The Raja of Satara, a prisoner of the Peshwas, is given a state of his own. It is annexed in 1848 when he dies without a son. (Imperial Gazetteer vol. 2 p.444) Pandharpur and Bijapur belong to it too. (Imperial Gazetteer vol. 8 p.178, vol. 22 p.297)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara"
+      "regions": "satara pandharpur bijapur"
     }
   ]
 }

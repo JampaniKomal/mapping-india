@@ -87,9 +87,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Lalliya and his successors recover Kabul. The first step into the northern Punjab is assumed here.",
+      "note": "Lalliya and his successors recover Kabul. The first step into the northern Punjab is assumed here. (for Hund: Smith 1914 p.374; Imperial Gazetteer vol. 2 p.311)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -102,9 +104,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Bhimadeva's kingdom, known from his coins and inscriptions.",
+      "note": "Bhimadeva's kingdom, known from his coins and inscriptions. (for Hund: Imperial Gazetteer vol. 2 p.311; Smith 1914 p.374)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -152,7 +156,7 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Laghman lost. Peshawar fell after a defeat about 991 but seems to have returned to Jayapala. (Oxford History 1923 p.189-190; Imperial Gazetteer vol. 2 p.311)",
+      "note": "Laghman and Peshawar are lost to Sabuktigin of Ghazni. (Imperial Gazetteer vol. 20 p.114; Oxford History 1923 p.189-190)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",
@@ -160,7 +164,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara yaghistan -kohistan -chitral rawalpindi salt-range jhelum chaj sialkot gujranwala gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+      "regions": "gandhara -peshawar yaghistan -kohistan -chitral rawalpindi salt-range jhelum chaj sialkot gujranwala gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
     },
     {
       "from": 999,
@@ -178,7 +182,7 @@
         "smith1914"
       ],
       "status": "draft",
-      "regions": "gandhara yaghistan -kohistan -chitral rawalpindi salt-range jhelum chaj sialkot gujranwala sheikhupura lahore amritsar gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+      "regions": "gandhara -peshawar yaghistan -kohistan -chitral rawalpindi salt-range jhelum chaj sialkot gujranwala sheikhupura lahore amritsar gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
     },
     {
       "from": 1002,
@@ -187,7 +191,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The land west of the Indus is lost after the battle near Peshawar in November 1001. (Oxford History 1923 p.191)",
+      "note": "The rest of the land west of the Indus is lost after the battle near Peshawar in November 1001. (Oxford History 1923 p.191)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",

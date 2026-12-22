@@ -2,7 +2,7 @@
   "id": "bundi",
   "name": "Bundi State",
   "short_name": "Bundi",
-  "color": "#e2b257",
+  "color": "#e6c06a",
   "wikipedia": "https://en.wikipedia.org/wiki/Bundi_State",
   "wikidata": "Q4997536",
   "summary": "Hada Chauhan kingdom that gave its name to Hadoti.",
@@ -118,9 +118,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Hada country, which then included Kota. In Baran, Khichi Chauhans also held forts.",
+      "note": "The Hada country, which then included Kota. In Baran, Khichi Chauhans also held forts. (for Kota: Imperial Gazetteer vol. 15 p.412)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -136,9 +137,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Surjan Singh of Bundi held the fort of Ranthambore as Sur rule broke up.",
+      "note": "Surjan Singh of Bundi held the fort of Ranthambore as Sur rule broke up. (for Kota: Imperial Gazetteer vol. 15 p.412)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -151,9 +153,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Surjan Singh gave Ranthambore to Akbar in 1569 and kept his own lands.",
+      "note": "Surjan Singh gave Ranthambore to Akbar in 1569 and kept his own lands. (for Kota: Imperial Gazetteer vol. 15 p.412)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

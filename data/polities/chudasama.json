@@ -77,7 +77,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal -wadhwan -dhrangadhra -morvi -diu"
+      "regions": "kathiawar -okhamandal -dhandhuka -wadhwan -lakhtar -dhrangadhra -limbdi -morvi -wankaner -diu"
     },
     {
       "from": 1294,
@@ -89,13 +89,14 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The family returns as rulers of Saurashtra; Mandalika I is the first with firm dates. In between they were local chiefs under Gujarat. First among the chiefs of Kathiawar; Gohils, Jhalas and others held their own estates under or beside it.",
+      "note": "The family returns as rulers of Saurashtra; Mandalika I is the first with firm dates. In between they were local chiefs under Gujarat. First among the chiefs of Kathiawar; Gohils, Jhalas and others held their own estates under or beside it. (Imperial Gazetteer vol. 14 p.236)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -somnath -wadhwan -dhrangadhra -diu"
+      "regions": "kathiawar -somnath -dhandhuka -wadhwan -lakhtar -dhrangadhra -limbdi -wankaner -diu"
     },
     {
       "from": 1414,
@@ -111,7 +112,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "okhamandal nawanagar porbandar junagadh amreli rajkot gondal"
+      "regions": "okhamandal nawanagar porbandar junagadh amreli rajkot dhrol gondal jetpur"
     }
   ]
 }

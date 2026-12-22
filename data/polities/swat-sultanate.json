@@ -6,7 +6,14 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Sultanate_of_Swat",
   "wikidata": "Q7125476",
   "summary": "Dardic state in the Swat valley with its seat at Manglawar.",
-  "capitals": [],
+  "capitals": [
+    {
+      "name": "Manglawar",
+      "coordinates": [72.43, 34.8],
+      "from": 1221,
+      "to": 1515
+    }
+  ],
   "territories": [
     {
       "from": 1221,

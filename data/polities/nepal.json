@@ -8,6 +8,16 @@
   "summary": "Kingdom of the Kathmandu valley, under several dynasties.",
   "overlords": [
     {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 455,
+      "note": "Named among the frontier kingdoms that paid tribute to Samudragupta; how long this lasted is not known. (Smith 1914 p.285)",
+      "sources": [
+        "smith1914"
+      ]
+    },
+    {
       "overlord": "tibetan-empire",
       "relation": "vassal",
       "from": 643,
@@ -24,7 +34,7 @@
     {
       "name": "Kathmandu valley",
       "coordinates": [85.32, 27.7],
-      "from": 400,
+      "from": 350,
       "to": 1300
     },
     {
@@ -48,7 +58,7 @@
   ],
   "territories": [
     {
-      "from": 400,
+      "from": 350,
       "to": 879,
       "date_precision": "circa",
       "end_change": "succession",
@@ -89,9 +99,10 @@
       "end_change": "succession",
       "name": "Nepal (Malla dynasty)",
       "confidence": "medium",
-      "note": "Ari Malla starts the Malla line about 1200. An earthquake in 1255 killed King Abhaya Malla. Raided by the Khasa kings and, in 1345-46, by Ilyas Shah of Bengal. Jayasthiti Malla brought the valley under one hand from 1382.",
+      "note": "Ari Malla starts the Malla line about 1200. An earthquake in 1255 killed King Abhaya Malla. Raided by the Khasa kings and, in 1345-46, by Ilyas Shah of Bengal. Jayasthiti Malla brought the valley under one hand from 1382. (Imperial Gazetteer vol. 19 p.32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -108,9 +119,10 @@
       "end_change": "unknown",
       "name": "Malla kingdoms of the Nepal valley",
       "confidence": "medium",
-      "note": "After Yaksha Malla's death in 1482 his sons divide the valley into Bhaktapur, Kathmandu and Patan (and, for a time, Banepa). The kingdoms are drawn as one; their limits on the trade roads shifted often.",
+      "note": "After Yaksha Malla's death in 1482 his sons divide the valley into Bhaktapur, Kathmandu and Patan (and, for a time, Banepa). The kingdoms are drawn as one; their limits on the trade roads shifted often. (Imperial Gazetteer vol. 19 p.32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -127,9 +139,10 @@
       "end_change": "conquest",
       "name": "Malla kingdoms of the Nepal valley",
       "confidence": "medium",
-      "note": "Three rival Malla kingdoms, Kathmandu, Patan and Bhaktapur, share the valley and the trade with Tibet. They are drawn as one; their limits on the trade roads shifted often.",
+      "note": "Three rival Malla kingdoms, Kathmandu, Patan and Bhaktapur, share the valley and the trade with Tibet. They are drawn as one; their limits on the trade roads shifted often. (Imperial Gazetteer vol. 19 p.32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -143,9 +156,10 @@
       "end_change": "conquest",
       "name": "Malla kingdoms of the Nepal valley",
       "confidence": "medium",
-      "note": "Nuwakot, on the road to Tibet, is lost to Gorkha. Prithvi Narayan Shah then closes the valley in for more than twenty years.",
+      "note": "Nuwakot, on the road to Tibet, is lost to Gorkha. Prithvi Narayan Shah then closes the valley in for more than twenty years. (Imperial Gazetteer vol. 19 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -159,9 +173,10 @@
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
       "confidence": "high",
-      "note": "Prithvi Narayan Shah of Gorkha takes Kathmandu and Patan in 1768 and Bhadgaon in 1769, and makes Kathmandu his capital. The country is now called Nepal.",
+      "note": "Prithvi Narayan Shah of Gorkha takes Kathmandu and Patan in 1768 and Bhadgaon in 1769, and makes Kathmandu his capital. The country is now called Nepal. (for Kathmandu: Oxford History 1923 p.176)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -175,9 +190,10 @@
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
       "confidence": "medium",
-      "note": "The Kirat hills and the plains of the east as far as the Tista's feeders are added.",
+      "note": "The Kirat hills and the plains of the east as far as the Tista's feeders are added. (Imperial Gazetteer vol. 19 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -191,9 +207,10 @@
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
       "confidence": "medium",
-      "note": "Kaski, Parbat and other small kingdoms of the west are annexed.",
+      "note": "Kaski, Parbat and other small kingdoms of the west are annexed. (Imperial Gazetteer vol. 19 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

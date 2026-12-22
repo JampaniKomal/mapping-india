@@ -94,7 +94,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mahoba banda kalinjar khajuraho panna baghelkhand"
+      "regions": "bundelkhand -datia -jhansi -samthar -orchha -lalitpur -kalpi -baoni baghelkhand"
     },
     {
       "from": 1545,
@@ -114,7 +114,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "khajuraho panna baghelkhand"
+      "regions": "khajuraho bijawar panna baghelkhand"
     },
     {
       "from": 1555,
@@ -127,13 +127,14 @@
       "end_change": "treaty",
       "short_name": "Baghela",
       "confidence": "medium",
-      "note": "Raja Ramchandra got Kalinjar back as Sur rule broke up.",
+      "note": "Raja Ramchandra got Kalinjar back as Sur rule broke up. (Imperial Gazetteer vol. 21 p.281)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mahoba banda kalinjar khajuraho panna baghelkhand"
+      "regions": "bundelkhand -datia -jhansi -samthar -orchha -lalitpur -kalpi -baoni baghelkhand"
     },
     {
       "from": 1569,
@@ -157,21 +158,34 @@
     },
     {
       "from": 1720,
-      "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1770,
+      "date_precision": "circa",
       "begin_change": "succession",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Nagod, a small Parihar state to the north-west, is drawn on its own from here. Area in 1909: 13,000 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "note": "Nagod, a small Parihar state to the north-west, is drawn on its own from here.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baghelkhand -satna"
+      "regions": "baghelkhand -nagod"
+    },
+    {
+      "from": 1770,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Maihar, once part of the kingdom, is given to a minister of Panna. (Imperial Gazetteer vol. 17 p.28) Area in 1909: 13,000 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand -maihar -nagod"
     }
   ]
 }

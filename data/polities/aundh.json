@@ -1,0 +1,56 @@
+{
+  "id": "aundh",
+  "name": "Aundh State",
+  "short_name": "Aundh",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aundh_State",
+  "wikidata": "Q2871819",
+  "summary": "Scattered lands of the Pant Pratinidhi, a minister of the Maratha kings.",
+  "overlords": [
+    {
+      "overlord": "satara",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1848,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1848,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The Pratinidhi, an office hereditary in this family since 1713, keeps his lands under the Raja of Satara. The town of Aundh lay in a separate small piece to the west. Area in 1909: 447 square miles. (Imperial Gazetteer vol. 22 pp.112-113)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "aundh"
+    }
+  ]
+}

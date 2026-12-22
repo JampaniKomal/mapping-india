@@ -77,9 +77,10 @@
       "begin_change": "founding",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Jatba, first a local chief under Garha, built a kingdom around Deogarh and Nagpur. Aurangzeb put it under direct rule in August 1669.",
+      "note": "Jatba, first a local chief under Garha, built a kingdom around Deogarh and Nagpur. Aurangzeb put it under direct rule in August 1669. (Sarkar, Aurangzib vol. 5 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1924",
         "wikipedia"
       ],
       "status": "draft",
@@ -95,9 +96,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bakht Buland got the kingdom back from Aurangzeb in 1686.",
+      "note": "Bakht Buland got the kingdom back from Aurangzeb in 1686. (Sarkar, Aurangzib vol. 5 p.408)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1924",
         "wikipedia"
       ],
       "status": "draft",
@@ -110,9 +112,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bakht Buland took more land along the Wainganga as Mughal control weakened, and founded the city of Nagpur in 1702. After a quarrel over the throne Raghuji Bhonsle took control in 1743 and pensioned the kings.",
+      "note": "Bakht Buland took more land along the Wainganga as Mughal control weakened, and founded the city of Nagpur in 1702. After a quarrel over the throne Raghuji Bhonsle took control in 1743 and pensioned the kings. (Sarkar, Aurangzib vol. 5 p.410; Imperial Gazetteer vol. 18 p.306)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1924",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
