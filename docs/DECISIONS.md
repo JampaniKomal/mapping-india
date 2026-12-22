@@ -6,6 +6,44 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 22 Dec 2026: borders become lists of historical districts (Claude's call, delegated)
+
+Komal: "time to go all in … lets complete this project fully." To draw seven eras well, the way borders are made had to change first.
+
+### The change
+
+- **Before:** each border was a hand-drawn polygon. Neighbours nearly met, so a 376-line cleanup had to find overlaps and cracks, and each era was cut, cleaned and stored on its own. A change was a wall of coordinates.
+- **Now:** one shared map of **817 historical districts** in 143 regions ([REGIONS.md](REGIONS.md)). A border is a line of words: `"regions": "malwa nimar -burhanpur"`. Neighbours share the same edge, so gaps cannot happen, and the data check names any district two states both hold.
+- **Where the edges come from:** each district grows from its historical town over the terrain (steep ground slow, rivers cost a crossing), so edges settle on rivers and ridges. Where the 1909 Imperial Gazetteer gives a princely state's area, the edge is moved to match; drawn areas are within a few percent for most. No modern boundary is used anywhere.
+- **The site** loads the districts once and only recolours them, so any of the 1,947 years is one step from any other, with nothing to load in between.
+- **What it removed:** the border cleanup, the per-era files and the slice machinery (`scripts/lib/cleanup.mjs`, `clean-worker.mjs`, `eras.mjs`, `report.mjs`, `web/src/map/era.ts`), and three packages (`@turf/jsts`, `terra-draw`, its MapLibre adapter). They are in git history up to commit `d9d8a9b`. The data build went from about 20 seconds to under one.
+- **Not chosen:** redrawing every polygon by hand along rivers (slow, and neighbours still would not match); a fine hexagon grid (STACK.md's "base cells"; exact but unreadable in a diff).
+
+### New on the site
+
+- **A place through time:** click anywhere and see every state that held that district, year by year.
+- **The border editor** (plan step 5.5): "Suggest a border change" shows the districts; click them on or off, name a source, and GitHub opens with the form filled in. "Add a missing state" works the same way.
+- An approved issue becomes a pull request by itself (`issue-to-pr.yml`), and each pull request says in words, with before and after pictures, what it changes on the map (`check.yml`).
+
+### The eras
+
+- **1-650 redrawn:** 63 states and 153 borders (29 and 59 before). Added after reading their articles: Indo-Greeks, Indo-Scythians, Sasanian provinces, Paratarajas, Yaudheyas, Kunindas, Malavas, Arjunayanas, Panchala, Nagas, Abhiras, Traikutakas, Chutus, Alupas, Ay, Salankayanas, Matharas, Eastern Gangas, Shailodbhavas, Nalas, Sharabhapuriyas, Panduvamshis, Kalachuris of Mahishmati, Aulikaras, Gurjaras of Lata and Bhinmal, Rais and Brahmins of Sindh, Nezak Huns, Kashmir, Patola Shahis, Vanga, Tibetan Empire, Mahameghavahanas. `licchavi` became `nepal` (one id per state).
+- **1858-1947 drawn:** British India and 113 princely states, plus Nepal, Bhutan, Sikkim, Afghanistan, Ceylon, Burma, and the Portuguese and French settlements.
+- **650-1707** is being drawn by four helpers, each from a brief, the research files and Wikipedia articles they read; Claude reviews. The maps at 1000, 1300, 1526 and 1707 were fixed first so the eras join.
+
+### Three questions from the research
+
+- **Delhi in 1857** stays with the Company: the map shows one holder per year, and the rebels held Delhi for about four months. The revolt is an event and a note.
+- **Mysore 1831-1881** stays its own state, named "Mysore (under British commissioners)": the kingdom never ceased to exist and was handed back.
+- **The north-east frontier** is British from 1914 with a note that it was claimed but hardly administered; before that it is empty. Aksai Chin and Shaksgam stay empty from 1800 (the frontier rule, now enforced by the data check).
+
+### Merges and branches
+
+- Antigravity's four branches were merged, each with its own merge commit, and deleted. Three of its 13 Wikidata ids were wrong and were corrected.
+- Duet's pack 4 (308 rows; the points and ids for 1526-1947 filled in) is filed in `docs/research/duet/`. Its ids still need the check against Wikidata, which refused too many requests that day.
+
+---
+
 ## 21 Dec 2026: launch quietly (Komal's call)
 
 - **Asked:** can the site go public without legal trouble, or being picked up on X and attacked?
