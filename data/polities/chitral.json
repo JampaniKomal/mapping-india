@@ -1,0 +1,49 @@
+{
+  "id": "chitral",
+  "name": "Chitral State",
+  "short_name": "Chitral",
+  "color": "#cbb27d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Chitral",
+  "wikidata": "Q11317232",
+  "summary": "Mountain state in the upper Kunar valley.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1895,
+      "to": 1948,
+      "note": "Within the British sphere after the agreement of 1893; a British garrison from 1895.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chitral",
+      "coordinates": [71.79, 35.85],
+      "from": 1531,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1531,
+      "to": 1948,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Ruled by the Rais family and then by the Kators, whose heads are called Mehtars. The local chronicles date the change to 1595-1660; other evidence puts it in the 18th century. (Imperial Gazetteer vol. 2 p.525)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chitral"
+    }
+  ]
+}

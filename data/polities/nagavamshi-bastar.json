@@ -1,0 +1,64 @@
+{
+  "id": "nagavamshi-bastar",
+  "name": "Chindaka Nagas of Bastar",
+  "short_name": "Chindaka Naga",
+  "color": "#e6b0aa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chindaka_Naga",
+  "wikidata": "Q105580701",
+  "summary": "Naga kings of Chakrakota, the country around Bastar.",
+  "capitals": [
+    {
+      "name": "Barsur",
+      "coordinates": [81.39, 19.14],
+      "from": 1023,
+      "to": 1300
+    }
+  ],
+  "territories": [
+    {
+      "from": 1023,
+      "to": 1069,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Naga chiefs of Kannada origin, perhaps brought here by the Chola campaign of 1022. King Jagadekabhushana died about 1060.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bastar jeypore umerkote"
+    },
+    {
+      "from": 1069,
+      "to": 1114,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Someshvara's commanders, of a Telugu Choda family, take the Kosala country from the Somavamshis in 1069.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bastar west-orissa -rayagada -ghumsur"
+    },
+    {
+      "from": 1114,
+      "to": 1324,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Someshvara was beaten by Jajalladeva of Ratnapura. Later Naga kings are known only from scattered inscriptions, which run to 1324.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bastar jeypore umerkote"
+    }
+  ]
+}

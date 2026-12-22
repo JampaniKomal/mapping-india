@@ -1,0 +1,133 @@
+{
+  "id": "orissa-garhjats",
+  "name": "Hill states of Orissa (Garhjats)",
+  "short_name": "Orissa Hill States",
+  "color": "#c97b63",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orissa_Tributary_States",
+  "wikidata": "Q15630982",
+  "summary": "Many small forest kingdoms of inland Orissa, drawn as one.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1707,
+      "note": "Paid tribute through the governor at Cuttack or the king of Khurda.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1751,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 on Orissa)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1848,
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1753,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Mayurbhanj, Keonjhar, Dhenkanal, Ghumsur, Ganjam and other hill chiefs, each under its own raja, were left on their own when the Gajapati kingdom fell in 1568.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ganjam orissa-hills ghumsur"
+    },
+    {
+      "from": 1753,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The chiefs of the Ganjam coast come under the French, then the British, with the Northern Circars.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "orissa-hills ghumsur"
+    },
+    {
+      "from": 1803,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The larger states sign treaties with the Company and are drawn on their own from here. (Imperial Gazetteer vol. 19 on Orissa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "angul bamra bonai gangpur ghumsur"
+    },
+    {
+      "from": 1818,
+      "to": 1836,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bamra, Bonai and Gangpur are separated from Sambalpur's old circle of chiefs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "angul ghumsur"
+    },
+    {
+      "from": 1836,
+      "to": 1848,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "Ghumsur is annexed after a rising. Angul alone is left; its raja is deposed in 1848.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "angul"
+    }
+  ]
+}

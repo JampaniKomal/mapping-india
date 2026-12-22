@@ -1,0 +1,508 @@
+{
+  "id": "vijayanagara",
+  "name": "Vijayanagara Empire",
+  "short_name": "Vijayanagara",
+  "color": "#c0392b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+  "wikidata": "Q167639",
+  "summary": "Empire of the south, founded on the Tungabhadra about 1336.",
+  "capitals": [
+    {
+      "name": "Vijayanagara (Hampi)",
+      "coordinates": [76.46, 15.34],
+      "from": 1336,
+      "to": 1565
+    },
+    {
+      "name": "Penukonda",
+      "coordinates": [77.6, 14.09],
+      "from": 1565,
+      "to": 1592
+    },
+    {
+      "name": "Chandragiri",
+      "coordinates": [79.32, 13.58],
+      "from": 1592,
+      "to": 1604
+    },
+    {
+      "name": "Vellore",
+      "coordinates": [79.13, 12.92],
+      "from": 1604,
+      "to": 1646
+    }
+  ],
+  "territories": [
+    {
+      "from": 1336,
+      "to": 1343,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Harihara and his brothers build a state on the ruins of Kampili; inscriptions place him at Gutti in 1339. (Sewell ch.2; Imperial Gazetteer vol. 2 p.382)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1900",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami koppal adoni gooty penukonda bellary-region chitradurga"
+    },
+    {
+      "from": 1343,
+      "to": 1363,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "The Hoysala lands join on the death of Ballala III. By 1346 Harihara is called ruler of the country between the eastern and western seas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami koppal nellore-region rayalaseema -cumbum -chandragiri -chittoor bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tiruvannamalai kongu -nilgiri"
+    },
+    {
+      "from": 1363,
+      "to": 1371,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Prince Kampana defeats the Sambuvaraya chiefs of the Kanchi country (inscription of 1363-64).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami koppal nellore-region rayalaseema -cumbum bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam kongu -nilgiri"
+    },
+    {
+      "from": 1371,
+      "to": 1386,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Kampana takes Madurai about 1371, and Goa is won from the Bahmanis about 1370. (Imperial Gazetteer vol. 2 p.344; vol. 16 Madura; vol. 12 Goa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests koppal nellore-region rayalaseema -cumbum bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1386,
+      "to": 1424,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Lands south of the Krishna taken from the Reddis under Harihara II.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests koppal ongole nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1424,
+      "to": 1443,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Kondavidu annexed. Deva Raya II (1423-46) also fought in Kerala, whose rulers kept their states.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests koppal guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1443,
+      "to": 1454,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "The Raichur Doab gained (Imperial Gazetteer vol. 2 p.345); other writers say part of it was lost in the same war.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1454,
+      "to": 1463,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Kondavidu lost to Orissa. On the west coast the old Alupa family has gone and governors rule alone.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests raichur-doab -shorapur nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1463,
+      "to": 1470,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Udayagiri and Chandragiri lost to Orissa. Chiefs beyond the Kaveri stop obeying from 1463 until about 1497; their lands are still drawn here.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests raichur-doab -shorapur rayalaseema -chandragiri bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam -pulicat nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1470,
+      "to": 1485,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Goa and Belgaum lost to the Bahmanis. The governor Saluva Narasimha wins back the east coast. (Imperial Gazetteer vol. 12 Goa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1485,
+      "to": 1489,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Saluva dynasty)",
+      "confidence": "medium",
+      "note": "Saluva Narasimha takes the throne in 1485 or 1486.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1489,
+      "to": 1493,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Saluva dynasty)",
+      "confidence": "medium",
+      "note": "Udayagiri lost to Orissa.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami raichur-doab -shorapur venkatagiri rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1493,
+      "to": 1499,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Saluva dynasty)",
+      "confidence": "medium",
+      "note": "The Raichur Doab lost to Bijapur. The regent Narasa Nayaka brings the south back under control in 1496-97. (Imperial Gazetteer vol. 2 p.346)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag koppal venkatagiri rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1499,
+      "to": 1513,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Saluva, then Tuluva dynasty)",
+      "confidence": "medium",
+      "note": "The Pandya rulers of Tenkasi submit. Narasa's family takes the crown about 1505, and Krishnadevaraya comes to the throne in 1509.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag koppal venkatagiri rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1513,
+      "to": 1515,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Tuluva dynasty)",
+      "confidence": "medium",
+      "note": "Krishnadevaraya takes Udayagiri from Orissa. (Sewell ch.9; Imperial Gazetteer vol. 2 p.346)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1900",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag koppal nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1515,
+      "to": 1520,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Tuluva dynasty)",
+      "confidence": "medium",
+      "note": "Kondavidu taken in 1515 (about 1516 in Imperial Gazetteer vol. 15). The lands beyond the Krishna were handed back to Orissa. (Sewell note 207)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1900",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag koppal guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1520,
+      "to": 1529,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The battle of Raichur in May 1520 brings the Doab back, and Krishnadevaraya's empire runs from there to the far south (Imperial Gazetteer vol. 2 p.346). Governors called nayaks ruled much of the land. Raichur changed hands again after his death in 1529.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "sewell1900",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1529,
+      "to": 1532,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Viswanatha Nayak was put over Madurai in 1529. The Imperial Gazetteer puts the start of his line about 1550. (Imperial Gazetteer vol. 16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu dharmapuri krishnagiri nilgiri cholamandalam -uraiyur -ariyalur -pudukkottai"
+    },
+    {
+      "from": 1532,
+      "to": 1565,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Thanjavur and Gingee also became hereditary nayak lands. All of them still paid the emperor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur kanchipuram madras vellore pulicat dharmapuri krishnagiri nilgiri"
+    },
+    {
+      "from": 1565,
+      "to": 1575,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Aravidu dynasty",
+      "confidence": "medium",
+      "note": "After the defeat near Talikota in January 1565 the capital was left for Penukonda. The Raichur country and the west coast were lost. (Imperial Gazetteer vol. 2 p.386)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag guntur-region nellore-region rayalaseema bellary-region nolambavadi halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1575,
+      "to": 1579,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bijapur took Adoni, Dharwar and Bankapur by about 1575.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "guntur-region nellore-region rayalaseema -adoni nolambavadi halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1579,
+      "to": 1588,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Golconda took Kondavidu and the coast to its south in 1579. (Imperial Gazetteer vol. 15)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nellore-region rayalaseema -cumbum -adoni nolambavadi halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1588,
+      "to": 1610,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The nayaks of Chitradurga acted more and more on their own.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region rayalaseema -cumbum -adoni sira tumkur halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1610,
+      "to": 1638,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raja Wodeyar of Mysore took Srirangapatna, the seat of the emperor's viceroy, in 1610.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region rayalaseema -cumbum -adoni sira tumkur halebidu chikmagalur bangalore kolar channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1638,
+      "to": 1640,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Bijapur took Bangalore, Sira and Kolar from about 1638.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region rayalaseema -kurnool -cumbum -adoni halebidu chikmagalur channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1640,
+      "to": 1646,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The local nayak let the English build Fort St George at Madras in 1640. The last king, Sriranga III, lost Chandragiri and Vellore about 1646. (Imperial Gazetteer vol. 2 p.457; vol. 10)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nellore-region rayalaseema -kurnool -cumbum -adoni halebidu chikmagalur channapatna kanchipuram vellore pulicat dharmapuri krishnagiri"
+    }
+  ]
+}

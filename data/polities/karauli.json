@@ -1,0 +1,114 @@
+{
+  "id": "karauli",
+  "name": "Karauli State",
+  "short_name": "Karauli",
+  "color": "#d9b26f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karauli_State",
+  "wikidata": "Q6368814",
+  "summary": "State of the Jadon Yadava family of Bayana, later of Karauli.",
+  "overlords": [
+    {
+      "overlord": "malwa-sultanate",
+      "relation": "vassal",
+      "from": 1454,
+      "to": 1469,
+      "note": "Mahmud Khalji of Malwa took Karauli in 1454; the end is put at his death.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1558,
+      "to": 1730,
+      "note": "Raja Gopal Das served Akbar; the first year is approximate.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1817,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1817,
+      "to": 1858,
+      "note": "Treaty of 9 November 1817. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bayana",
+      "coordinates": [77.29, 26.91],
+      "from": 1040,
+      "to": 1196
+    },
+    {
+      "name": "Karauli",
+      "coordinates": [77.02, 26.5],
+      "from": 1347,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1040,
+      "to": 1196,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Yadavas of Bayana",
+      "confidence": "low",
+      "note": "Bijayapala and his successors at the forts of Bayana and Tahangarh, until the Ghurids took them in 1196.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mewat -alwar"
+    },
+    {
+      "from": 1347,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Arjun Pal founds the town in 1348. The state declined after Malwa's attack of 1454, and little is known until the 16th century. The Jadon chiefs then served the Mughals. Area in 1909: 1,242 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "karauli"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mushika",
+  "name": "Mushika Kingdom (Ezhimala)",
+  "short_name": "Mushika",
+  "color": "#6a4c93",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mushika_dynasty",
+  "wikidata": "Q6941263",
+  "summary": "Rulers of north Kerala around Mount Ezhimala, later called Kolattiris.",
+  "capitals": [
+    {
+      "name": "Ezhimala",
+      "coordinates": [75.2, 12.02],
+      "from": 844,
+      "to": 1000
+    }
+  ],
+  "territories": [
+    {
+      "from": 844,
+      "to": 930,
+      "date_precision": {
+        "from": "century",
+        "to": "decade"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "An old chiefly line of the Ezhimala hill, close to the Cheras.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cannanore"
+    },
+    {
+      "from": 930,
+      "to": 1124,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "King Vikrama Rama is named in an inscription of 929. The hold on the Kasaragod coast is assumed. Kings of Kolla-desam, under Chera and at times Chola overlordship.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bekal cannanore"
+    }
+  ]
+}

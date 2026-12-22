@@ -1,0 +1,68 @@
+{
+  "id": "turk-shahi",
+  "name": "Turk Shahis",
+  "short_name": "Turk Shahi",
+  "color": "#cf6a4c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Turk_Shahis",
+  "wikidata": "Q39047075",
+  "summary": "Turkic kings of Kabul and Gandhara who followed the Nezak Huns.",
+  "overlords": [
+    {
+      "overlord": "caliphal-sind",
+      "relation": "tributary",
+      "from": 815,
+      "to": 822,
+      "note": "The king of Kabul paid tribute to the Abbasid caliph al-Ma'mun after a campaign of about 815.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kapisa (Bagram)",
+      "coordinates": [69.28, 35],
+      "from": 665,
+      "to": 670
+    },
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 670,
+      "to": 822
+    }
+  ],
+  "territories": [
+    {
+      "from": 665,
+      "to": 680,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Barha Tegin drives an Arab garrison from Kabul soon after 665 and takes Zabulistan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region -bost gandhara bannu-region"
+    },
+    {
+      "from": 680,
+      "to": 822,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Kings of Kabul and Gandhara; Chinese records of 719 to 745 also give them Swat (Uddiyana). Smith keeps this line in Kabul until 870. (Smith 1914 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar gandhara swat dir bajaur bannu-region"
+    }
+  ]
+}

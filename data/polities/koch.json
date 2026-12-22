@@ -1,0 +1,52 @@
+{
+  "id": "koch",
+  "name": "Koch Kingdom",
+  "short_name": "Koch Kingdom",
+  "color": "#85c1e9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Koch_dynasty",
+  "wikidata": "Q6424771",
+  "summary": "Kingdom of the Koch kings in north Bengal and western Assam.",
+  "capitals": [
+    {
+      "name": "Cooch Behar",
+      "coordinates": [89.45, 26.32],
+      "from": 1526,
+      "to": 1581
+    }
+  ],
+  "territories": [
+    {
+      "from": 1515,
+      "to": 1563,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Biswa Singha, at war with the Bhuyan chiefs since about 1509, calls himself king of Kamata in 1515, from the Karatoya to the Barnadi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kamata gauhati darrang"
+    },
+    {
+      "from": 1563,
+      "to": 1581,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Chilarai, brother of King Nara Narayan, led armies through Assam in 1562-63 and took the north bank of the Brahmaputra. The Ahoms soon recovered the upper valley.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kamata lower-assam -nowgong"
+    }
+  ]
+}

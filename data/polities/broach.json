@@ -1,0 +1,35 @@
+{
+  "id": "broach",
+  "name": "Nawabs of Broach",
+  "short_name": "Broach",
+  "color": "#5fa777",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bharuch",
+  "wikidata": "Q760153",
+  "summary": "Small state around the port of Broach at the mouth of the Narmada.",
+  "capitals": [
+    {
+      "name": "Broach",
+      "coordinates": [73, 21.7],
+      "from": 1736,
+      "to": 1772
+    }
+  ],
+  "territories": [
+    {
+      "from": 1736,
+      "to": 1772,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A governor's family makes itself independent of the Mughals; for a time it answers to the Nizam. The British storm the town in 1772. (Imperial Gazetteer vol. 8 on Bombay)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "broach"
+    }
+  ]
+}

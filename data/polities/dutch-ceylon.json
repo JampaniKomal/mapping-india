@@ -1,0 +1,151 @@
+{
+  "id": "dutch-ceylon",
+  "name": "Dutch East India Company (Ceylon and Coromandel)",
+  "short_name": "Dutch Ceylon",
+  "color": "#e08a3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dutch_Ceylon",
+  "wikidata": "Q1841483",
+  "summary": "The coasts of Ceylon and the port of Nagapattinam under the Dutch East India Company.",
+  "capitals": [
+    {
+      "name": "Galle",
+      "coordinates": [80.22, 6.03],
+      "from": 1640,
+      "to": 1656
+    },
+    {
+      "name": "Colombo",
+      "coordinates": [79.85, 6.94],
+      "from": 1656,
+      "to": 1796
+    }
+  ],
+  "territories": [
+    {
+      "from": 1640,
+      "to": 1656,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Dutch, allied with Kandy, took Galle and Negombo from the Portuguese in 1640.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "negombo galle matara"
+    },
+    {
+      "from": 1656,
+      "to": 1658,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "They took Colombo in 1656 and did not give it to Kandy.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "puttalam negombo kotte galle matara"
+    },
+    {
+      "from": 1658,
+      "to": 1665,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jaffna, Mannar and Nagapattinam were taken in 1658 (Imperial Gazetteer vol. 23 has 1660 for Nagapattinam). The Dutch fort at Pulicat, held from 1609, is too small to draw.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nagapattinam jaffna mannar puttalam negombo kotte galle matara"
+    },
+    {
+      "from": 1665,
+      "to": 1693,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Trincomalee and Batticaloa were garrisoned in 1665. The forts of Malabar, taken by 1663, are not drawn.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagapattinam jaffna mannar trincomalee puttalam negombo kotte galle matara batticaloa"
+    },
+    {
+      "from": 1693,
+      "to": 1697,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Pondicherry was taken from the French in 1693. (Imperial Gazetteer vol. 2 p.463)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pondicherry nagapattinam jaffna mannar trincomalee puttalam negombo kotte galle matara batticaloa"
+    },
+    {
+      "from": 1697,
+      "to": 1766,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Pondicherry was given back under the peace of 1697. (Imperial Gazetteer vol. 2 p.463) The cinnamon coast and the ports taken from the Portuguese before 1658. The Dutch factories at Cochin, Pulicat and Chinsura are too small to draw.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nagapattinam jaffna mannar trincomalee puttalam negombo kotte galle matara batticaloa"
+    },
+    {
+      "from": 1766,
+      "to": 1781,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "After a war Kandy gives up the rest of the coast, so the king is shut in from the sea.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagapattinam jaffna mannar trincomalee puttalam negombo kotte galle ruhuna -digamadulla"
+    },
+    {
+      "from": 1781,
+      "to": 1796,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Nagapattinam is lost to the British, who take the rest in 1795-96, when France has overrun the Netherlands.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna mannar trincomalee puttalam negombo kotte galle ruhuna -digamadulla"
+    }
+  ]
+}

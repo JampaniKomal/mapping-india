@@ -1,0 +1,56 @@
+{
+  "id": "bidar",
+  "name": "Bidar Sultanate",
+  "short_name": "Bidar",
+  "color": "#c2185b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bidar_Sultanate",
+  "wikidata": "Q669317",
+  "summary": "Barid Shahi sultanate, the smallest of the five Deccan sultanates.",
+  "capitals": [
+    {
+      "name": "Bidar",
+      "coordinates": [77.52, 17.92],
+      "from": 1492,
+      "to": 1619
+    }
+  ],
+  "territories": [
+    {
+      "from": 1492,
+      "to": 1574,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "succession",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Bahmani kings sat on the throne until 1526 or 1527, but the ministers Qasim and Amir Barid held the power from 1492. Their family then ruled in its own name. (Imperial Gazetteer vol. 2 p.383, 391)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nander osmanabad udgir bidar"
+    },
+    {
+      "from": 1574,
+      "to": 1619,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "The Paranda country is shown with Ahmadnagar from about now; the true date is earlier or later by some years. Bijapur annexed Bidar in 1619.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nander udgir bidar"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "dor",
+  "name": "Dor Rajputs of Koil and Baran",
+  "short_name": "Dor",
+  "color": "#f1c40f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dor_Rajputs",
+  "wikidata": "Q5297367",
+  "summary": "Local chiefs of Koil (Aligarh) and Baran (Bulandshahr).",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1019,
+      "to": 1192,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Dor chiefs held the forts of Koil and Baran until Qutb ud-Din Aibak took Baran in 1192 and Koil soon after. Little is known of the years before.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bulandshahr aligarh"
+    }
+  ]
+}

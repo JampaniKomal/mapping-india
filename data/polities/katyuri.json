@@ -1,0 +1,55 @@
+{
+  "id": "katyuri",
+  "name": "Katyuri Kings",
+  "short_name": "Katyuri",
+  "color": "#708238",
+  "wikipedia": "https://en.wikipedia.org/wiki/Katyuri_dynasty",
+  "wikidata": "Q1754099",
+  "summary": "Kings of Garhwal and Kumaon.",
+  "capitals": [
+    {
+      "name": "Joshimath",
+      "coordinates": [79.57, 30.55],
+      "from": 700,
+      "to": 850
+    },
+    {
+      "name": "Kartikeyapura (Baijnath)",
+      "coordinates": [79.62, 29.92],
+      "from": 850,
+      "to": 1200
+    }
+  ],
+  "territories": [
+    {
+      "from": 700,
+      "to": 850,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "First known at Joshimath in the Alaknanda valley. The start is put at 700 or earlier.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhwal"
+    },
+    {
+      "from": 850,
+      "to": 1200,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "The capital moves to the Katyur valley in Kumaon. A stone inscription at Bageshwar names a king, Bhu Dev; dates are uncertain. Kings known from a few copper plates, first at Joshimath and later at Baijnath. The kingdom broke up into small states by about 1200.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kumaon garhwal"
+    }
+  ]
+}

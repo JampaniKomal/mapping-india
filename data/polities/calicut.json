@@ -1,0 +1,90 @@
+{
+  "id": "calicut",
+  "name": "Calicut (the Zamorins)",
+  "short_name": "Calicut",
+  "color": "#922b5a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zamorin",
+  "wikidata": "Q2122988",
+  "summary": "Kingdom of the Zamorin, the leading port of the Malabar coast.",
+  "capitals": [
+    {
+      "name": "Calicut",
+      "coordinates": [75.78, 11.25],
+      "from": 1124,
+      "to": 1766
+    },
+    {
+      "name": "Calicut",
+      "coordinates": [75.78, 11.25],
+      "from": 1768,
+      "to": 1774
+    }
+  ],
+  "territories": [
+    {
+      "from": 1124,
+      "to": 1280,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Chiefs of Eranad take Calicut after the Chera kingdom breaks up. Dates for their growth rest on later tradition.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "calicut"
+    },
+    {
+      "from": 1280,
+      "to": 1654,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "The Zamorins take the Ponnani valley and become the strongest power of the coast. Zheng He's fleets called here between 1406 and 1433 and Vasco da Gama in 1498; the Zamorins then fought the Portuguese for a century. (Imperial Gazetteer vol. 17 Malabar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "calicut malappuram ponnani palghat"
+    },
+    {
+      "from": 1654,
+      "to": 1766,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Zamorin and the smaller chiefs who followed him, such as those of Palghat and Kottayam in Malabar. When Wynad came to them is not known. Haidar Ali conquers them in 1766.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "malabar -cannanore -mahe"
+    },
+    {
+      "from": 1768,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Free again while Haidar Ali is at war elsewhere, until 1774. (Imperial Gazetteer vol. 17 on Malabar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "calicut malappuram ponnani"
+    }
+  ]
+}

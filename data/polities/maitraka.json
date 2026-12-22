@@ -1,0 +1,140 @@
+{
+  "id": "maitraka",
+  "name": "Maitraka Dynasty",
+  "short_name": "Maitraka",
+  "color": "#5dade2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maitraka_dynasty",
+  "wikidata": "Q6737189",
+  "summary": "Rulers of Valabhi, first as Gupta feudatories, later independent.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "vassal",
+      "from": 475,
+      "to": 500,
+      "note": "Bhatarka and his sons styled themselves generals of the Guptas.",
+      "sources": [
+        "smith1914"
+      ]
+    },
+    {
+      "overlord": "pushyabhuti",
+      "relation": "vassal",
+      "from": 633,
+      "to": 647,
+      "note": "Feudatory of Harsha.",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Valabhi",
+      "coordinates": [71.88, 21.89],
+      "from": 475,
+      "to": 776
+    }
+  ],
+  "territories": [
+    {
+      "from": 475,
+      "to": 550,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bhatarka, a Gupta general, founds a line at Valabhi in Saurashtra. (Smith 1914 p.314, 325, 340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -okhamandal kaira cambay"
+    },
+    {
+      "from": 550,
+      "to": 612,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Saurashtra and much of mainland Gujarat. (Smith 1914 p.314, 325, 340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat lunawada"
+    },
+    {
+      "from": 612,
+      "to": 690,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Valabhi at its widest, with western Malwa, as Xuanzang found it about 640. How long it kept Malwa is not known; it is dropped here after about 690. (Smith 1914 p.314, 325, 340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat rewa-kantha -rajpipla dhar ratlam jaora jhabua ali-rajpur"
+    },
+    {
+      "from": 690,
+      "to": 735,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Saurashtra and central Gujarat. The Chavdas hold the north-west by tradition. (Smith 1914 p.314)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch kathiawar idar mehsana central-gujarat rewa-kantha -rajpipla"
+    },
+    {
+      "from": 735,
+      "to": 765,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Weakened by raids from Arab Sindh. The Saindhavas settle in the west of the peninsula.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -okhamandal -nawanagar -porbandar -morvi -rajkot ahmedabad viramgam kaira cambay"
+    },
+    {
+      "from": 765,
+      "to": 776,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Shiladitya VI is the last known king. Valabhi was sacked from Sindh: about 770 in older books, about 776 in newer ones. (Smith 1914 p.314; Imperial Gazetteer vol. 2 p.312)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -okhamandal -nawanagar -porbandar -dhrangadhra -morvi -rajkot"
+    }
+  ]
+}

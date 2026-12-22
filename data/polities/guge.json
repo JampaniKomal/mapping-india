@@ -1,0 +1,129 @@
+{
+  "id": "guge",
+  "name": "Kingdom of Guge",
+  "short_name": "Guge",
+  "color": "#b07aa1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Guge",
+  "wikidata": "Q1193554",
+  "summary": "Kingdom of western Tibet, with Spiti and Kinnaur.",
+  "overlords": [
+    {
+      "overlord": "ladakh",
+      "relation": "vassal",
+      "from": 1100,
+      "to": 1150,
+      "note": "King Utpala of Ladakh claims tribute from Guge and Purang.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Tsaparang",
+      "coordinates": [79.67, 31.47],
+      "from": 930,
+      "to": 1000
+    },
+    {
+      "name": "Tholing",
+      "coordinates": [79.8, 31.48],
+      "from": 1000,
+      "to": 1300
+    },
+    {
+      "name": "Tsaparang",
+      "coordinates": [79.67, 31.47],
+      "from": 1300,
+      "to": 1630
+    }
+  ],
+  "territories": [
+    {
+      "from": 912,
+      "to": 930,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "succession",
+      "name": "Ngari (Kyide Nyimagon)",
+      "confidence": "low",
+      "note": "Kyide Nyimagon, a great-grandson of Langdarma, builds a kingdom said to reach from the Mayum La to the Zoji La.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ladakh -shaksgam purang guge rudok"
+    },
+    {
+      "from": 930,
+      "to": 1088,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "name": "Guge and Purang",
+      "confidence": "medium",
+      "note": "The share of a younger son when the kingdom was divided about 930. Rudok is given to Ladakh by its chronicle. The united kingdom of the monk-king Yeshe-O and his heirs, who built Tholing and Tabo.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "spiti kinnaur purang guge rudok"
+    },
+    {
+      "from": 1088,
+      "to": 1378,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Guge and Purang divide after King Tsede; Guge keeps Spiti and Kinnaur. Under the shadow of the Sakya rulers of Tibet until about 1363, then independent again.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "spiti kinnaur guge rudok"
+    },
+    {
+      "from": 1378,
+      "to": 1412,
+      "date_precision": {
+        "from": "exact",
+        "to": "century"
+      },
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Purang taken in 1378 from the line of the Khasa kings.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "spiti kinnaur purang guge rudok"
+    },
+    {
+      "from": 1412,
+      "to": 1630,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Purang and Kinnaur are lost in the 15th century, when is not recorded. From 1499 Guge acknowledged the Rinpungpa rulers of Tsang. The kings of Guge ruled from Tsaparang, with Rudok and Spiti. Ladakh conquered them in 1630.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "spiti guge rudok"
+    }
+  ]
+}

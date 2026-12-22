@@ -1,0 +1,146 @@
+{
+  "id": "jaisalmer",
+  "name": "Kingdom of Jaisalmer",
+  "short_name": "Jaisalmer",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Jaisalmer",
+  "wikidata": "Q1678784",
+  "summary": "Bhati state in the western Thar desert.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1570,
+      "to": 1740,
+      "note": "Rawal Harraj (1562-78) gave a daughter in marriage to Akbar; the first year is approximate.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 12 December 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Lodurva",
+      "coordinates": [70.8, 26.98],
+      "from": 850,
+      "to": 1000
+    },
+    {
+      "name": "Lodhruva",
+      "coordinates": [70.75, 26.97],
+      "from": 1000,
+      "to": 1156
+    },
+    {
+      "name": "Jaisalmer",
+      "coordinates": [70.91, 26.91],
+      "from": 1156,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 800,
+      "to": 1156,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "end_change": "succession",
+      "name": "Bhatis of Lodurva",
+      "confidence": "low",
+      "note": "Bhati chiefs at Tanot and then Lodurva, known only from chronicles written many centuries later.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaisalmer-region"
+    },
+    {
+      "from": 1156,
+      "to": 1398,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Rawal Jaisal founds Jaisalmer, by tradition in 1156. An army of Ala ud-Din Khalji besieged it about 1299. Armies of Delhi are said to have taken the fort in these years, and it stood empty for a time; the dates are disputed.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaisalmer-region"
+    },
+    {
+      "from": 1398,
+      "to": 1538,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Bhati chiefs at Derawar, on the dry bed of the Hakra, after Delhi's hold ends. The Bhati lands around Jaisalmer, with Pokaran, and Derawar to the north-west.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derawar jaisalmer-region"
+    },
+    {
+      "from": 1538,
+      "to": 1576,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Maldeo of Marwar besieged Jaisalmer in 1537. Pokaran is drawn with Marwar from then on.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derawar jaisalmer"
+    },
+    {
+      "from": 1576,
+      "to": 1948,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "confidence": "medium",
+      "note": "When Pokaran came back to Jaisalmer is not known; Marwar held it again at times. The state lost land on the Sutlej side to the Daudpotras of Bahawalpur. Area in 1909: 16,062 square miles (Imperial Gazetteer vol. 21 p.106).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jaisalmer-region"
+    }
+  ]
+}

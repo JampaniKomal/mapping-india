@@ -1,0 +1,101 @@
+{
+  "id": "somavamshi",
+  "name": "Somavamshi Dynasty",
+  "short_name": "Somavamshi",
+  "color": "#5c7c3a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Somavamshi_dynasty",
+  "wikidata": "Q48726517",
+  "summary": "Kings of Kosala and Utkala, in present-day Odisha.",
+  "capitals": [
+    {
+      "name": "Vinitapura (Binka)",
+      "coordinates": [83.81, 21.03],
+      "from": 882,
+      "to": 1069
+    },
+    {
+      "name": "Abhinava Yayatinagara (Jajpur)",
+      "coordinates": [86.33, 20.85],
+      "from": 1069,
+      "to": 1114
+    }
+  ],
+  "territories": [
+    {
+      "from": 882,
+      "to": 930,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Janamejaya I is called lord of Kosala and rules western Odisha. His hold on the Raipur side is assumed.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raipur raigarh sirpur sarangarh sambalpur patna-state sonpur kalahandi khariar"
+    },
+    {
+      "from": 930,
+      "to": 945,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Yayati I moves down the Mahanadi as the Bhauma-Karas weaken.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raipur raigarh sirpur sarangarh angul baudh khondmals sambalpur patna-state sonpur kalahandi khariar"
+    },
+    {
+      "from": 945,
+      "to": 995,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Coastal Odisha joins the kingdom. Schwartzberg puts this in the second half of the century. (Schwartzberg 1978 p.189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raipur raigarh sirpur sarangarh utkala orissa-hills sambalpur patna-state sonpur kalahandi khariar"
+    },
+    {
+      "from": 995,
+      "to": 1069,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The west is lost to the Kalachuris of Ratnapura. The upper and lower Mahanadi, from Sambalpur to the coast. A Chola army passed through in 1021-22.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "utkala orissa-hills sambalpur patna-state sonpur kalahandi khariar"
+    },
+    {
+      "from": 1069,
+      "to": 1114,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Kosala country lost to the Nagas of Bastar and their Telugu Choda commanders. The last kings hold only the coast and the hills behind it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "utkala orissa-hills"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "lata-gurjara",
+  "name": "Gurjaras of Lata",
+  "short_name": "Gurjara (Lata)",
+  "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gurjaras_of_Lata",
+  "wikidata": "Q5207931",
+  "summary": "Feudatory rulers of the Bharuch country.",
+  "overlords": [
+    {
+      "overlord": "kalachuri-mahishmati",
+      "relation": "vassal",
+      "from": 580,
+      "to": 620,
+      "note": "Feudatories of the Kalachuris.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chalukya",
+      "relation": "vassal",
+      "from": 620,
+      "to": 740,
+      "note": "Feudatories of the Chalukyas. Feudatories of the Chalukyas; Maitraka influence is also possible.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nandipuri (Nandod)",
+      "coordinates": [73.5, 21.87],
+      "from": 580,
+      "to": 740
+    }
+  ],
+  "territories": [
+    {
+      "from": 580,
+      "to": 740,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "The Dadda line between the Mahi and Kim rivers, known from copper plates. Jayabhata's plates of 736 claim a victory over an Arab army at Valabhi. Nothing is heard of the family after the raid of 739.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajpipla broach"
+    }
+  ]
+}

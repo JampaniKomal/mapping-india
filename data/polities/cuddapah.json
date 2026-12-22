@@ -1,0 +1,45 @@
+{
+  "id": "cuddapah",
+  "name": "Nawabs of Cuddapah",
+  "short_name": "Cuddapah",
+  "color": "#bfa2db",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kadapa",
+  "wikidata": "Q30651",
+  "summary": "State of an Afghan family in the hills west of Nellore.",
+  "overlords": [
+    {
+      "overlord": "hyderabad",
+      "relation": "vassal",
+      "from": 1724,
+      "to": 1757,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Cuddapah",
+      "coordinates": [78.82, 14.47],
+      "from": 1724,
+      "to": 1779
+    }
+  ],
+  "territories": [
+    {
+      "from": 1724,
+      "to": 1779,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A Mughal officer's family rules here under the Nizam; Haidar Ali of Mysore conquers the state in 1779.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cuddapah siddhavatam madanapalle"
+    }
+  ]
+}

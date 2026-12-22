@@ -1,0 +1,92 @@
+{
+  "id": "dholpur",
+  "name": "Dholpur State",
+  "short_name": "Dholpur",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dholpur_State",
+  "wikidata": "Q657861",
+  "summary": "Jat state of the Ranas of Gohad, moved to Dholpur in 1805.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1755,
+      "to": 1784,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1806,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Gohad",
+      "coordinates": [78.44, 26.43],
+      "from": 1740,
+      "to": 1784
+    },
+    {
+      "name": "Dholpur",
+      "coordinates": [77.89, 26.7],
+      "from": 1806,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1740,
+      "to": 1784,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "State of Gohad",
+      "short_name": "Gohad",
+      "confidence": "medium",
+      "note": "The Rana of Gohad, a small chief under the Mughals, grows strong north of Gwalior and more than once holds its fort; Sindhia takes Gohad in 1784.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhind"
+    },
+    {
+      "from": 1806,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British give the Rana Dholpur in exchange for Gohad, which goes to Sindhia. Area in 1909: 1,155 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dholpur"
+    }
+  ]
+}

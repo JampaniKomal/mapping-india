@@ -1,0 +1,65 @@
+{
+  "id": "mewat",
+  "name": "Khanzadas of Mewat",
+  "short_name": "Mewat",
+  "color": "#5b6abf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khanzadas_of_Mewat",
+  "wikidata": "Q48999255",
+  "summary": "State of the Khanzadas in the Aravalli hills south of Delhi.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1372,
+      "to": 1398,
+      "note": "Raja Nahar was named lord of Mewat by Firuz Shah.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Alwar",
+      "coordinates": [76.64, 27.55],
+      "from": 1526,
+      "to": 1527
+    }
+  ],
+  "territories": [
+    {
+      "from": 1372,
+      "to": 1451,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bahadur Nahar and his family act as they please once Delhi weakens. Mubarak Shah of Delhi laid the country waste in 1425-27.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gurgaon alwar"
+    },
+    {
+      "from": 1451,
+      "to": 1527,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The northern half goes back to Delhi under the Lodis. Hasan Khan Mewati later joined Rana Sanga. Hasan Khan of Mewat joined the league against Babur and died at Khanwa in March 1527. Babur then took Alwar. (Imperial Gazetteer vol. 2 p.394)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "alwar"
+    }
+  ]
+}

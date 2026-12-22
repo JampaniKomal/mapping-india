@@ -1,0 +1,89 @@
+{
+  "id": "jaunpur",
+  "name": "Jaunpur Sultanate",
+  "short_name": "Jaunpur",
+  "color": "#dcd440",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaunpur_Sultanate",
+  "wikidata": "Q167134",
+  "summary": "Sharqi sultanate of the middle Ganga plain.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1394,
+      "to": 1399,
+      "note": "Malik Sarwar was Delhi's governor of the east and never took the title of sultan.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jaunpur",
+      "coordinates": [82.69, 25.75],
+      "from": 1394,
+      "to": 1479
+    },
+    {
+      "name": "Bihar Sharif",
+      "coordinates": [85.52, 25.2],
+      "from": 1479,
+      "to": 1495
+    }
+  ],
+  "territories": [
+    {
+      "from": 1394,
+      "to": 1407,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Malik Sarwar holds the country from Awadh to Bihar; Bahraich and Gorakhpur are named. (Imperial Gazetteer vol. 2 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "fatehpur allahabad awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1407,
+      "to": 1479,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ibrahim Shah takes Kannauj in 1407. His successors besieged Delhi in 1452 and several times later. (Imperial Gazetteer vol. 2 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kannauj-region shahjahanpur pilibhit awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1479,
+      "to": 1495,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Jaunpur (Husain Shah in Bihar)",
+      "confidence": "medium",
+      "note": "Husain Shah loses Jaunpur to Bahlul Lodi and holds Bihar until Sikandar Lodi drives him out to Bengal. (Imperial Gazetteer vol. 2 p.375)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha -monghyr saran champaran"
+    }
+  ]
+}

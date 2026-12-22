@@ -1,0 +1,25 @@
+{
+  "id": "qarlugh",
+  "name": "Qarlughids",
+  "short_name": "Qarlugh",
+  "color": "#58d68d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Qarlughids",
+  "wikidata": "Q24884485",
+  "summary": "Chiefs of the Kurram and Bannu country between the Mongols and Delhi.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1236,
+      "to": 1266,
+      "date_precision": "circa",
+      "confidence": "low",
+      "note": "A Turkic group that came with the Khwarazmian armies. It stood between the Mongols and Delhi and changed sides several times.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kohat kurram bannu-region"
+    }
+  ]
+}

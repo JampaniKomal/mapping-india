@@ -1,0 +1,83 @@
+{
+  "id": "nagaur",
+  "name": "Khans of Nagaur",
+  "short_name": "Nagaur",
+  "color": "#b39ddb",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nagaur",
+  "wikidata": "Q2299130",
+  "summary": "Small state founded by a brother of the first sultan of Gujarat.",
+  "overlords": [
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "vassal",
+      "from": 1405,
+      "to": 1408,
+      "note": "Shams Khan was a brother of Muzaffar Shah of Gujarat.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "vassal",
+      "from": 1428,
+      "to": 1526,
+      "note": "Allied to Gujarat, which fought Mewar over Nagaur in the 1450s.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nagaur",
+      "coordinates": [73.73, 27.2],
+      "from": 1405,
+      "to": 1408
+    },
+    {
+      "name": "Nagaur",
+      "coordinates": [73.73, 27.2],
+      "from": 1428,
+      "to": 1535
+    }
+  ],
+  "territories": [
+    {
+      "from": 1405,
+      "to": 1408,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Shams Khan sets himself up at Nagaur, until Rao Chunda takes the town.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagaur didwana"
+    },
+    {
+      "from": 1428,
+      "to": 1535,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "His family returns after Chunda's death. After a defeat in 1455 the town is said to have passed to Mewar for a time. Daulat Khan was the last of the line. Maldeo of Marwar drove him out in 1534.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagaur didwana"
+    }
+  ]
+}

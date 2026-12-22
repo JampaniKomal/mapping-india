@@ -1,0 +1,109 @@
+{
+  "id": "kutch",
+  "name": "Kutch (Cutch State)",
+  "short_name": "Kutch",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cutch_State",
+  "wikidata": "Q1720882",
+  "summary": "Samma and Jadeja chiefs of Kutch.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1730,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1819,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Lakhiarviro",
+      "coordinates": [69.3, 23.35],
+      "from": 1526,
+      "to": 1549
+    },
+    {
+      "name": "Bhuj",
+      "coordinates": [69.67, 23.25],
+      "from": 1549,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1150,
+      "to": 1299,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Jadejas of Kutch",
+      "confidence": "low",
+      "note": "Samma chiefs from Sindh, later called Jadeja, settle in western Kutch, by tradition from 1147. Eastern Kutch stayed with Gujarat.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch -wagad"
+    },
+    {
+      "from": 1299,
+      "to": 1510,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Jadejas of Kutch",
+      "confidence": "low",
+      "note": "Eastern Kutch passes to local chiefs when the Vaghela kingdom falls. Three or more branches of one clan, related to the Sammas of Sind, divide the country.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch"
+    },
+    {
+      "from": 1510,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Jadeja chiefs held Kutch in several branches until Khengar I joined them into one state by 1549, ruled from Bhuj. The Rann and the sea kept its limits steady, though armies from Sindh raided it in the 1760s. Area in 1909: 7,616 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kutch"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "farrukhabad",
+  "name": "Nawabs of Farrukhabad",
+  "short_name": "Farrukhabad",
+  "color": "#abd9aa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bangash",
+  "wikidata": "Q3634016",
+  "summary": "Small state of the Bangash Afghans in the middle Doab.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1714,
+      "to": 1752,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "awadh",
+      "relation": "tributary",
+      "from": 1771,
+      "to": 1801,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Farrukhabad",
+      "coordinates": [79.58, 27.39],
+      "from": 1714,
+      "to": 1802
+    }
+  ],
+  "territories": [
+    {
+      "from": 1714,
+      "to": 1752,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Muhammad Khan Bangash, a Mughal commander, founds the town of Farrukhabad and rules the country around it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "etah mainpuri farrukhabad kannauj"
+    },
+    {
+      "from": 1752,
+      "to": 1802,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Half the state is lost to the Marathas after a war with Awadh. The Company takes over the rest in 1802 and pensions the nawab.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "etah farrukhabad"
+    }
+  ]
+}

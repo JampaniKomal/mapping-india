@@ -183,7 +183,7 @@
       style:--first="{((10 - (min % 10)) % 10) * ppy}px"
     >
       <div class="beyond before"><span>No maps before {min} CE</span></div>
-      <div class="beyond after"><span>Maps after {max} CE are still being drawn</span></div>
+      <div class="beyond after"><span>No maps after {max} CE</span></div>
       {#each ticks as t (t.year + t.text)}<i class="dot" style:left="{x(t.year)}px" title="{t.year} CE: {t.text}"></i>{/each}
       <div class="ticks"></div>
       {#each decades as d (d)}<span class="num" class:century={d % 100 === 0} style:left="{x(d)}px">{d}</span>{/each}

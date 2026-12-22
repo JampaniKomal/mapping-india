@@ -1,0 +1,37 @@
+{
+  "id": "gagron",
+  "name": "Khichis of Gagron",
+  "short_name": "Khichi",
+  "color": "#5b2c6f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gagron_Fort",
+  "wikidata": "Q16891508",
+  "summary": "Khichi Chauhan chiefs of the river fort of Gagron.",
+  "capitals": [
+    {
+      "name": "Gagron",
+      "coordinates": [76.18, 24.63],
+      "from": 1398,
+      "to": 1423
+    }
+  ],
+  "territories": [
+    {
+      "from": 1398,
+      "to": 1423,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Achal Das Khichi died defending the fort against Hoshang Shah of Malwa in 1423. How much land went with it is not known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar"
+    }
+  ]
+}

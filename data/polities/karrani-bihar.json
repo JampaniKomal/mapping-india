@@ -1,0 +1,30 @@
+{
+  "id": "karrani-bihar",
+  "name": "Karranis of south Bihar",
+  "short_name": "Karrani (Bihar)",
+  "color": "#a04000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karrani_dynasty",
+  "wikidata": "Q6373352",
+  "summary": "Afghan chiefs who held Bihar before they took the throne of Bengal in 1564.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1558,
+      "to": 1564,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Taj Khan Karrani and his brothers fled Delhi in 1554 and built up power in Bihar. The start of their hold there is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha -monghyr saran champaran"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chitradurga",
+  "name": "Nayakas of Chitradurga",
+  "short_name": "Chitradurga",
+  "color": "#c08552",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nayakas_of_Chitradurga",
+  "wikidata": "Q609288",
+  "summary": "Hill-fort kingdom of the dry country of eastern Karnataka.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1707,
+      "to": 1724,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chitradurga",
+      "coordinates": [76.4, 14.23],
+      "from": 1588,
+      "to": 1779
+    }
+  ],
+  "territories": [
+    {
+      "from": 1588,
+      "to": 1779,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Obanna Nayaka became chief in 1588 under Vijayanagara. Later Nayakas were at times independent and at times vassals of stronger powers. Held its own among the Marathas, Bednore and Mysore until Haidar Ali took the fort in 1779. (Imperial Gazetteer vol. 10 on Chitaldroog)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chitradurga"
+    }
+  ]
+}

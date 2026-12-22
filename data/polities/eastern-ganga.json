@@ -1,0 +1,193 @@
+{
+  "id": "eastern-ganga",
+  "name": "Eastern Ganga Dynasty",
+  "short_name": "Eastern Ganga",
+  "color": "#d68910",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty",
+  "wikidata": "Q250515",
+  "summary": "Rulers of Kalinga, later of all Odisha.",
+  "capitals": [
+    {
+      "name": "Dantapura",
+      "coordinates": [83.9, 18.4],
+      "from": 498,
+      "to": 560
+    },
+    {
+      "name": "Kalinganagara (Mukhalingam)",
+      "coordinates": [83.96, 18.6],
+      "from": 560,
+      "to": 1133
+    },
+    {
+      "name": "Cuttack (Kataka)",
+      "coordinates": [85.88, 20.47],
+      "from": 1300,
+      "to": 1434
+    }
+  ],
+  "territories": [
+    {
+      "from": 498,
+      "to": 624,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Ganga era begins c. 498; small kingdom of central Kalinga.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalingapatam parlakimidi vizianagaram"
+    },
+    {
+      "from": 624,
+      "to": 945,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The south lost to the Eastern Chalukyas of Vengi. A small kingdom between the Eastern Chalukyas and the Bhauma-Karas. Several branches used the Ganga era. (Smith 1914 p.475)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "kalingapatam parlakimidi"
+    },
+    {
+      "from": 945,
+      "to": 973,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Ganjam falls to them as the Bhauma-Karas disappear.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ganjam kalingapatam parlakimidi"
+    },
+    {
+      "from": 973,
+      "to": 1114,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Vengi has no strong king after 973 and the Gangas move south. (Imperial Gazetteer vol. 2 p.334-335) Kalinga, ruled from Kalinganagara. The kings fought the Cholas in the south and the Somavamshis in the north. (Smith 1914 p.475)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "kalinga -golugonda"
+    },
+    {
+      "from": 1114,
+      "to": 1133,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Anantavarman Chodaganga takes Utkala, before 1118. He began the Jagannath temple at Puri. (Smith 1914 p.420, 475)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga -golugonda utkala orissa-hills rayagada ghumsur"
+    },
+    {
+      "from": 1133,
+      "to": 1220,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "From the Ganga delta to the Godavari, as the inscriptions claim. (Smith 1914 p.475)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1220,
+      "to": 1243,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Anangabhima III takes the upper Mahanadi from the Kalachuris of Ratnapura.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga utkala orissa-hills west-orissa -jeypore -umerkote midnapore tamluk"
+    },
+    {
+      "from": 1243,
+      "to": 1281,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Narasimha I defeats the governor of Bengal in 1243-44 and holds south-west Bengal. He built the Sun temple at Konark.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga utkala orissa-hills west-orissa -jeypore -umerkote radha -murshidabad -chandernagore -calcutta"
+    },
+    {
+      "from": 1281,
+      "to": 1360,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "South-west Bengal goes back to Delhi's governors. From the mouth of the Hooghly to the hills north of the Godavari, with the chiefs of the interior under it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga utkala orissa-hills west-orissa -jeypore -umerkote midnapore tamluk"
+    },
+    {
+      "from": 1360,
+      "to": 1434,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The west goes to the Chauhans of Patna. Firuz Shah of Delhi raided the country about 1360 and took tribute. (Imperial Gazetteer vol. 19 Orissa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    }
+  ]
+}

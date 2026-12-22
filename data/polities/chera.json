@@ -1,0 +1,133 @@
+{
+  "id": "chera",
+  "name": "Chera Dynasty",
+  "short_name": "Chera",
+  "color": "#7dcea0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chera_dynasty",
+  "wikidata": "Q877155",
+  "summary": "Tamil dynasty of the Malabar coast and Kongu country.",
+  "overlords": [
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1005,
+      "to": 1070,
+      "note": "After Rajaraja's and Rajendra's campaigns the kings paid tribute.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vanchi (Karur)",
+      "coordinates": [78.08, 10.96],
+      "from": 1,
+      "to": 300
+    },
+    {
+      "name": "Muziris",
+      "coordinates": [76.21, 10.2],
+      "from": 1,
+      "to": 300
+    },
+    {
+      "name": "Makotai (Kodungallur)",
+      "coordinates": [76.2, 10.22],
+      "from": 844,
+      "to": 1117
+    },
+    {
+      "name": "Kollam",
+      "coordinates": [76.6, 8.89],
+      "from": 1117,
+      "to": 1124
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 300,
+      "date_precision": "century",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Sangam-age Cheras: Kerala coast and Kongu. Smith 1914 puts the capital Vanji on the upper Periyar, not at Karur; Kongu was probably distinct from Kerala. (Smith 1914 p.447, 456-458)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kongu -dharmapuri -krishnagiri malabar cochin-region kottayam alleppey"
+    },
+    {
+      "from": 300,
+      "to": 844,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "A poorly documented period on the Kerala coast. The Kollam era, still used in Kerala, starts in 825. (Smith 1914 p.447, 456-459)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "malabar -wynad cochin-region kottayam alleppey"
+    },
+    {
+      "from": 844,
+      "to": 1004,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Chera Perumals of Kerala",
+      "confidence": "low",
+      "note": "Sthanu Ravi is the first dated king. Local chiefs held much of the power, and the kings may have ruled little beyond the capital. The Perumals of Mahodayapuram in central Kerala.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "calicut malappuram ponnani palghat cochin-region kottayam"
+    },
+    {
+      "from": 1004,
+      "to": 1117,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Chera Perumals of Kerala",
+      "confidence": "low",
+      "note": "Chera kings under Chola pressure; Rajaraja I took Kollam. (Oxford History 1923 p.211)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "calicut malappuram ponnani palghat cochin-region kottayam alleppey quilon"
+    },
+    {
+      "from": 1117,
+      "to": 1124,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "name": "Chera Perumals of Kerala",
+      "confidence": "low",
+      "note": "Rama Kulashekhara, the last king, lives at Kollam. Kerala then divides into several kingdoms. The far south had been Chola until about this time. (Smith 1914 p.459)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "calicut malappuram ponnani palghat cochin-region travancore-region -high-range"
+    }
+  ]
+}

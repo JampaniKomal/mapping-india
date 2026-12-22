@@ -1,0 +1,61 @@
+{
+  "id": "pithi",
+  "name": "Pithipatis of Magadha",
+  "short_name": "Pithi",
+  "color": "#8aa04f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pithipatis_of_Magadha",
+  "wikidata": "Q108782274",
+  "summary": "Local kings of the Bodh Gaya country, successors of the Palas in south Bihar.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1234,
+      "to": 1281,
+      "note": "The monk Dharmasvamin, a visitor in 1234, found the king living in fear of Delhi's troops.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bodh Gaya",
+      "coordinates": [84.99, 24.7],
+      "from": 1175,
+      "to": 1281
+    }
+  ],
+  "territories": [
+    {
+      "from": 1175,
+      "to": 1200,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Pithipatis, first under the Palas, rule for themselves in south Bihar. How far north they reached is a guess.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pataliputra gaya monghyr"
+    },
+    {
+      "from": 1200,
+      "to": 1281,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "After Bakhtiyar Khalji's campaigns the kings keep the country around Bodh Gaya.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gaya"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "id": "marwar",
+  "name": "Marwar (Jodhpur)",
+  "short_name": "Marwar",
+  "color": "#a97c43",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar",
+  "wikidata": "Q6207845",
+  "summary": "Rathor kingdom of western Rajputana, with its capital at Jodhpur.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1583,
+      "to": 1679,
+      "note": "Udai Singh and his heirs served the Mughals; Jaswant Singh was one of their leading generals.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1710,
+      "to": 1740,
+      "note": "At peace with the emperors again from 1710",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1787,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1791,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 6 January 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Mandore",
+      "coordinates": [73.04, 26.35],
+      "from": 1395,
+      "to": 1438
+    },
+    {
+      "name": "Mandore",
+      "coordinates": [73.04, 26.35],
+      "from": 1453,
+      "to": 1459
+    },
+    {
+      "name": "Jodhpur",
+      "coordinates": [73.02, 26.3],
+      "from": 1459,
+      "to": 1544
+    },
+    {
+      "name": "Jodhpur",
+      "coordinates": [73.02, 26.3],
+      "from": 1545,
+      "to": 1564
+    },
+    {
+      "name": "Siwana",
+      "coordinates": [72.42, 25.63],
+      "from": 1564,
+      "to": 1576
+    },
+    {
+      "name": "Jodhpur",
+      "coordinates": [73.02, 26.3],
+      "from": 1583,
+      "to": 1679
+    },
+    {
+      "name": "Jodhpur",
+      "coordinates": [73.02, 26.29],
+      "from": 1707,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1243,
+      "to": 1273,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Rathores of Pali",
+      "confidence": "low",
+      "note": "Rao Siha settles at Pali, by tradition in 1243, at the request of its people. He died in 1273.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali"
+    },
+    {
+      "from": 1273,
+      "to": 1291,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Rathores of Khed",
+      "confidence": "low",
+      "note": "Rao Asthana takes Khed and the lower Luni valley. He died about 1291 fighting an army of Delhi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali mallani"
+    },
+    {
+      "from": 1291,
+      "to": 1395,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Rathores of Khed",
+      "confidence": "low",
+      "note": "Rao Dhuhad and his sons in Mallani and towards Phalodi; Pali is no longer theirs. Rathore chiefs around Khed and Mahewa in the desert; several of the early rulers died in battle.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "phalodi mallani"
+    },
+    {
+      "from": 1395,
+      "to": 1408,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rao Chunda makes Mandore his capital in 1395 and beats off a siege from Gujarat the next year.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur phalodi pali mallani"
+    },
+    {
+      "from": 1408,
+      "to": 1428,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chunda takes Nagaur in 1408 and lives there until he is killed in 1428.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -jalor -bhinmal -godwar -sirohi"
+    },
+    {
+      "from": 1428,
+      "to": 1438,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nagaur is lost. Rao Ranmal rules from Mandore and is also the power behind the young rana of Mewar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur phalodi merta pali mallani"
+    },
+    {
+      "from": 1438,
+      "to": 1453,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Ranmal is killed at Chittor in 1438; his son Jodha holds out in the desert.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "phalodi mallani"
+    },
+    {
+      "from": 1453,
+      "to": 1535,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jodha regains Mandore in 1453 and founds Jodhpur in 1459. Rao Ganga (1515-1531) is an ally of Rana Sanga of Mewar. The Rathor lands around Jodhpur, with Merta. Maldeo became ruler in 1532.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur phalodi merta pali mallani"
+    },
+    {
+      "from": 1535,
+      "to": 1538,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Maldeo drove the khan of Nagaur out in 1534 and took Ajmer soon after; Tonk followed by 1539.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -jalor -bhinmal -godwar -sirohi tonk ajmer-region"
+    },
+    {
+      "from": 1538,
+      "to": 1542,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Siwana, Jalor and Bhinmal were taken in 1538.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pokaran marwar-region -godwar -sirohi tonk ajmer-region"
+    },
+    {
+      "from": 1542,
+      "to": 1544,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Maldeo conquered Bikaner in 1542, the widest reach of Marwar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pokaran bikaner churu marwar-region -godwar -sirohi tonk ajmer-region"
+    },
+    {
+      "from": 1544,
+      "to": 1545,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "After Sammel (January 1544) Sher Shah held Jodhpur, Ajmer and Nagaur. Maldeo kept the desert forts.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pokaran phalodi bhinmal mallani"
+    },
+    {
+      "from": 1545,
+      "to": 1564,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Maldeo won back Jodhpur in July 1545, but not Ajmer or Nagaur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pokaran marwar-region -nagaur -godwar -sirohi"
+    },
+    {
+      "from": 1564,
+      "to": 1576,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Akbar's officers took Merta in 1562 and Jodhpur in 1564. Chandrasen fought on from Siwana until it fell in 1576; he died in 1581.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pokaran phalodi jalor bhinmal mallani"
+    },
+    {
+      "from": 1583,
+      "to": 1617,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Akbar gave Jodhpur back to Udai Singh in August 1583.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur pali mallani"
+    },
+    {
+      "from": 1617,
+      "to": 1679,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Sur Singh was given half of Merta in 1604 and Phalodi in 1613. By his death in 1619 he also held Jalor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -nagaur -godwar -sirohi"
+    },
+    {
+      "from": 1679,
+      "to": 1707,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "After Jaswant Singh's death the state was put under Mughal officers. His infant son Ajit Singh was hidden and his nobles, led by Durgadas, fought on. The desert district of Mallani is drawn as the land still held.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mallani"
+    },
+    {
+      "from": 1707,
+      "to": 1708,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Ajit Singh takes Jodhpur back from the Mughals as soon as Aurangzeb is dead.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -nagaur -godwar -sirohi"
+    },
+    {
+      "from": 1708,
+      "to": 1743,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nagaur is Rathor land again, for part of the time as a fief of its own.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -godwar -sirohi"
+    },
+    {
+      "from": 1743,
+      "to": 1756,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Ajmer, the old Mughal seat in Rajputana, is held until the Marathas take it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -godwar -sirohi ajmer"
+    },
+    {
+      "from": 1756,
+      "to": 1770,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Ajmer is given up to the Marathas in payment for the murder of Jayappa Sindhia at Nagaur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -godwar -sirohi"
+    },
+    {
+      "from": 1770,
+      "to": 1787,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Godwar is lent by the rana of Mewar, in return for troops, and kept. (Tod vol. 1 ch. 16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "tod1829",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -sirohi"
+    },
+    {
+      "from": 1787,
+      "to": 1791,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ajmer is won back for four years while Sindhia is busy in the north.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -sirohi ajmer"
+    },
+    {
+      "from": 1791,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "Sindhia's trained battalions beat the Rathors at Merta in 1790 and take Ajmer again. Area in 1909: 34,963 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -sirohi"
+    }
+  ]
+}

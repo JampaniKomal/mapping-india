@@ -1,0 +1,239 @@
+{
+  "id": "carnatic",
+  "name": "Nawabs of the Carnatic (Arcot)",
+  "short_name": "Carnatic",
+  "color": "#876a9a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carnatic_Sultanate",
+  "wikidata": "Q3277580",
+  "summary": "State of the nawabs of Arcot, whose throne the French and the British fought over.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1710,
+      "to": 1724,
+      "note": "Deputies of the Mughal governor of the Deccan.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "hyderabad",
+      "relation": "vassal",
+      "from": 1724,
+      "to": 1765,
+      "note": "Deputies of the Nizam, in law more than in fact.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1765,
+      "to": 1801,
+      "note": "Put on his throne by British arms, and in debt to the British ever after.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Arcot",
+      "coordinates": [79.33, 12.9],
+      "from": 1710,
+      "to": 1801
+    }
+  ],
+  "territories": [
+    {
+      "from": 1710,
+      "to": 1736,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Saadatullah Khan, deputy for the south, makes his post hereditary at Arcot.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor tondaimandalam -madras -pondicherry nadu-naadu"
+    },
+    {
+      "from": 1736,
+      "to": 1741,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chanda Sahib, the nawab's son-in-law, takes Trichinopoly and ends the Nayaks of Madurai.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor tondaimandalam -madras -pondicherry nadu-naadu uraiyur ariyalur pandya-nadu -sivaganga -ramnad"
+    },
+    {
+      "from": 1741,
+      "to": 1742,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A Maratha army kills the nawab at Damalcheruvu in 1740 and holds Trichinopoly. (Imperial Gazetteer vol. 2 p.471)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor tondaimandalam -madras -pondicherry nadu-naadu dindigul sattur tinnevelly korkai tenkasi"
+    },
+    {
+      "from": 1742,
+      "to": 1743,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Dindigul to Mysore.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor tondaimandalam -madras -pondicherry nadu-naadu sattur tinnevelly korkai tenkasi"
+    },
+    {
+      "from": 1743,
+      "to": 1750,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Nizam recovers Trichinopoly and names Anwaruddin nawab.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor tondaimandalam -madras -pondicherry nadu-naadu uraiyur ariyalur pandya-nadu -dindigul -sivaganga -ramnad"
+    },
+    {
+      "from": 1750,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Two nawabs at war: Chanda Sahib with the French, who hold Gingee, and Muhammad Ali with the British, whose Clive takes Arcot in 1751. (Imperial Gazetteer vol. 2 p.472)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor kanchipuram vellore tiruvannamalai pulicat nadu-naadu uraiyur ariyalur pandya-nadu -dindigul -sivaganga -ramnad"
+    },
+    {
+      "from": 1761,
+      "to": 1763,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The French are beaten; Muhammad Ali Wallajah holds the whole Carnatic. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor tondaimandalam -madras -pondicherry nadu-naadu uraiyur ariyalur pandya-nadu -dindigul -sivaganga -ramnad"
+    },
+    {
+      "from": 1763,
+      "to": 1772,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The country around Madras is granted to the Company as a jagir. From 1768 the nawab himself lives in Madras, close to his bankers.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor vellore tiruvannamalai gingee nadu-naadu uraiyur ariyalur pandya-nadu -dindigul -sivaganga -ramnad"
+    },
+    {
+      "from": 1772,
+      "to": 1773,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The nawab's troops, with British help, take Ramnad and Sivaganga.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor vellore tiruvannamalai gingee nadu-naadu uraiyur ariyalur pandya-nadu -dindigul"
+    },
+    {
+      "from": 1773,
+      "to": 1776,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The British take Thanjavur for the nawab; it is given back in 1776. (Imperial Gazetteer vol. 23 on Tanjore)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor vellore tiruvannamalai gingee nadu-naadu uraiyur ariyalur thanjavur puhar pattukkottai pandya-nadu -dindigul"
+    },
+    {
+      "from": 1776,
+      "to": 1781,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Lost part of Cholamandalam to Thanjavur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor vellore tiruvannamalai gingee nadu-naadu uraiyur ariyalur pandya-nadu -dindigul"
+    },
+    {
+      "from": 1781,
+      "to": 1801,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Mysore armies overrun much of the country between 1780 and 1784. In 1801 the Company takes over the government; the family keeps its title until 1855.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palnad ongole nellore-region chandragiri chittoor vellore tiruvannamalai gingee nadu-naadu uraiyur ariyalur pandya-nadu -dindigul -sivaganga -ramnad"
+    }
+  ]
+}

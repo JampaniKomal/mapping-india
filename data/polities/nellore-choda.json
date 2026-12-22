@@ -1,0 +1,84 @@
+{
+  "id": "nellore-choda",
+  "name": "Telugu Chodas of Nellore",
+  "short_name": "Nellore Choda",
+  "color": "#c77dff",
+  "wikipedia": "https://en.wikipedia.org/wiki/List_of_Telugu_chodas",
+  "wikidata": "Q7697878",
+  "summary": "Telugu chiefs of Nellore, first governors for the Cholas.",
+  "overlords": [
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1133,
+      "to": 1216,
+      "note": "Governors for the Cholas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "kakatiya",
+      "relation": "vassal",
+      "from": 1250,
+      "to": 1258,
+      "note": "Under Kakatiya overlordship in Ganapati's later years.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "pandya",
+      "relation": "vassal",
+      "from": 1258,
+      "to": 1282,
+      "note": "After Jatavarman Sundara Pandya took Kanchi and Nellore.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nellore",
+      "coordinates": [79.99, 14.44],
+      "from": 1133,
+      "to": 1291
+    }
+  ],
+  "territories": [
+    {
+      "from": 1133,
+      "to": 1216,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nellore and the Penner valley under several related families.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ongole nellore-region cuddapah siddhavatam"
+    },
+    {
+      "from": 1216,
+      "to": 1291,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Tikka, Manumasiddhi and their successors, often also masters of Kanchi, between Kakatiyas, Cholas and Pandyas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region"
+    }
+  ]
+}

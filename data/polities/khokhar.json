@@ -1,0 +1,55 @@
+{
+  "id": "khokhar",
+  "name": "Khokhars",
+  "short_name": "Khokhar",
+  "color": "#af601a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khokhar",
+  "wikidata": "Q30967",
+  "summary": "Punjab clan whose chiefs held Lahore and Sialkot at times between 1394 and 1442.",
+  "capitals": [
+    {
+      "name": "Lahore",
+      "coordinates": [74.34, 31.55],
+      "from": 1394,
+      "to": 1398
+    },
+    {
+      "name": "Sialkot",
+      "coordinates": [74.53, 32.49],
+      "from": 1410,
+      "to": 1445
+    }
+  ],
+  "territories": [
+    {
+      "from": 1394,
+      "to": 1398,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Shaikha Khokhar takes Lahore in 1394; Timur's army ends his rule four years later.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sialkot lahore"
+    },
+    {
+      "from": 1410,
+      "to": 1445,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Shaikha's son Jasrat at Sialkot. His raids to Jalandhar and Sirhind between 1421 and 1432 are not drawn.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gujrat sialkot"
+    }
+  ]
+}

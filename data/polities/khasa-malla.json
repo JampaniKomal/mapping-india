@@ -1,0 +1,100 @@
+{
+  "id": "khasa-malla",
+  "name": "Khasa-Malla Kingdom",
+  "short_name": "Khasa-Malla",
+  "color": "#27ae60",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khasa_Kingdom",
+  "wikidata": "Q11980573",
+  "summary": "Kingdom of the Karnali hills in present-day western Nepal.",
+  "overlords": [
+    {
+      "overlord": "guge",
+      "relation": "vassal",
+      "from": 1265,
+      "to": 1277,
+      "note": "Named as subject to the lamas of western Tibet for a few years.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sinja",
+      "coordinates": [82, 29.27],
+      "from": 1100,
+      "to": 1404
+    }
+  ],
+  "territories": [
+    {
+      "from": 1100,
+      "to": 1225,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Founded by Nagaraja at Sinja, in the 12th century.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dailekh jumla dolpo humla"
+    },
+    {
+      "from": 1225,
+      "to": 1250,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Krachalla and his line rule the Karnali hills and Purang, and raid Kumaon.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "karnali purang"
+    },
+    {
+      "from": 1250,
+      "to": 1378,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The kingdom grows to the east. Jitari Malla and Ripu Malla raid the Kathmandu valley between 1287 and 1328. Ripu Malla visited Lumbini in 1312, and Prithvi Malla's pillar at Dullu is dated 1357.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kaski parbat mustang karnali purang"
+    },
+    {
+      "from": 1378,
+      "to": 1404,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Purang and Mustang are gone. After the last king the land splits into many small states, later called the Baise and Chaubise.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kaski parbat karnali -dolpo"
+    }
+  ]
+}

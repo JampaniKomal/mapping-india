@@ -1,0 +1,71 @@
+{
+  "id": "coorg",
+  "name": "Kingdom of Coorg",
+  "short_name": "Coorg",
+  "color": "#5d8a66",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Coorg",
+  "wikidata": "Q19892830",
+  "summary": "Small hill kingdom of the Haleri rajas in the Western Ghats.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1790,
+      "to": 1834,
+      "note": "Allied with the British against Tipu Sultan. (Aitchison vol. 9)",
+      "sources": [
+        "aitchison1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Madikeri",
+      "coordinates": [75.74, 12.42],
+      "from": 1681,
+      "to": 1780
+    },
+    {
+      "name": "Madikeri",
+      "coordinates": [75.74, 12.42],
+      "from": 1790,
+      "to": 1834
+    }
+  ],
+  "territories": [
+    {
+      "from": 1600,
+      "to": 1780,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A branch of the Keladi family ruled from Haleri by about 1600; before that Coorg had many local chiefs. Haidar Ali of Mysore takes it over in 1780.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "coorg"
+    },
+    {
+      "from": 1790,
+      "to": 1834,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "Raja Vira Rajendra, back from a Mysore prison, frees the country. The British annex it in 1834 after a short war. (Aitchison vol. 9)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "coorg"
+    }
+  ]
+}

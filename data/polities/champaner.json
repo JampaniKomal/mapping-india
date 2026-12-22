@@ -1,0 +1,50 @@
+{
+  "id": "champaner",
+  "name": "Champaner",
+  "short_name": "Champaner",
+  "color": "#7d3c98",
+  "wikipedia": "https://en.wikipedia.org/wiki/Champaner",
+  "wikidata": "Q11913591",
+  "summary": "Khichi Chauhan state around the hill fort of Pavagadh.",
+  "overlords": [
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "tributary",
+      "from": 1422,
+      "to": 1482,
+      "note": "Paid tribute to Ahmad Shah after his attacks of the 1420s.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Champaner (Pavagadh)",
+      "coordinates": [73.52, 22.47],
+      "from": 1394,
+      "to": 1484
+    }
+  ],
+  "territories": [
+    {
+      "from": 1394,
+      "to": 1484,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Khichis held the fort above the town until Mahmud Begada of Gujarat took it. The hills to the east are drawn with it as a guess. (Imperial Gazetteer vol. 2 p.376)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "champaner dohad chhota-udaipur bariya"
+    }
+  ]
+}

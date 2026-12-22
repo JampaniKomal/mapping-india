@@ -1,0 +1,70 @@
+{
+  "id": "makwanpur",
+  "name": "Sen kingdoms of Makwanpur and Bijaypur",
+  "short_name": "Makwanpur",
+  "color": "#af7ac5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Senas_of_Makwanpur",
+  "wikidata": "Q116507913",
+  "summary": "Sen kingdom of the lower hills and plains of eastern Nepal.",
+  "capitals": [
+    {
+      "name": "Makwanpur",
+      "coordinates": [85.15, 27.41],
+      "from": 1707,
+      "to": 1762
+    },
+    {
+      "name": "Bijaypur",
+      "coordinates": [87.3, 26.8],
+      "from": 1762,
+      "to": 1774
+    }
+  ],
+  "territories": [
+    {
+      "from": 1553,
+      "to": 1609,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Sen lands of Palpa were divided when Mukunda Sen died about 1553, and a branch held Makwanpur. Its seat lies in a district drawn with the Nepal valley.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "makwanpur chitwan simraungadh janakpur"
+    },
+    {
+      "from": 1609,
+      "to": 1762,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lohang Sen took the Morang plain and the hills to its north about 1609. Makwanpur, Chaudandi and Bijaypur, ruled by three branches of one family, with Kirat chiefs in the hills.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "makwanpur kirat -limbuwan chitwan simraungadh janakpur saptari"
+    },
+    {
+      "from": 1762,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Makwanpur falls to Gorkha; the eastern branches follow in 1773-74.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kirat -limbuwan janakpur saptari"
+    }
+  ]
+}

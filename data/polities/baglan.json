@@ -1,0 +1,89 @@
+{
+  "id": "baglan",
+  "name": "Kingdom of Baglana",
+  "short_name": "Baglan",
+  "color": "#c77dba",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Baglana",
+  "wikidata": "Q4841970",
+  "summary": "Small kingdom in the hills between Khandesh and Gujarat.",
+  "overlords": [
+    {
+      "overlord": "khandesh",
+      "relation": "tributary",
+      "from": 1382,
+      "to": 1400,
+      "note": "The raja was first made to pay by Malik Raja in 1370.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "tributary",
+      "from": 1407,
+      "to": 1499,
+      "note": "Protected by Gujarat; the Bahmanis laid it waste in 1431.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "ahmadnagar",
+      "relation": "tributary",
+      "from": 1499,
+      "to": 1526,
+      "note": "Ahmad Nizam Shah made the raja pay tribute in 1499.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "tributary",
+      "from": 1526,
+      "to": 1573,
+      "note": "Paid tribute to the sultans of Gujarat.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1573,
+      "to": 1638,
+      "note": "Paid tribute to the Mughals after Gujarat fell.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Mulher",
+      "coordinates": [74.06, 20.77],
+      "from": 1313,
+      "to": 1638
+    }
+  ],
+  "territories": [
+    {
+      "from": 1313,
+      "to": 1638,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "A principality here goes back to about 1300. It sat across the main road from Gujarat to the Deccan and paid whoever was stronger. A hill kingdom that lived by paying tribute to its stronger neighbours. Prince Aurangzeb annexed it in 1638.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baglan"
+    }
+  ]
+}

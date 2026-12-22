@@ -1,0 +1,46 @@
+{
+  "id": "khaspur",
+  "name": "Koch state of Khaspur",
+  "short_name": "Khaspur",
+  "color": "#b388c9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Koch_dynasty",
+  "wikidata": "Q6424771",
+  "summary": "Small Koch state in the Barak valley.",
+  "overlords": [
+    {
+      "overlord": "koch",
+      "relation": "vassal",
+      "from": 1562,
+      "to": 1581,
+      "note": "Set up by Chilarai for a brother of the Koch king.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Khaspur",
+      "coordinates": [92.98, 24.92],
+      "from": 1562,
+      "to": 1745
+    }
+  ],
+  "territories": [
+    {
+      "from": 1562,
+      "to": 1745,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Chilarai of the Koch kingdom took the Barak valley from Tripura in 1562, and his line stayed on. The state joined the Kachari kingdom by marriage in 1745.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khaspur"
+    }
+  ]
+}

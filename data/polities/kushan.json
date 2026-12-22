@@ -1,0 +1,165 @@
+{
+  "id": "kushan",
+  "name": "Kushan Empire",
+  "short_name": "Kushan",
+  "color": "#c0392b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kushan_Empire",
+  "wikidata": "Q25979",
+  "summary": "Yuezhi-descended empire from Bactria; under Kanishka it reached the middle Ganga plain.",
+  "capitals": [
+    {
+      "name": "Bagram (Kapisa)",
+      "coordinates": [69.28, 35],
+      "from": 45,
+      "to": 110
+    },
+    {
+      "name": "Purushapura (Peshawar)",
+      "coordinates": [71.58, 34.01],
+      "from": 110,
+      "to": 270
+    },
+    {
+      "name": "Mathura",
+      "coordinates": [77.67, 27.49],
+      "from": 110,
+      "to": 270
+    },
+    {
+      "name": "Taxila",
+      "coordinates": [72.83, 33.75],
+      "from": 270,
+      "to": 350
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 45,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "name": "Yuezhi princes of Bactria",
+      "confidence": "low",
+      "note": "Kujula Kadphises unites the Yuezhi in Bactria. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "balkh-region -maimana tokharistan faizabad-badakhshan"
+    },
+    {
+      "from": 45,
+      "to": 60,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kujula Kadphises crosses the Hindu Kush and takes the Kabul valley. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan bamiyan balkh-region -maimana tokharistan faizabad-badakhshan"
+    },
+    {
+      "from": 60,
+      "to": 90,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gandhara and Taxila taken from the Indo-Parthians. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region sind-sagar chaj sialkot gujranwala jhang"
+    },
+    {
+      "from": 90,
+      "to": 127,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Vima Takto and Vima Kadphises: the Punjab and Mathura. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region haryana kangra nurpur jammu-region -kishtwar -bhadarwah kashmir-valley mewat upper-doab -dehra-dun braj"
+    },
+    {
+      "from": 127,
+      "to": 200,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Kanishka and Huvishka: widest extent, to Varanasi (inscriptions at Mathura, Sarnath, Sui Vihar). The Rabatak inscription also claims Pataliputra and Champa, not drawn. Smith 1914 dates Kanishka c. 78-123; the modern date c. 127 is used. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region tokharistan faizabad-badakhshan gandhara yaghistan bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana kangra chamba nurpur jammu-region kashmir-valley mewat gwalior bhind kalpi mahoba banda upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur -ballia -sonbhadra"
+    },
+    {
+      "from": 200,
+      "to": 230,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Vasudeva I: the lands east of Mathura and the Yaudheya country slip away. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region tokharistan faizabad-badakhshan gandhara yaghistan bannu-region derajat sind-sagar chaj rechna bari jullundur-region jammu-region kashmir-valley mewat braj"
+    },
+    {
+      "from": 230,
+      "to": 270,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Later Kushans: Bactria and Kabul lost to the Sasanians; Gandhara, the Punjab and Mathura still held. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara yaghistan -chitral sind-sagar chaj rechna bari jullundur-region jammu-region -kishtwar -bhadarwah kashmir-valley aligarh mathura agra"
+    },
+    {
+      "from": 270,
+      "to": 350,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "The last Kushans (Vasudeva II, Shaka, Kipunada), reduced to the Punjab around Taxila. (Smith 1914 p.252-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara rawalpindi salt-range jhelum chaj rechna lahore amritsar gurdaspur jammu rajauri punch bhimber"
+    }
+  ]
+}

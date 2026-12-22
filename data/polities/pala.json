@@ -1,0 +1,276 @@
+{
+  "id": "pala",
+  "name": "Pala Empire",
+  "short_name": "Pala",
+  "color": "#e9b44c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pala_Empire",
+  "wikidata": "Q668412",
+  "summary": "Kings of Bengal and Bihar, patrons of the monasteries of Nalanda and Vikramashila.",
+  "capitals": [
+    {
+      "name": "Pataliputra",
+      "coordinates": [85.14, 25.61],
+      "from": 790,
+      "to": 812
+    },
+    {
+      "name": "Mudgagiri (Munger)",
+      "coordinates": [86.47, 25.38],
+      "from": 812,
+      "to": 900
+    }
+  ],
+  "territories": [
+    {
+      "from": 750,
+      "to": 790,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gopala is chosen king in Bengal about 750; Smith's date is 730-740. (Oxford History 1923 p.185; Schwartzberg 1978 p.188; Smith 1914 p.397)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "schwartzberg1978",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga"
+    },
+    {
+      "from": 790,
+      "to": 895,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Dharmapala and Devapala, for a time the strongest kings of the north. Claims to Assam and Kalinga are drawn only as tribute. Older books have Magadha pass to the Pratiharas for some years after 883, but a copper plate from Jagjivanpur now shows a Pala king named Mahendrapala. (Oxford History 1923 p.184-186; Smith 1914 p.398-402)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "smith1914",
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga varendra -rangpur radha -midnapore -tamluk vanga"
+    },
+    {
+      "from": 895,
+      "to": 930,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Midnapore coast is added as the Bhauma-Karas weaken. The south-east goes to the Chandras.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga varendra -rangpur radha vanga -bakarganj"
+    },
+    {
+      "from": 930,
+      "to": 950,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Eastern Bengal lost to Srichandra of the Chandras.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga varendra -rangpur radha"
+    },
+    {
+      "from": 950,
+      "to": 966,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "West Bengal lost to the Kamboja kings. Chandelas and Kalachuris also raid.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga varendra -rangpur"
+    },
+    {
+      "from": 966,
+      "to": 988,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "North Bengal lost as well; a pillar at Dinajpur names a Kamboja king of Gauda. (Smith 1914 p.399)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga"
+    },
+    {
+      "from": 988,
+      "to": 1023,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mahipala I wins back north Bengal and Bihar and moves up the Ganges. Smith puts this about 978-980. (Smith 1914 p.399, 402)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ghazipur ballia magadha tirhut anga varendra -rangpur"
+    },
+    {
+      "from": 1023,
+      "to": 1034,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Rajendra Chola's army came as far as the Ganga about 1023 and went home. Mahipala's works at Benares are dated 1026. (Oxford History 1923 p.186, 211)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ghazipur ballia benares magadha tirhut anga varendra -rangpur radha"
+    },
+    {
+      "from": 1034,
+      "to": 1071,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Nayapala and Vigrahapala III; war and then peace with Karna of Tripuri. (Smith 1914 p.402)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga varendra -rangpur radha"
+    },
+    {
+      "from": 1071,
+      "to": 1082,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "North Bengal lost in the Kaivarta revolt.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga radha"
+    },
+    {
+      "from": 1082,
+      "to": 1097,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Ramapala wins north Bengal back with the help of many allied chiefs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga varendra -rangpur radha"
+    },
+    {
+      "from": 1097,
+      "to": 1124,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Tirhut lost to Nanyadeva and Radha to the first Senas. Ramapala died about 1120.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha purnea anga varendra -rangpur"
+    },
+    {
+      "from": 1124,
+      "to": 1146,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Patna plain is held by the Gahadavalas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gaya monghyr purnea anga varendra -rangpur"
+    },
+    {
+      "from": 1146,
+      "to": 1150,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Madanapala regains Patna from the Gahadavalas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pataliputra gaya monghyr purnea anga varendra -rangpur"
+    },
+    {
+      "from": 1150,
+      "to": 1161,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "North Bengal lost to Vijayasena.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pataliputra gaya monghyr purnea anga"
+    },
+    {
+      "from": 1161,
+      "to": 1175,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Govindapala, the last king named in records, is known up to 1175. (Smith 1914 p.401-402)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pataliputra gaya monghyr"
+    }
+  ]
+}

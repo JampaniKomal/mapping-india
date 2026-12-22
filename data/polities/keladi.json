@@ -1,0 +1,116 @@
+{
+  "id": "keladi",
+  "name": "Nayakas of Keladi (Bednore)",
+  "short_name": "Keladi",
+  "color": "#7fa99b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nayakas_of_Keladi",
+  "wikidata": "Q1587991",
+  "summary": "Kingdom of the Malnad hills and Kanara coast, ruled from Keladi, Ikkeri and Bednur.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1565,
+      "to": 1613,
+      "note": "Venkatappa Nayaka stopped obeying the emperor in his long reign.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ikkeri",
+      "coordinates": [75.02, 14.13],
+      "from": 1565,
+      "to": 1639
+    },
+    {
+      "name": "Bednur",
+      "coordinates": [75.03, 13.82],
+      "from": 1639,
+      "to": 1763
+    }
+  ],
+  "territories": [
+    {
+      "from": 1565,
+      "to": 1606,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Governors of the hills under Vijayanagara since about 1500, the Nayakas grew after 1565. The coast at Barkur was theirs too.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banavasi shimoga bednur barkur"
+    },
+    {
+      "from": 1606,
+      "to": 1646,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Venkatappa Nayaka (1582-1629) took the pepper ports of Gersoppa and the chiefs around Mangalore.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar mangalore barkur"
+    },
+    {
+      "from": 1646,
+      "to": 1654,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Shivappa Nayaka (1645-60) took the hills up to Hassan as Vijayanagara fell.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar halebidu chikmagalur mangalore barkur"
+    },
+    {
+      "from": 1654,
+      "to": 1690,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Shivappa took the coast down to Bekal. The Portuguese lost their last forts on it, Mangalore and Honavar among them, by 1654.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar halebidu chikmagalur tuluva"
+    },
+    {
+      "from": 1690,
+      "to": 1763,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Hassan and the Baba Budan hills went to Mysore by 1694. Rich from the pepper and rice trade of its ports. Haidar Ali takes the capital and its treasure in 1763.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar chikmagalur tuluva"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "oiniwar",
+  "name": "Oiniwars of Mithila",
+  "short_name": "Oiniwar",
+  "color": "#a1887f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oiniwar_dynasty",
+  "wikidata": "Q58399542",
+  "summary": "Rulers of Mithila from about 1325, patrons of the poet Vidyapati.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1324,
+      "to": 1394,
+      "note": "Set up after Delhi's conquest of Tirhut.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1324,
+      "to": 1526,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "They moved their seat several times. Nusrat Shah of Bengal had the last ruler killed, in 1526 or 1527.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vaishali mithila saharsa"
+    }
+  ]
+}

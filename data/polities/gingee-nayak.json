@@ -1,0 +1,49 @@
+{
+  "id": "gingee-nayak",
+  "name": "Nayaks of Gingee",
+  "short_name": "Gingee",
+  "color": "#16a085",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nayaks_of_Gingee",
+  "wikidata": "Q1529905",
+  "summary": "Governors, then kings, of the northern Tamil country around the fort of Gingee.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1532,
+      "to": 1646,
+      "note": "Served the emperors, but rose against them more than once.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Gingee",
+      "coordinates": [79.39, 12.25],
+      "from": 1532,
+      "to": 1649
+    }
+  ],
+  "territories": [
+    {
+      "from": 1532,
+      "to": 1649,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Lists of the Gingee nayaks begin in 1509. They are drawn apart from about the time that Thanjavur was. Bijapur took Gingee at the end of 1648.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tiruvannamalai gingee pondicherry nadu-naadu"
+    }
+  ]
+}

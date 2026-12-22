@@ -1,0 +1,77 @@
+{
+  "id": "bhauma-kara",
+  "name": "Bhauma-Kara Dynasty",
+  "short_name": "Bhauma-Kara",
+  "color": "#c44569",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhauma-Kara_dynasty",
+  "wikidata": "Q48726514",
+  "summary": "Rulers of coastal Odisha, seven of them queens.",
+  "overlords": [
+    {
+      "overlord": "pala",
+      "relation": "tributary",
+      "from": 812,
+      "to": 829,
+      "note": "Pala and Rashtrakuta armies overran the kingdom; Devapala claims to have subdued the Utkalas.",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Guhadevapataka (Jajpur)",
+      "coordinates": [86.33, 20.85],
+      "from": 736,
+      "to": 945
+    }
+  ],
+  "territories": [
+    {
+      "from": 736,
+      "to": 756,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kshemankara founds the line. Their era is usually counted from 736; one scholar put it at 831.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "utkala mayurbhanj keonjhar dhenkanal"
+    },
+    {
+      "from": 756,
+      "to": 895,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Shivakara I conquers Kongoda. The land runs from Ganjam to the Midnapore coast.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ganjam utkala mayurbhanj keonjhar dhenkanal angul nayagarh midnapore tamluk"
+    },
+    {
+      "from": 895,
+      "to": 945,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A daughter of the Somavamshi king takes the throne about 894. Several queens follow while the hill states press in.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ganjam utkala keonjhar dhenkanal nayagarh"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 //   3. the notes and sources, which load after the map has drawn, ≤ 300 KB.
 // Sizes are what a browser downloads: text files gzipped (as GitHub Pages sends them), fonts and
 // images as they are (already compressed). Other first-load files are listed for information.
-// Run it after `npm run build -- --staging` and `npm run build:web`. Exits 1 if a budget is broken.
+// Run it after `npm run build` and `npm run build:web`. Exits 1 if a budget is broken.
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -57,12 +57,12 @@ export function checkBudgets(siteDir) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (!existsSync(join(site, "index.html"))) {
-    console.error("site/index.html is missing: run `npm run build -- --staging` and `npm run build:web` first.");
+    console.error("site/index.html is missing: run `npm run build` and `npm run build:web` first.");
     process.exit(1);
   }
   const results = checkBudgets(site);
   if (results.length < 2) {
-    console.error("No data in site/data/atlas/: run `npm run build -- --staging` first.");
+    console.error("No data in site/data/atlas/: run `npm run build` first.");
     process.exit(1);
   }
   const fmt = (kb) => `${kb.toFixed(1)} KB`;

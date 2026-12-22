@@ -1,0 +1,171 @@
+{
+  "id": "takka",
+  "name": "Takka Kingdom",
+  "short_name": "Takka",
+  "color": "#7b4b94",
+  "wikipedia": "https://en.wikipedia.org/wiki/Taank_Kingdom",
+  "wikidata": "Q110442770",
+  "summary": "Kingdom of the central Punjab named by Chinese, Arab and Kashmiri writers.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "vassal",
+      "from": 733,
+      "to": 760,
+      "note": "Lalitaditya brought a large part of the Punjab under him.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 850,
+      "to": 883,
+      "note": "Kalhana says that Bhoja took land from the Takka ruler; some historians call him a Pratihara vassal.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "hindu-shahi",
+      "relation": "vassal",
+      "from": 991,
+      "to": 999,
+      "note": "The raja of Lahore was beaten by Jayapala's son and put back as a vassal.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sakala (Sialkot)",
+      "coordinates": [74.53, 32.49],
+      "from": 630,
+      "to": 964
+    },
+    {
+      "name": "Lahore",
+      "coordinates": [74.32, 31.58],
+      "from": 964,
+      "to": 999
+    }
+  ],
+  "territories": [
+    {
+      "from": 630,
+      "to": 733,
+      "date_precision": {
+        "from": "decade",
+        "to": "century"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Xuanzang, who came through about 633, found one kingdom between the Indus and the Beas, with its capital near Sialkot. (Smith 1914 p.354)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhelum chaj rechna bari -mailsi -multan"
+    },
+    {
+      "from": 733,
+      "to": 760,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Lalitaditya of Kashmir holds the northern hills and is overlord of the rest. (Imperial Gazetteer vol. 2 p.310)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "shahpur rechna bari -mailsi -multan"
+    },
+    {
+      "from": 760,
+      "to": 883,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Arab writers of the 9th century still name the kingdom. Its limits are not known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhelum chaj rechna bari -mailsi -multan"
+    },
+    {
+      "from": 883,
+      "to": 921,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Alakhana, its ruler, gives up land in the north to Shankaravarman of Kashmir.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhelum shahpur rechna bari -mailsi -multan"
+    },
+    {
+      "from": 921,
+      "to": 959,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The land west of the Chenab goes to the Hindu Shahis. Al-Masudi heard of the kingdom in 915.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rechna bari -mailsi -multan"
+    },
+    {
+      "from": 959,
+      "to": 964,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The south is taken to have gone to the amirs of Multan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sialkot gujranwala sheikhupura lahore amritsar gurdaspur"
+    },
+    {
+      "from": 964,
+      "to": 999,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "name": "Takka and Lahore",
+      "confidence": "low",
+      "note": "A Persian geography of 982 still names the Takka country. Its link with Bharat, raja of Lahore about 990, is a guess.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sheikhupura lahore amritsar"
+    }
+  ]
+}

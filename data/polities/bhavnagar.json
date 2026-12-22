@@ -1,0 +1,67 @@
+{
+  "id": "bhavnagar",
+  "name": "Bhavnagar State",
+  "short_name": "Bhavnagar",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhavnagar_State",
+  "wikidata": "Q854917",
+  "summary": "Gohil Rajput state on the Gulf of Cambay.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bhavnagar",
+      "coordinates": [72.15, 21.77],
+      "from": 1723,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1723,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "Bhavsinh, chief of Sihor, founds the port of Bhavnagar after beating off a Maratha raid. Area in 1909: 2,860 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bhavnagar"
+    }
+  ]
+}

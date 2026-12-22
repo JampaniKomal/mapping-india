@@ -1,1 +1,1587 @@
-[]
+[
+  {
+    "year": 30,
+    "text": "Kujula Kadphises unites the Yuezhi tribes in Bactria",
+    "polities": [
+      "kushan"
+    ]
+  },
+  {
+    "year": 78,
+    "text": "Start of the Shaka era (still used in India's national calendar)",
+    "polities": [
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 124,
+    "text": "Gautamiputra Satakarni defeats Nahapana",
+    "polities": [
+      "satavahana",
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 127,
+    "text": "Kanishka begins his reign",
+    "polities": [
+      "kushan"
+    ]
+  },
+  {
+    "year": 150,
+    "text": "Rudradaman's Junagadh inscription, an early long Sanskrit inscription",
+    "polities": [
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 230,
+    "text": "Sasanians take Bactria from the Kushans",
+    "polities": [
+      "kushano-sasanian",
+      "kushan"
+    ]
+  },
+  {
+    "year": 320,
+    "text": "Chandragupta I founds the Gupta era",
+    "polities": [
+      "gupta"
+    ]
+  },
+  {
+    "year": 345,
+    "text": "Mayurasharma founds the Kadamba dynasty",
+    "polities": [
+      "kadamba"
+    ]
+  },
+  {
+    "year": 350,
+    "text": "Samudragupta's Allahabad pillar lists his conquests",
+    "polities": [
+      "gupta"
+    ]
+  },
+  {
+    "year": 401,
+    "text": "Chandragupta II ends the rule of the Western Satraps",
+    "polities": [
+      "gupta",
+      "western-satraps"
+    ]
+  },
+  {
+    "year": 455,
+    "text": "Skandagupta repels the Hunas",
+    "polities": [
+      "gupta"
+    ]
+  },
+  {
+    "year": 475,
+    "text": "Harishena: Vakataka power at its height; Ajanta caves flourish",
+    "polities": [
+      "vakataka"
+    ]
+  },
+  {
+    "year": 499,
+    "text": "Aryabhata writes the Aryabhatiya",
+    "polities": [
+      "gupta"
+    ]
+  },
+  {
+    "year": 528,
+    "text": "Yashodharman defeats Mihirakula",
+    "polities": [
+      "alchon",
+      "aulikara"
+    ]
+  },
+  {
+    "year": 543,
+    "text": "Pulakeshin I fortifies Vatapi (Badami)",
+    "polities": [
+      "chalukya"
+    ]
+  },
+  {
+    "year": 575,
+    "text": "Simhavishnu takes the Kaveri delta for the Pallavas",
+    "polities": [
+      "pallava"
+    ]
+  },
+  {
+    "year": 606,
+    "text": "Harsha becomes king",
+    "polities": [
+      "pushyabhuti"
+    ]
+  },
+  {
+    "year": 618,
+    "text": "Pulakeshin II stops Harsha at the Narmada",
+    "polities": [
+      "chalukya",
+      "pushyabhuti"
+    ]
+  },
+  {
+    "year": 630,
+    "text": "Xuanzang begins his travels in India",
+    "polities": [
+      "pushyabhuti"
+    ]
+  },
+  {
+    "year": 642,
+    "text": "Narasimhavarman I takes Badami; Pulakeshin II dies",
+    "polities": [
+      "pallava",
+      "chalukya"
+    ]
+  },
+  {
+    "year": 647,
+    "text": "Death of Harsha; his empire breaks up",
+    "polities": [
+      "pushyabhuti"
+    ]
+  },
+  {
+    "year": 651,
+    "text": "Death of Yazdegerd III, the last Sasanian king",
+    "polities": [
+      "sasanian",
+      "caliphal-sind"
+    ]
+  },
+  {
+    "year": 655,
+    "text": "Vikramaditya I recovers Badami from the Pallavas",
+    "polities": [
+      "chalukya",
+      "pallava"
+    ]
+  },
+  {
+    "year": 665,
+    "text": "The Turk Shahis replace the Nezak Huns in Kabul",
+    "polities": [
+      "turk-shahi",
+      "nezak"
+    ]
+  },
+  {
+    "year": 674,
+    "text": "Vikramaditya I captures Kanchipuram; the Pallavas win it back at Peruvalanallur",
+    "polities": [
+      "chalukya",
+      "pallava"
+    ]
+  },
+  {
+    "year": 703,
+    "text": "Nepal ends its dependence on Tibet",
+    "polities": [
+      "nepal",
+      "tibetan-empire"
+    ]
+  },
+  {
+    "year": 712,
+    "text": "Muhammad ibn al-Qasim conquers Sindh and Multan for the Umayyad Caliphate",
+    "polities": [
+      "caliphal-sind",
+      "sindh-brahmin"
+    ]
+  },
+  {
+    "year": 731,
+    "text": "Yashovarman of Kannauj sends an embassy to China",
+    "polities": [
+      "yashovarman"
+    ]
+  },
+  {
+    "year": 736,
+    "text": "Start of the Bhauma-Kara era in Odisha",
+    "polities": [
+      "bhauma-kara"
+    ]
+  },
+  {
+    "year": 739,
+    "text": "A Chalukya governor defeats an Umayyad army near Navsari in Gujarat",
+    "polities": [
+      "chalukya-navsari",
+      "caliphal-sind"
+    ]
+  },
+  {
+    "year": 740,
+    "text": "Lalitaditya of Kashmir defeats Yashovarman of Kannauj",
+    "polities": [
+      "kashmir",
+      "yashovarman"
+    ]
+  },
+  {
+    "year": 747,
+    "text": "A Tang army crosses the Pamirs and takes Gilgit",
+    "polities": [
+      "patola-shahi",
+      "tibetan-empire"
+    ]
+  },
+  {
+    "year": 750,
+    "text": "Gopala is chosen king and founds the Pala dynasty in Bengal",
+    "polities": [
+      "pala"
+    ]
+  },
+  {
+    "year": 753,
+    "text": "Dantidurga overthrows the Chalukyas and founds the Rashtrakuta empire",
+    "polities": [
+      "rashtrakuta",
+      "chalukya"
+    ]
+  },
+  {
+    "year": 770,
+    "text": "The Kailasa temple is cut from the rock at Ellora under Krishna I",
+    "polities": [
+      "rashtrakuta"
+    ]
+  },
+  {
+    "year": 776,
+    "text": "An army from Arab-ruled Sindh sacks Valabhi; end of the Maitrakas",
+    "polities": [
+      "maitraka",
+      "caliphal-sind"
+    ]
+  },
+  {
+    "year": 786,
+    "text": "Dhruva marches north and defeats both the Pratiharas and the Palas",
+    "polities": [
+      "rashtrakuta",
+      "gurjara-pratihara",
+      "pala"
+    ]
+  },
+  {
+    "year": 800,
+    "text": "Govinda III defeats Nagabhata II; Dharmapala of Bengal submits",
+    "polities": [
+      "rashtrakuta",
+      "gurjara-pratihara",
+      "pala"
+    ]
+  },
+  {
+    "year": 816,
+    "text": "Nagabhata II takes Kannauj and makes it the Pratihara capital",
+    "polities": [
+      "gurjara-pratihara",
+      "ayudha"
+    ]
+  },
+  {
+    "year": 818,
+    "text": "Amoghavarsha makes Manyakheta the Rashtrakuta capital",
+    "polities": [
+      "rashtrakuta"
+    ]
+  },
+  {
+    "year": 822,
+    "text": "The Hindu Shahis succeed the Turk Shahis in Kabul",
+    "polities": [
+      "hindu-shahi",
+      "turk-shahi"
+    ]
+  },
+  {
+    "year": 825,
+    "text": "Start of the Kollam era, still used in Kerala",
+    "polities": [
+      "chera"
+    ]
+  },
+  {
+    "year": 842,
+    "text": "The Tibetan Empire breaks up after the death of Langdarma",
+    "polities": [
+      "tibetan-empire"
+    ]
+  },
+  {
+    "year": 848,
+    "text": "Vijayalaya takes Thanjavur; rise of the Cholas",
+    "polities": [
+      "chola",
+      "muttaraiyar"
+    ]
+  },
+  {
+    "year": 854,
+    "text": "The Habbari family makes itself independent at Mansura in Sindh",
+    "polities": [
+      "habbari",
+      "caliphal-sind"
+    ]
+  },
+  {
+    "year": 855,
+    "text": "Avantivarman founds the Utpala dynasty in Kashmir",
+    "polities": [
+      "kashmir"
+    ]
+  },
+  {
+    "year": 870,
+    "text": "Yaqub ibn al-Layth takes Kabul; the Shahis move to Hund on the Indus",
+    "polities": [
+      "saffarid",
+      "hindu-shahi"
+    ]
+  },
+  {
+    "year": 879,
+    "text": "Start of the Nepal Sambat, the traditional era of Nepal",
+    "polities": [
+      "nepal"
+    ]
+  },
+  {
+    "year": 880,
+    "text": "The Pallavas and Cholas defeat the Pandyas at Tiruppurambiyam",
+    "polities": [
+      "pallava",
+      "chola",
+      "pandya"
+    ]
+  },
+  {
+    "year": 897,
+    "text": "Aditya I defeats Aparajita; end of Pallava rule at Kanchipuram",
+    "polities": [
+      "chola",
+      "pallava"
+    ]
+  },
+  {
+    "year": 916,
+    "text": "Indra III of the Rashtrakutas sacks Kannauj",
+    "polities": [
+      "rashtrakuta",
+      "gurjara-pratihara"
+    ]
+  },
+  {
+    "year": 942,
+    "text": "Mularaja founds the Chaulukya dynasty at Anahilapataka (Patan)",
+    "polities": [
+      "chaulukya",
+      "chavda"
+    ]
+  },
+  {
+    "year": 949,
+    "text": "Krishna III defeats the Cholas at Takkolam",
+    "polities": [
+      "rashtrakuta",
+      "chola",
+      "western-ganga"
+    ]
+  },
+  {
+    "year": 954,
+    "text": "An inscription at Khajuraho names the Chandela kings; its great temples are rising",
+    "polities": [
+      "chandela"
+    ]
+  },
+  {
+    "year": 962,
+    "text": "Alp-Tegin takes Ghazni",
+    "polities": [
+      "ghaznavid",
+      "lawik"
+    ]
+  },
+  {
+    "year": 973,
+    "text": "Tailapa II ends Rashtrakuta rule and founds the Western Chalukya dynasty",
+    "polities": [
+      "western-chalukya",
+      "rashtrakuta"
+    ]
+  },
+  {
+    "year": 977,
+    "text": "Sabuktigin becomes ruler of Ghazni",
+    "polities": [
+      "ghaznavid"
+    ]
+  },
+  {
+    "year": 980,
+    "text": "Didda takes the throne of Kashmir in her own name",
+    "polities": [
+      "kashmir"
+    ]
+  },
+  {
+    "year": 983,
+    "text": "The colossal statue of Gommateshvara is completed at Shravanabelagola",
+    "polities": [
+      "western-ganga"
+    ]
+  },
+  {
+    "year": 985,
+    "text": "Rajaraja I becomes king of the Cholas",
+    "polities": [
+      "chola"
+    ]
+  },
+  {
+    "year": 987,
+    "text": "Sabuktigin defeats Jayapala and takes Laghman",
+    "polities": [
+      "ghaznavid",
+      "hindu-shahi"
+    ]
+  },
+  {
+    "year": 993,
+    "text": "Rajaraja I conquers northern Ceylon; Anuradhapura is abandoned as capital",
+    "polities": [
+      "chola",
+      "anuradhapura"
+    ]
+  },
+  {
+    "year": 998,
+    "text": "Mahmud becomes ruler of Ghazni",
+    "polities": [
+      "ghaznavid"
+    ]
+  },
+  {
+    "year": 1001,
+    "text": "Mahmud of Ghazni defeats the Hindu Shahi king Jayapala near Peshawar",
+    "polities": [
+      "ghaznavid",
+      "hindu-shahi"
+    ]
+  },
+  {
+    "year": 1010,
+    "text": "Rajaraja I completes the great temple at Thanjavur",
+    "polities": [
+      "chola"
+    ]
+  },
+  {
+    "year": 1017,
+    "text": "A Chola army takes the south of Ceylon and captures King Mahinda V",
+    "polities": [
+      "chola",
+      "anuradhapura"
+    ]
+  },
+  {
+    "year": 1019,
+    "text": "Mahmud of Ghazni takes Kannauj; the Pratihara court moves across the Ganga",
+    "polities": [
+      "ghaznavid",
+      "gurjara-pratihara"
+    ]
+  },
+  {
+    "year": 1023,
+    "text": "Rajendra Chola's army marches to the Ganga and defeats Mahipala of Bengal",
+    "polities": [
+      "chola",
+      "pala"
+    ]
+  },
+  {
+    "year": 1025,
+    "text": "Mahmud of Ghazni marches across the desert and sacks the temple of Somnath",
+    "polities": [
+      "ghaznavid",
+      "chaulukya"
+    ]
+  },
+  {
+    "year": 1040,
+    "text": "The Seljuks defeat the Ghaznavids at Dandanaqan, and Khurasan is lost",
+    "polities": [
+      "ghaznavid"
+    ]
+  },
+  {
+    "year": 1055,
+    "text": "Bhoja of Malwa dies while Gujarat and Tripuri attack his kingdom",
+    "polities": [
+      "paramara",
+      "chaulukya",
+      "kalachuri-tripuri"
+    ]
+  },
+  {
+    "year": 1070,
+    "text": "Vijayabahu I takes Polonnaruwa and ends Chola rule in Ceylon",
+    "polities": [
+      "polonnaruwa",
+      "chola"
+    ]
+  },
+  {
+    "year": 1070,
+    "text": "Kulottunga I becomes king of both the Cholas and Vengi",
+    "polities": [
+      "chola",
+      "eastern-chalukya"
+    ]
+  },
+  {
+    "year": 1097,
+    "text": "Nanyadeva founds Simraungadh, capital of Mithila",
+    "polities": [
+      "karnat-mithila"
+    ]
+  },
+  {
+    "year": 1114,
+    "text": "Anantavarman Chodaganga takes coastal Odisha for the Eastern Gangas",
+    "polities": [
+      "eastern-ganga",
+      "somavamshi"
+    ]
+  },
+  {
+    "year": 1117,
+    "text": "Vishnuvardhana the Hoysala takes Talakad from the Cholas",
+    "polities": [
+      "hoysala",
+      "chola"
+    ]
+  },
+  {
+    "year": 1136,
+    "text": "Jayasimha Siddharaja of Gujarat annexes Malwa",
+    "polities": [
+      "chaulukya",
+      "paramara"
+    ]
+  },
+  {
+    "year": 1152,
+    "text": "Vigraharaja IV of Ajmer becomes overlord of Delhi",
+    "polities": [
+      "chahamana",
+      "tomara"
+    ]
+  },
+  {
+    "year": 1157,
+    "text": "Bijjala the Kalachuri takes Kalyani from the Western Chalukyas",
+    "polities": [
+      "kalachuri-kalyani",
+      "western-chalukya"
+    ]
+  },
+  {
+    "year": 1163,
+    "text": "Rudradeva declares the Kakatiyas independent",
+    "polities": [
+      "kakatiya"
+    ]
+  },
+  {
+    "year": 1178,
+    "text": "A Ghurid army is defeated at Kasahrada, near Mount Abu",
+    "polities": [
+      "ghurid",
+      "chaulukya"
+    ]
+  },
+  {
+    "year": 1186,
+    "text": "Muhammad of Ghor takes Lahore and ends the Ghaznavid dynasty",
+    "polities": [
+      "ghurid",
+      "ghaznavid"
+    ]
+  },
+  {
+    "year": 1187,
+    "text": "Bhillama V founds an independent Seuna kingdom at Devagiri",
+    "polities": [
+      "seuna"
+    ]
+  },
+  {
+    "year": 1191,
+    "text": "Prithviraja III defeats Muhammad of Ghor in the first battle of Tarain",
+    "polities": [
+      "chahamana",
+      "ghurid"
+    ]
+  },
+  {
+    "year": 1192,
+    "text": "Muhammad of Ghor defeats Prithviraja III in the second battle of Tarain",
+    "polities": [
+      "ghurid",
+      "chahamana"
+    ]
+  },
+  {
+    "year": 1194,
+    "text": "King Jayachandra of Kannauj is killed at the battle of Chandwar",
+    "polities": [
+      "ghurid",
+      "gahadavala"
+    ]
+  },
+  {
+    "year": 1204,
+    "text": "Bakhtiyar Khalji raids Nadia and makes Lakhnauti his capital in Bengal",
+    "polities": [
+      "bengal",
+      "sena"
+    ]
+  },
+  {
+    "year": 1206,
+    "text": "Muhammad of Ghor is killed; Qutb ud-Din Aibak rules north India from Lahore",
+    "polities": [
+      "delhi-sultanate",
+      "ghurid"
+    ]
+  },
+  {
+    "year": 1215,
+    "text": "Magha of Kalinga takes Polonnaruwa",
+    "polities": [
+      "polonnaruwa"
+    ]
+  },
+  {
+    "year": 1221,
+    "text": "A Mongol army defeats Jalal al-Din of Khwarazm on the bank of the Indus",
+    "polities": [
+      "mongol-empire",
+      "khwarazmian"
+    ]
+  },
+  {
+    "year": 1228,
+    "text": "Sukapha founds the Ahom kingdom in the upper Brahmaputra valley",
+    "polities": [
+      "ahom"
+    ]
+  },
+  {
+    "year": 1236,
+    "text": "Razia becomes ruler of Delhi, the only woman to hold its throne",
+    "polities": [
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1241,
+    "text": "A Mongol army sacks Lahore",
+    "polities": [
+      "mongol-empire",
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1258,
+    "text": "The Pandyas defeat the Hoysalas and make the Cholas their vassals",
+    "polities": [
+      "pandya",
+      "hoysala",
+      "chola"
+    ]
+  },
+  {
+    "year": 1279,
+    "text": "Rajendra III, the last Chola king, is heard of for the last time",
+    "polities": [
+      "chola",
+      "pandya"
+    ]
+  },
+  {
+    "year": 1290,
+    "text": "Jalal ud-Din Khalji takes the throne of Delhi",
+    "polities": [
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1296,
+    "text": "Ala ud-Din Khalji attacks Devagiri, takes a large tribute and becomes sultan of Delhi",
+    "polities": [
+      "seuna",
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1299,
+    "text": "An army of Delhi takes Gujarat from the Vaghelas",
+    "polities": [
+      "vaghela",
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1301,
+    "text": "Alauddin Khalji of Delhi takes the fort of Ranthambore from the Chahamanas",
+    "polities": [
+      "delhi-sultanate",
+      "chahamana-ranthambore"
+    ]
+  },
+  {
+    "year": 1303,
+    "text": "Chittor falls to Delhi after a long siege; a Mongol army reaches Delhi and turns back",
+    "polities": [
+      "delhi-sultanate",
+      "mewar",
+      "chagatai"
+    ]
+  },
+  {
+    "year": 1305,
+    "text": "Delhi's army ends Paramara rule in Malwa",
+    "polities": [
+      "delhi-sultanate",
+      "paramara"
+    ]
+  },
+  {
+    "year": 1311,
+    "text": "Malik Kafur's raid for Delhi reaches the Hoysala capital and Madurai",
+    "polities": [
+      "delhi-sultanate",
+      "hoysala",
+      "pandya"
+    ]
+  },
+  {
+    "year": 1323,
+    "text": "Warangal falls to Delhi, and the Kakatiya kingdom ends",
+    "polities": [
+      "delhi-sultanate",
+      "kakatiya"
+    ]
+  },
+  {
+    "year": 1327,
+    "text": "Muhammad bin Tughluq moves his capital from Delhi to Daulatabad for some years",
+    "polities": [
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1336,
+    "text": "Harihara and Bukka found Vijayanagara on the Tungabhadra",
+    "polities": [
+      "vijayanagara"
+    ]
+  },
+  {
+    "year": 1339,
+    "text": "Shah Mir founds the line of sultans that rules Kashmir for two centuries",
+    "polities": [
+      "kashmir"
+    ]
+  },
+  {
+    "year": 1347,
+    "text": "Officers in the Deccan crown Bahman Shah: the Bahmani Sultanate breaks with Delhi",
+    "polities": [
+      "delhi-sultanate",
+      "bahmani"
+    ]
+  },
+  {
+    "year": 1352,
+    "text": "Ilyas Shah brings all Bengal under one sultan",
+    "polities": [
+      "bengal",
+      "sonargaon"
+    ]
+  },
+  {
+    "year": 1371,
+    "text": "Prince Kampana of Vijayanagara takes Madurai",
+    "polities": [
+      "vijayanagara",
+      "madurai-sultanate"
+    ]
+  },
+  {
+    "year": 1398,
+    "text": "Timur sacks Delhi, and the sultanate's provinces go their own way",
+    "polities": [
+      "timurid",
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1407,
+    "text": "Zafar Khan is crowned sultan of Gujarat as Muzaffar Shah",
+    "polities": [
+      "gujarat-sultanate"
+    ]
+  },
+  {
+    "year": 1414,
+    "text": "Khizr Khan takes Delhi and founds the Sayyid dynasty",
+    "polities": [
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1424,
+    "text": "The Bahmanis take Warangal; their capital moves to Bidar in these years",
+    "polities": [
+      "bahmani",
+      "recherla"
+    ]
+  },
+  {
+    "year": 1434,
+    "text": "Kapilendra Deva takes the throne of Orissa and founds the Gajapati Empire",
+    "polities": [
+      "gajapati",
+      "eastern-ganga"
+    ]
+  },
+  {
+    "year": 1443,
+    "text": "The Persian envoy Abdur Razzaq visits Calicut and Vijayanagara",
+    "polities": [
+      "calicut",
+      "vijayanagara"
+    ]
+  },
+  {
+    "year": 1450,
+    "text": "Kotte takes Jaffna, and one king rules all of Ceylon until 1467",
+    "polities": [
+      "kotte",
+      "jaffna"
+    ]
+  },
+  {
+    "year": 1451,
+    "text": "Bahlul Lodi takes Delhi and founds the Lodi dynasty",
+    "polities": [
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1459,
+    "text": "Rao Jodha founds Jodhpur",
+    "polities": [
+      "marwar"
+    ]
+  },
+  {
+    "year": 1469,
+    "text": "Guru Nanak, the founder of Sikhism, is born near Lahore",
+    "polities": [
+      "delhi-sultanate"
+    ]
+  },
+  {
+    "year": 1479,
+    "text": "Bahlul Lodi takes Jaunpur",
+    "polities": [
+      "delhi-sultanate",
+      "jaunpur"
+    ]
+  },
+  {
+    "year": 1484,
+    "text": "Mahmud Begada of Gujarat takes Champaner and makes it his capital",
+    "polities": [
+      "gujarat-sultanate",
+      "champaner"
+    ]
+  },
+  {
+    "year": 1490,
+    "text": "The governors of Bijapur, Ahmadnagar and Berar stop obeying the Bahmani king",
+    "polities": [
+      "bahmani",
+      "bijapur",
+      "ahmadnagar",
+      "berar"
+    ]
+  },
+  {
+    "year": 1498,
+    "text": "Vasco da Gama reaches Calicut after sailing round Africa from Portugal",
+    "polities": [
+      "calicut"
+    ]
+  },
+  {
+    "year": 1504,
+    "text": "Babur takes Kabul",
+    "polities": [
+      "mughal",
+      "arghun"
+    ]
+  },
+  {
+    "year": 1505,
+    "text": "The Portuguese reach Ceylon",
+    "polities": [
+      "kotte"
+    ]
+  },
+  {
+    "year": 1510,
+    "text": "Afonso de Albuquerque takes Goa for Portugal",
+    "polities": [
+      "portuguese-india",
+      "bijapur"
+    ]
+  },
+  {
+    "year": 1515,
+    "text": "Krishnadevaraya of Vijayanagara takes Kondavidu from Orissa",
+    "polities": [
+      "vijayanagara",
+      "gajapati"
+    ]
+  },
+  {
+    "year": 1518,
+    "text": "Ibrahim Lodi takes Gwalior from the Tomaras",
+    "polities": [
+      "delhi-sultanate",
+      "tomara-gwalior"
+    ]
+  },
+  {
+    "year": 1519,
+    "text": "Rana Sanga of Mewar defeats and captures the sultan of Malwa near Gagron",
+    "polities": [
+      "mewar",
+      "malwa-sultanate"
+    ]
+  },
+  {
+    "year": 1520,
+    "text": "Vijayanagara wins the battle of Raichur against Bijapur",
+    "polities": [
+      "vijayanagara",
+      "bijapur"
+    ]
+  },
+  {
+    "year": 1520,
+    "text": "Shah Beg Arghun of Kandahar enters Thatta, and Samma rule in Sind soon ends",
+    "polities": [
+      "arghun",
+      "samma"
+    ]
+  },
+  {
+    "year": 1523,
+    "text": "The Ahoms annex the Chutia kingdom in upper Assam",
+    "polities": [
+      "ahom",
+      "chutia"
+    ]
+  },
+  {
+    "year": 1526,
+    "text": "Babur defeats Ibrahim Lodi at Panipat: the Delhi Sultanate ends, Mughal rule begins",
+    "polities": [
+      "mughal"
+    ]
+  },
+  {
+    "year": 1527,
+    "text": "Babur defeats Rana Sanga of Mewar and his allies at Khanwa",
+    "polities": [
+      "mughal",
+      "mewar",
+      "mewat"
+    ]
+  },
+  {
+    "year": 1535,
+    "text": "Bahadur Shah of Gujarat cedes Bassein and Bombay to the Portuguese and lets them fortify Diu",
+    "polities": [
+      "gujarat-sultanate",
+      "portuguese-india",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1540,
+    "text": "Sher Shah defeats Humayun near Kannauj; Mughal rule stops for fifteen years",
+    "polities": [
+      "sur",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1556,
+    "text": "Akbar becomes emperor and defeats Hemu at the second battle of Panipat",
+    "polities": [
+      "mughal",
+      "sur"
+    ]
+  },
+  {
+    "year": 1565,
+    "text": "Four Deccan sultanates defeat Vijayanagara near Talikota; its capital is sacked",
+    "polities": [
+      "vijayanagara",
+      "bijapur",
+      "golconda",
+      "ahmadnagar",
+      "bidar"
+    ]
+  },
+  {
+    "year": 1568,
+    "text": "Akbar takes the fort of Chittor; Rana Udai Singh rules on from Udaipur",
+    "polities": [
+      "mughal",
+      "mewar"
+    ]
+  },
+  {
+    "year": 1573,
+    "text": "Akbar completes the conquest of Gujarat and gains his first seaports",
+    "polities": [
+      "mughal",
+      "gujarat-sultanate"
+    ]
+  },
+  {
+    "year": 1576,
+    "text": "Akbar's armies end the Bengal Sultanate and fight Rana Pratap at Haldighati",
+    "polities": [
+      "mughal",
+      "bengal",
+      "mewar"
+    ]
+  },
+  {
+    "year": 1597,
+    "text": "Dharmapala of Kotte dies and leaves his kingdom in Ceylon to the Portuguese crown",
+    "polities": [
+      "kotte",
+      "portuguese-india"
+    ]
+  },
+  {
+    "year": 1600,
+    "text": "The English East India Company receives its charter in London"
+  },
+  {
+    "year": 1605,
+    "text": "Akbar dies; his son Jahangir becomes emperor",
+    "polities": [
+      "mughal"
+    ]
+  },
+  {
+    "year": 1612,
+    "text": "The chiefs of eastern Bengal and Sylhet submit to the Mughal governor at Dacca",
+    "polities": [
+      "mughal",
+      "baro-bhuyan"
+    ]
+  },
+  {
+    "year": 1615,
+    "text": "Mewar makes peace with the Mughals after nearly fifty years of war",
+    "polities": [
+      "mewar",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1632,
+    "text": "Work on the Taj Mahal begins at Agra",
+    "polities": [
+      "mughal"
+    ]
+  },
+  {
+    "year": 1636,
+    "text": "The Ahmadnagar Sultanate ends and is shared between the Mughals and Bijapur",
+    "polities": [
+      "ahmadnagar",
+      "mughal",
+      "bijapur"
+    ]
+  },
+  {
+    "year": 1640,
+    "text": "The English East India Company builds Fort St George at Madras",
+    "polities": [
+      "east-india-company",
+      "vijayanagara"
+    ]
+  },
+  {
+    "year": 1656,
+    "text": "The Dutch take Colombo from the Portuguese",
+    "polities": [
+      "dutch-ceylon",
+      "portuguese-india",
+      "kandy"
+    ]
+  },
+  {
+    "year": 1658,
+    "text": "Aurangzeb wins the war between Shah Jahan's sons and takes the throne",
+    "polities": [
+      "mughal"
+    ]
+  },
+  {
+    "year": 1671,
+    "text": "The Ahoms defeat a Mughal fleet at Saraighat, near Gauhati",
+    "polities": [
+      "ahom",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1674,
+    "text": "Shivaji is crowned king at Raigad",
+    "polities": [
+      "maratha",
+      "french-india"
+    ]
+  },
+  {
+    "year": 1679,
+    "text": "Aurangzeb annexes Marwar; its Rathors fight on until 1707",
+    "polities": [
+      "marwar",
+      "mewar",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1686,
+    "text": "The Mughals annex Bijapur and, a year later, Golconda",
+    "polities": [
+      "mughal",
+      "bijapur",
+      "golconda"
+    ]
+  },
+  {
+    "year": 1690,
+    "text": "Job Charnock founds the English settlement at Calcutta",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1699,
+    "text": "Guru Gobind Singh founds the Khalsa at Anandpur"
+  },
+  {
+    "year": 1707,
+    "text": "Aurangzeb dies; the Mughal Empire is at its widest, and his sons fight for the throne",
+    "polities": [
+      "mughal"
+    ]
+  },
+  {
+    "year": 1724,
+    "text": "Nizam-ul-Mulk makes himself master of the Deccan",
+    "polities": [
+      "hyderabad",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1739,
+    "text": "Nadir Shah of Persia defeats the Mughals at Karnal and sacks Delhi",
+    "polities": [
+      "afsharid",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1741,
+    "text": "Travancore defeats a Dutch force at Colachel",
+    "polities": [
+      "travancore"
+    ]
+  },
+  {
+    "year": 1746,
+    "text": "The French capture Madras; the Carnatic wars begin",
+    "polities": [
+      "french-india",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1757,
+    "text": "The East India Company defeats the nawab of Bengal at Plassey",
+    "polities": [
+      "east-india-company",
+      "bengal-nawabs"
+    ]
+  },
+  {
+    "year": 1761,
+    "text": "Ahmad Shah Durrani defeats the Marathas at Panipat",
+    "polities": [
+      "durrani",
+      "maratha"
+    ]
+  },
+  {
+    "year": 1764,
+    "text": "The Company defeats Bengal, Awadh and the emperor at Buxar",
+    "polities": [
+      "east-india-company",
+      "awadh",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1765,
+    "text": "The emperor grants the Company the revenues of Bengal and Bihar",
+    "polities": [
+      "east-india-company",
+      "mughal"
+    ]
+  },
+  {
+    "year": 1768,
+    "text": "Prithvi Narayan Shah of Gorkha takes Kathmandu",
+    "polities": [
+      "nepal",
+      "gorkha"
+    ]
+  },
+  {
+    "year": 1770,
+    "text": "A famine kills millions in Bengal and Bihar",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1782,
+    "text": "The treaty of Salbai ends the first war between the Marathas and the British",
+    "polities": [
+      "maratha",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1784,
+    "text": "William Jones founds the Asiatic Society at Calcutta"
+  },
+  {
+    "year": 1793,
+    "text": "The Permanent Settlement fixes the land tax of Bengal",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1799,
+    "text": "Tipu Sultan dies defending Seringapatam; Ranjit Singh takes Lahore",
+    "polities": [
+      "mysore",
+      "sikh-empire"
+    ]
+  },
+  {
+    "year": 1803,
+    "text": "British troops enter Delhi",
+    "polities": [
+      "east-india-company",
+      "mughal",
+      "gwalior"
+    ]
+  },
+  {
+    "year": 1806,
+    "text": "Indian soldiers of the Company mutiny at Vellore",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1809,
+    "text": "The Sutlej becomes the border between Ranjit Singh and the British",
+    "polities": [
+      "sikh-empire",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1816,
+    "text": "The treaty of Sugauli fixes Nepal's borders",
+    "polities": [
+      "nepal",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1818,
+    "text": "The last Peshwa surrenders; Maratha power ends",
+    "polities": [
+      "maratha",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1826,
+    "text": "Burma gives up Assam, Manipur, Arakan and Tenasserim",
+    "polities": [
+      "konbaung",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1829,
+    "text": "Sati, the burning of widows, is made a crime in Bengal",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1835,
+    "text": "English becomes the language of higher education under the Company",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1839,
+    "text": "Ranjit Singh dies; a British army marches to Kabul",
+    "polities": [
+      "sikh-empire",
+      "durrani"
+    ]
+  },
+  {
+    "year": 1849,
+    "text": "The Punjab is annexed after the second Sikh war",
+    "polities": [
+      "sikh-empire",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1853,
+    "text": "The first passenger railway opens, from Bombay to Thana",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1855,
+    "text": "The Santhals rise in Bengal and Bihar",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1856,
+    "text": "The Company annexes Awadh",
+    "polities": [
+      "awadh",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1857,
+    "text": "Indian soldiers rise at Meerut; the revolt spreads across north India",
+    "polities": [
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1858,
+    "text": "The British Crown takes over from the East India Company",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1860,
+    "text": "The western Tarai goes back to Nepal",
+    "polities": [
+      "nepal"
+    ]
+  },
+  {
+    "year": 1865,
+    "text": "The Bhutan war: British India takes the Duars",
+    "polities": [
+      "bhutan",
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1876,
+    "text": "Famine in the Deccan and the south kills millions",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1877,
+    "text": "Queen Victoria is proclaimed Empress of India at Delhi",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1879,
+    "text": "Treaty of Gandamak with Afghanistan",
+    "polities": [
+      "afghanistan",
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1881,
+    "text": "Mysore is handed back to its royal family",
+    "polities": [
+      "mysore"
+    ]
+  },
+  {
+    "year": 1885,
+    "text": "The Indian National Congress meets for the first time"
+  },
+  {
+    "year": 1886,
+    "text": "Upper Burma is annexed to British India",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1893,
+    "text": "British India and Afghanistan agree on spheres of influence",
+    "polities": [
+      "afghanistan",
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1905,
+    "text": "Bengal is divided into two provinces; they are reunited in 1912",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1906,
+    "text": "The All-India Muslim League is founded at Dacca"
+  },
+  {
+    "year": 1911,
+    "text": "The capital moves from Calcutta to Delhi",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1914,
+    "text": "British and Tibetan envoys agree on a border line during the Simla conference",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1919,
+    "text": "Amritsar: troops fire on a crowd in the Jallianwala Bagh, killing hundreds",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1930,
+    "text": "Gandhi walks to the sea at Dandi to break the salt law"
+  },
+  {
+    "year": 1935,
+    "text": "Gilgit is leased to the British",
+    "polities": [
+      "jammu-and-kashmir",
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1937,
+    "text": "Burma is separated from British India",
+    "polities": [
+      "british-raj",
+      "british-burma"
+    ]
+  },
+  {
+    "year": 1940,
+    "text": "At Lahore, the Muslim League calls for independent states in Muslim-majority areas",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1942,
+    "text": "The Quit India movement; Japan takes Burma and the Andaman islands",
+    "polities": [
+      "british-raj",
+      "british-burma"
+    ]
+  },
+  {
+    "year": 1943,
+    "text": "Famine in Bengal kills an estimated two to three million people",
+    "polities": [
+      "british-raj"
+    ]
+  },
+  {
+    "year": 1947,
+    "text": "15 August: independence and partition; this map ends on the eve",
+    "polities": [
+      "british-raj"
+    ]
+  }
+]

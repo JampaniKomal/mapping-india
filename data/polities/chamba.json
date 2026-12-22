@@ -1,0 +1,128 @@
+{
+  "id": "chamba",
+  "name": "Chamba State",
+  "short_name": "Chamba",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chamba_State",
+  "wikidata": "Q1060520",
+  "summary": "Hill state of the upper Ravi valley.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "vassal",
+      "from": 1050,
+      "to": 1089,
+      "note": "Kings Ananta and Kalasha of Kashmir set rulers up and down at Chamba.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1620,
+      "to": 1752,
+      "note": "Under Mughal overlordship after the fall of Kangra. Tributary of the Mughals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1809,
+      "to": 1846,
+      "note": "Paid tribute to Lahore",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1846,
+      "to": 1858,
+      "note": "Under the British after the First Sikh War.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bharmour",
+      "coordinates": [76.53, 32.44],
+      "from": 550,
+      "to": 920
+    },
+    {
+      "name": "Chamba",
+      "coordinates": [76.13, 32.55],
+      "from": 920,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 550,
+      "to": 1475,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "First ruled from Bharmour; Sahila Varman founds the town of Chamba about 920. A long line of kings is known from copper plates and inscriptions.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chamba"
+    },
+    {
+      "from": 1475,
+      "to": 1684,
+      "date_precision": {
+        "from": "century",
+        "to": "decade"
+      },
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Part of Lahaul came under Chamba; when is not recorded. The upper Ravi valley, with some hold over Lahaul.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chamba lahaul"
+    },
+    {
+      "from": 1684,
+      "to": 1948,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Lahaul passed to Kullu in the late 1600s. (Imperial Gazetteer vol. 16 has about 1700) One of the oldest hill states; its rajas kept their own government under Mughals, Sikhs and British. Area in 1909: 3,216 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chamba"
+    }
+  ]
+}

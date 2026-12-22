@@ -1,0 +1,439 @@
+{
+  "id": "bengal",
+  "name": "Bengal Sultanate",
+  "short_name": "Bengal",
+  "color": "#1f9e89",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bengal_Sultanate",
+  "wikidata": "Q4083686",
+  "summary": "Sultanate of the Ganges delta, independent of Delhi for most of these years.",
+  "overlords": [
+    {
+      "overlord": "ghurid",
+      "relation": "vassal",
+      "from": 1200,
+      "to": 1206,
+      "note": "Bakhtiyar Khalji acknowledged Muhammad of Ghor.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Lakhnauti (Gaur)",
+      "coordinates": [88.13, 24.87],
+      "from": 1204,
+      "to": 1226
+    },
+    {
+      "name": "Lakhnauti (Gaur)",
+      "coordinates": [88.13, 24.87],
+      "from": 1287,
+      "to": 1324
+    },
+    {
+      "name": "Lakhnauti (Gaur)",
+      "coordinates": [88.13, 24.87],
+      "from": 1338,
+      "to": 1352
+    },
+    {
+      "name": "Pandua",
+      "coordinates": [88.16, 25.14],
+      "from": 1352,
+      "to": 1390
+    },
+    {
+      "name": "Sonargaon",
+      "coordinates": [90.6, 23.65],
+      "from": 1390,
+      "to": 1410
+    },
+    {
+      "name": "Pandua",
+      "coordinates": [88.16, 25.14],
+      "from": 1410,
+      "to": 1433
+    },
+    {
+      "name": "Gaur",
+      "coordinates": [88.13, 24.87],
+      "from": 1433,
+      "to": 1538
+    },
+    {
+      "name": "Gaur",
+      "coordinates": [88.13, 24.87],
+      "from": 1553,
+      "to": 1565
+    },
+    {
+      "name": "Tanda",
+      "coordinates": [88, 24.8],
+      "from": 1565,
+      "to": 1574
+    }
+  ],
+  "territories": [
+    {
+      "from": 1200,
+      "to": 1204,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bihar under Bakhtiyar Khalji",
+      "confidence": "low",
+      "note": "Muhammad Bakhtiyar Khalji, an officer of the Ghurids, storms the town of Bihar about 1197-1200 and holds the plain south of the Ganga. (Smith 1914 p.404)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pataliputra arrah monghyr"
+    },
+    {
+      "from": 1204,
+      "to": 1226,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Lakhnauti under the Khalji rulers",
+      "confidence": "medium",
+      "note": "North and west Bengal, ruled from Lakhnauti after the raid on Nadia, about 1200-1204. Largely independent until 1225. (Smith 1914 p.405-406; Imperial Gazetteer vol. 2 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pataliputra arrah monghyr purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
+    },
+    {
+      "from": 1287,
+      "to": 1303,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Lakhnauti under Bughra Khan and his sons",
+      "confidence": "medium",
+      "note": "Bughra Khan, son of Balban, and his successors rule Bengal as independent sultans. Ruled from Lakhnauti by sultans who no longer took orders from Delhi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga -bakarganj"
+    },
+    {
+      "from": 1303,
+      "to": 1324,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bengal (sultans of Lakhnauti)",
+      "confidence": "medium",
+      "note": "Shamsuddin Firuz Shah (1301-22) spreads to the east and takes Sylhet in 1303; the Imperial Gazetteer dates the taking of Sylhet to 1384. (Imperial Gazetteer vol. 6 Assam)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1338,
+      "to": 1352,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Bengal (Lakhnauti)",
+      "confidence": "medium",
+      "note": "Western Bengal under Ali Shah and then Ilyas Shah (from 1342). Satgaon in the south-west was separate for a few years. (Imperial Gazetteer vol. 2 p.372)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk nadia twenty-four-parganas jessore khulna"
+    },
+    {
+      "from": 1352,
+      "to": 1415,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Ilyas Shah takes Sonargaon and rules all Bengal. Firuz Shah of Delhi marched in twice, in 1353 and 1359, and went home without it. (Imperial Gazetteer vol. 2 p.364, 372)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region chittagong"
+    },
+    {
+      "from": 1415,
+      "to": 1436,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "name": "Bengal Sultanate (house of Ganesha)",
+      "confidence": "medium",
+      "note": "Raja Ganesha's son rules as Sultan Jalaluddin Muhammad. The Imperial Gazetteer dates this break in the Ilyas line 1407-46.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region chittagong"
+    },
+    {
+      "from": 1436,
+      "to": 1459,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
+      "confidence": "medium",
+      "note": "The house of Ilyas returns with Mahmud Shah.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region chittagong"
+    },
+    {
+      "from": 1459,
+      "to": 1494,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Arakan takes Chittagong in 1459. Officers of Abyssinian origin ruled Bengal from 1487 to 1494.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1494,
+      "to": 1498,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Alauddin Husain Shah founds a new dynasty and agrees a border in Bihar with Sikandar Lodi. (Imperial Gazetteer vol. 2 p.373)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1498,
+      "to": 1505,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "The Khen kingdom of Kamata is taken in 1498, and Bengal's governor reaches Hajo by 1502.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra radha -midnapore -tamluk vanga samatata sylhet-region cooch-behar jalpaiguri goalpara gauhati"
+    },
+    {
+      "from": 1505,
+      "to": 1516,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Local chiefs drive the garrison out of Kamata about 1505. From 1512 to 1516 Bengal fought Tripura and Arakan over Chittagong.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1516,
+      "to": 1526,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Chittagong is won in the war of 1512-1516 with Arakan and Tripura.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr purnea anga varendra radha -midnapore -tamluk vanga samatata sylhet-region chittagong"
+    },
+    {
+      "from": 1526,
+      "to": 1532,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Nusrat Shah took Tirhut when its last king was killed, in 1526 or 1527. He also held Chittagong.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr tirhut -saran -champaran anga varendra radha -midnapore -tamluk vanga samatata sylhet-region chittagong"
+    },
+    {
+      "from": 1532,
+      "to": 1534,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Min Bin of Arakan took Chittagong in the war of 1532.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr tirhut -saran -champaran anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1534,
+      "to": 1538,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Sher Khan beat the Bengal army in 1534 and took the land around Monghyr.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tirhut -saran -champaran anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1538,
+      "to": 1540,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bengal Sultanate (Husain Shahi dynasty)",
+      "confidence": "medium",
+      "note": "Gaur fell to Sher Khan in 1538 and then for some months to Humayun. The east is shown with the old kingdom until the Surs held all of it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pabna vanga -nadia -twenty-four-parganas samatata sylhet-region"
+    },
+    {
+      "from": 1553,
+      "to": 1564,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "succession",
+      "name": "Muhammad Shahi dynasty",
+      "confidence": "medium",
+      "note": "The Sur governor of Bengal made himself king when Islam Shah died.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "monghyr tirhut -saran -champaran anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1564,
+      "to": 1568,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Karrani dynasty",
+      "confidence": "medium",
+      "note": "Taj Khan Karrani took Bengal in 1564 and joined it to Bihar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1568,
+      "to": 1574,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Karrani dynasty",
+      "confidence": "medium",
+      "note": "Sulaiman Karrani's army under Kalapahar took Orissa in 1568. (Imperial Gazetteer vol. 19)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga balasore jajpur cuttack varendra radha vanga samatata sylhet-region"
+    },
+    {
+      "from": 1574,
+      "to": 1576,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Karrani dynasty",
+      "confidence": "medium",
+      "note": "Daud Khan lost Patna and Tanda in 1574 and fought on from Orissa and the east. He was killed at Rajmahal in July 1576.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "balasore jajpur cuttack pabna midnapore tamluk vanga -nadia -twenty-four-parganas samatata sylhet-region"
+    }
+  ]
+}

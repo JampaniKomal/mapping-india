@@ -1,0 +1,59 @@
+{
+  "id": "lata-chalukya",
+  "name": "Chalukyas of Lata",
+  "short_name": "Chalukya (Lata)",
+  "color": "#76c7e0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chalukyas_of_Lata",
+  "wikidata": "Q24883028",
+  "summary": "Chalukya branch in south Gujarat, between larger neighbours.",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1000,
+      "note": "Barappa was a general of Tailapa II.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1007,
+      "to": 1018,
+      "note": "Kirtiraja's family began as governors for the Western Chalukyas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "paramara",
+      "relation": "vassal",
+      "from": 1018,
+      "to": 1030,
+      "note": "Bhoja of Malwa defeated Kirtiraja about 1018.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 973,
+      "to": 1113,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Barappa holds Lata for Tailapa II. The Chaulukyas of Gujarat say they killed him; his son Gogi and his heirs ruled around Broach and Surat. Karna of Gujarat takes Navsari about 1074; Trivikramapala wins the land back by 1077. Nothing is known of the family later.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baroda rajpipla broach surat navsari songadh"
+    }
+  ]
+}

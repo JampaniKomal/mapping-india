@@ -1,0 +1,123 @@
+{
+  "id": "ladakh",
+  "name": "Kingdom of Ladakh (Maryul)",
+  "short_name": "Ladakh",
+  "color": "#5e4b8b",
+  "wikipedia": "https://en.wikipedia.org/wiki/History_of_Ladakh",
+  "wikidata": "Q476501",
+  "summary": "Kingdom of the upper Indus valley.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "tributary",
+      "from": 1430,
+      "to": 1470,
+      "note": "Taken by Zain-ul-Abidin of Kashmir; the start is an estimate within his reign.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1664,
+      "to": 1752,
+      "note": "The king agreed to pay tribute and to build a mosque at Leh. Sent tribute to the Mughal governor of Kashmir.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "durrani",
+      "relation": "tributary",
+      "from": 1752,
+      "to": 1819,
+      "note": "Sent tribute to the Afghan governors of Kashmir.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Shey",
+      "coordinates": [77.63, 34.07],
+      "from": 930,
+      "to": 1460
+    },
+    {
+      "name": "Leh",
+      "coordinates": [77.58, 34.16],
+      "from": 1460,
+      "to": 1834
+    }
+  ],
+  "territories": [
+    {
+      "from": 930,
+      "to": 1630,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Palgyigon, eldest son of Kyide Nyimagon, receives Maryul about 930; Zanskar, which went to a third son, is drawn with it. Bhagan removes the last king of the old line about 1460 and founds the Namgyal dynasty. The high plateau in the north-east was hardly settled.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ladakh -shaksgam"
+    },
+    {
+      "from": 1630,
+      "to": 1684,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Sengge Namgyal conquered Guge in western Tibet in 1630, with Rudok and Spiti.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "spiti ladakh -shaksgam guge rudok"
+    },
+    {
+      "from": 1684,
+      "to": 1800,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "A war with Tibet and its allies ended with the treaty of Tingmosgang in 1684. Ladakh lost Guge and Rudok, and Spiti went to Kullu. The kingdom inside the limits agreed with Tibet in 1684.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ladakh -shaksgam"
+    },
+    {
+      "from": 1800,
+      "to": 1834,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The same kingdom. The high desert of the north-east never had a settled frontier and is left empty from 1800.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ladakh -aksai-chin -shaksgam"
+    }
+  ]
+}

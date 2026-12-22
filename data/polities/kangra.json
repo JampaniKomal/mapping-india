@@ -1,0 +1,109 @@
+{
+  "id": "kangra",
+  "name": "Kingdom of Kangra (Trigarta)",
+  "short_name": "Kangra",
+  "color": "#cc81d3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kangra_State",
+  "wikidata": "Q3192661",
+  "summary": "Kingdom of the Beas hills, known in older texts as Trigarta or Jalandhara.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "vassal",
+      "from": 733,
+      "to": 760,
+      "note": "Lalitaditya brought a large part of the Punjab under him.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "ghaznavid",
+      "relation": "tributary",
+      "from": 1009,
+      "to": 1043,
+      "note": "Mahmud of Ghazni took the fort in 1009; it was won back in 1043 and lost again for a time in 1052. (Oxford History 1923 p.191)",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "tributary",
+      "from": 1361,
+      "to": 1388,
+      "note": "Submitted after Firuz Shah's siege of about 1360; the length of tribute is a guess. (Imperial Gazetteer vol. 2 p.364)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1572,
+      "to": 1752,
+      "note": "The rajas accepted Akbar as overlord; the first year is approximate. The fort had a Mughal garrison from November 1620. A Mughal governor held Kangra fort.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jalandhar",
+      "coordinates": [75.58, 31.33],
+      "from": 647,
+      "to": 964
+    },
+    {
+      "name": "Kangra",
+      "coordinates": [76.27, 32.1],
+      "from": 964,
+      "to": 1620
+    },
+    {
+      "name": "Kangra",
+      "coordinates": [76.27, 32.1],
+      "from": 1707,
+      "to": 1809
+    }
+  ],
+  "territories": [
+    {
+      "from": 647,
+      "to": 964,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Jalandhara and Trigarta in the accounts of Chinese pilgrims and of Kalhana. Under Harsha until his death in 647. The family later called itself Katoch.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jullundur-region kangra nurpur"
+    },
+    {
+      "from": 964,
+      "to": 1809,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The plains go to Jayapala of the Hindu Shahis; the Katoch rajas keep the fort of Kangra and its valley. An army of Muhammad bin Tughluq failed here in 1333 (Imperial Gazetteer vol. 2 p.364), and in 1620 the rajas lost the fort. Sansar Chand, from about 1775, led these hills until 1809. Nurpur, a state of its own, is drawn with Kangra.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kangra nurpur"
+    }
+  ]
+}

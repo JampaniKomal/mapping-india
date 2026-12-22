@@ -1,0 +1,71 @@
+{
+  "id": "shilahara-south",
+  "name": "Shilaharas of South Konkan",
+  "short_name": "Shilahara (South)",
+  "color": "#8c7435",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shilahara_dynasty",
+  "wikidata": "Q1748614",
+  "summary": "Rulers of the coast from Mahad to Goa.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 765,
+      "to": 973,
+      "note": "Sanaphulla received the coast from Krishna I.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1026,
+      "note": "The last kings accepted the Western Chalukyas. Rattaraja's plates of 1008 name the Chalukya king.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kharepatan",
+      "coordinates": [73.63, 16.56],
+      "from": 1000,
+      "to": 1026
+    }
+  ],
+  "territories": [
+    {
+      "from": 765,
+      "to": 960,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Their history comes from one record, the Kharepatan plates of 1008.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "south-konkan"
+    },
+    {
+      "from": 960,
+      "to": 1026,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Goa lost to the Kadambas. Rattaraja is the last known king of this branch.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "south-konkan -goa -goa-new-conquests"
+    }
+  ]
+}

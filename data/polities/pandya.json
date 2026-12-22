@@ -1,0 +1,292 @@
+{
+  "id": "pandya",
+  "name": "Pandya Dynasty",
+  "short_name": "Pandya",
+  "color": "#1e8449",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+  "wikidata": "Q844910",
+  "summary": "Ancient Tamil dynasty of Madurai.",
+  "overlords": [
+    {
+      "overlord": "pallava",
+      "relation": "tributary",
+      "from": 640,
+      "to": 670,
+      "note": "Probably a tributary of the Pallavas. Probably a tributary of the Pallavas in the middle of the 7th century.",
+      "sources": [
+        "smith1914",
+        "oxford1923"
+      ]
+    },
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1101,
+      "to": 1216,
+      "note": "Tributary to the Cholas, with several revolts. (Smith 1914 p.454)",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1371,
+      "to": 1463,
+      "note": "Kept their lands under Vijayanagara, which lost its hold on the far south after 1463.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.93],
+      "from": 1,
+      "to": 300
+    },
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.93],
+      "from": 590,
+      "to": 915
+    },
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.93],
+      "from": 949,
+      "to": 993
+    },
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.92],
+      "from": 1101,
+      "to": 1323
+    },
+    {
+      "name": "Tenkasi",
+      "coordinates": [77.31, 8.96],
+      "from": 1422,
+      "to": 1499
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 300,
+      "date_precision": "century",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Sangam-age Pandyas. (Smith 1914 p.446, 450-455)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pandya-nadu"
+    },
+    {
+      "from": 590,
+      "to": 800,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Revival under Kadungon after the Kalabhras. (Smith 1914 p.446, 450-455) Arikesari and his heirs fight the Pallavas and Cheras from Madurai. (Smith 1914 p.453-455)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pandya-nadu"
+    },
+    {
+      "from": 800,
+      "to": 848,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Varaguna I and Shrimara reach the Kaveri and beyond. Shrimara also sacks Anuradhapura.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cholamandalam -ariyalur -thanjavur -pudukkottai pandya-nadu"
+    },
+    {
+      "from": 848,
+      "to": 880,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Beaten at Tellaru. Sena II of Ceylon then plunders Madurai. (Imperial Gazetteer vol. 2 p.331)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "uraiyur pattukkottai pandya-nadu"
+    },
+    {
+      "from": 880,
+      "to": 915,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Varaguna II loses at Tiruppurambiyam. Rajasimha II flees to Ceylon after Parantaka I takes Madurai. (Oxford History 1923 p.211; Imperial Gazetteer vol. 2 p.332)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pandya-nadu"
+    },
+    {
+      "from": 949,
+      "to": 993,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Free again after Takkolam; Vira Pandya was killed fighting the Cholas in the 960s. Rajaraja I conquers Madurai, by 994 in Smith. (Smith 1914 p.454; Imperial Gazetteer vol. 2 p.333)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pandya-nadu"
+    },
+    {
+      "from": 1101,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Pandya kings under the Cholas. A disputed succession brought in an army from Ceylon about 1166-77. (Imperial Gazetteer vol. 2 p.340; Smith 1914 p.455)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pandya-nadu"
+    },
+    {
+      "from": 1216,
+      "to": 1258,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Maravarman Sundara Pandya throws off the Cholas and takes part of Kongu.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "erode coimbatore dharapuram pudukkottai pandya-nadu"
+    },
+    {
+      "from": 1258,
+      "to": 1279,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jatavarman Sundara Pandya (from 1251) defeats Hoysalas, Kadavas and Cholas and claims the land from Nellore to Cape Comorin. (Smith 1914 p.456; Imperial Gazetteer vol. 2 p.340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chandragiri chittoor kanchipuram madras vellore pulicat kongu -dharmapuri -krishnagiri -nilgiri uraiyur pudukkottai pandya-nadu"
+    },
+    {
+      "from": 1279,
+      "to": 1316,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Maravarman Kulasekhara ends Chola rule. Marco Polo visited the Pandya port of Kayal in 1288 and 1293. (Oxford History 1923 p.215) Two brothers fight for the throne after their father's death in 1310, and Malik Kafur plunders Madurai in 1311. (Imperial Gazetteer vol. 2 p.363)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chandragiri chittoor tondaimandalam nadu-naadu kongu -dharmapuri -krishnagiri -nilgiri cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1316,
+      "to": 1323,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The north is lost. Ravi Varma of Venad raided it from 1312, and a Kakatiya army took Kanchi in 1316.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tiruvannamalai nadu-naadu kongu -dharmapuri -krishnagiri -nilgiri cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1323,
+      "to": 1422,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Pandya chiefs of the Tirunelveli country",
+      "confidence": "low",
+      "note": "Pandya princes go on ruling in the far south after Madurai is lost.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tinnevelly korkai tenkasi"
+    },
+    {
+      "from": 1422,
+      "to": 1499,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Pandyas of Tenkasi",
+      "confidence": "low",
+      "note": "A line at Tenkasi, independent for much of the century. It lived on under Vijayanagara for another hundred years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tinnevelly korkai tenkasi"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "kherla",
+  "name": "Kherla",
+  "short_name": "Kherla",
+  "color": "#9e9d24",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kherla_kingdom",
+  "wikidata": "Q114088281",
+  "summary": "Small Gond state at the fort of Kherla in the Satpura hills.",
+  "overlords": [
+    {
+      "overlord": "malwa-sultanate",
+      "relation": "vassal",
+      "from": 1433,
+      "to": 1467,
+      "note": "Taken by Hoshang Shah in 1433, and fought over by Malwa and the Bahmanis afterwards.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kherla",
+      "coordinates": [77.97, 21.93],
+      "from": 1398,
+      "to": 1467
+    }
+  ],
+  "territories": [
+    {
+      "from": 1398,
+      "to": 1467,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "low",
+      "note": "Narsingh Rai fought both the Bahmanis and Malwa. A treaty of the late 1460s gives the fort to Malwa.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "betul"
+    }
+  ]
+}

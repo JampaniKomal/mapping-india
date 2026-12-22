@@ -1,0 +1,52 @@
+{
+  "id": "khasi-states",
+  "name": "Khasi States",
+  "short_name": "Khasi States",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khasi_and_Jaintia_Hills",
+  "wikidata": "Q11929778",
+  "summary": "About twenty-five small chiefdoms of the Khasi hills.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1833,
+      "to": 1858,
+      "note": "The hills were conquered in 1833 but the chiefs kept their states. (Imperial Gazetteer vol. 6 on Assam)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1765,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Known from British accounts after the Company took over Sylhet; how far back each chiefdom goes is uncertain. Area in 1909: 3,900 square miles (Imperial Gazetteer vol. 4 p.103). Twenty-five small states of the Khasi hills, drawn together.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khasi-hills"
+    }
+  ]
+}

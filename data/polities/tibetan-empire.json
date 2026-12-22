@@ -1,0 +1,79 @@
+{
+  "id": "tibetan-empire",
+  "name": "Tibetan Empire",
+  "short_name": "Tibetan Empire",
+  "color": "#c39bd3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tibetan_Empire",
+  "wikidata": "Q2431480",
+  "summary": "Empire of the Tibetan plateau, founded by Songtsen Gampo.",
+  "capitals": [
+    {
+      "name": "Lhasa",
+      "coordinates": [91.13, 29.65],
+      "from": 630,
+      "to": 842
+    }
+  ],
+  "territories": [
+    {
+      "from": 630,
+      "to": 645,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Songtsen Gampo unites central Tibet.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tibet -purang -guge -rudok -ngari -gerze -pemako -zayul -chamdo"
+    },
+    {
+      "from": 645,
+      "to": 721,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Zhangzhung (western Tibet) conquered. The plateau with western Tibet. Tibet was also overlord of Nepal in these years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tibet -pemako -zayul"
+    },
+    {
+      "from": 721,
+      "to": 755,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Tibetan armies move west and fight Tang China for Bolor. Ladakh may have been under Tibet earlier.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ladakh -shaksgam baltistan tibet -pemako -zayul"
+    },
+    {
+      "from": 755,
+      "to": 842,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Tang garrisons leave after 755 and Gilgit falls to Tibet. The empire breaks up after the death of Langdarma in 842.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ladakh -shaksgam baltistan gilgit-region tibet -pemako -zayul"
+    }
+  ]
+}

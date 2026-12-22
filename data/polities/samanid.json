@@ -1,0 +1,64 @@
+{
+  "id": "samanid",
+  "name": "Samanid Empire",
+  "short_name": "Samanid",
+  "color": "#5873c8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samanid_Empire",
+  "wikidata": "Q12150341",
+  "summary": "Persian dynasty of Bukhara; drawn only for the years when it reached Kandahar or Ghazni.",
+  "capitals": [
+    {
+      "name": "Bukhara",
+      "coordinates": [64.42, 39.77],
+      "from": 912,
+      "to": 999
+    }
+  ],
+  "territories": [
+    {
+      "from": 912,
+      "to": 977,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Sistan, Bost and Kandahar taken from the Saffarids in 911-12. Sistan was soon lost again; Turkic commanders held Bost.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region herat-region khurasan balkh-region tokharistan transoxiana"
+    },
+    {
+      "from": 977,
+      "to": 994,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Sabuktigin of Ghazni, still a Samanid governor in name, takes Bost and Kandahar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "herat-region khurasan balkh-region tokharistan transoxiana"
+    },
+    {
+      "from": 994,
+      "to": 999,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Khurasan and the lands south of the Oxus given to Sabuktigin for his help. The Karakhanids take Bukhara in 999.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khuttal transoxiana"
+    }
+  ]
+}

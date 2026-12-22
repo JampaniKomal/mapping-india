@@ -1,0 +1,52 @@
+{
+  "id": "chalukya-vemulavada",
+  "name": "Chalukyas of Vemulavada",
+  "short_name": "Vemulavada",
+  "color": "#48a9a6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chalukyas_of_Vemulavada",
+  "wikidata": "Q28053304",
+  "summary": "Vassals of the Rashtrakutas in northern Telangana; patrons of the poet Pampa.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 757,
+      "to": 973,
+      "note": "Fought in most of the Rashtrakuta campaigns.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Podana (Bodhan)",
+      "coordinates": [77.9, 18.67],
+      "from": 757,
+      "to": 800
+    },
+    {
+      "name": "Vemulavada",
+      "coordinates": [78.87, 18.47],
+      "from": 800,
+      "to": 973
+    }
+  ],
+  "territories": [
+    {
+      "from": 757,
+      "to": 973,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Known from their own inscriptions of the 10th century. They disappear with the Rashtrakutas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "indur elgandal"
+    }
+  ]
+}

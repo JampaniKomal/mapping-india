@@ -1,0 +1,154 @@
+{
+  "id": "arakan",
+  "name": "Kingdom of Mrauk-U (Arakan)",
+  "short_name": "Arakan",
+  "color": "#2471a3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Mrauk_U",
+  "wikidata": "Q10791211",
+  "summary": "Coastal kingdom of Arakan, which also held Chittagong for much of this era.",
+  "overlords": [
+    {
+      "overlord": "bengal",
+      "relation": "vassal",
+      "from": 1430,
+      "to": 1437,
+      "note": "The king got his throne back with Bengal's help.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "bengal",
+      "relation": "vassal",
+      "from": 1516,
+      "to": 1526,
+      "note": "A Portuguese captain at Chittagong in 1517 called Arakan a vassal of Bengal.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Mrauk U",
+      "coordinates": [93.19, 20.59],
+      "from": 1430,
+      "to": 1785
+    }
+  ],
+  "territories": [
+    {
+      "from": 1430,
+      "to": 1437,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Min Saw Mon returns from exile in Bengal and founds Mrauk U.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mrauk-u arakan-hills"
+    },
+    {
+      "from": 1437,
+      "to": 1459,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The whole coast comes under one king, who also takes Ramu in the north.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ramu arakan"
+    },
+    {
+      "from": 1459,
+      "to": 1513,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ba Saw Phyu takes Chittagong in 1459 and puts down a revolt there in 1481.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittagong ramu arakan"
+    },
+    {
+      "from": 1513,
+      "to": 1532,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chittagong is lost in a three-sided war with Tripura and Bengal, and Bengal keeps it until 1532.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ramu arakan"
+    },
+    {
+      "from": 1532,
+      "to": 1666,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "King Min Bin took Chittagong in 1532. Bengal and Tripura went on fighting for the port, and Arakan held it firmly only from about 1570. (Imperial Gazetteer vol. 10)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chittagong ramu arakan"
+    },
+    {
+      "from": 1666,
+      "to": 1760,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The Mughals took Chittagong in January 1666. Arakan is drawn as keeping Ramu, though some accounts make the Naf river, south of it, the border.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ramu arakan"
+    },
+    {
+      "from": 1760,
+      "to": 1785,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The last coast north of the Naf is Bengal's. The Burmese conquer the kingdom at the end of 1784.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "arakan"
+    }
+  ]
+}

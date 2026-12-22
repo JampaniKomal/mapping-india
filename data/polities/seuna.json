@@ -1,0 +1,204 @@
+{
+  "id": "seuna",
+  "name": "Seuna (Yadava) Dynasty",
+  "short_name": "Seuna (Yadava)",
+  "color": "#6aa84f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Seuna_dynasty",
+  "wikidata": "Q5790",
+  "summary": "Yadava rulers of the northern Deccan, later at Devagiri.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 860,
+      "to": 973,
+      "note": "Began as feudatories of the Rashtrakutas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1157,
+      "note": "Bhillama II accepted Tailapa II as overlord. Seuna princes served the Western Chalukyas. (Imperial Gazetteer vol. 2 p.335)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "tributary",
+      "from": 1296,
+      "to": 1300,
+      "note": "Ramachandra paid tribute after Ala ud-Din's attack, dated 1294 or 1296. (Imperial Gazetteer vol. 2 p.342)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1308,
+      "to": 1313,
+      "note": "Malik Kafur took Devagiri in 1307 or 1308, and King Ramachandra came back from Delhi as a vassal. (Imperial Gazetteer vol. 2 p.363)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Seunapura (Sinnar)",
+      "coordinates": [74, 19.85],
+      "from": 880,
+      "to": 1000
+    },
+    {
+      "name": "Devagiri (Daulatabad)",
+      "coordinates": [75.21, 19.94],
+      "from": 1187,
+      "to": 1313
+    }
+  ],
+  "territories": [
+    {
+      "from": 860,
+      "to": 973,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Dridhaprahara is the first known ruler. His son Seunachandra founded Seunapura, perhaps present-day Sinnar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nasik sangamner"
+    },
+    {
+      "from": 973,
+      "to": 1157,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A larger vassal state in Khandesh and the upper Godavari valley. Its exact limits before 1000 are not recorded. The Nasik and Devagiri country, ruled first from Seunapura (possibly Sinnar).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandesh devagiri paithan jalna nasik junnar ahmadnagar sangamner"
+    },
+    {
+      "from": 1157,
+      "to": 1187,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "The Seunas grow while the Chalukya empire breaks up.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandesh akola buldana basim devagiri paithan jalna bir parbhani desh -satara -phaltan -pandharpur -sholapur"
+    },
+    {
+      "from": 1187,
+      "to": 1192,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bhillama V takes Kalyani and royal titles in 1187 and rules from Devagiri. (Imperial Gazetteer vol. 2 p.340; Smith 1914 p.434)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandesh berar marathwada desh -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary vijayanagara"
+    },
+    {
+      "from": 1192,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The south lost to the Hoysala king Ballala II, who beat Bhillama near Lakkundi in 1191. (Imperial Gazetteer vol. 2 p.339; Smith 1914 p.434)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh berar marathwada desh -satara jath bijapur gulbarga-region"
+    },
+    {
+      "from": 1216,
+      "to": 1238,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Singhana II takes the land up to the Tungabhadra, and Kolhapur from the Shilaharas about 1216. (Imperial Gazetteer vol. 2 p.341)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -belgaum -mudhol ratnagiri rajapur gulbarga-region raichur-doab"
+    },
+    {
+      "from": 1238,
+      "to": 1265,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Singhana's general Bichana takes the Ratta country and overcomes the Kadambas of Goa. (Imperial Gazetteer vol. 2 p.341)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha ratnagiri rajapur savantvadi gulbarga-region raichur-doab"
+    },
+    {
+      "from": 1265,
+      "to": 1313,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "North Konkan annexed about 1265. Ramachandra (from 1271) rules from the Tapti to the Tungabhadra; Ellichpur was ceded to Ala ud-Din after his attack. Delhi takes direct control in 1313; a last king rose after 1316 and was killed in 1317 or 1318. (Imperial Gazetteer vol. 2 p.342-343; Smith 1914 p.435)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh berar nagpur wardha bhandara marathwada desh south-maratha north-konkan south-konkan -goa -goa-new-conquests gulbarga-region raichur-doab"
+    }
+  ]
+}

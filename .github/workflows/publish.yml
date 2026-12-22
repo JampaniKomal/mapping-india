@@ -5,7 +5,7 @@
 # At launch, add this back under `on:` so every merge into main publishes:
 #   push:
 #     branches: [main]
-#     paths: ["data/**", "site/**", "scripts/**"]
+#     paths: ["data/**", "site/**", "scripts/**", "web/**"]
 name: Publish site
 
 on:

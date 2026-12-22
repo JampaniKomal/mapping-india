@@ -1,0 +1,43 @@
+{
+  "id": "arjunayana",
+  "name": "Arjunayanas",
+  "short_name": "Arjunayana",
+  "color": "#d98880",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arjunayanas",
+  "wikidata": "Q4791604",
+  "summary": "Tribal republic between Delhi, Jaipur and Agra.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 375,
+      "note": "Named among the frontier tribes that paid tribute to Samudragupta.",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 230,
+      "to": 375,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Smith places them in Alwar and Bharatpur; other scholars disagree. (Smith 1914 p.285-286) Under Samudragupta's overlordship.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "narnaul bairat dausa alwar bharatpur"
+    }
+  ]
+}

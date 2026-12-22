@@ -77,7 +77,15 @@
   async function home(animate = false) {
     if (!atlas || userMoved) return;
     await tick();
-    atlas.home(freePadding(), animate);
+    if (container) atlas.home(freePadding(), animate); // gone when the page is being replaced
+  }
+
+  /** Tell the map where the panels lie, so that big states' names keep out from under them. */
+  function cover() {
+    if (!container) return;
+    const m = container.getBoundingClientRect();
+    const boxes = [...document.querySelectorAll(".chrome > *, .dockwrap")].map((e) => e.getBoundingClientRect());
+    atlas?.cover(boxes.map((r) => [r.left - m.left, r.top - m.top, r.right - m.left, r.bottom - m.top]));
   }
 
   const fail = (e: unknown) => (error = e instanceof Error ? e.message : String(e));
@@ -117,7 +125,10 @@
         a.map.on("moveend", () => {
           if (userMoved) view = formatView(a.view());
         });
-        new ResizeObserver(() => home()).observe(container);
+        new ResizeObserver(() => {
+          cover();
+          home();
+        }).observe(container);
         home();
         (window as unknown as { atlas: Atlas }).atlas = a; // for checks from the browser console
         if (poster)
@@ -144,6 +155,15 @@
     home(true);
   });
   $effect(() => atlas?.hover(hovered));
+  // the panels open, close, grow with their list, or give way to the editor
+  const editing = $derived(!!draft);
+  $effect(() => {
+    if (!atlas || !now) return;
+    void editing;
+    const watch = new ResizeObserver(cover);
+    for (const e of document.querySelectorAll(".chrome > *, .dockwrap")) watch.observe(e);
+    return () => watch.disconnect();
+  });
 
   // Picking a state from the list flies to it; picking on the map does not (it is already in view).
   function choose(state: number | null) {

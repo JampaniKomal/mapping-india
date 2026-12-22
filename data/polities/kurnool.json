@@ -1,0 +1,55 @@
+{
+  "id": "kurnool",
+  "name": "Nawabs of Kurnool",
+  "short_name": "Kurnool",
+  "color": "#ac92a6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kurnool",
+  "wikidata": "Q3635276",
+  "summary": "Small state of an Afghan family on the Tungabhadra.",
+  "overlords": [
+    {
+      "overlord": "hyderabad",
+      "relation": "vassal",
+      "from": 1724,
+      "to": 1800,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1800,
+      "to": 1839,
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kurnool",
+      "coordinates": [78.04, 15.83],
+      "from": 1724,
+      "to": 1839
+    }
+  ],
+  "territories": [
+    {
+      "from": 1724,
+      "to": 1839,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Mughal governors who made the post their own. The last nawab was found with a secret store of arms and deposed by the British in 1839.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kurnool"
+    }
+  ]
+}

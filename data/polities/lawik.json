@@ -1,0 +1,46 @@
+{
+  "id": "lawik",
+  "name": "Lawiks of Ghazni",
+  "short_name": "Lawik",
+  "color": "#cdb4db",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lawik_dynasty",
+  "wikidata": "Q96387084",
+  "summary": "Local rulers of Ghazni before the Ghaznavids.",
+  "overlords": [
+    {
+      "overlord": "hindu-shahi",
+      "relation": "vassal",
+      "from": 900,
+      "to": 962,
+      "note": "Kept Ghazni under the overlordship of the Hindu Shahis.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ghazni",
+      "coordinates": [68.42, 33.55],
+      "from": 900,
+      "to": 962
+    }
+  ],
+  "territories": [
+    {
+      "from": 900,
+      "to": 962,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Ghazni and Gardez. Alp-Tegin took Ghazni in 962; the Lawiks came back for a short time about 965.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gardez ghazni urgun"
+    }
+  ]
+}

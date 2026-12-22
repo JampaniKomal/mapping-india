@@ -1,0 +1,59 @@
+{
+  "id": "chanda",
+  "name": "Gond Kingdom of Chanda",
+  "short_name": "Chanda",
+  "color": "#7a9579",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chanda_kingdom",
+  "wikidata": "Q112913288",
+  "summary": "Gond kingdom of the Wardha and Wainganga valleys.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1596,
+      "to": 1724,
+      "note": "Tribute through the province of Berar.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1724,
+      "to": 1751,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chandrapur",
+      "coordinates": [79.3, 19.95],
+      "from": 1526,
+      "to": 1751
+    }
+  ],
+  "territories": [
+    {
+      "from": 1320,
+      "to": 1751,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Bhim Ballal Singh is said to have brought the local chiefs together by 1320; no record of the time confirms it. The Gond kings held the forests south of Nagpur until Raghuji Bhonsle annexed them in 1751.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chanda gadchiroli aheri sironcha"
+    }
+  ]
+}

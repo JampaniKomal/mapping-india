@@ -3,8 +3,8 @@
 // the panels shows up as a red X with a picture of what changed.
 //   node scripts/screenshots.mjs             compare (exit 1 if any picture changed)
 //   node scripts/screenshots.mjs --update    save the current pictures as the new baselines
-//   node scripts/screenshots.mjs --only desk-400   one case
-// Run it after `npm run build -- --staging` and `npm run build:web`. It uses the installed Chrome
+//   node scripts/screenshots.mjs --only desk-1605  one case
+// Run it after `npm run build` and `npm run build:web`. It uses the installed Chrome
 // with software WebGL (scripts/lib/browser.mjs), so the map draws the same whatever the graphics
 // card. Text is drawn by the operating system, so each platform keeps its own
 // baselines (`<case>.win32.png`, `<case>.linux.png`). Pictures and difference images go to
@@ -22,14 +22,19 @@ const outDir = join(root, "out", "screenshots");
 
 const DESK = { viewport: { width: 1280, height: 800 } };
 const PHONE = { viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true };
-/** The fixed views. Years from each part of e0; one selected state for the details panel; a phone. */
+/** The fixed views: years from the whole timeline, both of its ends, a state's details, a place's
+ * history, and a phone. */
 export const CASES = [
   { name: "desk-1", query: "year=1", context: DESK },
-  { name: "desk-400", query: "year=400", context: DESK },
-  { name: "desk-640", query: "year=640", context: DESK },
   { name: "desk-400-gupta", query: "year=400&state=gupta", context: DESK },
-  { name: "phone-400", query: "year=400", context: PHONE },
+  { name: "desk-1030", query: "year=1030", context: DESK },
+  { name: "desk-1605", query: "year=1605", context: DESK },
+  { name: "desk-1760-delhi", query: "year=1760&place=delhi", context: DESK },
+  { name: "desk-1947", query: "year=1947", context: DESK },
+  { name: "phone-1760", query: "year=1760", context: PHONE },
 ];
+/** Pictures taken at the same time. */
+const AT_ONCE = 4;
 // A pixel counts as changed when a colour channel moves by more than PIXEL; a picture fails when
 // more than SHARE of its pixels changed (0.01%: about 100 pixels of a desktop picture, 30 of a phone
 // one). Two runs on one machine give identical pictures, so the limit can be this tight: shifting
@@ -109,7 +114,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const cases = CASES.filter((c) => !only || c.name === only);
   if (!cases.length) throw new Error(`No case named ${only}. Cases: ${CASES.map((c) => c.name).join(", ")}`);
   if (!existsSync(join(site, "index.html")) || !existsSync(join(site, "data", "atlas", "borders.json"))) {
-    console.error("Build first: `npm run build -- --staging` and `npm run build:web`.");
+    console.error("Build first: `npm run build` and `npm run build:web`.");
     process.exit(1);
   }
   mkdirSync(outDir, { recursive: true });
@@ -120,36 +125,35 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const browser = await launchChrome();
   const blank = await browser.newPage();
   const failed = [];
-  try {
-    for (const c of cases) {
-      const { png, errors } = await shoot(browser, base, c);
-      const shot = join(outDir, `${c.name}.png`);
-      writeFileSync(shot, png);
-      const file = join(baselines, `${c.name}.${process.platform}.png`);
-      const rel = relative(root, file).split("\\").join("/");
-      if (errors.length) {
-        failed.push(c.name);
-        console.log(`FAIL ${c.name}: errors in the page: ${errors.join(" | ")}`);
-      } else if (update) {
-        writeFileSync(file, png);
-        console.log(`saved ${rel} (${(png.length / 1024).toFixed(0)} KB)`);
-      } else if (!existsSync(file)) {
-        failed.push(c.name);
-        console.log(`FAIL ${c.name}: no baseline ${rel} yet (run with --update, then look at it)`);
-      } else {
-        const r = await compare(blank, png.toString("base64"), readFileSync(file).toString("base64"));
-        const pct = `${(r.share * 100).toFixed(2)}% of pixels changed`;
-        if (r.diff) writeFileSync(join(outDir, `${c.name}.diff.png`), Buffer.from(r.diff, "base64"));
-        if (r.share > SHARE) {
-          failed.push(c.name);
-          console.log(
-            r.diff
-              ? `FAIL ${c.name}: ${pct} (limit ${SHARE * 100}%); see out/screenshots/${c.name}.png and ${c.name}.diff.png`
-              : `FAIL ${c.name}: size ${r.sizeA} against the baseline's ${r.sizeB}`,
-          );
-        } else console.log(`ok   ${c.name}: ${r.changed ? pct : "identical"}`);
-      }
+  /** Photographs one case and says how it went. */
+  const check = async (c) => {
+    const { png, errors } = await shoot(browser, base, c);
+    const fail = (why) => {
+      failed.push(c.name);
+      return `FAIL ${c.name}: ${why}`;
+    };
+    writeFileSync(join(outDir, `${c.name}.png`), png);
+    const file = join(baselines, `${c.name}.${process.platform}.png`);
+    const rel = relative(root, file).split("\\").join("/");
+    if (errors.length) return fail(`errors in the page: ${errors.join(" | ")}`);
+    if (update) {
+      writeFileSync(file, png);
+      return `saved ${rel} (${(png.length / 1024).toFixed(0)} KB)`;
     }
+    if (!existsSync(file)) return fail(`no baseline ${rel} yet (run with --update, then look at it)`);
+    const r = await compare(blank, png.toString("base64"), readFileSync(file).toString("base64"));
+    if (!r.diff) return fail(`size ${r.sizeA} against the baseline's ${r.sizeB}`);
+    writeFileSync(join(outDir, `${c.name}.diff.png`), Buffer.from(r.diff, "base64"));
+    const pct = `${(r.share * 100).toFixed(2)}% of pixels changed`;
+    if (r.share > SHARE) return fail(`${pct} (limit ${SHARE * 100}%); see out/screenshots/${c.name}.png and ${c.name}.diff.png`);
+    return `ok   ${c.name}: ${r.changed ? pct : "identical"}`;
+  };
+  try {
+    const queue = [...cases];
+    const work = async () => {
+      for (let c; (c = queue.shift()); ) console.log(await check(c));
+    };
+    await Promise.all(Array.from({ length: AT_ONCE }, work));
   } finally {
     await browser.close();
     server.close();

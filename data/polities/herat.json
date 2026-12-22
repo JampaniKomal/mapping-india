@@ -1,0 +1,71 @@
+{
+  "id": "herat",
+  "name": "Herat",
+  "short_name": "Herat",
+  "color": "#a3785f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Herat_State",
+  "wikidata": "Q21662997",
+  "summary": "Afghan state around the city of Herat, in two periods: 1717-1732 and 1818-1863.",
+  "capitals": [
+    {
+      "name": "Herat",
+      "coordinates": [62.2, 34.35],
+      "from": 1717,
+      "to": 1732
+    },
+    {
+      "name": "Herat",
+      "coordinates": [62.2, 34.35],
+      "from": 1818,
+      "to": 1863
+    }
+  ],
+  "territories": [
+    {
+      "from": 1717,
+      "to": 1732,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Abdali Afghans of Herat",
+      "confidence": "medium",
+      "note": "The Abdali (later Durrani) Afghans drive out the Safavid governor; Nadir takes the city in 1732.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "farah herat-region"
+    },
+    {
+      "from": 1818,
+      "to": 1855,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The last Durrani princes hold out here after losing Kabul. The city had been a separate princely seat since 1793.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "farah herat-region"
+    },
+    {
+      "from": 1855,
+      "to": 1863,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Farah passes to the rulers of Kabul. The last of the three Afghan states of the time to stay outside Kabul's rule. Persia held the city for some months in 1856-57 and gave it up after a war with Britain.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "herat-region -shindand"
+    }
+  ]
+}

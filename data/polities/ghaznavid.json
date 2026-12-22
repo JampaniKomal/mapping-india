@@ -1,0 +1,256 @@
+{
+  "id": "ghaznavid",
+  "name": "Ghaznavid Empire",
+  "short_name": "Ghaznavid",
+  "color": "#2f5d62",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ghaznavid_Empire",
+  "wikidata": "Q249578",
+  "summary": "Dynasty of Turkic origin that ruled from Ghazni and, in its last decades, from Lahore.",
+  "overlords": [
+    {
+      "overlord": "samanid",
+      "relation": "vassal",
+      "from": 962,
+      "to": 999,
+      "note": "Governors for the Samanids in name until Bukhara fell.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ghazni",
+      "coordinates": [68.42, 33.55],
+      "from": 962,
+      "to": 1160
+    },
+    {
+      "name": "Lahore",
+      "coordinates": [74.34, 31.55],
+      "from": 1160,
+      "to": 1186
+    }
+  ],
+  "territories": [
+    {
+      "from": 962,
+      "to": 977,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Ghazni (Samanid commanders)",
+      "confidence": "medium",
+      "note": "Alp-Tegin, a Samanid commander, takes Ghazni in 962-3. (Schwartzberg 1978 p.189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gardez bamiyan-region zabulistan"
+    },
+    {
+      "from": 977,
+      "to": 987,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sabuktigin becomes ruler in 977 and takes Kabul, Bost and Kandahar. (Schwartzberg 1978 p.189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan bamiyan-region zabulistan kandahar-region"
+    },
+    {
+      "from": 987,
+      "to": 994,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Laghman and the upper Kabul valley taken from Jayapala of the Hindu Shahis. (Schwartzberg 1978 p.189; Oxford History 1923 p.189-190)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region"
+    },
+    {
+      "from": 994,
+      "to": 1002,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Khurasan was added in 994. Mahmud became ruler in 998 and was independent of the Samanids from 999. He held the Afghan highlands, Herat, Khurasan and Balkh; his lands farther west lie outside this map.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region khurasan balkh-region tokharistan -khuttal"
+    },
+    {
+      "from": 1002,
+      "to": 1010,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Peshawar and the land west of the Indus, after Mahmud defeated Jayapala in November 1001. Sistan was taken in 1002. (Oxford History 1923 p.191)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region sistan herat-region khurasan balkh-region tokharistan -khuttal gandhara -attock swat dir bajaur bannu-region"
+    },
+    {
+      "from": 1010,
+      "to": 1014,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Multan annexed in 1010, after a first campaign in 1006. (Imperial Gazetteer vol. 22, Sind)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region sistan herat-region khurasan balkh-region tokharistan -khuttal gandhara yaghistan -kohistan -chitral bannu-region derajat bhakkar muzaffargarh jhang lyallpur montgomery mailsi multan bahawalpur-region -derawar"
+    },
+    {
+      "from": 1014,
+      "to": 1021,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The Salt Range after the fall of Nandana in 1014. The Shahi kings still held the land east of the Jhelum.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region sistan herat-region khurasan balkh-region tokharistan -khuttal gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar jhang lyallpur montgomery mailsi multan bahawalpur-region -derawar"
+    },
+    {
+      "from": 1021,
+      "to": 1026,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The central Punjab annexed about 1021 and ruled by a governor at Lahore. (Smith 1914 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region sistan herat-region khurasan balkh-region tokharistan -khuttal gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region bahawalpur-region -derawar"
+    },
+    {
+      "from": 1026,
+      "to": 1040,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The widest extent in India. The campaigns to Kannauj (1019) and Somnath (about 1025) brought no lasting rule there. (Oxford History 1923 p.192-193; Imperial Gazetteer vol. 22, Sind)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region sistan herat-region khurasan balkh-region tokharistan -khuttal gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region -jind bahawalpur-region -derawar sirsa upper-sind"
+    },
+    {
+      "from": 1040,
+      "to": 1152,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Herat, Khurasan and Balkh go to the Seljuks after the battle of Dandanaqan. Hansi and Thanesar, taken in 1037, were lost again in 1043. From 1117 the sultans were under Seljuk overlordship.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region -jind bahawalpur-region -derawar sirsa upper-sind"
+    },
+    {
+      "from": 1152,
+      "to": 1160,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The land beyond the Sutlej goes to the Chahamanas of Ajmer about this time. Ghazni itself had been burnt by the Ghurids in 1151.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region bahawalpur-region -derawar upper-sind"
+    },
+    {
+      "from": 1160,
+      "to": 1179,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ghazni and Kabul lost to Oghuz Turks, about 1160 or 1163. The last two sultans rule the Punjab from Lahore. (Imperial Gazetteer vol. 2 p.353)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara yaghistan -kohistan -chitral sind-sagar -bhakkar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region"
+    },
+    {
+      "from": 1179,
+      "to": 1186,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Peshawar lost to the Ghurids in 1179. Muhammad of Ghor takes Lahore in 1186 and ends the dynasty. (Imperial Gazetteer vol. 2 p.353)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara sind-sagar -bhakkar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region"
+    }
+  ]
+}

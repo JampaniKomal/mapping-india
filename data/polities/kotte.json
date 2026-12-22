@@ -1,0 +1,151 @@
+{
+  "id": "kotte",
+  "name": "Kingdom of Kotte",
+  "short_name": "Kotte",
+  "color": "#f1948a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Kotte",
+  "wikidata": "Q1589163",
+  "summary": "Sinhalese kingdom of the south-west, which for some years ruled all of Ceylon.",
+  "overlords": [
+    {
+      "overlord": "portuguese-india",
+      "relation": "vassal",
+      "from": 1551,
+      "to": 1597,
+      "note": "King Dharmapala ruled under Portuguese protection and willed them the kingdom in 1580.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kotte",
+      "coordinates": [79.91, 6.9],
+      "from": 1415,
+      "to": 1565
+    },
+    {
+      "name": "Colombo",
+      "coordinates": [79.85, 6.94],
+      "from": 1565,
+      "to": 1597
+    }
+  ],
+  "territories": [
+    {
+      "from": 1412,
+      "to": 1450,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Parakramabahu VI becomes king about 1412 and settles at Kotte by 1415.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "polonnaruwa puttalam maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 1450,
+      "to": 1467,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "His adopted son Sapumal takes Jaffna about 1450, and one king rules the whole island.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 1467,
+      "to": 1469,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Jaffna breaks away on the king's death.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajarata maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 1469,
+      "to": 1527,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The hill country goes its own way. In 1521 three brothers divided the kingdom into Kotte, Sitawaka and Raigama; the three shares are drawn together until 1527.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "puttalam maya-rata matara"
+    },
+    {
+      "from": 1527,
+      "to": 1565,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mayadunne held Sitawaka from 1521, in the hills to the east.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "puttalam maya-rata -ratnapura matara"
+    },
+    {
+      "from": 1565,
+      "to": 1594,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Portuguese left the city of Kotte for Colombo in 1565, and Sitawaka held almost all the lowlands.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kotte"
+    },
+    {
+      "from": 1594,
+      "to": 1597,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Sitawaka broke up by 1594, and the Portuguese took its land in the name of Kotte. When Dharmapala died in 1597 Kotte passed to the crown of Portugal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "puttalam maya-rata matara"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "muttaraiyar",
+  "name": "Muttaraiyars of Thanjavur",
+  "short_name": "Muttaraiyar",
+  "color": "#f6bd60",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mutharaiyar_dynasty",
+  "wikidata": "Q61066196",
+  "summary": "Chiefs of the upper Kaveri delta before the Cholas.",
+  "overlords": [
+    {
+      "overlord": "pallava",
+      "relation": "vassal",
+      "from": 700,
+      "to": 800,
+      "note": "Generals and feudatories of the Pallavas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "pandya",
+      "relation": "vassal",
+      "from": 800,
+      "to": 848,
+      "note": "Changed sides as Pandya power grew.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Thanjavur",
+      "coordinates": [79.14, 10.79],
+      "from": 700,
+      "to": 848
+    }
+  ],
+  "territories": [
+    {
+      "from": 700,
+      "to": 848,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "An inscription at Sendalai names Suvaran Maran as lord of Thanjavur. Vijayalaya of the Cholas took the town about 848.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "thanjavur pudukkottai"
+    }
+  ]
+}

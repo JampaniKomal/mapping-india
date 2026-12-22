@@ -1,0 +1,85 @@
+{
+  "id": "najibabad",
+  "name": "Najib-ud-Daula's state (Najibabad)",
+  "short_name": "Najibabad",
+  "color": "#7c7b41",
+  "wikipedia": "https://en.wikipedia.org/wiki/Najib_ad-Dawlah",
+  "wikidata": "Q3462476",
+  "summary": "Rohilla state of the upper Doab, whose founder also ran Delhi after 1761.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1757,
+      "to": 1788,
+      "note": "Its chiefs held high office at Delhi.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Najibabad",
+      "coordinates": [78.34, 29.61],
+      "from": 1757,
+      "to": 1774
+    },
+    {
+      "name": "Ghausgarh",
+      "coordinates": [77.3, 29.6],
+      "from": 1774,
+      "to": 1788
+    }
+  ],
+  "territories": [
+    {
+      "from": 1757,
+      "to": 1770,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Najib-ud-Daula is Ahmad Shah Durrani's man in Delhi and holds Saharanpur, Meerut and Bijnor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-doab -bulandshahr bijnor"
+    },
+    {
+      "from": 1770,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "He dies in October 1770; his son Zabita Khan follows, and Garhwal has Dehra Dun again. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "saharanpur muzaffarnagar meerut bijnor"
+    },
+    {
+      "from": 1774,
+      "to": 1788,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The lands east of the Ganga go to Awadh and Meerut to Najaf Khan. In 1788 Zabita's son Ghulam Qadir seizes Delhi and blinds the emperor; the Marathas kill him and take the rest. (Imperial Gazetteer vol. 2 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "saharanpur muzaffarnagar"
+    }
+  ]
+}

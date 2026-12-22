@@ -1,0 +1,122 @@
+{
+  "id": "deogarh",
+  "name": "Gond Kingdom of Deogarh",
+  "short_name": "Deogarh",
+  "color": "#a569bd",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gonds_of_Deogarh",
+  "wikidata": "Q111181292",
+  "summary": "Gond kingdom of the southern Satpura hills, later with its seat at Nagpur.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1616,
+      "to": 1669,
+      "note": "Jatba visited Jahangir in 1616; tribute came with gaps, and Nagpur was besieged in 1637.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1686,
+      "to": 1700,
+      "note": "Bakht Buland was confirmed by Aurangzeb and broke with him about 1700.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1707,
+      "to": 1724,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Deogarh",
+      "coordinates": [78.73, 21.88],
+      "from": 1580,
+      "to": 1669
+    },
+    {
+      "name": "Deogarh",
+      "coordinates": [78.73, 21.88],
+      "from": 1686,
+      "to": 1702
+    },
+    {
+      "name": "Nagpur",
+      "coordinates": [79.09, 21.15],
+      "from": 1702,
+      "to": 1707
+    },
+    {
+      "name": "Deogarh",
+      "coordinates": [78.73, 21.88],
+      "from": 1707,
+      "to": 1720
+    },
+    {
+      "name": "Nagpur",
+      "coordinates": [79.09, 21.15],
+      "from": 1720,
+      "to": 1743
+    }
+  ],
+  "territories": [
+    {
+      "from": 1580,
+      "to": 1669,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Jatba, first a local chief under Garha, built a kingdom around Deogarh and Nagpur. Aurangzeb put it under direct rule in August 1669.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chhindwara betul nagpur"
+    },
+    {
+      "from": 1686,
+      "to": 1700,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bakht Buland got the kingdom back from Aurangzeb in 1686.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chhindwara betul nagpur"
+    },
+    {
+      "from": 1700,
+      "to": 1743,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bakht Buland took more land along the Wainganga as Mughal control weakened, and founded the city of Nagpur in 1702. After a quarrel over the throne Raghuji Bhonsle took control in 1743 and pensioned the kings.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "seoni balaghat chhindwara betul nagpur bhandara"
+    }
+  ]
+}

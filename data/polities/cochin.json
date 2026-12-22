@@ -1,0 +1,133 @@
+{
+  "id": "cochin",
+  "name": "Kingdom of Cochin",
+  "short_name": "Cochin",
+  "color": "#d9b26f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Cochin",
+  "wikidata": "Q150056",
+  "summary": "Small kingdom of central Kerala.",
+  "overlords": [
+    {
+      "overlord": "portuguese-india",
+      "relation": "vassal",
+      "from": 1510,
+      "to": 1663,
+      "note": "Under Portuguese protection from 1503, when they built a fort at Cochin. (Imperial Gazetteer vol. 2 p.447) Its kings ruled under Portuguese protection.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "dutch-ceylon",
+      "relation": "vassal",
+      "from": 1663,
+      "to": 1773,
+      "note": "The Dutch took the fort in 1663. (Imperial Gazetteer vol. 17) Bound by treaty to the Dutch Company at Cochin",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "tributary",
+      "from": 1773,
+      "to": 1791,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1791,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Mahodayapuram (Kodungallur)",
+      "coordinates": [76.2, 10.23],
+      "from": 1300,
+      "to": 1341
+    },
+    {
+      "name": "Cochin",
+      "coordinates": [76.24, 9.97],
+      "from": 1341,
+      "to": 1707
+    },
+    {
+      "name": "Tripunithura",
+      "coordinates": [76.34, 9.95],
+      "from": 1707,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1124,
+      "to": 1280,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Perumpadappu (Cochin)",
+      "confidence": "low",
+      "note": "The Perumpadappu chiefs, one of several small powers after the Chera kingdom breaks up. Little is known of them before about 1500.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ponnani cochin-region"
+    },
+    {
+      "from": 1280,
+      "to": 1341,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Perumpadappu (Cochin)",
+      "confidence": "medium",
+      "note": "Ponnani goes to the Zamorins of Calicut. The family that later ruled from Cochin, with its seat at Mahodayapuram near the old port of Kodungallur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cochin-region"
+    },
+    {
+      "from": 1341,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "A flood in 1341 opened the harbour of Cochin, and the kings moved there then or by 1405. The Portuguese and later the Dutch held the fort and the pepper trade. The raja later paid Mysore to stay away. Area in 1909: 1,362 square miles (Imperial Gazetteer vol. 4 p.96).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "cochin-region"
+    }
+  ]
+}

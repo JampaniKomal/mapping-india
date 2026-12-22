@@ -1,0 +1,37 @@
+{
+  "id": "baro-bhuyan",
+  "name": "Bara-Bhuyans of Bengal",
+  "short_name": "Bara-Bhuyans",
+  "color": "#922b21",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baro-Bhuyan",
+  "wikidata": "Q4862041",
+  "summary": "Chiefs of the eastern delta, led by Isa Khan and then Musa Khan, who held out against the Mughals.",
+  "capitals": [
+    {
+      "name": "Sonargaon",
+      "coordinates": [90.6, 23.65],
+      "from": 1576,
+      "to": 1611
+    }
+  ],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1612,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A league of landholders held the delta and Sylhet. Isa Khan died in 1599; Musa Khan gave in in 1611 and Usman was killed in Sylhet in 1612. Their lands are drawn as one.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pabna vanga -nadia -twenty-four-parganas samatata sylhet-region"
+    }
+  ]
+}

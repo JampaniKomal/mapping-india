@@ -1,7 +1,7 @@
 // Validation rules for the atlas data, fast enough to run on every pull request.
 // Returns { errors: string[], warnings: string[] }. Errors fail the PR; warnings are shown only.
 
-import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { join, basename } from "node:path";
 import { districtAt, expand, readRegions } from "./regions.mjs";
 
@@ -10,8 +10,7 @@ export const STATUS = ["draft", "reviewed"];
 // How sure a snapshot's years are (date_precision): one value for both, or { "from": ..., "to": ... }.
 export const PRECISION = ["exact", "circa", "decade", "century"];
 // Why a snapshot begins or ends (begin_change / end_change), after China Historical GIS.
-// "era-edge" = cut only because an era folder ends there, not a real change.
-export const CHANGE = ["founding", "conquest", "treaty", "succession", "annexation", "independence", "collapse", "era-edge", "unknown"];
+export const CHANGE = ["founding", "conquest", "treaty", "succession", "annexation", "independence", "collapse", "unknown"];
 // A state under another (D7): drawn as its own state, with a strip of the overlord's colour.
 export const RELATION = ["vassal", "tributary"];
 const SHORT_NAME_MAX = 20; // map labels must stay short ("Gupta", not "Gupta Empire")
@@ -28,7 +27,7 @@ const QID_RE = /^Q[1-9][0-9]*$/;
 function readPolityDir(root, rel) {
   const dir = join(root, rel);
   return readdirSync(dir)
-    .filter((f) => f.endsWith(".json") && f !== "sources.json" && f !== "events.json")
+    .filter((f) => f.endsWith(".json"))
     .sort()
     .map((f) => {
       const file = join(rel, f);
@@ -40,65 +39,15 @@ function readPolityDir(root, rel) {
     });
 }
 
-// staging: also read data/staging/<era>/ folders (used while eras are drafted in parallel).
-//   true = every era folder; an array like ["e1","e2"] = only those.
-// A staged file with the same id as an existing polity adds its territories, capitals and overlords to it.
-// data/staging/eras.json gives each era's [from, to) window; staged years must stay inside it.
-export function loadData(root, { staging = false } = {}) {
-  const polities = readPolityDir(root, join("data", "polities"));
-  const sources = JSON.parse(readFileSync(join(root, "data", "sources.json"), "utf8"));
-  const events = JSON.parse(readFileSync(join(root, "data", "events.json"), "utf8"));
-  const regions = readRegions(JSON.parse(readFileSync(join(root, "data", "regions", "regions.topo.json"), "utf8")));
-  const stageRoot = join(root, "data", "staging");
-  if (staging && existsSync(stageRoot)) {
-    const erasFile = join(stageRoot, "eras.json");
-    const windows = existsSync(erasFile) ? JSON.parse(readFileSync(erasFile, "utf8")) : {};
-    const byId = new Map(polities.filter((p) => p.data).map((p) => [p.data.id, p]));
-    for (const era of readdirSync(stageRoot).sort()) {
-      const rel = join("data", "staging", era);
-      if (!statSync(join(root, rel)).isDirectory()) continue;
-      if (Array.isArray(staging) && !staging.includes(era)) continue;
-      for (const p of readPolityDir(root, rel)) {
-        if (windows[era]) p.eraWindow = windows[era];
-        const prev = p.data && byId.get(p.data.id);
-        if (p.data && windows[era]) checkEraWindow(p, windows[era]);
-        if (prev && prev.data) {
-          prev.data = {
-            ...prev.data,
-            capitals: [...(prev.data.capitals || []), ...(p.data.capitals || [])],
-            territories: [...(prev.data.territories || []), ...(p.data.territories || [])],
-          };
-          if (prev.data.overlords || p.data.overlords) {
-            prev.data.overlords = [...(prev.data.overlords || []), ...(p.data.overlords || [])];
-          }
-          prev.mergedFrom = [...(prev.mergedFrom || []), p.file];
-          prev.eraErrors = [...(prev.eraErrors || []), ...(p.eraErrors || [])];
-        } else {
-          polities.push(p);
-          if (p.data) byId.set(p.data.id, p);
-        }
-      }
-      const s = join(root, rel, "sources.json");
-      if (existsSync(s)) Object.assign(sources, JSON.parse(readFileSync(s, "utf8")));
-      const e = join(root, rel, "events.json");
-      if (existsSync(e)) events.push(...JSON.parse(readFileSync(e, "utf8")));
-    }
-  }
-  return { polities, sources, events, regions };
-}
-
-function checkEraWindow(p, [lo, hi]) {
-  const bad = [];
-  (p.data.territories || []).forEach((t, k) => {
-    if (t.from < lo || t.to > hi) bad.push(`${p.file} territory ${k} (${t.from}..${t.to}) is outside this era's window ${lo}..${hi}; cut it at the era edge`);
-  });
-  (p.data.capitals || []).forEach((c, k) => {
-    if (c.from < lo || c.to > hi) bad.push(`${p.file} capital ${k} (${c.from}..${c.to}) is outside this era's window ${lo}..${hi}`);
-  });
-  (Array.isArray(p.data.overlords) ? p.data.overlords : []).forEach((o, k) => {
-    if (o.from < lo || o.to > hi) bad.push(`${p.file} overlord ${k} (${o.from}..${o.to}) is outside this era's window ${lo}..${hi}; cut it at the era edge`);
-  });
-  p.eraErrors = bad;
+/** Reads everything under data/. A file that is not valid JSON keeps its place, with the parser's message. */
+export function loadData(root) {
+  const read = (...path) => JSON.parse(readFileSync(join(root, "data", ...path), "utf8"));
+  return {
+    polities: readPolityDir(root, join("data", "polities")),
+    sources: read("sources.json"),
+    events: read("events.json"),
+    regions: readRegions(read("regions", "regions.topo.json")),
+  };
 }
 
 const isInt = (n) => Number.isInteger(n);
@@ -185,15 +134,13 @@ export function validate({ polities, sources, events, regions: R }) {
   const spansById = new Map(); // id -> [[from, to], ...] of its territories
   const overlordLinks = []; // checked once every id is known
 
-  for (const { file, data: p, parseError, mergedFrom, eraErrors } of polities) {
-    if (parseError) { errors.push(`${file}: not valid JSON (${parseError})`); continue; }
-    if (eraErrors) errors.push(...eraErrors);
-    const where = mergedFrom ? `${file} (+ ${mergedFrom.join(", ")})` : file;
+  for (const { file: where, data: p, parseError } of polities) {
+    if (parseError) { errors.push(`${where}: not valid JSON (${parseError})`); continue; }
     if (!isStr(p.id) || !ID_RE.test(p.id)) errors.push(`${where}: "id" must be lowercase-with-dashes`);
     else {
       if (ids.has(p.id)) errors.push(`${where}: duplicate id "${p.id}"`);
       ids.add(p.id);
-      if (basename(file, ".json") !== p.id) errors.push(`${where}: file name must match id ("${p.id}.json")`);
+      if (basename(where, ".json") !== p.id) errors.push(`${where}: file name must match id ("${p.id}.json")`);
     }
     if (!isStr(p.name)) errors.push(`${where}: missing "name"`);
     if (!isStr(p.short_name)) errors.push(`${where}: missing "short_name" (the map label, e.g. "Gupta")`);
@@ -253,6 +200,8 @@ export function validate({ polities, sources, events, regions: R }) {
       if (!STATUS.includes(t.status)) errors.push(`${w}: "status" must be one of ${STATUS.join(", ")}`);
       if (!isStr(t.note)) warnings.push(`${w}: no "note"; say what this snapshot shows`);
       if (t.name != null && !isStr(t.name)) errors.push(`${w}: "name" (optional display name for this snapshot) must be text`);
+      if (t.short_name != null && !isStr(t.short_name)) errors.push(`${w}: "short_name" (optional map label for this snapshot) must be text`);
+      else if (t.short_name?.length > SHORT_NAME_MAX) warnings.push(`${w}: "short_name" is ${t.short_name.length} characters; map labels should be ${SHORT_NAME_MAX} or fewer`);
       if (t.method != null && !isStr(t.method)) errors.push(`${w}: "method" must be text, e.g. "drawn from located places"`);
       checkPrecision(t.date_precision, w, errors);
       for (const key of ["begin_change", "end_change"]) {
@@ -279,7 +228,7 @@ export function validate({ polities, sources, events, regions: R }) {
   }
 
   checkOverlaps(held, R, errors);
-  for (const { file, data: p, mergedFrom } of polities) if (p) checkCapitals(p, mergedFrom ? `${file} (+ ${mergedFrom.join(", ")})` : file, held, R, warnings);
+  for (const { file, data: p } of polities) if (p) checkCapitals(p, file, held, R, warnings);
 
   for (const { w, id, from, to } of overlordLinks) {
     if (!ids.has(id)) { errors.push(`${w}: unknown overlord "${id}"`); continue; }

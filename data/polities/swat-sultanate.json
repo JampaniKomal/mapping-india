@@ -1,0 +1,30 @@
+{
+  "id": "swat-sultanate",
+  "name": "Sultanate of Swat",
+  "short_name": "Swat",
+  "color": "#ff8a65",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sultanate_of_Swat",
+  "wikidata": "Q7125476",
+  "summary": "Dardic state in the Swat valley with its seat at Manglawar.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1221,
+      "to": 1515,
+      "date_precision": {
+        "from": "century",
+        "to": "decade"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Its own rulers, known from the 12th century, after the fall of the Ghurids and their successors. Ruled by the Jahangiri sultans until the Yusufzai Pashtuns took the valley between 1510 and 1518.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "swat dir"
+    }
+  ]
+}

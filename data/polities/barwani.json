@@ -1,0 +1,58 @@
+{
+  "id": "barwani",
+  "name": "Barwani State",
+  "short_name": "Barwani",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barwani_State",
+  "wikidata": "Q809652",
+  "summary": "Sisodia Rajput state south of the Narmada.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Barwani",
+      "coordinates": [74.9, 22.03],
+      "from": 1732,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1732,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "An old hill state that lost its best land to the Marathas but paid no tribute. Its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "barwani"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "faridkot",
+  "name": "Faridkot State",
+  "short_name": "Faridkot",
+  "color": "#9f7b45",
+  "wikipedia": "https://en.wikipedia.org/wiki/Faridkot_State",
+  "wikidata": "Q1396700",
+  "summary": "Small Sikh state in the south of the Punjab.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1809,
+      "to": 1858,
+      "note": "British protection from 1809.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Faridkot",
+      "coordinates": [74.76, 30.67],
+      "from": 1764,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1764,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded by Hamir Singh about 1763; held by Ranjit Singh from 1807 to 1809. Area in 1909: 642 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "faridkot"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "saffarid",
+  "name": "Saffarid Dynasty",
+  "short_name": "Saffarid",
+  "color": "#a0522d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saffarid_dynasty",
+  "wikidata": "Q45310",
+  "summary": "Dynasty of Sistan founded by the coppersmith Yaqub ibn al-Layth.",
+  "capitals": [
+    {
+      "name": "Zaranj",
+      "coordinates": [61.86, 30.96],
+      "from": 861,
+      "to": 912
+    }
+  ],
+  "territories": [
+    {
+      "from": 861,
+      "to": 870,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Yaqub ibn al-Layth takes over Sistan and its frontier town Bost.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bost sistan makran kharan-region"
+    },
+    {
+      "from": 870,
+      "to": 880,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Yaqub ends the Zunbils and takes Kabul and Bamiyan about 870. (Smith 1914 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan bamiyan-region zabulistan kandahar-region sistan herat-region makran kharan-region"
+    },
+    {
+      "from": 880,
+      "to": 900,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kabul is lost to the Shahis when its last Saffarid governor falls, about 880. Ghazni follows about 900.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gardez bamiyan-region zabulistan kandahar-region sistan herat-region makran kharan-region"
+    },
+    {
+      "from": 900,
+      "to": 912,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Reduced to Sistan and Bost after the Samanids take Khurasan. The Samanids end the state in 911-12; a later line returned to Sistan alone.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region sistan"
+    }
+  ]
+}

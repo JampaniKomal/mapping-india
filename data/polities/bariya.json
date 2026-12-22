@@ -1,0 +1,60 @@
+{
+  "id": "bariya",
+  "name": "Bariya State",
+  "short_name": "Bariya",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baria_State",
+  "wikidata": "Q2884562",
+  "summary": "Chauhan Rajput state of the hills east of Godhra.",
+  "overlords": [
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1730,
+      "to": 1948,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Held by another branch of the old rajas of Champaner. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bariya"
+    }
+  ]
+}

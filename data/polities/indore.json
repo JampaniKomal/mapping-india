@@ -1,0 +1,104 @@
+{
+  "id": "indore",
+  "name": "Indore State",
+  "short_name": "Indore",
+  "color": "#bf9a62",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indore_State",
+  "wikidata": "Q716890",
+  "summary": "The Holkar state, in several separate pieces.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1802,
+      "note": "One of the Peshwa's great generals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of Mandsaur, 6 January 1818. (Imperial Gazetteer vol. 13 on Indore)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Maheshwar",
+      "coordinates": [75.59, 22.18],
+      "from": 1761,
+      "to": 1818
+    },
+    {
+      "name": "Indore",
+      "coordinates": [75.86, 22.72],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1806,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Malhar Rao Holkar had been given Malwa land from 1731 on. After him Ahilya Bai ruled from Maheshwar until 1795. (Imperial Gazetteer vol. 13 on Indore)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "indore jaora bhanpura sironj khargone"
+    },
+    {
+      "from": 1806,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Jaswant Rao Holkar makes peace with the British in December 1805. Sironj and Tonk go to his general Amir Khan. (Imperial Gazetteer vol. 13 on Indore)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "indore jaora bhanpura khargone"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Beaten at Mehidpur in December 1817, the Holkars give up their lands south of the Narmada except Nimar, and Jaora (Imperial Gazetteer vol. 2 p.444). The state lies in several pieces; the main ones are drawn. Area in 1909: 9,500 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "indore bhanpura khargone"
+    }
+  ]
+}

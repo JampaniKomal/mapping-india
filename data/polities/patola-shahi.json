@@ -1,0 +1,63 @@
+{
+  "id": "patola-shahi",
+  "name": "Patola Shahis of Gilgit",
+  "short_name": "Patola Shahi",
+  "color": "#897cdc",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patola_Shahis",
+  "wikidata": "Q31821294",
+  "summary": "Kings of Gilgit and Baltistan (\"Bolor\").",
+  "overlords": [
+    {
+      "overlord": "tibetan-empire",
+      "relation": "vassal",
+      "from": 737,
+      "to": 747,
+      "note": "A Tibetan army took Little Bolor, the Gilgit country, in 737.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Gilgit",
+      "coordinates": [74.31, 35.92],
+      "from": 590,
+      "to": 747
+    }
+  ],
+  "territories": [
+    {
+      "from": 590,
+      "to": 721,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kings of Great and Little Bolor, known from inscriptions, manuscripts and Chinese records.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baltistan gilgit-region"
+    },
+    {
+      "from": 721,
+      "to": 747,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Baltistan passes to Tibet about 721. A Tang army under Gao Xianzhi took Gilgit from the Tibetan side in 747.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gilgit-region"
+    }
+  ]
+}

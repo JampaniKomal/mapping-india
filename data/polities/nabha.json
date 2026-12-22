@@ -1,0 +1,69 @@
+{
+  "id": "nabha",
+  "name": "Nabha State",
+  "short_name": "Nabha",
+  "color": "#e3bd86",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nabha_State",
+  "wikidata": "Q929357",
+  "summary": "One of the three Phulkian Sikh states of the Punjab.",
+  "overlords": [
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1785,
+      "to": 1803,
+      "note": "Paid tribute to Sindhia",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1809,
+      "to": 1858,
+      "note": "British protection from 1809.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nabha",
+      "coordinates": [76.15, 30.38],
+      "from": 1764,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1764,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded by Hamir Singh about 1763. Area in 1909: 928 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nabha"
+    }
+  ]
+}

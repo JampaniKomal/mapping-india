@@ -1,0 +1,291 @@
+{
+  "id": "jaipur",
+  "name": "Jaipur (Amber)",
+  "short_name": "Jaipur",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Amber",
+  "wikidata": "Q6124144",
+  "summary": "Kachwaha kingdom of Amber, whose rajas were among the first to join Akbar.",
+  "overlords": [
+    {
+      "overlord": "chahamana",
+      "relation": "vassal",
+      "from": 1128,
+      "to": 1192,
+      "note": "Tradition says the Kachhwahas settled here with Chahamana help.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1562,
+      "to": 1707,
+      "note": "Bharmal submitted to Akbar in 1562. (Imperial Gazetteer vol. 13)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1710,
+      "to": 1740,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 2 April 1818; an earlier alliance of 1803 was dissolved in 1805. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dausa",
+      "coordinates": [76.34, 26.89],
+      "from": 1128,
+      "to": 1152
+    },
+    {
+      "name": "Amber",
+      "coordinates": [75.85, 26.99],
+      "from": 1152,
+      "to": 1728
+    },
+    {
+      "name": "Jaipur",
+      "coordinates": [75.79, 26.92],
+      "from": 1728,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1128,
+      "to": 1152,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Kachhwahas of Dausa",
+      "short_name": "Amber",
+      "confidence": "low",
+      "note": "Dulha Rai, a Kachhwaha from Narwar or Gwalior, settles at Dausa. Tradition gives 1028 or about 1128; the later date is used. (Imperial Gazetteer vol. 13, Jaipur State)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dausa"
+    },
+    {
+      "from": 1152,
+      "to": 1398,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "name": "Kachhwahas of Amber",
+      "short_name": "Amber",
+      "confidence": "low",
+      "note": "Amber is taken from Mina chiefs about 1150 and made the capital. The later rulers of this small hill state lived in the shadow of Delhi. (Imperial Gazetteer vol. 13 on Jaipur State)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaipur dausa"
+    },
+    {
+      "from": 1398,
+      "to": 1503,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "unknown",
+      "short_name": "Amber",
+      "confidence": "low",
+      "note": "Grows a little after Delhi's collapse.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaipur bairat dausa"
+    },
+    {
+      "from": 1503,
+      "to": 1535,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "short_name": "Amber",
+      "confidence": "low",
+      "note": "Raja Prithviraj (1503-27) held the Kachwaha lands around Amber and the salt lake of Sambhar. Shekhawati, held by a younger branch since Rao Shekha (1445-88), is drawn with them.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhundhar -tonk -ranthambore sambhar"
+    },
+    {
+      "from": 1535,
+      "to": 1708,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "short_name": "Amber",
+      "confidence": "medium",
+      "note": "Maldeo of Marwar took Sambhar in the 1530s. Later rajas held great offices, but the home lands stayed much the same. The kingdom of Amber and the Shekhawat chiefs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dhundhar -tonk -ranthambore"
+    },
+    {
+      "from": 1708,
+      "to": 1729,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "short_name": "Amber",
+      "confidence": "medium",
+      "note": "Sambhar and its salt lake are taken from the Mughals and held jointly with Marwar. (Imperial Gazetteer vol. 22 on Sambhar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhundhar -tonk -ranthambore sambhar"
+    },
+    {
+      "from": 1729,
+      "to": 1740,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Sawai Jai Singh II's son Madho Singh receives Rampura in Malwa from his uncle, the Rana of Mewar. (Imperial Gazetteer vol. 8 on Bhanpura)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhundhar -tonk -ranthambore sambhar bhanpura"
+    },
+    {
+      "from": 1740,
+      "to": 1754,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Jai Singh II, the builder of Jaipur, spreads his power to Tonk and Narnaul in the last years of Mughal rule.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "narnaul dhundhar -ranthambore sambhar bhanpura"
+    },
+    {
+      "from": 1754,
+      "to": 1765,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "low",
+      "note": "Rampura and Bhanpura go to Holkar for his help in putting Madho Singh on the throne. (Imperial Gazetteer vol. 8 on Bhanpura)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "narnaul dhundhar -ranthambore sambhar"
+    },
+    {
+      "from": 1765,
+      "to": 1785,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The great fort of Ranthambore is handed over by its Mughal garrison.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "narnaul dhundhar sambhar"
+    },
+    {
+      "from": 1785,
+      "to": 1806,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Narnaul passes to Sindhia.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhundhar sambhar"
+    },
+    {
+      "from": 1806,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "Tonk, taken and retaken, is given by Holkar to his general Amir Khan. (Imperial Gazetteer vol. 23 on Tonk) Area in 1909: 15,579 square miles (Imperial Gazetteer vol. 4 p.94). Includes Shekhawati, whose chiefs were under Jaipur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhundhar -tonk sambhar"
+    }
+  ]
+}

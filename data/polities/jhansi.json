@@ -1,0 +1,47 @@
+{
+  "id": "jhansi",
+  "name": "Jhansi State",
+  "short_name": "Jhansi",
+  "color": "#9f7b45",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jhansi_State",
+  "wikidata": "Q11927544",
+  "summary": "Small Maratha state in Bundelkhand, remembered for its Rani, Lakshmibai.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1804,
+      "to": 1853,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jhansi",
+      "coordinates": [78.58, 25.46],
+      "from": 1804,
+      "to": 1853
+    }
+  ],
+  "territories": [
+    {
+      "from": 1804,
+      "to": 1853,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The Peshwa's governor signs a treaty with the British and becomes a ruler. Dalhousie annexes the state in 1853 when no son is left; the Rani holds it again from June 1857 to April 1858. (Imperial Gazetteer vol. 2 p.506)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhansi"
+    }
+  ]
+}

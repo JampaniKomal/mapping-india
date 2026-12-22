@@ -1,0 +1,168 @@
+{
+  "id": "garha-mandla",
+  "name": "Gond Kingdom of Garha-Mandla",
+  "short_name": "Garha-Mandla",
+  "color": "#c2185b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Garha_kingdom",
+  "wikidata": "Q31073471",
+  "summary": "Gond kingdom of the upper Narmada, best known for Rani Durgavati.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1567,
+      "to": 1707,
+      "note": "Akbar restored the family in return for ten forts. (Imperial Gazetteer vol. 17)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1742,
+      "to": 1781,
+      "note": "The Peshwa killed the king in 1742 and set a yearly tribute. (Imperial Gazetteer vol. 17 on Mandla)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Garha",
+      "coordinates": [79.93, 23.16],
+      "from": 1440,
+      "to": 1526
+    },
+    {
+      "name": "Singorgarh",
+      "coordinates": [79.73, 23.55],
+      "from": 1526,
+      "to": 1550
+    },
+    {
+      "name": "Chauragarh",
+      "coordinates": [78.93, 22.76],
+      "from": 1550,
+      "to": 1650
+    },
+    {
+      "name": "Ramnagar",
+      "coordinates": [80.52, 22.61],
+      "from": 1650,
+      "to": 1707
+    },
+    {
+      "name": "Mandla",
+      "coordinates": [80.38, 22.6],
+      "from": 1707,
+      "to": 1781
+    }
+  ],
+  "territories": [
+    {
+      "from": 1440,
+      "to": 1513,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Older by tradition; Kharji (1440-60) is the first ruler with rough dates.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jubbulpore narsinghpur mandla seoni"
+    },
+    {
+      "from": 1513,
+      "to": 1564,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sangram Shah extends the kingdom of the upper Narmada to fifty-two forts, by the family's own account.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhopal dahala -harda -betul"
+    },
+    {
+      "from": 1564,
+      "to": 1580,
+      "date_precision": {
+        "from": "exact",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Rani Durgavati died fighting Asaf Khan in 1564. The kingdom went on, without the forts of the north and west. (Imperial Gazetteer vol. 17)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dahala -saugor -damoh -harda -betul"
+    },
+    {
+      "from": 1580,
+      "to": 1700,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The new Gond kingdom of Deogarh took the south-west.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dahala -saugor -damoh -chhindwara -harda -betul"
+    },
+    {
+      "from": 1700,
+      "to": 1723,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Seoni was given to Bakht Buland of Deogarh about 1700 in return for help in a family war. Still ruling from Mandla, though much reduced since its great days.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jubbulpore katni narsinghpur mandla hoshangabad"
+    },
+    {
+      "from": 1723,
+      "to": 1781,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Hoshangabad is lost to Bhopal. The last king is deposed in 1781 by the Marathas of Saugor. (Imperial Gazetteer vol. 17 on Mandla)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jubbulpore katni narsinghpur mandla"
+    }
+  ]
+}

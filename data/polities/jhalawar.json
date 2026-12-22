@@ -1,0 +1,57 @@
+{
+  "id": "jhalawar",
+  "name": "Jhalawar State",
+  "short_name": "Jhalawar",
+  "color": "#e8cc8c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jhalawar_State",
+  "wikidata": "Q1261339",
+  "summary": "State cut out of Kota for the family of its minister Zalim Singh.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1838,
+      "to": 1858,
+      "note": "Treaty of 8 April 1838. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jhalrapatan",
+      "coordinates": [76.17, 24.54],
+      "from": 1838,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1838,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "Made by the British in April 1838. (Aitchison vol. 3) Area in 1909: 810 square miles (Imperial Gazetteer vol. 21 p.106).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jhalawar"
+    }
+  ]
+}

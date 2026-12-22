@@ -5,11 +5,9 @@
 //                       timeline, so moving through the years loads nothing more
 //   notes.json          the text about each border and its sources, loaded after the map has drawn
 //
-// Flags:
-//   --staging        also include every data/staging/<era>/ draft folder
-//   --era e1[,e2]    include only these staging folders
-//   --out <name>     write to site/data/<name>/ instead of atlas/, e.g. --out e3-draft;
-//                    open it with http://localhost:5175/?data=e3-draft
+// Flag:
+//   --out <name>     write to site/data/<name>/ instead of atlas/, e.g. --out try;
+//                    open it with http://localhost:5175/?data=try
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -18,7 +16,7 @@ import { quantize } from "topojson-client";
 import { topology } from "topojson-server";
 import { loadData, validate } from "./lib/validate.mjs";
 import { compress, expand, km2Of, outline } from "./lib/regions.mjs";
-import { labelPoint } from "./lib/label.mjs";
+import { labelPoint, sparePoints } from "./lib/label.mjs";
 
 const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
 
@@ -27,10 +25,17 @@ export function buildAtlas({ polities, events, sources, regions: R }) {
   const list = polities.map((p) => p).sort((a, b) => (a.data.id < b.data.id ? -1 : 1));
   const borders = list.flatMap(({ data: p }, state) => p.territories.map((t) => ({ state, t, set: expand(t.regions, R).set })));
   borders.sort((a, b) => a.t.from - b.t.from || a.state - b.state);
-  const labels = new Map(); // the same land often comes back; its label point is worked out once
-  const labelOf = (set) => {
-    const key = compress(set, R);
-    if (!labels.has(key)) labels.set(key, labelPoint(outline(set, R)));
+  const pieces = R.districts.map(({ i, km2 }) => ({ i, km2, geometry: outline([i], R) }));
+  const labels = new Map(); // the same land often comes back; its label points are worked out once
+  const last = new Map(); // where each state's name hung last
+  const labelOf = (state, set) => {
+    const key = `${state} ${compress(set, R)} ${last.get(state) ?? ""}`;
+    if (!labels.has(key)) {
+      const whole = outline(set, R), at = labelPoint(whole, last.get(state));
+      const also = km2Of(set, R) > 2e5 ? sparePoints(whole, at) : [];
+      labels.set(key, { at, ...(also.length ? { also } : {}) });
+    }
+    last.set(state, labels.get(key).at);
     return labels.get(key);
   };
   const atlas = {
@@ -41,7 +46,7 @@ export function buildAtlas({ polities, events, sources, regions: R }) {
       capitals: p.capitals.map((c) => pick(c, ["name", "coordinates", "from", "to"])),
       ...(p.overlords?.length ? { overlords: p.overlords.map((o) => pick(o, ["overlord", "relation", "from", "to"])) } : {}),
     })),
-    borders: borders.map(({ state, t, set }) => ({ state, ...pick(t, ["from", "to", "name", "confidence"]), km2: km2Of(set, R), at: labelOf(set), districts: set })),
+    borders: borders.map(({ state, t, set }) => ({ state, ...pick(t, ["from", "to", "name", "short_name", "confidence"]), km2: km2Of(set, R), ...labelOf(state, set), districts: set })),
     events: [...events].sort((a, b) => a.year - b.year),
   };
   const notes = {
@@ -60,14 +65,13 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const root = join(dirname(fileURLToPath(import.meta.url)), "..");
   const args = process.argv.slice(2);
   const opt = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
-  const staging = opt("--era")?.split(",") ?? args.includes("--staging");
   const out = opt("--out") ?? "atlas";
   if (!/^[\w-]+$/.test(out)) {
     console.error("--out needs a folder name: letters, digits, - and _");
     process.exit(1);
   }
   const t0 = performance.now();
-  const data = loadData(root, { staging });
+  const data = loadData(root);
   const { errors, warnings } = validate(data);
   for (const w of warnings) console.warn(`warning: ${w}`);
   if (errors.length) {

@@ -1,0 +1,55 @@
+{
+  "id": "maurya-chittor",
+  "name": "Mauryas of Chittor",
+  "short_name": "Maurya (Chittor)",
+  "color": "#9e8dc5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mori_Kingdom",
+  "wikidata": "Q6912102",
+  "summary": "Local kings of Chittor and Kota who used the Maurya name.",
+  "capitals": [
+    {
+      "name": "Chitrakuta (Chittor)",
+      "coordinates": [74.63, 24.88],
+      "from": 615,
+      "to": 734
+    }
+  ],
+  "territories": [
+    {
+      "from": 615,
+      "to": 734,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "An inscription of 713 at Chittor names four kings, the last of them Mana.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor bhilwara kota jhalawar mandsaur neemuch bhanpura"
+    },
+    {
+      "from": 734,
+      "to": 755,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "A Maurya king, Dhavala, is named in an inscription of 738 at Kansua near Kota.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kota jhalawar bhanpura"
+    }
+  ]
+}

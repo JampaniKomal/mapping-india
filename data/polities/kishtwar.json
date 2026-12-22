@@ -1,0 +1,46 @@
+{
+  "id": "kishtwar",
+  "name": "Kishtwar and Bhadarwah",
+  "short_name": "Kishtwar",
+  "color": "#7fb069",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kishtwar",
+  "wikidata": "Q3815660",
+  "summary": "Small hill state on the upper Chenab.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1620,
+      "to": 1752,
+      "note": "Conquered under Jahangir in 1620, then left to its rajas. Tributary of the Mughals.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kishtwar",
+      "coordinates": [75.77, 33.31],
+      "from": 1087,
+      "to": 1707
+    }
+  ],
+  "territories": [
+    {
+      "from": 1087,
+      "to": 1821,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "First named when its ruler Uttamaraja came to the court of Kalasha of Kashmir (1063-1089) with other hill chiefs. Known mostly from local tradition after that; Bhadarwah is drawn with it. Gulab Singh of Jammu took it about 1821.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kishtwar bhadarwah"
+    }
+  ]
+}

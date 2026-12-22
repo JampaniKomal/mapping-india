@@ -1,0 +1,74 @@
+{
+  "id": "bana",
+  "name": "Banas",
+  "short_name": "Bana",
+  "color": "#eea0b7",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bana_kingdom",
+  "wikidata": "Q4853745",
+  "summary": "Old family of chiefs on the border of the Tamil, Telugu and Kannada countries.",
+  "overlords": [
+    {
+      "overlord": "pallava",
+      "relation": "vassal",
+      "from": 700,
+      "to": 874,
+      "note": "Feudatories of the Pallavas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 880,
+      "to": 910,
+      "note": "Krishna II led them as his feudatories against the Cholas.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Avani",
+      "coordinates": [78.33, 13.1],
+      "from": 874,
+      "to": 915
+    }
+  ],
+  "territories": [
+    {
+      "from": 700,
+      "to": 874,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Perumbanappadi, the great Bana country, west of Kanchi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "madanapalle chittoor"
+    },
+    {
+      "from": 874,
+      "to": 915,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kolar gained from the Gangas. Parantaka I of the Cholas ended the state between 909 and 921.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "madanapalle chittoor kolar"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "ramnad",
+  "name": "Kingdom of Ramnad",
+  "short_name": "Ramnad",
+  "color": "#cb997e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Ramnad",
+  "wikidata": "Q7289758",
+  "summary": "Kingdom of the Sethupatis, keepers of the crossing to Rameswaram.",
+  "overlords": [
+    {
+      "overlord": "madurai-nayak",
+      "relation": "vassal",
+      "from": 1604,
+      "to": 1730,
+      "note": "Set up by Madurai. Kilavan Sethupati acted alone in the late 1600s and was independent by 1707.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "carnatic",
+      "relation": "tributary",
+      "from": 1781,
+      "to": 1795,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ramnad",
+      "coordinates": [78.84, 9.36],
+      "from": 1604,
+      "to": 1772
+    },
+    {
+      "name": "Ramanathapuram",
+      "coordinates": [78.83, 9.37],
+      "from": 1781,
+      "to": 1795
+    }
+  ],
+  "territories": [
+    {
+      "from": 1604,
+      "to": 1680,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The Nayak of Madurai made Sadaika Tevar the first Sethupati about 1604-05.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pudukkottai sivaganga ramnad"
+    },
+    {
+      "from": 1680,
+      "to": 1730,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Kilavan Sethupati gave Pudukkottai to his brother-in-law about 1680. Independent in fact from the Nayaks of Madurai since about 1700.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sivaganga ramnad"
+    },
+    {
+      "from": 1730,
+      "to": 1772,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sivaganga separates after a war over the throne.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ramnad"
+    },
+    {
+      "from": 1781,
+      "to": 1795,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Restored after nine years. The Company deposes the ruler in 1795; his family stays on as landlords.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ramnad"
+    }
+  ]
+}

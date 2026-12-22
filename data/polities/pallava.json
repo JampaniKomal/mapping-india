@@ -1,0 +1,196 @@
+{
+  "id": "pallava",
+  "name": "Pallava Dynasty",
+  "short_name": "Pallava",
+  "color": "#283593",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pallava_dynasty",
+  "wikidata": "Q466803",
+  "summary": "Dynasty of Kanchipuram; builders of Mamallapuram.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "tributary",
+      "from": 803,
+      "to": 814,
+      "note": "Govinda III took tribute from Dantivarman of Kanchi.",
+      "sources": [
+        "smith1914",
+        "schwartzberg1978"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kanchipuram",
+      "coordinates": [79.7, 12.83],
+      "from": 275,
+      "to": 897
+    }
+  ],
+  "territories": [
+    {
+      "from": 275,
+      "to": 325,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Tondaimandalam around Kanchi, beside the Ikshvakus of the lower Krishna. (Smith 1914 p.462, 471-474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore venkatagiri chandragiri chittoor tondaimandalam"
+    },
+    {
+      "from": 325,
+      "to": 350,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "After the Ikshvakus: to the Krishna, including Amaravati. (Smith 1914 p.462, 471-474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "guntur-region nellore-region cumbum chandragiri chittoor tondaimandalam"
+    },
+    {
+      "from": 350,
+      "to": 440,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The northern limit is not known in these years. Smith 1914 warns there was no Pallava country with fixed limits. (Smith 1914 p.462, 471-474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "guntur ongole nellore-region chandragiri chittoor tondaimandalam"
+    },
+    {
+      "from": 440,
+      "to": 575,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Simhavarman II recovers land towards the Krishna mouth for a time; in the Kalabhra years Pallava rule may have shrunk to around Kanchi. (Smith 1914 p.462, 471-474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region chandragiri chittoor tondaimandalam"
+    },
+    {
+      "from": 575,
+      "to": 616,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Simhavishnu takes the Kaveri delta; Mahendravarman I. (Smith 1914 p.462, 471-474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region chandragiri chittoor tondaimandalam nadu-naadu cholamandalam"
+    },
+    {
+      "from": 616,
+      "to": 700,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "The Pallavas hold the north Tamil plain and the Kaveri delta and fight the Chalukyas: Narasimhavarman I takes Vatapi in 642, and Kanchi is lost for a time in 674. (Smith 1914 p.462, 471-474; Oxford History 1923 p.200)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "oxford1923"
+      ],
+      "status": "draft",
+      "regions": "nellore venkatagiri chandragiri chittoor tondaimandalam nadu-naadu cholamandalam"
+    },
+    {
+      "from": 700,
+      "to": 800,
+      "date_precision": "decade",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nandivarman II, chosen king about 731, loses Kanchi to the Chalukyas for a short time about 740. (Smith 1914 p.474; Imperial Gazetteer vol. 2 p.329)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "oxford1923",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore venkatagiri chandragiri tondaimandalam nadu-naadu cholamandalam -thanjavur -pudukkottai"
+    },
+    {
+      "from": 800,
+      "to": 848,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Kaveri delta lost to the Pandyas. (Smith 1914 p.475)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore venkatagiri chandragiri tondaimandalam nadu-naadu ariyalur"
+    },
+    {
+      "from": 848,
+      "to": 880,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nandivarman III beats the Pandyas at Tellaru, dated between 830 and 850, and recovers the coast. Nellore goes to Vengi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "venkatagiri chandragiri tondaimandalam nadu-naadu ariyalur puhar tranquebar karaikal nagapattinam"
+    },
+    {
+      "from": 880,
+      "to": 897,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Aparajita wins at Tiruppurambiyam with Chola help, then is overthrown by Aditya I. Some branches used the name later. (Smith 1914 p.475; Oxford History 1923 p.210)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "venkatagiri chandragiri tondaimandalam nadu-naadu"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "oman",
+  "name": "Oman (Gwadar)",
+  "short_name": "Oman",
+  "color": "#4aa3a2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Omani_Empire",
+  "wikidata": "Q22684779",
+  "summary": "The port of Gwadar on the Makran coast, a possession of the Sultans of Muscat.",
+  "capitals": [
+    {
+      "name": "Gwadar",
+      "coordinates": [62.33, 25.12],
+      "from": 1784,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1784,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The khan of Kalat let a fugitive prince of Muscat have Gwadar; he became sultan and kept it. Only this possession is drawn. It stayed Omani until 1958.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gwadar"
+    }
+  ]
+}

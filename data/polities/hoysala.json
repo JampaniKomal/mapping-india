@@ -1,0 +1,252 @@
+{
+  "id": "hoysala",
+  "name": "Hoysala Dynasty",
+  "short_name": "Hoysala",
+  "color": "#d4ac0d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hoysala_Kingdom",
+  "wikidata": "Q466581",
+  "summary": "Kings of southern Karnataka, ruling from Dorasamudra (Halebidu).",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1026,
+      "to": 1157,
+      "note": "A feudatory family until the empire broke up. (Imperial Gazetteer vol. 2 p.337)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "tributary",
+      "from": 1311,
+      "to": 1318,
+      "note": "Ballala III paid tribute after Malik Kafur's attack, and stopped about 1318. (Imperial Gazetteer vol. 2 p.343)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Belur",
+      "coordinates": [75.86, 13.16],
+      "from": 1048,
+      "to": 1062
+    },
+    {
+      "name": "Dorasamudra (Halebidu)",
+      "coordinates": [75.99, 13.21],
+      "from": 1062,
+      "to": 1327
+    },
+    {
+      "name": "Tiruvannamalai",
+      "coordinates": [79.07, 12.23],
+      "from": 1327,
+      "to": 1343
+    }
+  ],
+  "territories": [
+    {
+      "from": 1006,
+      "to": 1026,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Hoysala chiefs",
+      "confidence": "low",
+      "note": "Hill chiefs; a Chola inscription of 1006 already records a fight with them.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "halebidu"
+    },
+    {
+      "from": 1026,
+      "to": 1117,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A small feudatory state in the western Ghats, at Sosevur, Belur and then Dorasamudra. (Imperial Gazetteer vol. 2 p.337)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "halebidu chikmagalur"
+    },
+    {
+      "from": 1117,
+      "to": 1177,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Vishnuvardhana takes Talakad and the Mysore plateau from the Cholas. He also raided Nolambavadi and Banavasi, but stayed under the Chalukyas. (Imperial Gazetteer vol. 2 p.338; Smith 1914 p.433)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hoysala-nad gangavadi nilgiri"
+    },
+    {
+      "from": 1177,
+      "to": 1192,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ballala II takes the fort of Uchchangi and Nolambavadi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda harpanahalli nolambavadi hoysala-nad gangavadi nilgiri"
+    },
+    {
+      "from": 1192,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ballala II takes royal titles and the land up to the Krishna after beating the Seunas in 1191. (Imperial Gazetteer vol. 2 p.339; Smith 1914 p.434)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar gadag badami raichur-doab adoni gooty penukonda bellary-region nolambavadi hoysala-nad gangavadi nilgiri"
+    },
+    {
+      "from": 1216,
+      "to": 1231,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The land north of the Tungabhadra lost to the Seunas. (Imperial Gazetteer vol. 2 p.341)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda bellary-region nolambavadi hoysala-nad gangavadi nilgiri"
+    },
+    {
+      "from": 1231,
+      "to": 1258,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Narasimha II and Someshvara step in to support the Cholas and hold land on the Kaveri, with a second seat at Kannanur near Srirangam. (Imperial Gazetteer vol. 2 p.341-342; Smith 1914 p.434)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda bellary-region nolambavadi hoysala-nad gangavadi kongu -erode -coimbatore -dharapuram uraiyur"
+    },
+    {
+      "from": 1258,
+      "to": 1296,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Kaveri lands lost to the Pandyas. The kingdom was divided between two brothers from 1254 to 1292.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda madanapalle bellary-region nolambavadi hoysala-nad gangavadi dharmapuri krishnagiri nilgiri"
+    },
+    {
+      "from": 1296,
+      "to": 1313,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Ballala III takes the Banavasi country while the Seunas are weakened. Ballala III's kingdom. His capital was plundered early in 1311. (Imperial Gazetteer vol. 2 p.343, 363)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "penukonda madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 1313,
+      "to": 1323,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The northern edge goes to Kampili.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda madanapalle nolambavadi banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 1323,
+      "to": 1336,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Ballala III moves into the Tamil uplands as the Pandyas fall. The old capital is destroyed in 1327 and he rules from Tiruvannamalai. (Imperial Gazetteer vol. 2 p.343)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda madanapalle nolambavadi banavasi-region hoysala-nad gangavadi tiruvannamalai kongu -nilgiri"
+    },
+    {
+      "from": 1336,
+      "to": 1343,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The north passes to the founders of Vijayanagara. Ballala III is killed fighting the sultan of Madurai about 1343; a son is named until 1346.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "madanapalle sira tumkur banavasi-region hoysala-nad gangavadi tiruvannamalai kongu -nilgiri"
+    }
+  ]
+}

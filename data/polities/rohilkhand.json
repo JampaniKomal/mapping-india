@@ -1,0 +1,94 @@
+{
+  "id": "rohilkhand",
+  "name": "Rohilkhand (the Rohillas)",
+  "short_name": "Rohilkhand",
+  "color": "#8fa65a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Rohilkhand",
+  "wikidata": "Q81893195",
+  "summary": "State of the Rohillas, Afghan settlers of the plains north-east of Delhi.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1721,
+      "to": 1748,
+      "note": "Its chief received the title of nawab from the emperor in 1737.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Aonla",
+      "coordinates": [79.17, 28.28],
+      "from": 1721,
+      "to": 1774
+    }
+  ],
+  "territories": [
+    {
+      "from": 1721,
+      "to": 1742,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ali Muhammad Khan, a Rohilla soldier, builds up a state around Budaun and Bareilly. (Imperial Gazetteer vol. 2 p.407)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bareilly budaun"
+    },
+    {
+      "from": 1742,
+      "to": 1748,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Most of the old province of Katehar is his; it now takes the name Rohilkhand. The emperor marches against him in 1745. (Imperial Gazetteer vol. 2 p.409)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohilkhand -bijnor"
+    },
+    {
+      "from": 1748,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The Rohillas win Bijnor. (Imperial Gazetteer vol. 8 on Bijnor)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "rohilkhand"
+    },
+    {
+      "from": 1757,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Najib-ud-Daula, another Rohilla chief, holds Bijnor for himself. Awadh, with British troops, conquers Rohilkhand in 1774. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohilkhand -bijnor"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ayudha",
+  "name": "Ayudha Kings of Kannauj",
+  "short_name": "Ayudha",
+  "color": "#9ba7ed",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ayudha_dynasty",
+  "wikidata": "Q104878269",
+  "summary": "Three kings of Kannauj over whom the great powers of the time fought.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 785,
+      "to": 790,
+      "note": "Vatsaraja made the king of Kannauj his dependant for a short time.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "pala",
+      "relation": "vassal",
+      "from": 791,
+      "to": 816,
+      "note": "Dharmapala deposed Indrayudha and set up Chakrayudha.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kannauj",
+      "coordinates": [79.92, 27.05],
+      "from": 770,
+      "to": 816
+    }
+  ],
+  "territories": [
+    {
+      "from": 770,
+      "to": 816,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Vajrayudha, Indrayudha (reigning in 783) and Chakrayudha, who lost the city to Nagabhata II. (Oxford History 1923 p.182-185; Smith 1914 p.378)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "smith1914",
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    }
+  ]
+}

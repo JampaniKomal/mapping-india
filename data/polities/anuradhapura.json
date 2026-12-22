@@ -1,0 +1,54 @@
+{
+  "id": "anuradhapura",
+  "name": "Anuradhapura Kingdom",
+  "short_name": "Anuradhapura",
+  "color": "#6e2c00",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anuradhapura_kingdom",
+  "wikidata": "Q1965597",
+  "summary": "Sinhala kingdom of Sri Lanka.",
+  "capitals": [
+    {
+      "name": "Anuradhapura",
+      "coordinates": [80.4, 8.31],
+      "from": 1,
+      "to": 993
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 993,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sri Lanka. Ruhuna in the south often had princes of its own. (Smith 1914 p.287, 452) Pandya and Chola armies raided it in the 9th and 10th centuries; kings also lived at Polonnaruwa. (Imperial Gazetteer vol. 2 p.331-332)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 993,
+      "to": 1017,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The north is a Chola province. Mahinda V holds out in Ruhuna. (Smith 1914 p.465) Mahinda V rules from Rohana after the Cholas take the north; they capture him in 1017.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "maya-rata kandy-region ruhuna"
+    }
+  ]
+}

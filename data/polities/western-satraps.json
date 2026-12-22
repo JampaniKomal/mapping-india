@@ -1,0 +1,140 @@
+{
+  "id": "western-satraps",
+  "name": "Western Satraps",
+  "short_name": "Western Satraps",
+  "color": "#e67e22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Western_Satraps",
+  "wikidata": "Q2086608",
+  "summary": "Saka rulers (Kshatrapas) of Gujarat and Malwa for nearly four centuries.",
+  "capitals": [
+    {
+      "name": "Bharukaccha (Bharuch)",
+      "coordinates": [72.98, 21.7],
+      "from": 35,
+      "to": 124
+    },
+    {
+      "name": "Ujjayini (Ujjain)",
+      "coordinates": [75.78, 23.18],
+      "from": 130,
+      "to": 401
+    }
+  ],
+  "territories": [
+    {
+      "from": 35,
+      "to": 124,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Western Satraps (Kshaharatas)",
+      "confidence": "medium",
+      "note": "Kshaharatas under Nahapana: Gujarat, Saurashtra, western Malwa, north Konkan, Nashik and Pune. Smith 1914 places the Kshaharata capital at Nasik. (Smith 1914 p.209-211, 291-292)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vagad kutch kathiawar north-gujarat central-gujarat rewa-kantha lata malwa -rajgarh -narsinghgarh barwani dhulia nandurbar baglan nasik junnar sangamner poona north-konkan mahad"
+    },
+    {
+      "from": 124,
+      "to": 130,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nahapana's lands lost to the Satavahanas; Chashtana, founder of the next line, is recorded in Kutch by 130.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch"
+    },
+    {
+      "from": 130,
+      "to": 150,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Western Satraps (Kardamakas)",
+      "confidence": "medium",
+      "note": "Chashtana and Rudradaman win back Gujarat, Saurashtra and Malwa. Smith 1914 has Chashtana at Ujjain c. 80-110. (Smith 1914 p.209-211, 291-292)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "badin thar jalor bhinmal sirohi udaipur vagad kutch kathiawar north-gujarat central-gujarat rewa-kantha lata malwa"
+    },
+    {
+      "from": 150,
+      "to": 170,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Western Satraps (Kardamakas)",
+      "confidence": "medium",
+      "note": "Rudradaman I's Junagadh inscription claims Malwa, Anupa (Nimar), Saurashtra, Kutch, Sindhu-Sauvira and Aparanta (north Konkan). (Smith 1914 p.209-211, 291-292)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-sind -sehwan -nawabshah jalor bhinmal sirohi udaipur vagad kutch kathiawar north-gujarat central-gujarat rewa-kantha lata malwa nimar north-konkan"
+    },
+    {
+      "from": 170,
+      "to": 304,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Western Satraps (Kardamakas)",
+      "confidence": "medium",
+      "note": "North Konkan lost again to the Satavahanas; Gujarat, Malwa and lower Sindh held. (Smith 1914 p.209-211, 291-292)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-sind -sehwan -mansura -nawabshah jalor bhinmal sirohi udaipur vagad kutch kathiawar north-gujarat central-gujarat rewa-kantha broach malwa barwani"
+    },
+    {
+      "from": 304,
+      "to": 350,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A new line of satraps after 304; Sindh is no longer theirs. (Smith 1914 p.209-211, 291-292)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirohi udaipur vagad kutch kathiawar north-gujarat central-gujarat rewa-kantha broach malwa"
+    },
+    {
+      "from": 350,
+      "to": 401,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Shrinking to Gujarat, Saurashtra and western Malwa until the Gupta conquest. The last dated record of the satraps is from 388 (Smith). (Smith 1914 p.209-211, 291-292)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banswara kutch kathiawar north-gujarat central-gujarat rewa-kantha broach ujjain indore dewas dhar ratlam jaora jhabua ali-rajpur"
+    }
+  ]
+}

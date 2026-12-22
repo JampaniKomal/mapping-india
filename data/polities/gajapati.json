@@ -1,0 +1,217 @@
+{
+  "id": "gajapati",
+  "name": "Gajapati Empire",
+  "short_name": "Gajapati",
+  "color": "#d35400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gajapati_Empire",
+  "wikidata": "Q79655",
+  "summary": "Empire of Orissa founded by Kapilendra Deva in 1434.",
+  "capitals": [
+    {
+      "name": "Cuttack (Kataka)",
+      "coordinates": [85.88, 20.47],
+      "from": 1434,
+      "to": 1568
+    }
+  ],
+  "territories": [
+    {
+      "from": 1434,
+      "to": 1448,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kapilendra takes the throne of the last Ganga king. (Imperial Gazetteer vol. 19 Orissa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1448,
+      "to": 1454,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rajahmundry taken from the Reddis by 1448.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1454,
+      "to": 1463,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kondavidu and the Guntur country taken from Vijayanagara in 1453-54. Kapilendra's son beat the Bahmanis at Devarakonda in 1458.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi guntur-region utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1463,
+      "to": 1470,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Udayagiri and Chandragiri taken between 1460 and 1463. An army went as far as Tiruchirappalli in 1464; that was a raid and is not drawn.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi guntur-region nellore-region chandragiri pulicat utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1470,
+      "to": 1484,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kapilendra's sons fight over the throne, and the Bahmanis take the Godavari and Krishna country. Rajahmundry may have been back by 1477. (Imperial Gazetteer vol. 2 p.346; vol. 21 Rajahmundry)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1484,
+      "to": 1489,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Purushottama Deva has recovered the coast as far as the Guntur country by 1484.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi guntur-region utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1489,
+      "to": 1513,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Saluva Narasimha of Vijayanagara, taken prisoner, gives up Udayagiri for his freedom.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi guntur-region nellore udayagiri utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1513,
+      "to": 1515,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Krishnadevaraya takes Udayagiri after a long siege. (Sewell ch.9; Imperial Gazetteer vol. 2 p.346)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1900",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi guntur-region utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1515,
+      "to": 1531,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kondavidu lost in 1515. Krishnadevaraya went on to Rajahmundry and gave it back in the peace. (Sewell note 207; Imperial Gazetteer vol. 21 Rajahmundry) Prataparudra held the coast from the Hooghly to the Godavari after losing the south to Vijayanagara.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1900",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1531,
+      "to": 1541,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Golconda took Kondapalli and Ellore in 1531.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga rajahmundry pithapuram yanam utkala orissa-hills rayagada ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1541,
+      "to": 1568,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Bhoi dynasty, then Mukunda Deva",
+      "confidence": "medium",
+      "note": "The minister Govinda Vidyadhara took the throne in 1541. Mukunda Deva, the last king, followed in 1560. (Imperial Gazetteer vol. 19)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kalinga rajahmundry pithapuram yanam utkala orissa-hills ghumsur midnapore tamluk"
+    },
+    {
+      "from": 1568,
+      "to": 1572,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Southern governors",
+      "confidence": "low",
+      "note": "Bengal took the centre in 1568. The coast south of Chilika was held by local lords until Golconda took it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga -ganjam rajahmundry pithapuram yanam"
+    }
+  ]
+}

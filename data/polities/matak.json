@@ -1,0 +1,45 @@
+{
+  "id": "matak",
+  "name": "Matak kingdom",
+  "short_name": "Matak",
+  "color": "#d4a5a5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matak_rajya",
+  "wikidata": "Q111940190",
+  "summary": "State of the Moamoria leaders in the far east of Assam.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1826,
+      "to": 1839,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bengmara (Tinsukia)",
+      "coordinates": [95.36, 27.49],
+      "from": 1805,
+      "to": 1839
+    }
+  ],
+  "territories": [
+    {
+      "from": 1805,
+      "to": 1839,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Recognised by the Ahom court in 1805; annexed by the British in 1839.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dibrugarh"
+    }
+  ]
+}

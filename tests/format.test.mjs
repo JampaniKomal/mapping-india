@@ -57,9 +57,9 @@ test("formatting twice changes nothing, and values survive", () => {
 });
 
 test("file kinds", () => {
-  assert.equal(kindOf("data/staging/e0/gupta.json"), "polity");
+  assert.equal(kindOf("data/polities/gupta.json"), "polity");
   assert.equal(kindOf("data\\polities\\gupta.json"), "polity");
-  assert.equal(kindOf("data/staging/e0/events.json"), "events");
+  assert.equal(kindOf("data/events.json"), "events");
   assert.equal(kindOf("data/sources.json"), "sources");
-  assert.equal(kindOf("data/staging/eras.json"), "other");
+  assert.equal(kindOf("data/basemap/land.geojson"), "other");
 });

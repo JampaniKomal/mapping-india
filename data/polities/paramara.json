@@ -1,0 +1,249 @@
+{
+  "id": "paramara",
+  "name": "Paramara Dynasty",
+  "short_name": "Paramara",
+  "color": "#c8741d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paramara_dynasty",
+  "wikidata": "Q7135130",
+  "summary": "Kings of Malwa, ruling from Dhara; Bhoja is the best known.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 925,
+      "to": 972,
+      "note": "The early kings served the Rashtrakutas of the Deccan.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1055,
+      "to": 1068,
+      "note": "Jayasimha gained the throne with Western Chalukya help.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dhara",
+      "coordinates": [75.3, 22.6],
+      "from": 950,
+      "to": 1136
+    },
+    {
+      "name": "Dhara (Dhar)",
+      "coordinates": [75.3, 22.6],
+      "from": 1143,
+      "to": 1150
+    },
+    {
+      "name": "Dhara (Dhar)",
+      "coordinates": [75.3, 22.6],
+      "from": 1190,
+      "to": 1300
+    },
+    {
+      "name": "Mandu",
+      "coordinates": [75.4, 22.35],
+      "from": 1300,
+      "to": 1305
+    }
+  ],
+  "territories": [
+    {
+      "from": 925,
+      "to": 950,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "First chiefs in south-west Malwa under the Rashtrakutas. Family lists start with Upendra in the early 9th century. (Smith 1914 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "indore dhar jhabua ali-rajpur"
+    },
+    {
+      "from": 950,
+      "to": 973,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Siyaka II takes over Malwa. His first plates, of 949, were found in Gujarat and show him as a Rashtrakuta vassal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vagad hadoti champaner dohad bariya lunawada malwa bhopal-region"
+    },
+    {
+      "from": 973,
+      "to": 985,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Siyaka sacks Manyakheta in 972 and is no longer a vassal. The Narmada valley comes to Malwa when the Rashtrakutas fall. (Schwartzberg 1978 p.189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vagad hadoti champaner dohad bariya lunawada malwa bhopal-region nimar hoshangabad harda"
+    },
+    {
+      "from": 985,
+      "to": 1018,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Munja takes southern Marwar and divides it among princes of the family. Tailapa II kills him about 995. (Smith 1914 p.395) Sindhuraja and, from about 1010, Bhoja; Smith puts Bhoja's accession in 1018.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal sirohi vagad hadoti champaner dohad bariya lunawada malwa bhopal-region nimar hoshangabad harda"
+    },
+    {
+      "from": 1018,
+      "to": 1055,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Bhoja's kingdom. He also held south Gujarat and the north Konkan for a few years around 1020. (Smith 1914 p.395-396)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor vagad hadoti champaner dohad rewa-kantha -rajpipla malwa bhopal-region nimar guna chanderi hoshangabad harda"
+    },
+    {
+      "from": 1055,
+      "to": 1136,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Bhoja died as Gujarat and Tripuri attacked. Udayaditya (from about 1070) and his sons restored the kingdom. (Smith 1914 p.396)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor vagad hadoti dohad malwa bhopal-region nimar guna hoshangabad harda"
+    },
+    {
+      "from": 1136,
+      "to": 1143,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Jayasimha Siddharaja of Gujarat annexes Malwa; Paramara princes keep the east and the Narmada valley.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhopal-region nimar guna hoshangabad harda"
+    },
+    {
+      "from": 1143,
+      "to": 1150,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Jayavarman regains Dhara when Siddharaja dies, but a rival, Ballala, soon takes Malwa.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "partabgarh hadoti malwa bhopal-region nimar guna hoshangabad harda"
+    },
+    {
+      "from": 1150,
+      "to": 1190,
+      "date_precision": "decade",
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "name": "Paramaras of the Narmada valley",
+      "confidence": "low",
+      "note": "Malwa is a province of Gujarat under Kumarapala. Princes of the family rule along the Narmada near Bhopal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhopal sehore raisen nimar hoshangabad harda"
+    },
+    {
+      "from": 1190,
+      "to": 1283,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Vindhyavarman regains Malwa by about 1192. An inscription of 1257 at Atru shows rule in Hadoti. Iltutmish sacked Bhilsa and Ujjain in 1234-35.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "partabgarh hadoti -bundi malwa bhopal-region nimar -burhanpur guna chanderi hoshangabad harda"
+    },
+    {
+      "from": 1283,
+      "to": 1305,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The kingdom is weak and divided between king and minister; Hammira of Ranthambore takes its north-west. The last king, Mahalakadeva, shared power with his minister Goga; both died fighting Delhi's army in 1305. (Imperial Gazetteer vol. 17 Mandu)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi"
+    },
+    {
+      "from": 1305,
+      "to": 1311,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A Paramara was still recognised at Udaipur near Bhilsa in 1310.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhilsa"
+    }
+  ]
+}

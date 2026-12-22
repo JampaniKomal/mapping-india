@@ -1,0 +1,212 @@
+{
+  "id": "kakatiya",
+  "name": "Kakatiya Dynasty",
+  "short_name": "Kakatiya",
+  "color": "#b03a78",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kakatiya_dynasty",
+  "wikidata": "Q2086556",
+  "summary": "Kings of the Telugu country, ruling from Warangal.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 890,
+      "to": 973,
+      "note": "Military chiefs of the Rashtrakutas; some records link them to Vengi.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1163,
+      "note": "Went over to Tailapa II after 973. Feudatories of Kalyani until Rudradeva's reign. (Imperial Gazetteer vol. 2 p.340)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "seuna",
+      "relation": "vassal",
+      "from": 1199,
+      "to": 1240,
+      "note": "Jaitugi released the captive Ganapati and set him on the throne; later inscriptions drop the overlord.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "tributary",
+      "from": 1310,
+      "to": 1320,
+      "note": "Paid tribute, with breaks, after Malik Kafur's siege of 1309-10. (Imperial Gazetteer vol. 2 p.363)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Anumakonda (Hanamkonda)",
+      "coordinates": [79.57, 18],
+      "from": 1000,
+      "to": 1195
+    },
+    {
+      "name": "Orugallu (Warangal)",
+      "coordinates": [79.6, 17.95],
+      "from": 1195,
+      "to": 1323
+    }
+  ],
+  "territories": [
+    {
+      "from": 890,
+      "to": 1117,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Early chiefs named in copper plates of the 9th and 10th centuries. Their first seat is not certain. A small feudatory state around Anumakonda.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "warangal"
+    },
+    {
+      "from": 1117,
+      "to": 1157,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Prola II adds land to the north, still under the Chalukyas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "elgandal warangal"
+    },
+    {
+      "from": 1157,
+      "to": 1195,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rudradeva (Prataparudra I) stops naming an overlord; his Hanamkonda inscription is dated 1163. (Haig, Historic Landmarks of the Deccan p.65-66)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -asifabad -khammam -bhadrachalam kurnool"
+    },
+    {
+      "from": 1195,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Orugallu (Warangal) becomes the capital. The Krishna valley is taken from the Velanati chiefs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -asifabad palnad kurnool cumbum"
+    },
+    {
+      "from": 1216,
+      "to": 1240,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ganapati (1199-1262) takes the Krishna delta and the Velanati country, and the land towards Nellore. Local chiefs hold the Godavari delta. (Imperial Gazetteer vol. 2 p.340-341)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana ellore masulipatam bezwada guntur-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    },
+    {
+      "from": 1240,
+      "to": 1262,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "The Godavari delta added in the 1230s, by about 1240. Ganapati marries his daughter Rudrama to a Chalukya prince of the delta.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana vengi guntur-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    },
+    {
+      "from": 1262,
+      "to": 1278,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Rudrama Devi's early reign. No Kakatiya record is known from Vengi in these years: local chiefs ruled there, and the Eastern Ganga king invaded about 1274.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana guntur-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    },
+    {
+      "from": 1278,
+      "to": 1291,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Vengi regained by about 1278. The chief Ambadeva, in revolt from 1273, holds the Cuddapah country on his own.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana vengi guntur-region kurnool cumbum adoni gooty"
+    },
+    {
+      "from": 1291,
+      "to": 1323,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Prataparudra defeats Ambadeva and retakes Nellore. Haig has Kakatiya rule reach Raichur in 1294, which is not drawn. An army from Delhi was beaten off in 1303; another took Warangal in 1323, or 1321-22 in older books. (Haig 1907 p.67, 72; Imperial Gazetteer vol. 2 p.382)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia",
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "telangana vengi guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    }
+  ]
+}

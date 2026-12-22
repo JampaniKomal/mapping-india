@@ -1,0 +1,160 @@
+{
+  "id": "sikh-confederacy",
+  "name": "Sikh Confederacy (the misls)",
+  "short_name": "Sikh misls",
+  "color": "#b8a12e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sikh_Confederacy",
+  "wikidata": "Q2578028",
+  "summary": "Twelve bands (misls) of Sikh chiefs who shared the Punjab before Ranjit Singh united it.",
+  "capitals": [
+    {
+      "name": "Amritsar",
+      "coordinates": [74.87, 31.63],
+      "from": 1765,
+      "to": 1802
+    }
+  ],
+  "territories": [
+    {
+      "from": 1764,
+      "to": 1765,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Sikhs defeat the Afghan governor and take Sirhind in January 1764.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ludhiana sirhind ferozepore ambala thanesar karnal"
+    },
+    {
+      "from": 1765,
+      "to": 1772,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Three chiefs share Lahore; others hold the country from the Jumna to Rawalpindi. (Imperial Gazetteer vol. 16 on Lahore; vol. 21 on Rawalpindi)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj rechna bari -mailsi -multan jullundur-region ludhiana sirhind ferozepore ambala thanesar karnal"
+    },
+    {
+      "from": 1772,
+      "to": 1777,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The Bhangi chiefs hold Multan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj rechna bari jullundur-region ludhiana sirhind ferozepore ambala thanesar karnal"
+    },
+    {
+      "from": 1777,
+      "to": 1780,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Ahluwalia chief, Jassa Singh, makes Kapurthala his seat; it is drawn on its own from here.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala thanesar karnal"
+    },
+    {
+      "from": 1780,
+      "to": 1799,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Mailsi and Multan to the Durranis.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur ludhiana sirhind ferozepore ambala thanesar karnal"
+    },
+    {
+      "from": 1799,
+      "to": 1802,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Ranjit Singh, head of one of the misls, takes Lahore. (Imperial Gazetteer vol. 2 p.503)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj sialkot jhang lyallpur amritsar gurdaspur montgomery jullundur hoshiarpur ludhiana sirhind ferozepore ambala thanesar karnal"
+    },
+    {
+      "from": 1802,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Amritsar to the Sikh Empire.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj sialkot jhang lyallpur gurdaspur montgomery jullundur hoshiarpur ludhiana sirhind ferozepore ambala thanesar karnal"
+    },
+    {
+      "from": 1803,
+      "to": 1809,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost Karnal to the East India Company.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj sialkot jhang lyallpur gurdaspur montgomery jullundur hoshiarpur ludhiana sirhind ferozepore ambala thanesar"
+    },
+    {
+      "from": 1809,
+      "to": 1813,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Most misls are absorbed by Ranjit Singh; the last chiefs at Rawalpindi follow in 1814. (Imperial Gazetteer vol. 21 on Rawalpindi)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi"
+    }
+  ]
+}

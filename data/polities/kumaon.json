@@ -1,0 +1,99 @@
+{
+  "id": "kumaon",
+  "name": "Kingdom of Kumaon",
+  "short_name": "Kumaon",
+  "color": "#cd6155",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Kumaon",
+  "wikidata": "Q20243251",
+  "summary": "Kingdom of the Chand kings in the hills west of the Kali river.",
+  "overlords": [
+    {
+      "overlord": "khasa-malla",
+      "relation": "vassal",
+      "from": 1223,
+      "to": 1260,
+      "note": "An inscription of 1223 at Baleshwar records the conquest by the Khasa king Krachalla.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1588,
+      "to": 1740,
+      "note": "Rudra Chand visited Akbar, and later kings sent gifts.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Champawat",
+      "coordinates": [80.09, 29.34],
+      "from": 1200,
+      "to": 1563
+    },
+    {
+      "name": "Almora",
+      "coordinates": [79.66, 29.6],
+      "from": 1563,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1200,
+      "to": 1450,
+      "date_precision": {
+        "from": "century",
+        "to": "decade"
+      },
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Early Chand chiefs around Champawat. Tradition starts the family much earlier. The Chands at Champawat, while other lines of the old Katyuri house held parts of the west. Gyan Chand (from 1374) sought recognition from the sultan of Delhi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "almora pithoragarh"
+    },
+    {
+      "from": 1450,
+      "to": 1588,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Ratna Chand is said to have united Kumaon after 1450. The Chand kings ruled from Champawat and moved to Almora in 1563.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kumaon -naini-tal"
+    },
+    {
+      "from": 1588,
+      "to": 1790,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rudra Chand visited Akbar at Lahore in 1587, and the lowland strip at the foot of the hills is drawn with Kumaon from then; it was lost and regained later. The Rohillas invaded in the 1740s, and the Gurkhas took Almora early in 1790. (Imperial Gazetteer vol. 12 on Garhwal)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kumaon"
+    }
+  ]
+}

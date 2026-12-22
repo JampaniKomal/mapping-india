@@ -1,0 +1,65 @@
+{
+  "id": "ratta",
+  "name": "Rattas of Saundatti",
+  "short_name": "Ratta",
+  "color": "#fad7a0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ratta_dynasty",
+  "wikidata": "Q7295939",
+  "summary": "Feudatory family of the Belgaum country.",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1026,
+      "to": 1157,
+      "note": "Named among the Chalukya vassals. (Imperial Gazetteer vol. 2 p.335)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Belgaum",
+      "coordinates": [74.5, 15.85],
+      "from": 1204,
+      "to": 1238
+    }
+  ],
+  "territories": [
+    {
+      "from": 1026,
+      "to": 1204,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Rattas around Saundatti on the Malaprabha.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mudhol"
+    },
+    {
+      "from": 1204,
+      "to": 1238,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Belgaum taken from the Kadambas of Goa; the Seunas end the dynasty. (Imperial Gazetteer vol. 2 p.340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum mudhol"
+    }
+  ]
+}

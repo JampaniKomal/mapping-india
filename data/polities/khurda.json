@@ -1,0 +1,83 @@
+{
+  "id": "khurda",
+  "name": "Kingdom of Khurda",
+  "short_name": "Khurda",
+  "color": "#9b2d5e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhoi_dynasty",
+  "wikidata": "Q105563983",
+  "summary": "Kingdom of the Bhoi kings of Khurda, guardians of the temple of Puri.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1592,
+      "to": 1717,
+      "note": "Ramachandra Deva was recognised by Man Singh; the kings were often at odds with the governors at Cuttack.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "vassal",
+      "from": 1717,
+      "to": 1751,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1751,
+      "to": 1761,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1803,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1804,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Khurda",
+      "coordinates": [85.62, 20.18],
+      "from": 1568,
+      "to": 1804
+    }
+  ],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Ramachandra Deva builds a new kingdom at Khurda after the fall of Cuttack. The rajas answer to each ruler of the Orissa coast in turn. The British annex the kingdom in 1804, after a rising.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "khurda puri"
+    }
+  ]
+}

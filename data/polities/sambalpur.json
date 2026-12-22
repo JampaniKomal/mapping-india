@@ -1,0 +1,95 @@
+{
+  "id": "sambalpur",
+  "name": "Sambalpur (Chauhans)",
+  "short_name": "Sambalpur",
+  "color": "#b97a95",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sambalpur_State",
+  "wikidata": "Q17315177",
+  "summary": "Chauhan kingdom of western Orissa: Patna first, then also Sambalpur.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1849,
+      "note": "Under the political control of Bengal. (Imperial Gazetteer vol. 22 on Sambalpur)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Patnagarh",
+      "coordinates": [83.15, 20.71],
+      "from": 1360,
+      "to": 1570
+    },
+    {
+      "name": "Sambalpur",
+      "coordinates": [83.97, 21.47],
+      "from": 1570,
+      "to": 1797
+    },
+    {
+      "name": "Sambalpur",
+      "coordinates": [83.97, 21.47],
+      "from": 1818,
+      "to": 1849
+    }
+  ],
+  "territories": [
+    {
+      "from": 1360,
+      "to": 1570,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "succession",
+      "name": "Chauhans of Patna",
+      "short_name": "Patnagarh",
+      "confidence": "low",
+      "note": "Ramai Deo is said to have brought the hill chiefs of western Orissa together about 1360. His heirs, the Chauhan rajas of Patna, led a league of hill forts. Kalahandi, which had a line of its own, is drawn with it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sambalpur patna-state sonpur kalahandi khariar"
+    },
+    {
+      "from": 1570,
+      "to": 1797,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Balaram Deb, a brother of the raja of Patna, founded Sambalpur in 1570 and it became the stronger branch. Both are drawn together. With Patna, Sonepur, Kalahandi and other branches of the family around it, conquered by Nagpur in 1797.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sambalpur patna-state sonpur kalahandi khariar"
+    },
+    {
+      "from": 1818,
+      "to": 1849,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The raja is restored in 1817 but not his lordship over the other chiefs. In 1849 the line ends and the British take the state. (Imperial Gazetteer vol. 22 on Sambalpur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sambalpur"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "chahamana",
+  "name": "Chahamanas of Shakambhari",
+  "short_name": "Chahamana",
+  "color": "#5b2c83",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari",
+  "wikidata": "Q24897370",
+  "summary": "Dynasty of Sambhar, later of Ajmer and Delhi; also called Chauhans.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 784,
+      "to": 944,
+      "note": "Feudatories of the Pratiharas until Simharaja took the title of great king.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "ghurid",
+      "relation": "vassal",
+      "from": 1192,
+      "to": 1193,
+      "note": "Prithviraja's son kept Ajmer as a dependant of the Ghurids.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Shakambhari (Sambhar)",
+      "coordinates": [75.18, 26.91],
+      "from": 684,
+      "to": 1113
+    },
+    {
+      "name": "Ajayameru (Ajmer)",
+      "coordinates": [74.64, 26.45],
+      "from": 1113,
+      "to": 1194
+    }
+  ],
+  "territories": [
+    {
+      "from": 684,
+      "to": 730,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Samantaraja is placed about 684. The Imperial Gazetteer has the family at Sambhar only from about 750. (Imperial Gazetteer vol. 22, Sambhar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sikar ajmer-region"
+    },
+    {
+      "from": 730,
+      "to": 865,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Sapadalaksha, the country between Sambhar and Nagaur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagaur didwana sikar ajmer-region"
+    },
+    {
+      "from": 865,
+      "to": 950,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Vassals of Kannauj with growing power of their own.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagaur merta didwana sikar ajmer-region"
+    },
+    {
+      "from": 950,
+      "to": 1113,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Independent under Simharaja and Vigraharaja II. The inscription of 973 at the Harsha temple near Sikar gives their history. The Chahamana land around the Sambhar lake. (Smith 1914 p.386)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "nagaur merta didwana jaipur jhunjhunu sikar tonk ajmer-region"
+    },
+    {
+      "from": 1113,
+      "to": 1152,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ajayaraja founds Ajmer and moves the capital there; the kingdom grows on every side. (Smith 1914 p.386)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "churu nagaur merta didwana dhundhar -bairat -dausa ajmer-region"
+    },
+    {
+      "from": 1152,
+      "to": 1192,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Vigraharaja IV takes Hansi and the overlordship of Delhi; his pillar inscription of 1164 was at Topra. Prithviraja III raids Mahoba in 1182. (Smith 1914 p.387; Imperial Gazetteer vol. 2 p.353)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region -jind hissar sirsa bikaner-region -pugal nagaur merta didwana dhundhar -jaipur -dausa alwar ajmer-region bhilwara shahpura bundi"
+    },
+    {
+      "from": 1192,
+      "to": 1194,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "After the second battle of Tarain only the land round Ajmer is left. A rising there was put down and Ajmer annexed in 1194. (Imperial Gazetteer vol. 2 p.354)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagaur merta didwana dhundhar -jaipur -dausa alwar ajmer-region bundi"
+    }
+  ]
+}

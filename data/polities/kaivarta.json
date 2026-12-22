@@ -1,0 +1,27 @@
+{
+  "id": "kaivarta",
+  "name": "Kaivarta Kings of Varendra",
+  "short_name": "Kaivarta",
+  "color": "#27ae60",
+  "wikipedia": "https://en.wikipedia.org/wiki/Varendra_rebellion",
+  "wikidata": "Q24945930",
+  "summary": "Divya, Rudok and Bhima, who ruled north Bengal after a revolt against the Palas.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1071,
+      "to": 1082,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Divya, an official of the Palas, takes north Bengal; his nephew Bhima loses it to Ramapala. The revolt is dated about 1070-75.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "varendra -rangpur"
+    }
+  ]
+}

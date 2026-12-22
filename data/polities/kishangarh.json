@@ -1,0 +1,69 @@
+{
+  "id": "kishangarh",
+  "name": "Kishangarh State",
+  "short_name": "Kishangarh",
+  "color": "#cbb27d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kishangarh_State",
+  "wikidata": "Q6416549",
+  "summary": "Small Rathor state near Ajmer, known for its painting.",
+  "overlords": [
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 26 March 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kishangarh",
+      "coordinates": [74.86, 26.58],
+      "from": 1730,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1730,
+      "to": 1948,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "Founded in 1611 by a prince of Jodhpur in Mughal service; on its own once Mughal Ajmer broke up. Area in 1909: 858 square miles (Imperial Gazetteer vol. 21 p.106).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kishangarh"
+    }
+  ]
+}

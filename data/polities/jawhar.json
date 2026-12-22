@@ -1,0 +1,95 @@
+{
+  "id": "jawhar",
+  "name": "Jawhar State",
+  "short_name": "Jawhar",
+  "color": "#e2b257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jawhar_State",
+  "wikidata": "Q11927430",
+  "summary": "Koli state in the hills north-east of present-day Mumbai.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1343,
+      "to": 1347,
+      "note": "Recognised as raja by Muhammad bin Tughluq in 1343.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1742,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jawhar",
+      "coordinates": [73.23, 19.91],
+      "from": 1313,
+      "to": 1499
+    },
+    {
+      "name": "Jawhar",
+      "coordinates": [73.23, 19.92],
+      "from": 1636,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1313,
+      "to": 1499,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "By the family's own account Jayaba Mukne took the hill fort in 1306. Ahmadnagar later held these hills.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jawhar"
+    },
+    {
+      "from": 1636,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "The Mukne family comes back into view with the end of Ahmadnagar. The Marathas took the state over three times between 1742 and 1761, each time giving back a smaller one. Its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jawhar"
+    }
+  ]
+}

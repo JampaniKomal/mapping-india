@@ -24,15 +24,15 @@
   <p>
     Mapping India shows, year by year from 1 CE to 1947, which states held which land in the Indian subcontinent.
     "India" here is the historical name of the whole subcontinent, not the present-day Republic of India. The map covers
-    the lands that are today India, Pakistan, Bangladesh, Nepal, Bhutan and Sri Lanka, with parts of Afghanistan and
-    Myanmar when states based in the subcontinent reached them.
+    the lands that are today India, Pakistan, Bangladesh, Nepal, Bhutan and Sri Lanka, and parts of Afghanistan, the
+    Tibetan plateau and Myanmar where their histories meet.
   </p>
   <h3>Borders are approximate</h3>
   <p>
     Before modern surveys, most frontiers were zones, not lines, and much of what we know comes from inscriptions, coins
-    and chronicles. Every shape is a reconstruction. Stronger colours are better documented; paler areas are uncertain or
-    disputed among historians. Empty land means no state is known to have held it, or that the frontier was not defined at
-    the time.
+    and chronicles. Every shape is a reconstruction. It is made of whole historical districts, 817 in all, so no line here
+    is finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians.
+    Empty land means no state is known to have held it, or that the frontier was not defined at the time.
   </p>
   <h3>Historical only. No present-day claim</h3>
   <p>
@@ -47,8 +47,15 @@
   </p>
   <h3>Sources and corrections</h3>
   <p>
-    Every border cites its sources, listed with the border. If a border, name or date looks wrong, select the state and
-    use "Report a mistake", or open an issue or pull request on
+    Every border lists the sources it was drawn from. This is a first version: about four in ten borders rest on English
+    Wikipedia alone, the others also on older reference works, such as the Imperial Gazetteer of India (1907-1909). A
+    border stays marked "draft" until a person has checked it against its sources, and so far all of them are drafts. The
+    weakest parts are listed
+    <a href="https://github.com/{REPO}/blob/main/docs/WEAK_SPOTS.md" target="_blank" rel="noopener">on GitHub</a>.
+  </p>
+  <p>
+    If a border, name or date looks wrong, select the state and use "Report a mistake" or "Suggest a border change", or
+    open an issue or pull request on
     <a href="https://github.com/{REPO}" target="_blank" rel="noopener">GitHub</a> with a source. Corrections are judged
     on sources, as set out in our
     <a href="https://github.com/{REPO}/blob/main/CONTENT_POLICY.md" target="_blank" rel="noopener">content policy</a>.
@@ -67,9 +74,9 @@
   </p>
   <h3>How it is built</h3>
   <p>
-    Mapping India is led by Jampani Komal, who decides what the map shows and reviews every change. AI coding and
-    research assistants help write the code and find sources under that direction. AI is never a source: every border,
-    name and date cites a published work, and AI-generated text never counts as evidence.
+    Mapping India is led by Jampani Komal, who decides what the map shows. AI assistants, mainly Claude by Anthropic with
+    some help from Google's Gemini, wrote most of the code, read the sources and drew the borders from them, under that
+    direction. AI is never a source: the works behind each border are listed with it, so anyone can check.
   </p>
   <h3>Licences and credits</h3>
   <p>

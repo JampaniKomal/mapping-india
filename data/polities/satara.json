@@ -1,0 +1,47 @@
+{
+  "id": "satara",
+  "name": "Satara State",
+  "short_name": "Satara",
+  "color": "#e7844d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Satara_State",
+  "wikidata": "Q2225895",
+  "summary": "Small state made by the British in 1818 for Shivaji's descendants.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1848,
+      "note": "Made and guided by the British. (Imperial Gazetteer vol. 2 p.444)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Satara",
+      "coordinates": [74, 17.69],
+      "from": 1818,
+      "to": 1848
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1848,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The Raja of Satara, a prisoner of the Peshwas, is given a state of his own. It is annexed in 1848 when he dies without a son. (Imperial Gazetteer vol. 2 p.444)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara"
+    }
+  ]
+}

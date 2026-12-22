@@ -1,0 +1,191 @@
+{
+  "id": "chaulukya",
+  "name": "Chaulukya Dynasty (Solanki)",
+  "short_name": "Chaulukya",
+  "color": "#c2477f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chaulukya_dynasty",
+  "wikidata": "Q18211496",
+  "summary": "Kings of Gujarat, ruling from Anahilapataka (Patan); also called Solanki.",
+  "capitals": [
+    {
+      "name": "Anahilapataka (Patan)",
+      "coordinates": [72.12, 23.85],
+      "from": 942,
+      "to": 1244
+    }
+  ],
+  "territories": [
+    {
+      "from": 942,
+      "to": 973,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mularaja takes the throne of the last Chavda king. Chronicles say 942, the Imperial Gazetteer 941; his inscriptions start in the 970s. (Smith 1914 p.381; Imperial Gazetteer vol. 2 p.311)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "wagad north-gujarat -idar viramgam"
+    },
+    {
+      "from": 973,
+      "to": 987,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The plains to the Mahi are free after the fall of the Rashtrakutas. (Smith 1914 p.381)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "wagad north-gujarat ahmedabad viramgam kaira cambay"
+    },
+    {
+      "from": 987,
+      "to": 1055,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "North and central Gujarat with Kutch. Later poems tell of wars with Graharipu of Junagadh and Laksha of Kutch (Smith 1914 p.381). Mahmud of Ghazni marched through to Somnath about 1025; Bhima I soon returned. (Oxford History 1923 p.193)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "oxford1923"
+      ],
+      "status": "draft",
+      "regions": "kutch wadhwan dhrangadhra morvi north-gujarat ahmedabad viramgam kaira cambay"
+    },
+    {
+      "from": 1055,
+      "to": 1113,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Land gained in the east when Bhoja of Malwa fell. (Smith 1914 p.396)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch wadhwan dhrangadhra morvi north-gujarat central-gujarat -baroda -dohad rewa-kantha -rajpipla"
+    },
+    {
+      "from": 1113,
+      "to": 1136,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Jayasimha Siddharaja takes Saurashtra from the Chudasamas, and south Gujarat from the Chalukyas of Lata.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch kathiawar north-gujarat central-gujarat -dohad rewa-kantha lata"
+    },
+    {
+      "from": 1136,
+      "to": 1143,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Malwa annexed after a long war; Siddharaja takes the title \"lord of Avanti\". An inscription of 1140 is at Dohad.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor vagad hadoti kutch kathiawar north-gujarat central-gujarat rewa-kantha lata malwa"
+    },
+    {
+      "from": 1143,
+      "to": 1150,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Malwa lost in the disputed succession after Siddharaja's death.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor dungarpur banswara kutch kathiawar north-gujarat central-gujarat rewa-kantha lata"
+    },
+    {
+      "from": 1150,
+      "to": 1178,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Kumarapala's kingdom at its widest: Gujarat, Malwa and Chittor, with the rulers of Abu, Nadol and Mewar as dependants.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor vagad hadoti -bundi wagad kathiawar north-gujarat central-gujarat rewa-kantha lata malwa bhilsa sironj"
+    },
+    {
+      "from": 1178,
+      "to": 1190,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A Ghurid army was defeated at Kasahrada, near Abu, in 1178.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor partabgarh hadoti -bundi wagad kathiawar north-gujarat central-gujarat rewa-kantha lata malwa bhilsa sironj"
+    },
+    {
+      "from": 1190,
+      "to": 1213,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Malwa lost. Qutb ud-Din Aibak reached Patan in 1197 but did not hold Gujarat. (Imperial Gazetteer vol. 2 p.354)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittor wagad kathiawar north-gujarat central-gujarat rewa-kantha lata"
+    },
+    {
+      "from": 1213,
+      "to": 1244,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Bhima II's long reign; the Vaghela ministers at Dholka hold the real power.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "wagad kathiawar north-gujarat central-gujarat rewa-kantha lata"
+    }
+  ]
+}

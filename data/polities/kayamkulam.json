@@ -1,0 +1,54 @@
+{
+  "id": "kayamkulam",
+  "name": "Kayamkulam and its neighbours",
+  "short_name": "Kayamkulam",
+  "color": "#90a955",
+  "wikipedia": "https://en.wikipedia.org/wiki/Onattukara",
+  "wikidata": "Q7091720",
+  "summary": "Small kingdoms of central Kerala between Venad and Cochin, with Kayamkulam the best known.",
+  "capitals": [
+    {
+      "name": "Kayamkulam",
+      "coordinates": [76.5, 9.18],
+      "from": 1707,
+      "to": 1746
+    }
+  ],
+  "territories": [
+    {
+      "from": 1600,
+      "to": 1746,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kayamkulam (Odanad), Thekkumkur and other small kingdoms, older than this, are drawn as one. Each had its own prince, some allied with the Dutch. Travancore conquered them between 1746 and 1750.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kottayam alleppey high-range"
+    },
+    {
+      "from": 1746,
+      "to": 1750,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Kayamkulam falls to Travancore in 1746 and Tekkumkur in 1750. (Imperial Gazetteer vol. 15 on Kayamkulam; vol. 10 on Changanacheri)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kottayam high-range"
+    }
+  ]
+}

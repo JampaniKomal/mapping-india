@@ -1,0 +1,37 @@
+{
+  "id": "doti",
+  "name": "Kingdom of Doti",
+  "short_name": "Doti",
+  "color": "#7fb3d5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Doti",
+  "wikidata": "Q3663896",
+  "summary": "Hill kingdom between the Kali and the Karnali.",
+  "capitals": [
+    {
+      "name": "Dipayal",
+      "coordinates": [80.93, 29.27],
+      "from": 1526,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1404,
+      "to": 1790,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Raika kings held the hills east of Kumaon after the end of the Khasa kingdom, and were often at war with Kumaon. Nepal conquered them in 1790.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "doti"
+    }
+  ]
+}

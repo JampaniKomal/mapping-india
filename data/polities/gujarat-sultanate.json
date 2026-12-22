@@ -1,0 +1,278 @@
+{
+  "id": "gujarat-sultanate",
+  "name": "Gujarat Sultanate",
+  "short_name": "Gujarat",
+  "color": "#c0504d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
+  "wikidata": "Q507796",
+  "summary": "Sultanate founded by the last Tughlaq governor of Gujarat.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1394,
+      "to": 1407,
+      "note": "Zafar Khan was still governor in name until he took the title of sultan.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Patan",
+      "coordinates": [72.12, 23.85],
+      "from": 1394,
+      "to": 1411
+    },
+    {
+      "name": "Ahmedabad",
+      "coordinates": [72.58, 23.03],
+      "from": 1411,
+      "to": 1484
+    },
+    {
+      "name": "Champaner",
+      "coordinates": [73.53, 22.48],
+      "from": 1484,
+      "to": 1535
+    },
+    {
+      "name": "Ahmedabad",
+      "coordinates": [72.58, 23.02],
+      "from": 1536,
+      "to": 1573
+    },
+    {
+      "name": "Junagadh",
+      "coordinates": [70.46, 21.52],
+      "from": 1573,
+      "to": 1592
+    }
+  ],
+  "territories": [
+    {
+      "from": 1394,
+      "to": 1407,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Gujarat (Zafar Khan)",
+      "confidence": "medium",
+      "note": "Zafar Khan, governor since 1391, acts on his own from about 1394 and takes no orders after Timur's raid. (Imperial Gazetteer vol. 2 p.376)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal somnath wadhwan dhrangadhra north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+    },
+    {
+      "from": 1407,
+      "to": 1414,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Zafar Khan is crowned as Muzaffar Shah in 1407. His grandson Ahmad Shah founds Ahmedabad in 1411. (Imperial Gazetteer vol. 2 p.376; vol. 8 Bombay)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal somnath wadhwan dhrangadhra north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+    },
+    {
+      "from": 1414,
+      "to": 1472,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ahmad Shah pushes into eastern Kathiawar. The Bahmanis took Mahim and Thana in 1429 and lost them again soon after.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal somnath bhavnagar palitana wadhwan dhrangadhra morvi north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+    },
+    {
+      "from": 1472,
+      "to": 1484,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mahmud Begada takes Junagadh (1471 or 1472), then Dwarka. (Imperial Gazetteer vol. 2 p.376)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal kathiawar north-gujarat -idar central-gujarat -champaner -dohad lata -dharampur bassein thana bombay"
+    },
+    {
+      "from": 1484,
+      "to": 1520,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Champaner falls in November 1484 after a siege of twenty months and becomes the capital. (Imperial Gazetteer vol. 2 p.376)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal kathiawar north-gujarat -idar central-gujarat rewa-kantha lata -dharampur bassein thana bombay"
+    },
+    {
+      "from": 1520,
+      "to": 1531,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Muzaffar Shah II puts his own man on the throne of Idar against Mewar's candidate, about 1520. (Imperial Gazetteer vol. 2 p.377) Gujarat with the Saurashtra peninsula and the coast down to Bassein. Bahadur Shah became sultan in this year.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal kathiawar north-gujarat central-gujarat rewa-kantha lata -dharampur bassein thana bombay"
+    },
+    {
+      "from": 1531,
+      "to": 1532,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bahadur Shah conquered Malwa in 1531. (Imperial Gazetteer vol. 17)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bhinmal kathiawar north-gujarat central-gujarat rewa-kantha lata -dharampur malwa -mandsaur -neemuch -bhanpura sehore khandwa harda bassein thana bombay"
+    },
+    {
+      "from": 1532,
+      "to": 1535,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "He took Raisen in 1532 and then Ranthambore and Ajmer from Mewar. This is the widest reach of Gujarat.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhinmal ranthambore ajmer kishangarh jhalawar kathiawar north-gujarat central-gujarat rewa-kantha lata -dharampur malwa bhopal-region -bhopal khandwa sheopur harda bassein thana bombay"
+    },
+    {
+      "from": 1535,
+      "to": 1536,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Humayun overran the mainland in 1535. Bahadur Shah kept the peninsula and gave Bassein and Diu to the Portuguese in return for help.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -diu"
+    },
+    {
+      "from": 1536,
+      "to": 1540,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Bahadur Shah recovered Gujarat in 1536 but not Malwa. He was killed off Diu in 1537.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -diu north-gujarat central-gujarat rewa-kantha lata -dharampur"
+    },
+    {
+      "from": 1540,
+      "to": 1559,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nawanagar was founded in 1540 by Jam Rawal, who came from Kutch.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -nawanagar -diu north-gujarat central-gujarat rewa-kantha lata -dharampur"
+    },
+    {
+      "from": 1559,
+      "to": 1573,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Portuguese took Daman in 1559. (Imperial Gazetteer vol. 2 p.450)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -nawanagar -diu north-gujarat central-gujarat rewa-kantha lata -dharampur -daman"
+    },
+    {
+      "from": 1573,
+      "to": 1592,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Sorath (Ghori nobles of Junagadh)",
+      "confidence": "medium",
+      "note": "The mainland was Mughal from 1573. Amin Khan Ghori and his son kept Sorath until 1591-92, and sheltered the last sultan, Muzaffar Shah.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -okhamandal -nawanagar -wadhwan -dhrangadhra -morvi -diu"
+    }
+  ]
+}

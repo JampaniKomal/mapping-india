@@ -1,0 +1,45 @@
+{
+  "id": "jalaun",
+  "name": "Jalaun State",
+  "short_name": "Jalaun",
+  "color": "#c1b894",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jalaun_State",
+  "wikidata": "Q18126183",
+  "summary": "Small Maratha state on the Jumna in Bundelkhand.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1806,
+      "to": 1840,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jalaun",
+      "coordinates": [79.34, 26.14],
+      "from": 1806,
+      "to": 1840
+    }
+  ],
+  "territories": [
+    {
+      "from": 1806,
+      "to": 1840,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The Peshwa's officer at Kalpi makes his own terms with the British; annexed when the line ends.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalpi"
+    }
+  ]
+}

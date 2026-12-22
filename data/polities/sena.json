@@ -1,0 +1,133 @@
+{
+  "id": "sena",
+  "name": "Sena Dynasty",
+  "short_name": "Sena",
+  "color": "#6d214f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sena_dynasty",
+  "wikidata": "Q2428714",
+  "summary": "Kings of Bengal in the 12th century, of a family from Karnataka.",
+  "overlords": [
+    {
+      "overlord": "pala",
+      "relation": "vassal",
+      "from": 1097,
+      "to": 1119,
+      "note": "Hemantasena and the young Vijayasena were chiefs under the Palas.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vikramapura",
+      "coordinates": [90.5, 23.55],
+      "from": 1150,
+      "to": 1255
+    },
+    {
+      "name": "Nabadwip",
+      "coordinates": [88.37, 23.42],
+      "from": 1178,
+      "to": 1204
+    }
+  ],
+  "territories": [
+    {
+      "from": 1097,
+      "to": 1133,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Small rulers in Radha. Vijayasena acts as an independent king from about 1119. (Smith 1914 p.403)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "radha"
+    },
+    {
+      "from": 1133,
+      "to": 1150,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The south-west goes to the Eastern Gangas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "radha -midnapore -tamluk"
+    },
+    {
+      "from": 1150,
+      "to": 1161,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Vijayasena takes east Bengal from the Varmans and north Bengal from Madanapala. (Smith 1914 p.403)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "varendra -rangpur radha -midnapore -tamluk vanga samatata"
+    },
+    {
+      "from": 1161,
+      "to": 1204,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ballalasena, and Lakshmanasena from 1178. Nadia was raided by Bakhtiyar Khalji about 1200-1204. (Smith 1914 p.403, 405)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "purnea anga varendra -rangpur radha -midnapore -tamluk vanga samatata"
+    },
+    {
+      "from": 1204,
+      "to": 1230,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "name": "Senas of Vikramapura",
+      "confidence": "medium",
+      "note": "Lakshmanasena withdraws to Vikramapura; his sons rule east Bengal. (Smith 1914 p.406)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vanga"
+    },
+    {
+      "from": 1230,
+      "to": 1255,
+      "date_precision": "decade",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "name": "Senas of Vikramapura",
+      "confidence": "low",
+      "note": "Later members of the family are known only by name.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "faridpur bakarganj dacca mymensingh"
+    }
+  ]
+}

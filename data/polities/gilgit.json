@@ -1,0 +1,60 @@
+{
+  "id": "gilgit",
+  "name": "Gilgit and its neighbours",
+  "short_name": "Gilgit",
+  "color": "#c08497",
+  "wikipedia": "https://en.wikipedia.org/wiki/History_of_Gilgit-Baltistan",
+  "wikidata": "Q5864675",
+  "summary": "Small state in the Gilgit valley, under rulers later called the Trakhan dynasty.",
+  "capitals": [
+    {
+      "name": "Gilgit",
+      "coordinates": [74.31, 35.92],
+      "from": 1300,
+      "to": 1842
+    },
+    {
+      "name": "Gilgit",
+      "coordinates": [74.31, 35.92],
+      "from": 1852,
+      "to": 1860
+    }
+  ],
+  "territories": [
+    {
+      "from": 1300,
+      "to": 1842,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A king list of the Trakhan family exists for these centuries, but no record of the time. Related houses ruled in Hunza, Nagar and Yasin. Little is known of their limits, so they are drawn as one. The Trakhans lost Gilgit to the rulers of Yasin about 1810.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gilgit-region"
+    },
+    {
+      "from": 1852,
+      "to": 1860,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Yasin and Gilgit",
+      "confidence": "medium",
+      "note": "Gaur Rahman of Yasin destroys the Dogra garrison and holds Gilgit until his death in 1860, when the Dogras come back. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gilgit yasin"
+    }
+  ]
+}

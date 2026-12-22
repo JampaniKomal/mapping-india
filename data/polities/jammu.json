@@ -1,0 +1,154 @@
+{
+  "id": "jammu",
+  "name": "Kingdom of Jammu",
+  "short_name": "Jammu",
+  "color": "#b3547d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Deva_dynasty_of_Jammu",
+  "wikidata": "Q131753648",
+  "summary": "Hill state between the Chenab and the Ravi.",
+  "overlords": [
+    {
+      "overlord": "khokhar",
+      "relation": "vassal",
+      "from": 1423,
+      "to": 1442,
+      "note": "Jasrat Khokhar killed Raja Bhim Dev in 1423 and controlled Jammu until his own death.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1752,
+      "note": "Tributary of the Mughals.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "vassal",
+      "from": 1809,
+      "to": 1846,
+      "note": "Subject to Lahore; Gulab Singh was made raja by Ranjit Singh in 1820 (1822 in some accounts). (Imperial Gazetteer vol. 15 on Kashmir)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Babbapura (Babor)",
+      "coordinates": [75.1, 32.8],
+      "from": 1080,
+      "to": 1200
+    },
+    {
+      "name": "Jammu",
+      "coordinates": [74.87, 32.73],
+      "from": 1200,
+      "to": 1846
+    }
+  ],
+  "territories": [
+    {
+      "from": 1080,
+      "to": 1423,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kings of Babbapura named in the Kashmir chronicle from about 1080, and later chiefs at Jammu. The link between them is a tradition. Raja Mal Dev's capital surrendered to Timur in March 1399, and Timur moved on. (Imperial Gazetteer vol. 2 p.367)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jammu jasrota bhimber"
+    },
+    {
+      "from": 1423,
+      "to": 1586,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The same family rules on after the Khokhar years. The rajas and their kin held the outer hills between the Ravi and the Chenab, with Bhimber; the limits are uncertain.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jammu jasrota bhimber reasi"
+    },
+    {
+      "from": 1586,
+      "to": 1821,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Bhimber lay on the Mughal road to Kashmir and is drawn with the empire from 1586. The rajas often served the Mughals, on terms that are not clear. Ranjit Dev, who died about 1780, was the chief power among the hill states. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jammu jasrota reasi"
+    },
+    {
+      "from": 1821,
+      "to": 1834,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gulab Singh, raja under the Sikhs, takes Kishtwar and Bhadarwah.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jammu-region -rajauri -punch -bhimber"
+    },
+    {
+      "from": 1834,
+      "to": 1840,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "His general Zorawar Singh invades Ladakh, first made tributary, then annexed.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jammu-region -rajauri -punch -bhimber ladakh -aksai-chin -shaksgam"
+    },
+    {
+      "from": 1840,
+      "to": 1846,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Baltistan conquered. In 1841 Zorawar Singh dies in Tibet; a peace with Lhasa in 1842 restores the old border. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jammu-region -rajauri -punch -bhimber ladakh -aksai-chin -shaksgam baltistan"
+    }
+  ]
+}

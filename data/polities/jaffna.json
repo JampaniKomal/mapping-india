@@ -1,0 +1,102 @@
+{
+  "id": "jaffna",
+  "name": "Jaffna Kingdom",
+  "short_name": "Jaffna",
+  "color": "#0e6655",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaffna_kingdom",
+  "wikidata": "Q1311219",
+  "summary": "Tamil kingdom of northern Ceylon under the Aryacakravarti kings.",
+  "overlords": [
+    {
+      "overlord": "pandya",
+      "relation": "tributary",
+      "from": 1258,
+      "to": 1300,
+      "note": "Jatavarman Sundara Pandya's brother made the ruler of the north pay tribute.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1440,
+      "to": 1449,
+      "note": "Paid homage to Vijayanagara in the 1440s.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "portuguese-india",
+      "relation": "vassal",
+      "from": 1591,
+      "to": 1619,
+      "note": "A Portuguese army put a new king on the throne in 1591.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nallur",
+      "coordinates": [80.03, 9.67],
+      "from": 1300,
+      "to": 1450
+    },
+    {
+      "name": "Nallur",
+      "coordinates": [80.03, 9.67],
+      "from": 1467,
+      "to": 1619
+    }
+  ],
+  "territories": [
+    {
+      "from": 1215,
+      "to": 1236,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The far north under Magha and his followers. The start of the kingdom is dated differently by historians.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region"
+    },
+    {
+      "from": 1236,
+      "to": 1450,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Magha, then the Malay prince Chandrabhanu and his son, then the Aryacakravartis, a family of Pandya ministers. At its height in the 1350s and 1360s it also took taxes down the west coast, until its men were driven from Chilaw and Negombo in 1369.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region anuradhapura trincomalee"
+    },
+    {
+      "from": 1467,
+      "to": 1619,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "King Kanakasooriya wins the country back from Kotte. The kings at Nallur held the Jaffna peninsula, Mannar and the Vanni. The Portuguese annexed the kingdom in 1619.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region"
+    }
+  ]
+}

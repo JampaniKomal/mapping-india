@@ -1,0 +1,42 @@
+{
+  "id": "kalachuri-sarayupara",
+  "name": "Kalachuris of Sarayupara",
+  "short_name": "Sarayupara",
+  "color": "#a5d8d0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalachuris_of_Sarayupara",
+  "wikidata": "Q117530481",
+  "summary": "Small Kalachuri state on the Sarayu (Ghaghara) river.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 850,
+      "to": 988,
+      "note": "Gunambodhideva helped Mihira Bhoja and received land from him; a later king helped Mahipala.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 800,
+      "to": 1079,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The family may go back to the 7th century. Only the Gorakhpur country, where no other state is known, is drawn. The last known king, Sodhadeva, was ruling in 1079.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gorakhpur"
+    }
+  ]
+}

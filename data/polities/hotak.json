@@ -1,0 +1,34 @@
+{
+  "id": "hotak",
+  "name": "Hotak Empire",
+  "short_name": "Hotak",
+  "color": "#557f8a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hotak_dynasty",
+  "wikidata": "Q627449",
+  "summary": "State of the Ghilzai Afghans of Kandahar, who for a few years ruled Iran as well.",
+  "capitals": [
+    {
+      "name": "Kandahar",
+      "coordinates": [65.71, 31.62],
+      "from": 1709,
+      "to": 1738
+    }
+  ],
+  "territories": [
+    {
+      "from": 1709,
+      "to": 1738,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mirwais Hotak expels the Safavid governor. His son took Isfahan in 1722, but Nadir drove the Hotaks out of Iran in 1729 and took Kandahar in 1738. Only the lands around Kandahar are drawn.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalat-i-ghilzai kandahar-region"
+    }
+  ]
+}

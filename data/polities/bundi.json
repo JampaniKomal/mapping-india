@@ -1,0 +1,179 @@
+{
+  "id": "bundi",
+  "name": "Bundi State",
+  "short_name": "Bundi",
+  "color": "#e2b257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bundi_State",
+  "wikidata": "Q4997536",
+  "summary": "Hada Chauhan kingdom that gave its name to Hadoti.",
+  "overlords": [
+    {
+      "overlord": "mewar",
+      "relation": "vassal",
+      "from": 1326,
+      "to": 1436,
+      "note": "The Hadas were vassals of Mewar for about two centuries, though they often fought it.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "malwa-sultanate",
+      "relation": "tributary",
+      "from": 1436,
+      "to": 1469,
+      "note": "Mahmud Khalji \"made Kalpi, Mandalgarh, Kotah, and Bundi tributary\"; the years are his reign. (Imperial Gazetteer vol. 2 p.380)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mewar",
+      "relation": "vassal",
+      "from": 1469,
+      "to": 1569,
+      "note": "Under Mewar again after Mahmud Khalji's death. The Hadas served Mewar until Ranthambore was given up.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1569,
+      "to": 1734,
+      "note": "Surjan Singh joined Akbar in 1569.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1734,
+      "to": 1761,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 10 February 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bundi",
+      "coordinates": [75.64, 25.44],
+      "from": 1326,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1326,
+      "to": 1469,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The Hadas date their rule to 1241. They are drawn from the time Delhi loses its hold on the region. (Imperial Gazetteer vol. 2 p.380)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundi kota"
+    },
+    {
+      "from": 1469,
+      "to": 1555,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Hada country, which then included Kota. In Baran, Khichi Chauhans also held forts.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hadoti -jhalawar"
+    },
+    {
+      "from": 1555,
+      "to": 1569,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Surjan Singh of Bundi held the fort of Ranthambore as Sur rule broke up.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ranthambore hadoti -jhalawar"
+    },
+    {
+      "from": 1569,
+      "to": 1631,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Surjan Singh gave Ranthambore to Akbar in 1569 and kept his own lands.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hadoti -jhalawar"
+    },
+    {
+      "from": 1631,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Shah Jahan made Kota a separate state in 1631. Budh Singh is honoured by the emperor in 1707; later the state is fought over by Jaipur, Kota and the Marathas. Area in 1909: 2,220 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bundi"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "id": "kashmir",
+  "name": "Kingdom of Kashmir",
+  "short_name": "Kashmir",
+  "color": "#2e86c1",
+  "wikipedia": "https://en.wikipedia.org/wiki/History_of_Kashmir",
+  "wikidata": "Q2592428",
+  "summary": "Kingdom of the Kashmir valley, under several dynasties.",
+  "overlords": [
+    {
+      "overlord": "mongol-empire",
+      "relation": "vassal",
+      "from": 1236,
+      "to": 1262,
+      "note": "A Mongol army made Kashmir a dependency after 1235; a revolt in 1254-55 was put down.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1540,
+      "to": 1551,
+      "note": "Mirza Haidar ruled in the name of Humayun. (Imperial Gazetteer vol. 15 p.93)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Srinagar",
+      "coordinates": [74.8, 34.08],
+      "from": 570,
+      "to": 1586
+    }
+  ],
+  "territories": [
+    {
+      "from": 570,
+      "to": 625,
+      "date_precision": "decade",
+      "end_change": "succession",
+      "name": "Kashmir (local kings)",
+      "confidence": "low",
+      "note": "Local kings after the Huns, known only from Kalhana's much later chronicle.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kashmir-valley"
+    },
+    {
+      "from": 625,
+      "to": 733,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Kashmir (Karkota dynasty)",
+      "confidence": "medium",
+      "note": "Durlabhavardhana founds the Karkota line. Xuanzang found Taxila, Urasa (Hazara), Simhapura and the southern hills subject to Kashmir. Its kings accepted titles from China in 720 and 733. (Smith 1914 p.354; Oxford History 1923 p.174)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara rawalpindi salt-range rajauri punch kashmir-valley"
+    },
+    {
+      "from": 733,
+      "to": 760,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "name": "Kashmir (Karkota dynasty)",
+      "confidence": "medium",
+      "note": "Lalitaditya Muktapida defeats Yashovarman of Kannauj about 740 and holds much of the Punjab. Kalhana's tale of a conquest of all India is not drawn. (Smith 1914 p.372; Imperial Gazetteer vol. 2 p.310)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara rawalpindi salt-range jhelum gujrat jammu-region kashmir-valley"
+    },
+    {
+      "from": 760,
+      "to": 855,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "name": "Kashmir (Karkota dynasty)",
+      "confidence": "low",
+      "note": "Lalitaditya's successors keep the valley and the nearer hills. (Imperial Gazetteer vol. 2 p.310)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara rawalpindi salt-range rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 855,
+      "to": 883,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Kashmir (Utpala dynasty)",
+      "confidence": "medium",
+      "note": "Avantivarman founds the Utpala line and turns to irrigation and building inside the valley. (Smith 1914 p.373)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kashmir-valley"
+    },
+    {
+      "from": 883,
+      "to": 921,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "name": "Kashmir (Utpala dynasty)",
+      "confidence": "low",
+      "note": "Shankaravarman wins back the southern hills and part of the Takka country. How long it was kept is not known. (Smith 1914 p.373)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gujrat rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 921,
+      "to": 950,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "name": "Kashmir (Utpala and later kings)",
+      "confidence": "low",
+      "note": "Short reigns and rival army factions. (Smith 1914 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kashmir-valley"
+    },
+    {
+      "from": 950,
+      "to": 1003,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "name": "Kashmir (Didda's house)",
+      "confidence": "medium",
+      "note": "Didda, a princess of the hill state of Lohara (Punch), is queen, then regent, and rules in her own name from 980. (Smith 1914 p.374-375)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajauri punch kashmir-valley"
+    },
+    {
+      "from": 1003,
+      "to": 1033,
+      "date_precision": {
+        "from": "exact",
+        "to": "decade"
+      },
+      "begin_change": "succession",
+      "end_change": "collapse",
+      "name": "Kashmir (Lohara dynasty)",
+      "confidence": "medium",
+      "note": "Didda's nephew Samgramaraja founds the Lohara dynasty. Mahmud of Ghazni twice failed to take the fort of Lohkot. (Smith 1914 p.375)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajauri punch kashmir-valley"
+    },
+    {
+      "from": 1033,
+      "to": 1172,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "name": "Kashmir (Lohara dynasty)",
+      "confidence": "medium",
+      "note": "The valley and the western passes. The hill chiefs of Rajauri act on their own in most reigns.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "punch kashmir-valley"
+    },
+    {
+      "from": 1172,
+      "to": 1286,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "collapse",
+      "name": "Kashmir (later kings)",
+      "confidence": "low",
+      "note": "Kings after the Loharas, known only from short later chronicles.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "punch kashmir-valley"
+    },
+    {
+      "from": 1286,
+      "to": 1339,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "name": "Kashmir (later kings)",
+      "confidence": "medium",
+      "note": "Simhadeva and Suhadeva rule only the valley. Suhadeva, Rinchan from Ladakh, Udayanadeva and Queen Kota Rani in turn. The Mongol raid of about 1320 emptied much of the valley.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kashmir-valley"
+    },
+    {
+      "from": 1339,
+      "to": 1360,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Kashmir Sultanate (Shah Mir dynasty)",
+      "confidence": "medium",
+      "note": "Shah Mir takes the throne in 1339 (Imperial Gazetteer vol. 2 p.373 says 1334).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kashmir-valley"
+    },
+    {
+      "from": 1360,
+      "to": 1389,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "name": "Kashmir Sultanate (Shah Mir dynasty)",
+      "confidence": "low",
+      "note": "Shihabuddin (about 1354-73) takes Pakhli and makes the southern hill rajas submit. The chronicles also claim Swat, Gilgit and Ladakh; these are not drawn.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara rajauri punch kashmir-valley"
+    },
+    {
+      "from": 1389,
+      "to": 1540,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "name": "Kashmir Sultanate (Shah Mir dynasty)",
+      "confidence": "medium",
+      "note": "Sikandar submitted to Timur in 1398 and was spared a raid. Under Zain-ul-Abidin (1420-70) Ladakh and Baltistan paid tribute. (Imperial Gazetteer vol. 2 p.373-374) The valley with Punch and Rajauri. Rival nobles set sultans up and put them down.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajauri punch kashmir-valley"
+    },
+    {
+      "from": 1540,
+      "to": 1551,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Mirza Haidar Dughlat",
+      "confidence": "medium",
+      "note": "Mirza Haidar, a cousin of Babur, took Kashmir in 1540 and ruled until he was killed about 1551. (Imperial Gazetteer vol. 15 p.93)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "rajauri punch kashmir-valley"
+    },
+    {
+      "from": 1551,
+      "to": 1561,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "name": "Kashmir Sultanate (Shah Mir dynasty)",
+      "confidence": "medium",
+      "note": "The old line came back in name, with the Chak nobles behind the throne.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajauri punch kashmir-valley"
+    },
+    {
+      "from": 1561,
+      "to": 1586,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "annexation",
+      "name": "Chak dynasty",
+      "confidence": "medium",
+      "note": "The Chaks took the throne about 1561. Akbar's army entered Srinagar in October 1586. (Imperial Gazetteer vol. 15 p.93)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "rajauri punch kashmir-valley"
+    }
+  ]
+}

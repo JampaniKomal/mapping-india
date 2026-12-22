@@ -1,0 +1,59 @@
+{
+  "id": "nezak",
+  "name": "Nezak Huns",
+  "short_name": "Nezak Huns",
+  "color": "#839192",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nezak_Huns",
+  "wikidata": "Q30325571",
+  "summary": "Rulers south of the Hindu Kush, known from coins with a water-buffalo crown.",
+  "capitals": [
+    {
+      "name": "Ghazni",
+      "coordinates": [68.42, 33.55],
+      "from": 484,
+      "to": 570
+    },
+    {
+      "name": "Kapisa (Bagram)",
+      "coordinates": [69.28, 35],
+      "from": 570,
+      "to": 665
+    }
+  ],
+  "territories": [
+    {
+      "from": 484,
+      "to": 570,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Zabulistan, after the Hephthalites defeated the Sasanian king in 484.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "zabulistan"
+    },
+    {
+      "from": 570,
+      "to": 665,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Kapisa and Kabul after the Alchon Huns. About 630 the king of Kapisa also held Laghman, Nagarahara and Gandhara. Ghar-ilchi, the last known king, was recognised by the Tang court in 653. (Oxford History 1923 p.174)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "oxford1923"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan zabulistan gandhara -attock bannu-region"
+    }
+  ]
+}

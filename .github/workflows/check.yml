@@ -8,6 +8,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch: # issue-to-pr.yml starts it for the pull requests it makes
+    inputs:
+      base:
+        description: Base branch or commit to compare the map against (leave empty to skip map diff and pictures)
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -40,15 +46,15 @@ jobs:
       # is drawn by the operating system.
 
       - uses: actions/checkout@v4
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
+          ref: ${{ github.event.pull_request.base.sha || inputs.base }}
           path: base
       - name: What changes on the map
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
         run: node scripts/diff.mjs base | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pictures of the years that change
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
         run: |
           years=$(node scripts/diff.mjs base --years)
           if [ -n "$years" ]; then
@@ -58,7 +64,7 @@ jobs:
             node scripts/snapshot.mjs --tag after --map-only --years "$years"
           fi
       - uses: actions/upload-artifact@v4
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
         with:
           name: map-pictures
           path: out/snapshots

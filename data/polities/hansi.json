@@ -1,0 +1,35 @@
+{
+  "id": "hansi",
+  "name": "George Thomas's state (Hansi)",
+  "short_name": "Hansi",
+  "color": "#b7a57a",
+  "wikipedia": "https://en.wikipedia.org/wiki/George_Thomas_(soldier)",
+  "wikidata": "Q1508349",
+  "summary": "Short-lived state of an Irish soldier of fortune, west of Delhi.",
+  "capitals": [
+    {
+      "name": "Hansi",
+      "coordinates": [75.96, 29.1],
+      "from": 1797,
+      "to": 1802
+    }
+  ],
+  "territories": [
+    {
+      "from": 1797,
+      "to": 1802,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "George Thomas, once a sailor, rules Hansi, Hissar and Rohtak until Sindhia's troops defeat him in 1801-02. (Imperial Gazetteer vol. 13 on Hissar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hissar sirsa rohtak"
+    }
+  ]
+}

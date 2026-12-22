@@ -1,0 +1,258 @@
+{
+  "id": "kamarupa",
+  "name": "Kamarupa",
+  "short_name": "Kamarupa",
+  "color": "#1f618d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kamarupa",
+  "wikidata": "Q1194765",
+  "summary": "Kingdom of the Brahmaputra valley.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 375,
+      "note": "A frontier kingdom paying tribute to Samudragupta.",
+      "sources": [
+        "smith1914"
+      ]
+    },
+    {
+      "overlord": "pushyabhuti",
+      "relation": "vassal",
+      "from": 606,
+      "to": 647,
+      "note": "Bhaskaravarman was subject to Harsha.",
+      "sources": [
+        "smith1914"
+      ]
+    },
+    {
+      "overlord": "pala",
+      "relation": "tributary",
+      "from": 825,
+      "to": 850,
+      "note": "Devapala's records say the king of Kamarupa submitted without a fight.",
+      "sources": [
+        "oxford1923",
+        "schwartzberg1978",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "pala",
+      "relation": "vassal",
+      "from": 1126,
+      "to": 1140,
+      "note": "Kumarapala made his minister Vaidyadeva ruler of Kamarupa. (Smith 1914 p.400-401)",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Pragjyotishapura (Guwahati)",
+      "coordinates": [91.75, 26.15],
+      "from": 350,
+      "to": 655
+    },
+    {
+      "name": "Haruppeshvara (Tezpur)",
+      "coordinates": [92.8, 26.63],
+      "from": 655,
+      "to": 900
+    },
+    {
+      "name": "Durjaya (North Guwahati)",
+      "coordinates": [91.72, 26.2],
+      "from": 900,
+      "to": 1257
+    }
+  ],
+  "territories": [
+    {
+      "from": 350,
+      "to": 430,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "Kamarupa around Guwahati; Davaka in the Kapili valley (Nowgong) is still a separate frontier kingdom in Samudragupta's list. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goalpara gauhati darrang"
+    },
+    {
+      "from": 430,
+      "to": 520,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "Davaka absorbed; the kingdom fills the middle Brahmaputra valley. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goalpara lower-assam garhgaon jorhat mikir-hills"
+    },
+    {
+      "from": 520,
+      "to": 550,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "Bhutivarman extends the kingdom west to the Tista and south to Sylhet. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 550,
+      "to": 647,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "Bhutivarman's successors, west to the Karatoya river and south to Sylhet. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur mymensingh sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 647,
+      "to": 655,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "After Harsha's death Bhaskaravarman, in his last years, holds Karnasuvarna in Bengal, where he issued a grant; its exact year is not known. (Smith 1914 p.285, 356, 369)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "varendra -pabna murshidabad nadia mymensingh sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 655,
+      "to": 725,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Kamarupa (Mlechchha dynasty)",
+      "confidence": "low",
+      "note": "Shalastambha starts a new line at Haruppeshvara. The Karatoya river is the western border. (Smith 1914 p.369, 371)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur mymensingh sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 725,
+      "to": 745,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "name": "Kamarupa (Mlechchha dynasty)",
+      "confidence": "low",
+      "note": "Harshavarman expands into Bengal and perhaps beyond, until he is beaten by Yashovarman. How far he ruled is disputed. (Schwartzberg 1978 p.189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "varendra murshidabad mymensingh sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 745,
+      "to": 900,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "name": "Kamarupa (Mlechchha dynasty)",
+      "confidence": "low",
+      "note": "Back in the Brahmaputra valley, with the Karatoya as the western border. The names of several kings are lost. (Smith 1914 p.371)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 900,
+      "to": 1110,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "collapse",
+      "name": "Kamarupa (Pala dynasty)",
+      "confidence": "low",
+      "note": "The officials choose Brahmapala as king when the old line ends. These Palas are not the Palas of Bengal. Ratnapala and his successors, known from land grants. The hold on the upper valley is uncertain.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata -jalpaiguri lower-assam garhgaon jorhat mikir-hills"
+    },
+    {
+      "from": 1110,
+      "to": 1228,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Ramapala of Bengal defeats Kamarupa; Vaidyadeva and later local kings follow. The Karatoya river was still the western frontier in 1205. (Smith 1914 p.371)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata -jalpaiguri lower-assam"
+    },
+    {
+      "from": 1228,
+      "to": 1257,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Sandhya, king at North Guwahati, defeats an army of Bengal about 1257 and moves west to Kamatapur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata -jalpaiguri gauhati darrang"
+    }
+  ]
+}

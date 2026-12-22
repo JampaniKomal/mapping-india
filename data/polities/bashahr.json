@@ -1,0 +1,75 @@
+{
+  "id": "bashahr",
+  "name": "Bashahr State",
+  "short_name": "Bashahr",
+  "color": "#e2b257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bushahr_(princely_state)",
+  "wikidata": "Q809955",
+  "summary": "Hill state on the upper Sutlej on the road to Tibet.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1752,
+      "note": "Tributary of the Mughals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "British protection after the Nepal war.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kamru",
+      "coordinates": [78.27, 31.43],
+      "from": 1526,
+      "to": 1707
+    },
+    {
+      "name": "Rampur",
+      "coordinates": [77.63, 31.45],
+      "from": 1707,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1412,
+      "to": 1948,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "One account dates the state to 1412. Kinnaur is taken to pass from Guge by then. It sided with Tibet in the war of 1679-84 and gained trade rights. The Gurkhas held the river valley from about 1803 to 1815. Area in 1909: 3,820 square miles (Imperial Gazetteer vol. 7 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bashahr kinnaur"
+    }
+  ]
+}

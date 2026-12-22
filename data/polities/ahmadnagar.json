@@ -1,0 +1,216 @@
+{
+  "id": "ahmadnagar",
+  "name": "Ahmadnagar Sultanate",
+  "short_name": "Ahmadnagar",
+  "color": "#4a90a4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate",
+  "wikidata": "Q400998",
+  "summary": "Nizam Shahi sultanate of the north-western Deccan.",
+  "capitals": [
+    {
+      "name": "Junnar",
+      "coordinates": [73.88, 19.21],
+      "from": 1490,
+      "to": 1494
+    },
+    {
+      "name": "Ahmadnagar",
+      "coordinates": [74.74, 19.09],
+      "from": 1494,
+      "to": 1600
+    },
+    {
+      "name": "Paranda",
+      "coordinates": [75.45, 18.27],
+      "from": 1600,
+      "to": 1607
+    },
+    {
+      "name": "Junnar",
+      "coordinates": [73.87, 19.21],
+      "from": 1607,
+      "to": 1610
+    },
+    {
+      "name": "Khadki",
+      "coordinates": [75.32, 19.88],
+      "from": 1610,
+      "to": 1617
+    },
+    {
+      "name": "Daulatabad",
+      "coordinates": [75.21, 19.94],
+      "from": 1617,
+      "to": 1633
+    }
+  ],
+  "territories": [
+    {
+      "from": 1490,
+      "to": 1499,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Malik Ahmad, governor at Junnar, beats the Bahmani army in May 1490. He had already taken the forts of the Ghats and the Konkan. Daulatabad stayed out of his hands. (Imperial Gazetteer vol. 2 p.388)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "desh -satara -phaltan -pandharpur -sholapur kolaba janjira mahad"
+    },
+    {
+      "from": 1499,
+      "to": 1535,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Daulatabad taken in 1499 after several attempts. (Imperial Gazetteer vol. 2 p.388) The Nizam Shahi sultans held the upper Godavari country and the coast around Chaul.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "devagiri paithan jalna bir desh -satara -phaltan -pandharpur -sholapur jawhar kolaba janjira mahad"
+    },
+    {
+      "from": 1535,
+      "to": 1574,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The Kalyan country inland of Thana goes with Ahmadnagar once Gujarat has lost the coast to the Portuguese; the year is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "devagiri paithan jalna bir desh -satara -phaltan -pandharpur -sholapur north-konkan -bassein -bombay mahad"
+    },
+    {
+      "from": 1574,
+      "to": 1580,
+      "date_precision": {
+        "from": "exact",
+        "to": "decade"
+      },
+      "begin_change": "annexation",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Berar was annexed in 1574, the widest reach of Ahmadnagar. The country around Paranda, its capital in 1600, is shown from the same time.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada -nander -udgir desh -satara -phaltan -pandharpur -sholapur north-konkan -bassein -bombay mahad"
+    },
+    {
+      "from": 1580,
+      "to": 1596,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The Gond chief Jatba held the Nagpur country from about 1580.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar wardha marathwada -nander -udgir desh -satara -phaltan -pandharpur -sholapur north-konkan -bassein -bombay mahad"
+    },
+    {
+      "from": 1596,
+      "to": 1600,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Chand Bibi held the city against a Mughal siege, but Berar was given up. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "devagiri paithan jalna bir osmanabad desh -satara -phaltan -pandharpur -sholapur north-konkan -bassein -bombay mahad"
+    },
+    {
+      "from": 1600,
+      "to": 1610,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Mughals took the city in 1600. Malik Ambar ruled for a new king from forts in the west. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "devagiri osmanabad nasik junnar sangamner poona karmala north-konkan -bassein -bombay mahad"
+    },
+    {
+      "from": 1610,
+      "to": 1617,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Malik Ambar recovered the city and drove back the Mughals. (Imperial Gazetteer vol. 2 p.399)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "devagiri paithan jalna bir osmanabad desh -satara -phaltan -pandharpur -sholapur north-konkan -bassein -bombay mahad"
+    },
+    {
+      "from": 1617,
+      "to": 1633,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ahmadnagar city was given up to Prince Khurram in 1617. Malik Ambar kept Daulatabad until he died in 1626.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "devagiri osmanabad nasik junnar sangamner poona karmala north-konkan -bassein -bombay mahad"
+    },
+    {
+      "from": 1633,
+      "to": 1636,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Daulatabad fell in 1633. Shahji Bhonsle held out for a last child king until the peace of 1636. (Imperial Gazetteer vol. 2 p.400)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "osmanabad nasik junnar sangamner poona karmala north-konkan -bassein -bombay mahad"
+    }
+  ]
+}

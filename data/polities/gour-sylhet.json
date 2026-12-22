@@ -1,0 +1,36 @@
+{
+  "id": "gour-sylhet",
+  "name": "Gour Kingdom of Sylhet",
+  "short_name": "Gour (Sylhet)",
+  "color": "#a04000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gour_Kingdom",
+  "wikidata": "Q96379753",
+  "summary": "Kingdom in the Sylhet valley before 1303.",
+  "capitals": [
+    {
+      "name": "Sylhet",
+      "coordinates": [91.87, 24.9],
+      "from": 1300,
+      "to": 1303
+    }
+  ],
+  "territories": [
+    {
+      "from": 1050,
+      "to": 1303,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kings known from the Bhatera copper plates and later tradition. The kingdom was split in two for part of the 12th and 13th centuries. Raja Gour Govinda is remembered in the stories about the conquest of Sylhet.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sylhet-region"
+    }
+  ]
+}

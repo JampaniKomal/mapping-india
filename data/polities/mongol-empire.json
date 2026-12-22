@@ -1,0 +1,53 @@
+{
+  "id": "mongol-empire",
+  "name": "Mongol Empire (south-eastern lands)",
+  "short_name": "Mongol Empire",
+  "color": "#8a8f3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mongol_Empire",
+  "wikidata": "Q12557",
+  "summary": "Only its lands next to India are drawn.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1221,
+      "to": 1236,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Afghan lands taken from the Khwarazm shahs in 1221. Mongol garrisons moved through them; local chiefs held many places.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara bannu-region"
+    },
+    {
+      "from": 1236,
+      "to": 1245,
+      "date_precision": "circa",
+      "confidence": "low",
+      "note": "Kurram and Bannu are held by the Qarlughids.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara -kohat -kurram"
+    },
+    {
+      "from": 1245,
+      "to": 1262,
+      "date_precision": "circa",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Herat goes to the Kartids as vassals. Mongol troops also hold the passes east of Peshawar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region gandhara -kohat -kurram rawalpindi"
+    }
+  ]
+}

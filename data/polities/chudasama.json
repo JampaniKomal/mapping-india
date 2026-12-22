@@ -1,0 +1,117 @@
+{
+  "id": "chudasama",
+  "name": "Chudasama Dynasty",
+  "short_name": "Chudasama",
+  "color": "#4c7fb8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chudasama_dynasty",
+  "wikidata": "Q25226947",
+  "summary": "Kingdom of the Kathiawar peninsula at the fort of Junagadh.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "tributary",
+      "from": 1350,
+      "to": 1394,
+      "note": "At times under Delhi; the years are a guess.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "tributary",
+      "from": 1414,
+      "to": 1472,
+      "note": "Paid tribute after Ahmad Shah's campaign of 1414.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vamanasthali (Vanthali)",
+      "coordinates": [70.33, 21.48],
+      "from": 875,
+      "to": 1000
+    },
+    {
+      "name": "Junagadh",
+      "coordinates": [70.46, 21.52],
+      "from": 1000,
+      "to": 1113
+    },
+    {
+      "name": "Junagadh",
+      "coordinates": [70.46, 21.52],
+      "from": 1294,
+      "to": 1472
+    }
+  ],
+  "territories": [
+    {
+      "from": 875,
+      "to": 925,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Founded in the late 9th century by Chudachandra, according to tradition.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "junagadh gondal"
+    },
+    {
+      "from": 925,
+      "to": 1113,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Saurashtra after Pratihara power fades. Graharipu fought Mularaja of the Chaulukyas in the later 10th century. Early rulers at Vanthali and Junagadh, known mostly from later bardic poems. Siddharaja of Gujarat defeated Khangara about 1113.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -okhamandal -wadhwan -dhrangadhra -morvi -diu"
+    },
+    {
+      "from": 1294,
+      "to": 1414,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The family returns as rulers of Saurashtra; Mandalika I is the first with firm dates. In between they were local chiefs under Gujarat. First among the chiefs of Kathiawar; Gohils, Jhalas and others held their own estates under or beside it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -somnath -wadhwan -dhrangadhra -diu"
+    },
+    {
+      "from": 1414,
+      "to": 1472,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Pressed by Gujarat, until Mandalika III surrenders the fort to Mahmud Begada. (Imperial Gazetteer vol. 2 p.376)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "okhamandal nawanagar porbandar junagadh amreli rajkot gondal"
+    }
+  ]
+}

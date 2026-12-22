@@ -1,0 +1,66 @@
+{
+  "id": "kalachuri-kalyani",
+  "name": "Kalachuris of Kalyani",
+  "short_name": "Kalachuri (Kalyani)",
+  "color": "#0e6655",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalachuris_of_Kalyani",
+  "wikidata": "Q5175",
+  "summary": "Feudatory family that took the Western Chalukya throne from 1157 to 1184.",
+  "capitals": [
+    {
+      "name": "Kalyani",
+      "coordinates": [76.95, 17.87],
+      "from": 1157,
+      "to": 1184
+    }
+  ],
+  "territories": [
+    {
+      "from": 1157,
+      "to": 1163,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bijjala II, governor for the Chalukyas, takes Kalyani; the date is given as 1156, 1157 or 1162. (Imperial Gazetteer vol. 2 p.338; Smith 1914 p.432)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nander hingoli osmanabad udgir phaltan pandharpur sholapur jath badami bijapur gulbarga-region raichur-doab"
+    },
+    {
+      "from": 1163,
+      "to": 1177,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "After Taila III's death Bijjala and his sons rule the Kannada country as far as the Tungabhadra and beyond.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nander hingoli osmanabad udgir phaltan pandharpur sholapur jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty penukonda bellary-region nolambavadi"
+    },
+    {
+      "from": 1177,
+      "to": 1184,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "The Hoysalas take Uchchangi and Nolambavadi; the last sons of Bijjala lose Kalyani.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nander hingoli osmanabad udgir phaltan pandharpur sholapur jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary vijayanagara"
+    }
+  ]
+}

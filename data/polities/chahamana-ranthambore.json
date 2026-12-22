@@ -1,0 +1,100 @@
+{
+  "id": "chahamana-ranthambore",
+  "name": "Chahamanas of Ranthambore",
+  "short_name": "Ranthambore",
+  "color": "#5d6d7e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chahamanas_of_Ranastambhapura",
+  "wikidata": "Q25341528",
+  "summary": "Branch of the Chahamanas at the fort of Ranthambore, founded by a son of Prithviraja III.",
+  "overlords": [
+    {
+      "overlord": "ghurid",
+      "relation": "vassal",
+      "from": 1194,
+      "to": 1206,
+      "note": "Govindaraja held Ranthambore under the Ghurids.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1206,
+      "to": 1215,
+      "note": "An inscription of 1215 names the sultan of Delhi as overlord.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ranthambore",
+      "coordinates": [76.46, 26.02],
+      "from": 1194,
+      "to": 1226
+    },
+    {
+      "name": "Ranthambore",
+      "coordinates": [76.46, 26.02],
+      "from": 1241,
+      "to": 1301
+    }
+  ],
+  "territories": [
+    {
+      "from": 1194,
+      "to": 1226,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Govindaraja and his successors, until Iltutmish takes the fort in 1226. (Imperial Gazetteer vol. 2 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tonk ranthambore bundi"
+    },
+    {
+      "from": 1241,
+      "to": 1283,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Vagbhata regains the fort after Iltutmish's death. An army from Delhi besieged it in 1248-49. (Imperial Gazetteer vol. 2 p.360)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tonk ranthambore bundi sheopur"
+    },
+    {
+      "from": 1283,
+      "to": 1301,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Hammiradeva takes the country around, as far as Kota and Shahpura. The last year of Hammira, who had raided widely in Malwa and Mewar; he died when Delhi took the fort in July 1301.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tonk ranthambore shahpura hadoti -jhalawar sheopur"
+    }
+  ]
+}

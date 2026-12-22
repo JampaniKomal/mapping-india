@@ -1,0 +1,331 @@
+{
+  "id": "gwalior",
+  "name": "Gwalior State",
+  "short_name": "Gwalior",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gwalior_State",
+  "wikidata": "Q1557792",
+  "summary": "The Sindhia state, in its day the strongest power of north India.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1802,
+      "note": "First among the Peshwa's generals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of Gwalior, November 1817; a stricter one in 1844. (Imperial Gazetteer vol. 2 p.495, 502)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ujjain",
+      "coordinates": [75.78, 23.18],
+      "from": 1761,
+      "to": 1810
+    },
+    {
+      "name": "Lashkar (Gwalior)",
+      "coordinates": [78.15, 26.2],
+      "from": 1810,
+      "to": 1858
+    },
+    {
+      "name": "Gwalior",
+      "coordinates": [78.18, 26.22],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1778,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Ranoji Sindhia had received Ujjain in 1731-32. Mahadji Sindhia, who survived Panipat, builds a state of his own from here.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa gird -bhind -chanderi harda"
+    },
+    {
+      "from": 1778,
+      "to": 1783,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Khandwa and Burhanpur from the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -bhind -chanderi harda"
+    },
+    {
+      "from": 1783,
+      "to": 1784,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Broach from the East India Company.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -bhind -chanderi harda"
+    },
+    {
+      "from": 1784,
+      "to": 1785,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Gwalior fort, held by the British and then by the Rana of Gohad since 1780, is retaken. (Imperial Gazetteer vol. 12 on Gwalior)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda"
+    },
+    {
+      "from": 1785,
+      "to": 1787,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Mahadji Sindhia is made the emperor's deputy and rules Delhi, Agra and the upper Doab in his name, with an army drilled by French officers. (Imperial Gazetteer vol. 2 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohtak gurgaon narnaul dholpur ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda meerut bulandshahr aligarh mathura agra"
+    },
+    {
+      "from": 1787,
+      "to": 1788,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Ajmer to Marwar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohtak gurgaon narnaul dholpur champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda meerut bulandshahr aligarh mathura agra"
+    },
+    {
+      "from": 1788,
+      "to": 1791,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Rohilla chief Ghulam Qadir, who had blinded the emperor, is caught and killed, and his lands are taken. (Imperial Gazetteer vol. 2 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "rohtak gurgaon narnaul dholpur champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra"
+    },
+    {
+      "from": 1791,
+      "to": 1797,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Ajmer from Marwar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohtak gurgaon narnaul dholpur ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra"
+    },
+    {
+      "from": 1797,
+      "to": 1802,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Irish soldier George Thomas holds Hansi for himself. (Imperial Gazetteer vol. 13 on Hissar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "gurgaon narnaul dholpur ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra"
+    },
+    {
+      "from": 1802,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Thomas is defeated by Sindhia's French general Perron.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar -karnal -delhi dholpur ajmer champaner dohad broach ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra"
+    },
+    {
+      "from": 1803,
+      "to": 1806,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Lord Lake beats Sindhia's armies at Delhi and Laswari, Arthur Wellesley at Assaye: all the north is lost. (Imperial Gazetteer vol. 2 p.412, 443)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dholpur ajmer champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda"
+    },
+    {
+      "from": 1806,
+      "to": 1811,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gwalior and Gohad are given back by the British; the Chambal is the northern border.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird -chanderi harda"
+    },
+    {
+      "from": 1811,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The Bundela chiefs of Chanderi are driven out.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird lalitpur harda"
+    },
+    {
+      "from": 1818,
+      "to": 1823,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Ajmer goes to the Company; the Rajput states no longer pay tribute to Sindhia directly.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa khandwa burhanpur gird lalitpur harda"
+    },
+    {
+      "from": 1823,
+      "to": 1844,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Most of Nimar comes under British management; Burhanpur stays Sindhia's in name until 1860. (Aitchison vol. 1)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909"
+      ],
+      "status": "draft",
+      "regions": "champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa gird lalitpur harda"
+    },
+    {
+      "from": 1844,
+      "to": 1853,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "After the battles of Maharajpur and Panniar the British take Lalitpur and other districts for the cost of a garrison. (Imperial Gazetteer vol. 2 p.502; vol. 16 on Lalitpur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa gird"
+    },
+    {
+      "from": 1853,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The Panch Mahals (Champaner and Dohad) come under British management. Area in 1909: 25,041 square miles (Imperial Gazetteer vol. 4 p.93). The Scindia state, in many scattered pieces; its main blocks are drawn.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ujjain mandsaur neemuch shajapur agar bhilsa gird"
+    }
+  ]
+}

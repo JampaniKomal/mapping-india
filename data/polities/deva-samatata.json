@@ -1,0 +1,34 @@
+{
+  "id": "deva-samatata",
+  "name": "Devas of Samatata",
+  "short_name": "Deva (Samatata)",
+  "color": "#6c5b7b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samatata",
+  "wikidata": "Q3470658",
+  "summary": "Kings at Mainamati near Comilla.",
+  "capitals": [
+    {
+      "name": "Devaparvata (Mainamati)",
+      "coordinates": [91.13, 23.43],
+      "from": 750,
+      "to": 850
+    }
+  ],
+  "territories": [
+    {
+      "from": 750,
+      "to": 850,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Builders of the great monasteries at Mainamati. Their relation to the Palas is not known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "samatata"
+    }
+  ]
+}

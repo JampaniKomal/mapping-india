@@ -1,0 +1,160 @@
+{
+  "id": "kadamba-goa",
+  "name": "Kadambas of Goa",
+  "short_name": "Kadamba (Goa)",
+  "color": "#ac91dc",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kadambas_of_Goa",
+  "wikidata": "Q6345086",
+  "summary": "Rulers of Goa and its hinterland, mostly as feudatories.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 960,
+      "to": 973,
+      "note": "The country was still under the Rashtrakutas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1157,
+      "note": "Shashthadeva helped Tailapa II and was confirmed in Goa. Jayakesi I submitted to Vikramaditya VI. (Imperial Gazetteer vol. 2 p.337)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "seuna",
+      "relation": "vassal",
+      "from": 1238,
+      "to": 1300,
+      "note": "Under the Seunas after Singhana's campaign.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chandrapura (Chandor)",
+      "coordinates": [74.05, 15.26],
+      "from": 960,
+      "to": 1052
+    },
+    {
+      "name": "Gopakapattana (Goa)",
+      "coordinates": [73.9, 15.45],
+      "from": 1052,
+      "to": 1312
+    },
+    {
+      "name": "Chandor",
+      "coordinates": [74.05, 15.26],
+      "from": 1312,
+      "to": 1347
+    }
+  ],
+  "territories": [
+    {
+      "from": 960,
+      "to": 973,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Shashthadeva takes Goa from the Shilaharas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goa goa-new-conquests"
+    },
+    {
+      "from": 973,
+      "to": 1026,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Goa with the uplands behind it. Goa and Belgaum under Shashthadeva and his line.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum goa goa-new-conquests"
+    },
+    {
+      "from": 1026,
+      "to": 1204,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The southernmost Konkan added when the southern Shilaharas fell.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum savantvadi goa goa-new-conquests"
+    },
+    {
+      "from": 1204,
+      "to": 1238,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Belgaum lost to the Rattas. (Imperial Gazetteer vol. 2 p.340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "savantvadi goa goa-new-conquests"
+    },
+    {
+      "from": 1238,
+      "to": 1312,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Goa coast only. Held the port of Gopakapattana until an army from Delhi plundered it about 1312. (Imperial Gazetteer vol. 12 Goa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "goa goa-new-conquests"
+    },
+    {
+      "from": 1312,
+      "to": 1347,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Goa (Kadamba chiefs)",
+      "confidence": "low",
+      "note": "The Imperial Gazetteer ends the dynasty in 1312; other accounts keep it going until about 1345.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goa goa-new-conquests"
+    }
+  ]
+}

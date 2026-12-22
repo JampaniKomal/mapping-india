@@ -12,6 +12,7 @@ import { feature } from "topojson-client";
 import type { RegionsTopology } from "../../../scripts/lib/regions.mjs";
 import { boxOfBorder, decode, edgesOf, frameAt, stage, targets, type Atlas as Data, type Frame, type StateValues } from "./atlas.ts";
 import { Fader } from "./fade.ts";
+import type { Box as ScreenBox } from "./collide.ts";
 import { Labels } from "./labels.ts";
 import type { AtlasFile, Border, Notes } from "./types.ts";
 
@@ -66,6 +67,8 @@ export interface Atlas {
   /** The start view: the subcontinent fitted into the map's box less this padding (the panels). */
   home(padding: Padding, animate?: boolean): void;
   view(): View;
+  /** The panels over the map, in px from its corner: big states' names keep out from under them. */
+  cover(panels: ScreenBox[]): void;
   onPick(fn: (pick: Pick) => void): void;
   /** For checks and the share pages: which map is on screen, and how much is on it. */
   debug(): { stage: number; labels: number; states: number };
@@ -98,7 +101,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     getJson<AtlasFile>(new URL("borders.json", from)),
     getJson<{ objects: { land: object } }>(new URL("land.topo.json", from)),
   ]);
-  if (!file.borders.length) throw new Error("No borders yet: run `npm run build -- --staging`.");
+  if (!file.borders.length) throw new Error("No borders yet: run `npm run build`.");
   const data = decode(topo, file);
   const D = data.regions.districts.length;
   const land = feature(landTopo, landTopo.objects.land) as GeoJSON.FeatureCollection;
@@ -402,6 +405,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       const b = map.getBounds();
       return [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
     },
+    cover: (panels) => labels.cover(panels),
     onPick: (fn) => void pickers.push(fn),
     debug: () => ({ stage: shownStage, labels: labels.shown(), states: frame.borders.length }),
   };

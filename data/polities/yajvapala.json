@@ -1,0 +1,35 @@
+{
+  "id": "yajvapala",
+  "name": "Yajvapalas of Narwar",
+  "short_name": "Yajvapala",
+  "color": "#6e7b2f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yajvapala_dynasty",
+  "wikidata": "Q28171797",
+  "summary": "Dynasty of Narwar, between Malwa and Gwalior.",
+  "capitals": [
+    {
+      "name": "Nalapura (Narwar)",
+      "coordinates": [77.91, 25.65],
+      "from": 1237,
+      "to": 1299
+    }
+  ],
+  "territories": [
+    {
+      "from": 1237,
+      "to": 1299,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Chahada and his successors, known from coins (from 1237) and inscriptions (to 1298). Delhi's army took the fort for a time in 1251-52. (Imperial Gazetteer vol. 2 p.360)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "narwar"
+    }
+  ]
+}

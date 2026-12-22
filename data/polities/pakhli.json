@@ -1,0 +1,27 @@
+{
+  "id": "pakhli",
+  "name": "Pakhli",
+  "short_name": "Pakhli",
+  "color": "#aed581",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hazara_region",
+  "wikidata": "Q10773634",
+  "summary": "District east of the Indus held by Karlugh Turks after 1399.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1399,
+      "to": 1586,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Timur left a garrison of Karlugh Turks here in 1399 to guard the road to Kashmir, and their chiefs stayed. The Turkish chiefs keep the country until Akbar's conquest of Kashmir, and live on there under the Mughals until 1703.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara"
+    }
+  ]
+}

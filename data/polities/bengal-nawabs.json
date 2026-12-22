@@ -1,0 +1,120 @@
+{
+  "id": "bengal-nawabs",
+  "name": "Nawabs of Bengal",
+  "short_name": "Bengal",
+  "color": "#1f9e89",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal",
+  "wikidata": "Q2637089",
+  "summary": "Mughal governors who became the rulers of Bengal, Bihar and Orissa, the richest provinces of the empire.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1717,
+      "to": 1757,
+      "note": "They ruled in the emperor's name and sent tribute to Delhi until the 1740s.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1757,
+      "to": 1765,
+      "note": "The Company made and unmade nawabs after Plassey. (Imperial Gazetteer vol. 2 p.476-480)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Murshidabad",
+      "coordinates": [88.27, 24.18],
+      "from": 1717,
+      "to": 1765
+    }
+  ],
+  "territories": [
+    {
+      "from": 1717,
+      "to": 1733,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Murshid Quli Khan is governor of Bengal and Orissa and moves the capital to Murshidabad. (Imperial Gazetteer vol. 2 p.474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1733,
+      "to": 1751,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Bihar is added to the nawab's charge.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1751,
+      "to": 1757,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Orissa is ceded to the Marathas of Nagpur to end their raids. (Imperial Gazetteer vol. 19 on Orissa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga palamau hazaribagh manbhum dhalbhum varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1757,
+      "to": 1760,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Siraj-ud-Daulah is beaten by Clive at Plassey on 23 June 1757; the new nawab gives the Company the Twenty-four Parganas. (Imperial Gazetteer vol. 2 p.476-477)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga palamau hazaribagh manbhum dhalbhum varendra radha -chandernagore -calcutta vanga -twenty-four-parganas samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1760,
+      "to": 1765,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Mir Qasim gives the Company Burdwan, Midnapore and Chittagong, then goes to war with it and loses at Buxar in 1764. In 1765 the Company takes over the revenue of the three provinces; later nawabs are pensioners. (Imperial Gazetteer vol. 2 p.478-480)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut anga palamau hazaribagh manbhum varendra murshidabad birbhum bishnupur tamluk hooghly vanga -twenty-four-parganas samatata sylhet-region goalpara"
+    }
+  ]
+}

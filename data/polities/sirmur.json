@@ -1,0 +1,112 @@
+{
+  "id": "sirmur",
+  "name": "Sirmur State",
+  "short_name": "Sirmur",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sirmur_State",
+  "wikidata": "Q1541353",
+  "summary": "Hill state between the Yamuna and the Sutlej.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1655,
+      "to": 1752,
+      "note": "Its raja helped Shah Jahan's army against Garhwal. Tributary of the Mughals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "Restored by the British in 1815.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nahan",
+      "coordinates": [77.3, 30.55],
+      "from": 1621,
+      "to": 1804
+    },
+    {
+      "name": "Nahan",
+      "coordinates": [77.3, 30.56],
+      "from": 1815,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1095,
+      "to": 1621,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Dated by its family roll to 1095. The small lordships of the Simla hills are drawn with it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "simla sirmur"
+    },
+    {
+      "from": 1621,
+      "to": 1804,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nahan was founded as the capital in 1621. The small states of the Simla hills are drawn on their own from about this time.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirmur"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British expel the Gurkhas and seat a child raja; part of the old state is kept by them. Area in 1909: 1,198 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirmur"
+    }
+  ]
+}

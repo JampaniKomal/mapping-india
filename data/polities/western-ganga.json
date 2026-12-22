@@ -1,0 +1,255 @@
+{
+  "id": "western-ganga",
+  "name": "Western Ganga Dynasty",
+  "short_name": "Western Ganga",
+  "color": "#f5b041",
+  "wikipedia": "https://en.wikipedia.org/wiki/Western_Ganga_dynasty",
+  "wikidata": "Q2018662",
+  "summary": "Rulers of Gangavadi in southern Karnataka.",
+  "overlords": [
+    {
+      "overlord": "chalukya",
+      "relation": "vassal",
+      "from": 610,
+      "to": 642,
+      "note": "Accepted the overlordship of Pulakeshin II.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chalukya",
+      "relation": "vassal",
+      "from": 655,
+      "to": 757,
+      "note": "Allies and feudatories of the Chalukyas of Badami.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 768,
+      "to": 788,
+      "note": "Made feudatory by Krishna I.",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 860,
+      "to": 973,
+      "note": "Close allies, tied by marriage, from the later years of Amoghavarsha.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 977,
+      "to": 1000,
+      "note": "The Imperial Gazetteer counts them as always under the kings of the western Deccan.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kolar",
+      "coordinates": [78.13, 13.14],
+      "from": 350,
+      "to": 390
+    },
+    {
+      "name": "Talakad",
+      "coordinates": [77.03, 12.19],
+      "from": 390,
+      "to": 726
+    },
+    {
+      "name": "Manyapura (Manne)",
+      "coordinates": [77.37, 13.25],
+      "from": 726,
+      "to": 788
+    },
+    {
+      "name": "Talakad",
+      "coordinates": [77.03, 12.19],
+      "from": 816,
+      "to": 1004
+    }
+  ],
+  "territories": [
+    {
+      "from": 350,
+      "to": 550,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gangavadi (southern Karnataka) and the upper Kongu country.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 550,
+      "to": 757,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Durvinita and his successors reach the Western Ghats. The Gangas follow the Chalukyas in their wars with the Pallavas. (Imperial Gazetteer vol. 2 p.330)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur halebidu coorg gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 757,
+      "to": 788,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Shripurusha rules from Manne; the Nolambas hold the north-east under him. (Schwartzberg 1978 p.188)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu coorg gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 816,
+      "to": 874,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "By 819 Rachamalla I has won back part of the country, which Rashtrakuta governors had ruled since about 788. Talakad is again the capital. (Imperial Gazetteer vol. 2 p.330)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu coorg gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 874,
+      "to": 915,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kolar goes to the Banas, who beat the Gangas and Nolambas at Soremati about 874.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu coorg gangavadi -kolar"
+    },
+    {
+      "from": 915,
+      "to": 949,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A Ganga prince, Prithvipati II, receives the Bana title and country from Parantaka I of the Cholas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu coorg gangavadi"
+    },
+    {
+      "from": 949,
+      "to": 970,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Butuga II kills the Chola prince at Takkolam and is given Banavasi and other districts. (Imperial Gazetteer vol. 2 p.332)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "savanur gadag tumkur banavasi-region hoysala-nad gangavadi"
+    },
+    {
+      "from": 970,
+      "to": 977,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Marasimha II takes the Nolamba country and tries in vain to restore the Rashtrakutas. (Imperial Gazetteer vol. 2 p.333)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "savanur gadag penukonda nolambavadi banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 977,
+      "to": 998,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The north returns to the Chalukyas and Nolambas. The minister Chamundaraya sets up the Gommateshvara statue about 983. (Oxford History 1923 p.199)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu coorg gangavadi"
+    },
+    {
+      "from": 998,
+      "to": 1004,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The east is lost to Rajaraja I; Talakad itself falls soon after 1000. (Imperial Gazetteer vol. 2 p.333) The Cholas take Talakad and Gangavadi about 1004 and end the dynasty. (Imperial Gazetteer vol. 2 p.330)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "halebidu coorg gangavadi -bangalore -kolar"
+    }
+  ]
+}

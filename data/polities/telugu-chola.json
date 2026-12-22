@@ -1,0 +1,74 @@
+{
+  "id": "telugu-chola",
+  "name": "Telugu Cholas",
+  "short_name": "Telugu Chola",
+  "color": "#899057",
+  "wikipedia": "https://en.wikipedia.org/wiki/List_of_Telugu_chodas",
+  "wikidata": "Q7697878",
+  "summary": "Families of Rayalaseema that claimed descent from the early Cholas of the Tamil country.",
+  "capitals": [
+    {
+      "name": "Pottapi",
+      "coordinates": [79.17, 14.23],
+      "from": 800,
+      "to": 998
+    }
+  ],
+  "territories": [
+    {
+      "from": 575,
+      "to": 800,
+      "date_precision": {
+        "from": "decade",
+        "to": "century"
+      },
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "name": "Renati Cholas",
+      "confidence": "low",
+      "note": "Xuanzang's small Chola country is probably theirs. They left the oldest long inscriptions in Telugu, from about 575. (Smith 1914 p.447)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cuddapah siddhavatam"
+    },
+    {
+      "from": 800,
+      "to": 973,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "name": "Cholas of Pottapi",
+      "confidence": "low",
+      "note": "A later branch in the hills east of Cuddapah.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "siddhavatam"
+    },
+    {
+      "from": 973,
+      "to": 998,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Cholas of Pottapi",
+      "confidence": "low",
+      "note": "The plain is free after the fall of the Rashtrakutas. Rajaraja I takes the country by 998.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cuddapah siddhavatam"
+    }
+  ]
+}

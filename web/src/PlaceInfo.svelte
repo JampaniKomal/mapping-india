@@ -32,7 +32,7 @@
           <button class:here onclick={() => ongo(s.from)} aria-current={here ? "true" : undefined}>
             <span class="years">{s.from}–{s.to - 1}</span>
             <span class="swatch" style:background={state.color}></span>
-            <span>{state.name}</span>
+            <span>{s.name}</span>
           </button>
         </li>
       {/each}

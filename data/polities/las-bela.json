@@ -1,0 +1,59 @@
+{
+  "id": "las-bela",
+  "name": "Las Bela State",
+  "short_name": "Las Bela",
+  "color": "#d9b26f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lasbela_(princely_state)",
+  "wikidata": "Q1806438",
+  "summary": "State of the Jams of Bela on the Makran coast road.",
+  "overlords": [
+    {
+      "overlord": "kalat",
+      "relation": "vassal",
+      "from": 1742,
+      "to": 1858,
+      "note": "Under the khans of Kalat, loosely.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bela",
+      "coordinates": [66.31, 26.23],
+      "from": 1742,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1742,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded by Jam Ali Khan. Area in 1909: 6,441 square miles (Imperial Gazetteer vol. 4 p.96).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "las-bela"
+    }
+  ]
+}

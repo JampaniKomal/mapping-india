@@ -1,0 +1,123 @@
+{
+  "id": "palanpur",
+  "name": "Palanpur State",
+  "short_name": "Palanpur",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Palanpur_State",
+  "wikidata": "Q7126720",
+  "summary": "State of the Jhalori family on the edge of Marwar.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1715,
+      "to": 1753,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1817,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1817,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jalor",
+      "coordinates": [72.62, 25.35],
+      "from": 1372,
+      "to": 1538
+    },
+    {
+      "name": "Palanpur",
+      "coordinates": [72.43, 24.17],
+      "from": 1715,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1372,
+      "to": 1535,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "name": "Khans of Jalor",
+      "short_name": "Jalor",
+      "confidence": "low",
+      "note": "By tradition this Lohani Afghan family founded its state about 1370. Its khans held Jalor until Marwar took it in 1538. A small Afghan state between Gujarat and Marwar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jalor"
+    },
+    {
+      "from": 1535,
+      "to": 1538,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "name": "Khans of Jalor",
+      "short_name": "Jalor",
+      "confidence": "medium",
+      "note": "Bhinmal is taken to be theirs once Gujarat falls apart. Maldeo of Marwar took Jalor in 1538 and led its ruler, Sikandar Khan, to Jodhpur as a prisoner.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jalor bhinmal"
+    },
+    {
+      "from": 1715,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "The Jhaloris, driven from Jalor, settle at Palanpur. (Imperial Gazetteer vol. 8 on Bombay) Area in 1909: 3,177 square miles (Imperial Gazetteer vol. 4 p.97). Drawn with the small states around it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palanpur"
+    }
+  ]
+}

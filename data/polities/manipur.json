@@ -1,0 +1,86 @@
+{
+  "id": "manipur",
+  "name": "Manipur",
+  "short_name": "Manipur",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manipur_(princely_state)",
+  "wikidata": "Q889030",
+  "summary": "Meitei kingdom of the Imphal valley.",
+  "overlords": [
+    {
+      "overlord": "konbaung",
+      "relation": "tributary",
+      "from": 1764,
+      "to": 1819,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1826,
+      "to": 1858,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1891,
+      "to": 1948,
+      "note": "Princely state after the war of 1891.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kangla (Imphal)",
+      "coordinates": [93.94, 24.81],
+      "from": 1074,
+      "to": 1819
+    },
+    {
+      "name": "Imphal",
+      "coordinates": [93.94, 24.81],
+      "from": 1826,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1074,
+      "to": 1819,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "name": "Kangleipak (Manipur)",
+      "confidence": "low",
+      "note": "From King Loiyumba (1074-1121), whose written law of 1110 is the first firm date; the royal chronicle starts much earlier. The Meitei kings held the Imphal valley, and the hills around it only loosely. Under Pamheiba, until about 1750, their cavalry raided far into Burma.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "manipur-region"
+    },
+    {
+      "from": 1826,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Gambhir Singh drives out the Burmese; the treaty of Yandabo recognises him as king. The Kubo valley goes back to Burma in 1834 (Aitchison vol. 2). British troops took Imphal in 1891, then set up a new raja under a Political Agent. Area in 1909: 8,456 square miles (Imperial Gazetteer vol. 4 p.103).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "manipur-region"
+    }
+  ]
+}

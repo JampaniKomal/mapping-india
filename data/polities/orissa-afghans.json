@@ -1,0 +1,35 @@
+{
+  "id": "orissa-afghans",
+  "name": "Afghans of Orissa",
+  "short_name": "Orissa Afghans",
+  "color": "#3f6f8f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mughal_conquest_of_Odisha",
+  "wikidata": "Q135675505",
+  "summary": "Afghan chiefs of the Lohani family who held coastal Orissa after 1576.",
+  "capitals": [
+    {
+      "name": "Cuttack",
+      "coordinates": [85.88, 20.46],
+      "from": 1576,
+      "to": 1592
+    }
+  ],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1592,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Qutlu Khan Lohani and other chiefs held the coast after the last Karrani king died. Man Singh took it between 1590 and 1592. (Imperial Gazetteer vol. 19)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "balasore jajpur cuttack midnapore tamluk"
+    }
+  ]
+}

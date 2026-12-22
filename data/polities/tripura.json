@@ -1,0 +1,115 @@
+{
+  "id": "tripura",
+  "name": "Kingdom of Tripura",
+  "short_name": "Tripura",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Twipra_Kingdom",
+  "wikidata": "Q1620265",
+  "summary": "Kingdom of the Manikya rulers in the hills east of Bengal.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1733,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "vassal",
+      "from": 1733,
+      "to": 1761,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1858,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Udaipur (Tripura)",
+      "coordinates": [91.48, 23.53],
+      "from": 1707,
+      "to": 1760
+    },
+    {
+      "name": "Agartala",
+      "coordinates": [91.28, 23.83],
+      "from": 1838,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1240,
+      "to": 1513,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The start is a guess: the royal chronicle lists many early kings who cannot be dated, and the first firm records are of the 15th century. The capital was Rangamati (Udaipur).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tripura-region"
+    },
+    {
+      "from": 1513,
+      "to": 1516,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Dhanya Manikya takes Chittagong from Bengal in 1512 or 1513. (Imperial Gazetteer vol. 10 Chittagong)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chittagong tripura-region"
+    },
+    {
+      "from": 1516,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "The Manikya kings fought Bengal and Arakan for Chittagong in the 1500s, and Mughal troops held the capital for some years after 1618. Only the hills are drawn; the plains around Comilla were Mughal from the 17th century, then the Company's, with the raja as landlord. Area in 1909: 4,086 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tripura-region"
+    }
+  ]
+}

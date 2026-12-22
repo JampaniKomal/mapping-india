@@ -13,7 +13,7 @@ export const KEY_ORDER = {
   polity: ["id", "name", "short_name", "color", "wikipedia", "wikidata", "summary", "overlords", "capitals", "territories"],
   capital: ["name", "coordinates", "from", "to"],
   overlord: ["overlord", "relation", "from", "to", "note", "sources"],
-  territory: ["from", "to", "date_precision", "begin_change", "end_change", "name", "confidence", "note", "method", "sources", "status", "regions"],
+  territory: ["from", "to", "date_precision", "begin_change", "end_change", "name", "short_name", "confidence", "note", "method", "sources", "status", "regions"],
   event: ["year", "text", "polities"],
   source: ["citation", "url"],
 };
@@ -86,6 +86,6 @@ export function kindOf(path) {
   const name = p.slice(p.lastIndexOf("/") + 1);
   if (name === "events.json") return "events";
   if (name === "sources.json") return "sources";
-  if (/(^|\/)data\/(polities|staging\/[^/]+)\/[^/]+\.json$/.test(p) && name !== "eras.json") return "polity";
+  if (/(^|\/)data\/polities\/[^/]+\.json$/.test(p)) return "polity";
   return "other";
 }

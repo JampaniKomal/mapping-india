@@ -1,0 +1,56 @@
+{
+  "id": "kolaba",
+  "name": "Kolaba (Angre)",
+  "short_name": "Kolaba",
+  "color": "#2c7fb8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kanhoji_Angre",
+  "wikidata": "Q2728407",
+  "summary": "Coastal state of the Angre admirals of the Maratha fleet, south of Bombay.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1713,
+      "to": 1818,
+      "note": "Admirals of the Maratha fleet.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1840,
+      "sources": [
+        "aitchison1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Alibag",
+      "coordinates": [72.87, 18.64],
+      "from": 1713,
+      "to": 1840
+    }
+  ],
+  "territories": [
+    {
+      "from": 1713,
+      "to": 1840,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Kanhoji Angre submits to Shahu and keeps the coast around Kolaba. The line ends in 1840 and the British annex the state. (Aitchison vol. 7)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kolaba"
+    }
+  ]
+}

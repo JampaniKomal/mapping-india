@@ -1,0 +1,177 @@
+{
+  "id": "baghela",
+  "name": "Rewa (Baghela Kingdom)",
+  "short_name": "Rewa",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rewa_(princely_state)",
+  "wikidata": "Q176466",
+  "summary": "Baghela kingdom of the hills south of the middle Ganga, later Rewa State.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1569,
+      "to": 1764,
+      "note": "Raja Ramchandra gave up Kalinjar in 1569 and later served at court.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1812,
+      "to": 1858,
+      "note": "Treaty of 5 October 1812.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bandhavgarh",
+      "coordinates": [81.02, 23.72],
+      "from": 1250,
+      "to": 1300
+    },
+    {
+      "name": "Bandhogarh",
+      "coordinates": [81.03, 23.69],
+      "from": 1300,
+      "to": 1597
+    },
+    {
+      "name": "Rewa",
+      "coordinates": [81.3, 24.54],
+      "from": 1617,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1250,
+      "to": 1504,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "name": "Baghelas of Bandhogarh",
+      "short_name": "Baghela",
+      "confidence": "low",
+      "note": "Baghela chiefs from Gujarat settle in these hills, by family tradition in the 13th century. No record of the time gives their limits. A line said to have come from Gujarat in the 13th century, with its main fort at Bandhogarh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand"
+    },
+    {
+      "from": 1504,
+      "to": 1545,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "short_name": "Baghela",
+      "confidence": "low",
+      "note": "The Baghelas held Bandhogarh, which Sikandar Lodi failed to take in 1498-99, and the forts of eastern Bundelkhand. When they reached so far west is not known; Chandela chiefs still held Kalinjar later.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba banda kalinjar khajuraho panna baghelkhand"
+    },
+    {
+      "from": 1545,
+      "to": 1555,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "short_name": "Baghela",
+      "confidence": "medium",
+      "note": "Sher Shah's army took Kalinjar in 1545. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "khajuraho panna baghelkhand"
+    },
+    {
+      "from": 1555,
+      "to": 1569,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "short_name": "Baghela",
+      "confidence": "medium",
+      "note": "Raja Ramchandra got Kalinjar back as Sur rule broke up.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba banda kalinjar khajuraho panna baghelkhand"
+    },
+    {
+      "from": 1569,
+      "to": 1720,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "succession",
+      "short_name": "Baghela",
+      "confidence": "medium",
+      "note": "Kalinjar was handed to Akbar in 1569. Bandhogarh was destroyed in 1597 and Rewa became the seat in 1617. The kingdom of Rewa, as large as Belgium but thinly peopled.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand"
+    },
+    {
+      "from": 1720,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Nagod, a small Parihar state to the north-west, is drawn on its own from here. Area in 1909: 13,000 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand -satna"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "datia",
+  "name": "Datia State",
+  "short_name": "Datia",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Datia_State",
+  "wikidata": "Q1172600",
+  "summary": "Bundela Rajput state near Gwalior.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1626,
+      "to": 1735,
+      "note": "Its rajas served in the Mughal armies.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1735,
+      "to": 1804,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1804,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Datia",
+      "coordinates": [78.47, 25.67],
+      "from": 1626,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1626,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "Founded for Bhagwan Rao, a son of Bir Singh Deo of Orchha. A branch of Orchha since 1626. Area in 1909: 911 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "datia"
+    }
+  ]
+}

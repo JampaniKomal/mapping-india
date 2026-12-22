@@ -1,0 +1,47 @@
+{
+  "id": "banda",
+  "name": "Nawabs of Banda",
+  "short_name": "Banda",
+  "color": "#e3a88b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Banda_(state)",
+  "wikidata": "Q85745153",
+  "summary": "State of Ali Bahadur, a grandson of the Peshwa Baji Rao I, in eastern Bundelkhand.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1790,
+      "to": 1804,
+      "note": "Conquered in the Peshwa's name.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Banda",
+      "coordinates": [80.34, 25.48],
+      "from": 1790,
+      "to": 1804
+    }
+  ],
+  "territories": [
+    {
+      "from": 1790,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Ali Bahadur and the warrior monk Himmat Bahadur conquer Bundelkhand. In 1803-04 the British take the land and pension the family.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba banda"
+    }
+  ]
+}

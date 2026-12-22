@@ -1,0 +1,81 @@
+{
+  "id": "sitawaka",
+  "name": "Kingdom of Sitawaka",
+  "short_name": "Sitawaka",
+  "color": "#8e7cc3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Sitawaka",
+  "wikidata": "Q3136850",
+  "summary": "Kingdom of the western hills of Ceylon that fought Kotte and the Portuguese, 1521-1594.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1527,
+      "to": 1565,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mayadunne ruled from Sitawaka (Avissawella), just west of the land drawn. The kingdom began in 1521.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ratnapura"
+    },
+    {
+      "from": 1565,
+      "to": 1582,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mayadunne and his son Rajasinha held the lowlands from about 1565, except Colombo.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "puttalam maya-rata -kotte matara"
+    },
+    {
+      "from": 1582,
+      "to": 1592,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Rajasinha took Kandy in 1582 and ruled most of the island.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajarata maya-rata -kotte kandy-region ruhuna"
+    },
+    {
+      "from": 1592,
+      "to": 1594,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Kandy broke away in 1592. Rajasinha died soon after (1592 or 1593) and his kingdom fell apart by 1594.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "puttalam maya-rata -kotte matara"
+    }
+  ]
+}

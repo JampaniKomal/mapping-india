@@ -1,0 +1,49 @@
+{
+  "id": "vagad",
+  "name": "Vagad (Guhilas)",
+  "short_name": "Vagad",
+  "color": "#7b241c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dungarpur_State",
+  "wikidata": "Q973433",
+  "summary": "Hill kingdom south of Mewar under an elder branch of the Guhilas.",
+  "overlords": [
+    {
+      "overlord": "chaulukya",
+      "relation": "vassal",
+      "from": 1185,
+      "to": 1240,
+      "note": "Inscriptions name the kings of Gujarat as overlords.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dungarpur",
+      "coordinates": [73.71, 23.84],
+      "from": 1358,
+      "to": 1527
+    }
+  ],
+  "territories": [
+    {
+      "from": 1178,
+      "to": 1527,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Founded by Samantasimha after he lost Mewar; other accounts start the state later, in the 13th century. Dungarpur was founded in the 1350s. Rawal Udai Singh died at Khanwa in March 1527, and his sons divided the land.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dungarpur banswara"
+    }
+  ]
+}

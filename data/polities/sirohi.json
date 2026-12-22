@@ -1,0 +1,83 @@
+{
+  "id": "sirohi",
+  "name": "Sirohi State",
+  "short_name": "Sirohi",
+  "color": "#cbb27d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sirohi_State",
+  "wikidata": "Q7530545",
+  "summary": "Deora Chauhan kingdom around Mount Abu.",
+  "overlords": [
+    {
+      "overlord": "mewar",
+      "relation": "vassal",
+      "from": 1437,
+      "to": 1468,
+      "note": "Rana Kumbha took Abu and made the rao his vassal; the years are those of his reign.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1730,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1823,
+      "to": 1858,
+      "note": "Treaty of 11 September 1823. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chandravati",
+      "coordinates": [72.77, 24.45],
+      "from": 1311,
+      "to": 1405
+    },
+    {
+      "name": "Sirohi",
+      "coordinates": [72.86, 24.89],
+      "from": 1425,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1311,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Rao Lumba takes Abu and Chandravati from the Paramaras in 1311; the town of Sirohi dates from 1425. Marwar claimed to be overlord of its Deora Chauhans until the British refused the claim. Area in 1909: 1,964 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sirohi"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "khwarazmian",
+  "name": "Khwarazmian Empire (eastern provinces)",
+  "short_name": "Khwarazmian",
+  "color": "#c39bd3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khwarazmian_Empire",
+  "wikidata": "Q63134381",
+  "summary": "Central Asian empire; only its provinces next to India are drawn.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1206,
+      "to": 1215,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Herat and Balkh taken from the Ghurids after 1206.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "herat badghis shindand khurasan balkh-region"
+    },
+    {
+      "from": 1215,
+      "to": 1221,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ghor, Ghazni and Peshawar taken in 1215. The Mongols defeat Jalal al-Din on the Indus in 1221; he crosses the river and fights on for a time in the Punjab and Sindh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region khurasan balkh-region gandhara swat dir bajaur bannu-region"
+    }
+  ]
+}

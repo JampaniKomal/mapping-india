@@ -1,0 +1,65 @@
+{
+  "id": "recherla",
+  "name": "Recherla Nayakas",
+  "short_name": "Recherla",
+  "color": "#f48fb1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Recherla_Nayakas",
+  "wikidata": "Q24944828",
+  "summary": "Chiefs of Telangana at the forts of Rachakonda and Devarakonda.",
+  "overlords": [
+    {
+      "overlord": "bahmani",
+      "relation": "tributary",
+      "from": 1368,
+      "to": 1417,
+      "note": "Allies who paid tribute, until it fell into arrears in 1417. (Haig 1907 p.78-79)",
+      "sources": [
+        "haig1907",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rachakonda",
+      "coordinates": [78.83, 17.16],
+      "from": 1368,
+      "to": 1435
+    }
+  ],
+  "territories": [
+    {
+      "from": 1368,
+      "to": 1424,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "They take over Telangana after killing Kapaya Nayaka. The fort of Pangal was fought over with the Bahmanis and Vijayanagara in 1419.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -golconda -medak -indur"
+    },
+    {
+      "from": 1424,
+      "to": 1435,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Bahmanis take Warangal, then Rachakonda by 1435.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nalgonda panagal nagarkurnool"
+    }
+  ]
+}

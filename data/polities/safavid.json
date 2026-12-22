@@ -1,0 +1,138 @@
+{
+  "id": "safavid",
+  "name": "Safavid Iran (eastern provinces)",
+  "short_name": "Safavid Iran",
+  "color": "#5b6abf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Safavid_Iran",
+  "wikidata": "Q18234383",
+  "summary": "Persian empire; only its eastern provinces are drawn, in the years it held Kandahar.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1558,
+      "to": 1595,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Persia took Kandahar from the Mughals in 1558. Herat and Sistan are drawn with it; the rest of Iran is outside this map.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region sistan herat-region quetta pishin"
+    },
+    {
+      "from": 1622,
+      "to": 1638,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Shah Abbas retook Kandahar in 1622. A later governor handed it to Shah Jahan in 1638.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region sistan herat-region quetta pishin"
+    },
+    {
+      "from": 1649,
+      "to": 1698,
+      "date_precision": {
+        "from": "exact",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Persia took Kandahar again in 1649 and kept it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region sistan herat-region quetta pishin"
+    },
+    {
+      "from": 1698,
+      "to": 1709,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Kandahar, Herat and Sistan, each under its own governor. Quetta and Pishin pass to Kalat at about this time; the true date is not known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region sistan herat-region"
+    },
+    {
+      "from": 1709,
+      "to": 1717,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Mirwais Hotak rises at Kandahar in 1709.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sistan herat-region"
+    },
+    {
+      "from": 1717,
+      "to": 1722,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "The Abdali Afghans hold Herat; five years later the Hotaks take Isfahan itself, and with it the empire.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "zaranj rudbar"
+    },
+    {
+      "from": 1729,
+      "to": 1732,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nadir, general of the last Safavids, drives the Hotaks out of Iran.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "zaranj rudbar"
+    },
+    {
+      "from": 1732,
+      "to": 1736,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Nadir takes Herat from the Abdalis for the Safavid king, whom he deposes four years later.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sistan herat-region"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "chahamana-naddula",
+  "name": "Chahamanas of Naddula",
+  "short_name": "Chahamana (Nadol)",
+  "color": "#a678c9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chahamanas_of_Naddula",
+  "wikidata": "Q24897480",
+  "summary": "Branch of the Chahamanas at Nadol, in the south of Marwar.",
+  "overlords": [
+    {
+      "overlord": "chaulukya",
+      "relation": "vassal",
+      "from": 1143,
+      "to": 1197,
+      "note": "Kumarapala of Gujarat controlled Nadol, for some years through his own governor.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Naddula (Nadol)",
+      "coordinates": [73.45, 25.36],
+      "from": 950,
+      "to": 1198
+    }
+  ],
+  "territories": [
+    {
+      "from": 950,
+      "to": 985,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Lakshmana, a younger brother of Simharaja of Shakambhari, makes his own state at Nadol.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali godwar"
+    },
+    {
+      "from": 985,
+      "to": 1181,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Wars with Munja of Malwa for southern Marwar. Nadol, Pali and the edge of the Aravalli hills. Jalor fort may have been in the hands of a Paramara family for part of this time.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor godwar"
+    },
+    {
+      "from": 1181,
+      "to": 1198,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The younger prince Kirtipala sets up his own line at Jalor. Nadol falls to the army of Qutb ud-Din Aibak about 1197.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur pali godwar"
+    }
+  ]
+}

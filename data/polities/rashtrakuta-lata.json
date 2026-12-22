@@ -1,0 +1,40 @@
+{
+  "id": "rashtrakuta-lata",
+  "name": "Rashtrakutas of Gujarat",
+  "short_name": "Rashtrakuta (Lata)",
+  "color": "#cbb6fb",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire",
+  "wikidata": "Q856691",
+  "summary": "Branch of the Rashtrakutas that ruled central and south Gujarat.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 800,
+      "to": 890,
+      "note": "Viceroys and later vassals of their cousins in the Deccan, at times in revolt.",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 800,
+      "to": 890,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Govinda III gives Lata to his brother Indra. Krishna II later puts the country back under his own rule. (Smith 1914 p.428-429)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad kaira cambay baroda rajpipla lata"
+    }
+  ]
+}

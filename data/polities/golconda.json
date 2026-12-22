@@ -1,0 +1,143 @@
+{
+  "id": "golconda",
+  "name": "Golconda Sultanate",
+  "short_name": "Golconda",
+  "color": "#6c5b9e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Golconda_Sultanate",
+  "wikidata": "Q19805959",
+  "summary": "Qutb Shahi sultanate of Telangana and the eastern coast, 1512-1687.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1636,
+      "to": 1687,
+      "note": "Agreed to pay tribute in 1636. (Imperial Gazetteer vol. 2 pp.400-401)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Golconda",
+      "coordinates": [78.4, 17.38],
+      "from": 1512,
+      "to": 1591
+    },
+    {
+      "name": "Hyderabad",
+      "coordinates": [78.47, 17.36],
+      "from": 1591,
+      "to": 1687
+    }
+  ],
+  "territories": [
+    {
+      "from": 1512,
+      "to": 1515,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sultan Quli, long governor here, rules in his own name from 1512 (Imperial Gazetteer vol. 2 p.390; Imperial Gazetteer Hyderabad p.14) or 1518 (other accounts).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -warangal -khammam -bhadrachalam -nalgonda"
+    },
+    {
+      "from": 1515,
+      "to": 1531,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Warangal taken from Shitab Khan. (Haig 1907 p.85-86) Quli Qutb Shah held Telangana.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -bhadrachalam"
+    },
+    {
+      "from": 1531,
+      "to": 1572,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kondapalli and Ellore were taken from the Gajapatis in 1531.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana ellore masulipatam bezwada"
+    },
+    {
+      "from": 1572,
+      "to": 1579,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rajahmundry fell in 1572, and the coast up to Srikakulam followed. (Imperial Gazetteer vol. 21)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "telangana kalinga -ganjam vengi"
+    },
+    {
+      "from": 1579,
+      "to": 1646,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kondavidu was taken for good in 1579, after gains and losses since 1531. (Imperial Gazetteer vol. 15)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "telangana kalinga -ganjam vengi guntur-region cumbum"
+    },
+    {
+      "from": 1646,
+      "to": 1687,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Mir Jumla took the eastern Karnatak from the last Vijayanagara king between 1642 and 1650. Chandragiri fell in 1646. (Imperial Gazetteer vol. 10)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema -kurnool -adoni -penukonda kanchipuram pulicat"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "kandy",
+  "name": "Kingdom of Kandy",
+  "short_name": "Kandy",
+  "color": "#27ae60",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Kandy",
+  "wikidata": "Q1530762",
+  "summary": "Kingdom of the central highlands of Ceylon, which kept its independence until 1815.",
+  "overlords": [
+    {
+      "overlord": "kotte",
+      "relation": "vassal",
+      "from": 1469,
+      "to": 1521,
+      "note": "Owed loyalty to Kotte in name, until that kingdom was divided.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kandy (Senkadagala)",
+      "coordinates": [80.64, 7.29],
+      "from": 1469,
+      "to": 1582
+    },
+    {
+      "name": "Kandy",
+      "coordinates": [80.64, 7.29],
+      "from": 1592,
+      "to": 1815
+    }
+  ],
+  "territories": [
+    {
+      "from": 1469,
+      "to": 1582,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Senasammata Vikramabahu makes the hills independent about 1469. The dry lowlands to the east had chiefs of their own who looked to him. The hill kingdom with the dry plains to its north and east.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajarata -puttalam kandy-region ruhuna -matara"
+    },
+    {
+      "from": 1592,
+      "to": 1656,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kandy was a kingdom of its own again under Vimaladharmasuriya, who beat a Portuguese army in 1594. Ports on the east coast had Portuguese and then Dutch forts at times.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajarata -puttalam kandy-region ruhuna -matara"
+    },
+    {
+      "from": 1656,
+      "to": 1665,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kandy and the Dutch had fought the Portuguese together. When they fell out in 1656 Kandy kept the inland districts and the Vanni looked to it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vanni rajarata -puttalam kurunegala ratnapura kandy-region ruhuna -matara"
+    },
+    {
+      "from": 1665,
+      "to": 1766,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Dutch took Trincomalee and Batticaloa in 1665, and Kandy lost its ports. The hills and the dry plains of the north and east, with a few small ports.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vanni anuradhapura polonnaruwa kurunegala ratnapura kandy-region magama digamadulla"
+    },
+    {
+      "from": 1766,
+      "to": 1815,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Cut off from the sea by a treaty with the Dutch. A British attack fails in 1803; in 1815 the chiefs depose the king and accept British rule.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vanni anuradhapura polonnaruwa kurunegala ratnapura kandy-region digamadulla"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "ghurid",
+  "name": "Ghurid Sultanate",
+  "short_name": "Ghurid",
+  "color": "#b9561f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ghurid_dynasty",
+  "wikidata": "Q199443",
+  "summary": "Dynasty from Ghor, in present-day central Afghanistan, that took north India between 1175 and 1203.",
+  "overlords": [
+    {
+      "overlord": "khwarazmian",
+      "relation": "vassal",
+      "from": 1206,
+      "to": 1215,
+      "note": "The last sultans of Firuzkoh were dependants of the Khwarazm shah.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Firuzkoh",
+      "coordinates": [64.52, 34.4],
+      "from": 1149,
+      "to": 1215
+    },
+    {
+      "name": "Ghazni",
+      "coordinates": [68.42, 33.55],
+      "from": 1173,
+      "to": 1206
+    }
+  ],
+  "territories": [
+    {
+      "from": 1149,
+      "to": 1173,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ala al-Din Husayn makes Ghor independent of Ghazni; his capital is Firuzkoh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ghor firuzkoh"
+    },
+    {
+      "from": 1173,
+      "to": 1175,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ghazni taken from the Oghuz Turks in 1173 and given to Muhammad of Ghor. (Imperial Gazetteer vol. 2 p.353)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region ghor firuzkoh"
+    },
+    {
+      "from": 1175,
+      "to": 1179,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Multan and Uch (1175-76) and Herat (1175) taken. A march into Gujarat was defeated in 1178. (Imperial Gazetteer vol. 2 p.353)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region bannu-region derajat bhakkar muzaffargarh mailsi multan bahawalpur-region upper-sind"
+    },
+    {
+      "from": 1179,
+      "to": 1186,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Peshawar taken from the Ghaznavids in 1179.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara swat dir bajaur bannu-region derajat bhakkar muzaffargarh mailsi multan bahawalpur-region upper-sind"
+    },
+    {
+      "from": 1186,
+      "to": 1192,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lahore and the Punjab taken in 1186. (Imperial Gazetteer vol. 2 p.353)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region bahawalpur-region upper-sind"
+    },
+    {
+      "from": 1192,
+      "to": 1194,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The land up to Delhi, Meerut and Koil (Aligarh) after the second battle of Tarain in 1192. (Imperial Gazetteer vol. 2 p.354)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind bhatner upper-doab -dehra-dun aligarh"
+    },
+    {
+      "from": 1194,
+      "to": 1196,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ajmer and the middle Doab, after the battle of Chandwar in 1194. (Imperial Gazetteer vol. 2 p.354)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind bhatner nagaur merta didwana jhunjhunu sikar bairat alwar ajmer-region upper-doab -dehra-dun braj"
+    },
+    {
+      "from": 1196,
+      "to": 1198,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bayana and Gwalior taken in 1196; another account has Gwalior hold out until 1200. (Smith 1914 p.389)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind bhatner nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh upper-doab -dehra-dun braj"
+    },
+    {
+      "from": 1198,
+      "to": 1206,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Budaun, Benares and Kannauj held for good from about 1198, by Qutb ud-Din Aibak as viceroy. Kalinjar and Mahoba, taken in 1202-03, were soon lost. Bihar and Bengal are shown separately. (Imperial Gazetteer vol. 2 p.354; Smith 1914 p.389)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind bhatner jodhpur nagaur merta didwana pali godwar jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
+    },
+    {
+      "from": 1206,
+      "to": 1215,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "name": "Ghurids of Firuzkoh",
+      "confidence": "medium",
+      "note": "After Muhammad of Ghor was killed in 1206 his officers kept India and Ghazni. The family's last rulers held Firuzkoh and Bamiyan until 1215.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bamiyan-region ghor firuzkoh"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "arghun",
+  "name": "Arghun and Tarkhan rulers of Sindh",
+  "short_name": "Arghun",
+  "color": "#2471a3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arghun_dynasty",
+  "wikidata": "Q4789547",
+  "summary": "Rulers of Sindh of Central Asian origin: Arghuns until 1554, then their kinsmen the Tarkhans.",
+  "overlords": [
+    {
+      "overlord": "timurid",
+      "relation": "vassal",
+      "from": 1479,
+      "to": 1507,
+      "note": "Dhu'l-Nun Beg was appointed by Husayn Bayqara of Herat; in practice he ruled alone.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1526,
+      "to": 1540,
+      "note": "Shah Husain Arghun acknowledged Babur and then Humayun.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kandahar",
+      "coordinates": [65.71, 31.62],
+      "from": 1479,
+      "to": 1522
+    },
+    {
+      "name": "Bukkur",
+      "coordinates": [68.89, 27.69],
+      "from": 1522,
+      "to": 1554
+    },
+    {
+      "name": "Thatta",
+      "coordinates": [67.92, 24.75],
+      "from": 1554,
+      "to": 1592
+    }
+  ],
+  "territories": [
+    {
+      "from": 1479,
+      "to": 1502,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Arghuns of Kandahar",
+      "confidence": "medium",
+      "note": "Dhu'l-Nun Beg at Kandahar takes Pishin and Shal (Quetta). Sibi, seized in 1485, was soon won back by the Sammas of Sind.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region quetta pishin"
+    },
+    {
+      "from": 1502,
+      "to": 1504,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Arghuns of Kandahar",
+      "confidence": "low",
+      "note": "His son Muhammad Mukim holds Kabul for two years, until Babur takes it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region quetta pishin"
+    },
+    {
+      "from": 1504,
+      "to": 1520,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Arghuns of Kandahar",
+      "confidence": "medium",
+      "note": "Back to Kandahar. Babur took the city briefly in 1507.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region quetta pishin"
+    },
+    {
+      "from": 1520,
+      "to": 1522,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Pressed by Babur, Shah Beg turns to Sind and enters Thatta in December 1520; a treaty leaves the lower delta to the Sammas. (Imperial Gazetteer vol. 2 p.370)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region kachhi quetta pishin sibi upper-sind sehwan"
+    },
+    {
+      "from": 1522,
+      "to": 1554,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Pushed out of Kandahar by Babur in 1522, the Arghuns held Sindh from Bukkur, with Sibi and Quetta. They took Multan in 1525 (Imperial Gazetteer vol. 2 p.371) or 1527-28.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kachhi quetta sibi rajanpur upper-sind lower-sind"
+    },
+    {
+      "from": 1554,
+      "to": 1592,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Tarkhans of Thatta",
+      "confidence": "medium",
+      "note": "When Shah Husain died the Tarkhans took lower Sindh, and Bukkur went its own way. Akbar's army conquered Thatta in 1591-93.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-sind"
+    }
+  ]
+}

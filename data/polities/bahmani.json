@@ -1,0 +1,253 @@
+{
+  "id": "bahmani",
+  "name": "Bahmani Sultanate",
+  "short_name": "Bahmani",
+  "color": "#2f4f8f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bahmani_Kingdom",
+  "wikidata": "Q374521",
+  "summary": "First independent sultanate of the Deccan, founded by officers who rebelled against Delhi.",
+  "capitals": [
+    {
+      "name": "Gulbarga",
+      "coordinates": [76.83, 17.33],
+      "from": 1347,
+      "to": 1430
+    },
+    {
+      "name": "Bidar",
+      "coordinates": [77.52, 17.92],
+      "from": 1430,
+      "to": 1492
+    }
+  ],
+  "territories": [
+    {
+      "from": 1347,
+      "to": 1364,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Bahman Shah is crowned at Daulatabad in August 1347 and moves to Gulbarga. Bhongir was the frontier post in the east. (Imperial Gazetteer vol. 2 p.385; Haig 1907 p.73)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "haig1907",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar wardha marathwada desh south-maratha -dharwar -savanur -gadag -badami kolaba janjira mahad dabhol goa goa-new-conquests gulbarga-region raichur-doab -koppal indur"
+    },
+    {
+      "from": 1364,
+      "to": 1371,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Golconda ceded by the ruler of Warangal. The first great war with Vijayanagara over the Raichur Doab begins in 1366. (Haig 1907 p.78; Imperial Gazetteer vol. 2 p.344)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar wardha marathwada desh south-maratha -dharwar -savanur -gadag -badami kolaba janjira mahad dabhol goa goa-new-conquests gulbarga-region raichur-doab -koppal golconda medak indur"
+    },
+    {
+      "from": 1371,
+      "to": 1424,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Goa lost to Vijayanagara. The wars of 1398, 1406 and 1419-20 moved the border little. (Imperial Gazetteer vol. 12 Goa; vol. 2 p.345)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal golconda medak indur"
+    },
+    {
+      "from": 1424,
+      "to": 1435,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ahmad Shah takes Warangal (1422 or 1424) and moves the capital to Bidar; sources date the move between 1425 and 1432. (Haig 1907 p.79; Imperial Gazetteer Hyderabad p.12)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal telangana -bhadrachalam -nalgonda -panagal -nagarkurnool"
+    },
+    {
+      "from": 1435,
+      "to": 1443,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rachakonda taken from the Recherla chiefs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal telangana -bhadrachalam"
+    },
+    {
+      "from": 1443,
+      "to": 1470,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Raichur Doab goes to Vijayanagara (Imperial Gazetteer vol. 2 p.345); other writers have the Bahmanis keep part of it. An army was destroyed in the Konkan hills near Vishalgad about 1453. (Imperial Gazetteer vol. 24 Vishalgarh)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol bijapur kolaba janjira mahad dabhol gulbarga-region shorapur telangana -bhadrachalam"
+    },
+    {
+      "from": 1470,
+      "to": 1484,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Widest extent, under the minister Mahmud Gawan: the Konkan, Goa and Belgaum, and the coast around Rajahmundry and Kondavidu. He was put to death in 1481. (Imperial Gazetteer vol. 2 p.346; vol. 12 Goa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada desh south-maratha -dharwar -savanur -gadag -badami kolaba janjira south-konkan gulbarga-region shorapur telangana -bhadrachalam vengi guntur-region"
+    },
+    {
+      "from": 1484,
+      "to": 1490,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Andhra coast goes back to Orissa, and the provincial governors stop obeying the king.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada desh south-maratha -dharwar -savanur -gadag -badami kolaba janjira south-konkan gulbarga-region shorapur telangana -bhadrachalam"
+    },
+    {
+      "from": 1490,
+      "to": 1492,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Ahmadnagar, Bijapur and Berar go their own way. A rebel officer, Bahadur Gilani, held most of the west coast. (Imperial Gazetteer vol. 2 p.383)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marathwada -parbhani -hingoli kolhapur belgaum south-konkan -mahad gulbarga-region telangana -bhadrachalam"
+    },
+    {
+      "from": 1492,
+      "to": 1496,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Bahmani (outer provinces)",
+      "confidence": "low",
+      "note": "The king is in the hands of his minister Qasim Barid at Bidar, whose own district is shown apart. The revolt on the coast was put down about 1494.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "devagiri paithan jalna bir kolhapur belgaum south-konkan -mahad gulbarga-region -bidar telangana -bhadrachalam"
+    },
+    {
+      "from": 1496,
+      "to": 1499,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Bahmani (outer provinces)",
+      "confidence": "low",
+      "note": "The west coast goes to Bijapur. Two brothers, Malik Ashraf and his elder, hold Daulatabad as Bahmani officers.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "devagiri paithan jalna bir gulbarga-region -bidar telangana -bhadrachalam"
+    },
+    {
+      "from": 1499,
+      "to": 1503,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "name": "Bahmani (outer provinces)",
+      "confidence": "low",
+      "note": "Telangana, under its governor Sultan Quli, and the Gulbarga country still name the king at Bidar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gulbarga-region -bidar telangana -bhadrachalam"
+    },
+    {
+      "from": 1503,
+      "to": 1512,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Bahmani (Telangana)",
+      "confidence": "low",
+      "note": "Only Sultan Quli's province is left, until he too rules in his own name. The last Bahmani king left Bidar in 1527.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -warangal -khammam -bhadrachalam -nalgonda"
+    }
+  ]
+}

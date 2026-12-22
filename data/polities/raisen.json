@@ -1,0 +1,62 @@
+{
+  "id": "raisen",
+  "name": "Raisen (Silhadi and Puran Mal)",
+  "short_name": "Raisen",
+  "color": "#705a49",
+  "wikipedia": "https://en.wikipedia.org/wiki/Silhadi",
+  "wikidata": "Q7514873",
+  "summary": "Rajput chiefs of the forts of Raisen, Bhilsa and Chanderi in eastern Malwa.",
+  "capitals": [
+    {
+      "name": "Raisen",
+      "coordinates": [77.79, 23.33],
+      "from": 1528,
+      "to": 1532
+    },
+    {
+      "name": "Raisen",
+      "coordinates": [77.79, 23.33],
+      "from": 1536,
+      "to": 1543
+    }
+  ],
+  "territories": [
+    {
+      "from": 1528,
+      "to": 1532,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Silhadi held Raisen and Bhilsa, first under Mewar and then alone. Bahadur Shah of Gujarat took Raisen in 1532. (Imperial Gazetteer vol. 8)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "raisen bhilsa sironj"
+    },
+    {
+      "from": 1536,
+      "to": 1543,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Silhadi's son Puran Mal held the forts again, and Chanderi with them. Sher Shah took Raisen in 1543.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raisen bhilsa sironj guna chanderi"
+    }
+  ]
+}

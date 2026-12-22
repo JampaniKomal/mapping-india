@@ -4,9 +4,7 @@ import { dirname, join } from "node:path";
 import { loadData, validate } from "./lib/validate.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const argv = process.argv.slice(2);
-const staging = argv.includes("--era") ? argv[argv.indexOf("--era") + 1].split(",") : argv.includes("--staging");
-const data = loadData(root, { staging });
+const data = loadData(root);
 const { errors, warnings } = validate(data);
 
 for (const w of warnings) console.log(`warning: ${w}`);

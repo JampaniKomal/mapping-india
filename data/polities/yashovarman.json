@@ -1,0 +1,81 @@
+{
+  "id": "yashovarman",
+  "name": "Yashovarman's Kingdom of Kannauj",
+  "short_name": "Yashovarman",
+  "color": "#6974ab",
+  "wikipedia": "https://en.wikipedia.org/wiki/Varman_dynasty_(Kannauj)",
+  "wikidata": "Q104880990",
+  "summary": "Kingdom of Kannauj between Harsha's empire and the Ayudhas.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "tributary",
+      "from": 740,
+      "to": 745,
+      "note": "Beaten by Lalitaditya of Kashmir.",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kannauj",
+      "coordinates": [79.92, 27.05],
+      "from": 725,
+      "to": 770
+    }
+  ],
+  "territories": [
+    {
+      "from": 725,
+      "to": 731,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nothing is known of Kannauj after 647 until Yashovarman; an embassy of his reached China in 731. (Oxford History 1923 p.182)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "braj kannauj-region awadh"
+    },
+    {
+      "from": 731,
+      "to": 750,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Master of the Ganges plain by about 733; his court poem also claims Bengal. Defeated by Kashmir about 740. (Oxford History 1923 p.182; Schwartzberg 1978 p.188; Smith 1914 p.372)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "schwartzberg1978",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur magadha"
+    },
+    {
+      "from": 750,
+      "to": 770,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Little-known successors. Jain writers give a son, Ama, who ruled at Gwalior.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gwalior braj kannauj-region rohilkhand awadh"
+    }
+  ]
+}

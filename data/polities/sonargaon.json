@@ -1,0 +1,38 @@
+{
+  "id": "sonargaon",
+  "name": "Sultanate of Sonargaon",
+  "short_name": "Sonargaon",
+  "color": "#795548",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fakhruddin_Mubarak_Shah",
+  "wikidata": "Q5431562",
+  "summary": "Eastern half of Bengal under its own sultans from 1338 to 1352.",
+  "capitals": [
+    {
+      "name": "Sonargaon",
+      "coordinates": [90.6, 23.65],
+      "from": 1338,
+      "to": 1352
+    }
+  ],
+  "territories": [
+    {
+      "from": 1338,
+      "to": 1352,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Fakhruddin Mubarak Shah breaks with Delhi and takes Chittagong about 1340. Ibn Battuta visited his capital in 1346. (Imperial Gazetteer vol. 2 p.372)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "faridpur bakarganj dacca mymensingh samatata sylhet-region chittagong"
+    }
+  ]
+}

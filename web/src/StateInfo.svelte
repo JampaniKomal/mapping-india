@@ -32,7 +32,7 @@
   const subjects = $derived(
     now.borders.flatMap((b) => {
       const o = overlordAt(data.states[b.state], now.year);
-      return o?.overlord === s.id ? [{ state: b.state, relation: o.relation }] : [];
+      return o?.overlord === s.id ? [{ state: b.state, label: b.short_name ?? data.states[b.state]!.short_name, relation: o.relation }] : [];
     }),
   );
   const sources = $derived([...new Set([...(text?.sources ?? []), ...(ovText?.sources ?? [])])].map((key) => ({ key, ...notes?.sources[key] })));
@@ -42,7 +42,7 @@
 <section class="info" aria-labelledby="info-{s.id}">
   <button class="close" onclick={onclose} aria-label="Close details">×</button>
   <h2 id="info-{s.id}"><span class="swatch" style:background={s.color}></span>{s.name}</h2>
-  <p class="span">On this map {fmtYear(s.from)} – {fmtYear(s.to - 1)}</p>
+  <p class="span">On this map {fmtSpan(s)}</p>
   {#if about?.summary}<p>{about.summary}</p>{/if}
 
   {#if border}
@@ -62,14 +62,15 @@
         <span class="badge {border.confidence}">{border.confidence} confidence</span>
         {#if text?.status === "draft"}<span class="badge draft">draft border</span>{/if}
       </p>
-      {#if text?.method}<p class="muted">How it was drawn: {text.method}.</p>{/if}
+      {#if text?.method}<p class="muted">The border is {text.method}.</p>{/if}
     </div>
     {#if sources.length}
       <h3>Sources</h3>
       <ul class="sources">
         {#each sources as x (x.key)}
+          {@const url = x.url ?? (x.key === "wikipedia" ? about?.wikipedia : null)}
           <li>
-            {#if x.url}<a href={x.url} target="_blank" rel="noopener">{x.citation ?? x.key}</a>{:else}{x.citation ?? x.key}{/if}
+            {#if url}<a href={url} target="_blank" rel="noopener">{x.citation ?? x.key}</a>{:else}{x.citation ?? x.key}{/if}
           </li>
         {/each}
       </ul>
@@ -87,7 +88,7 @@
       {#each subjects as sub (sub.state)}
         <button class="chip" onclick={() => onselect(sub.state)}>
           <span class="swatch" style:background={data.states[sub.state]!.color}></span>
-          {data.states[sub.state]!.short_name} · {sub.relation}
+          {sub.label} · {sub.relation}
         </button>
       {/each}
     </p>

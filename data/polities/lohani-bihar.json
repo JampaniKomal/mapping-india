@@ -1,0 +1,98 @@
+{
+  "id": "lohani-bihar",
+  "name": "Afghan chiefs of the east (Lohani)",
+  "short_name": "Lohani Afghans",
+  "color": "#9d7eb0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ghaghra",
+  "wikidata": "Q4871091",
+  "summary": "Afghan nobles of the fallen Lodi sultanate who held Bihar and the land up to Kannauj.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1529,
+      "to": 1534,
+      "note": "Bihar was left to a young Lohani prince who paid tribute.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bihar Sharif",
+      "coordinates": [85.52, 25.2],
+      "from": 1523,
+      "to": 1534
+    }
+  ],
+  "territories": [
+    {
+      "from": 1523,
+      "to": 1526,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Lohanis of Bihar",
+      "confidence": "medium",
+      "note": "Bahar Khan takes the title of Sultan Muhammad. Farid Khan, later Sher Shah, served him.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1526,
+      "to": 1527,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Lohani and other Afghan nobles had broken with the Lodis before 1526. After Panipat they held the country from Bihar to Kannauj.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kannauj-region awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1527,
+      "to": 1529,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mughal troops pushed them out of Kannauj, Lucknow and Jaunpur in 1527.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kheri sitapur bara-banki bahraich gonda fyzabad purvanchal -jaunpur -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1529,
+      "to": 1534,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Babur beat them on the Ghaghra in May 1529. A young Lohani prince kept Bihar as a tributary, with Sher Khan as his guardian.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha -monghyr saran champaran"
+    }
+  ]
+}

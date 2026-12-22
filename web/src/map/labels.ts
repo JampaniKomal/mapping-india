@@ -1,18 +1,20 @@
 // State names as HTML markers (STACK.md: the browser shapes every script; ≤ 60 labels per view),
 // with our own collision pass. Bigger states place first. A label that would cover a capital dot
 // moves just above or below it; a label that still collides, or is much bigger than its state on
-// screen, hides.
+// screen, hides. Big states' names keep out from under the panels (collide.ts).
 import * as maplibregl from "maplibre-gl";
 import type { Dot } from "./atlas.ts";
 import type { Border, State } from "./types.ts";
-import { place } from "./collide.ts";
+import { place, type Box } from "./collide.ts";
 
 interface Label {
   marker: maplibregl.Marker;
   el: HTMLDivElement;
   size: "l" | "m" | "s";
   area: number;
-  lngLat: [number, number];
+  /** where it may hang, the best place first, and where it hangs now */
+  spots: [number, number][];
+  at: [number, number];
   w: number;
   h: number;
   hidden: boolean;
@@ -22,9 +24,16 @@ interface Label {
 export class Labels {
   private labels = new Map<number, Label>();
   private dots: Dot[] = [];
+  private panels: Box[] = [];
 
   constructor(private map: maplibregl.Map, private states: State[], private fadeMs = 300) {
     map.on("moveend", () => this.collide());
+  }
+
+  /** The panels over the map, in px from its corner, for labels to keep out from under. */
+  cover(panels: Box[]): void {
+    this.panels = panels;
+    this.collide();
   }
 
   /** Show one label per border in force, at its label point. */
@@ -34,6 +43,8 @@ export class Labels {
     const toMeasure: Label[] = [];
     for (const b of borders) {
       seen.add(b.state);
+      const state = this.states[b.state]!;
+      const text = b.short_name ?? state.short_name;
       const size = b.km2 > 1e6 ? "l" : b.km2 > 2e5 ? "m" : "s";
       let L = this.labels.get(b.state);
       if (!L) {
@@ -41,27 +52,26 @@ export class Labels {
         const wrap = document.createElement("div");
         const el = document.createElement("div");
         wrap.appendChild(el);
-        const state = this.states[b.state]!;
         el.className = `lbl ${size} gone`;
-        el.textContent = state.short_name;
+        el.textContent = text;
         el.title = state.name;
         const marker = new maplibregl.Marker({ element: wrap, anchor: "center" }).setLngLat(b.at).addTo(this.map);
-        L = { marker, el, size, area: b.km2, lngLat: b.at, w: 0, h: 0, hidden: false, dy: 0 };
+        L = { marker, el, size, area: b.km2, spots: [b.at], at: b.at, w: 0, h: 0, hidden: false, dy: 0 };
         this.labels.set(b.state, L);
         toMeasure.push(L);
         const el2 = el;
         requestAnimationFrame(() => el2.classList.remove("gone"));
       } else {
         L.el.classList.remove("gone");
-        if (L.size !== size) {
+        if (L.size !== size || L.el.textContent !== text) {
           L.el.classList.replace(L.size, size);
           L.size = size;
+          L.el.textContent = text;
           toMeasure.push(L);
         }
-        L.marker.setLngLat(b.at);
       }
       L.area = b.km2;
-      L.lngLat = b.at;
+      L.spots = b.also ? [b.at, ...b.also] : [b.at];
     }
     // read every size after all the writes: one layout, not one per label
     for (const L of toMeasure) {
@@ -81,23 +91,28 @@ export class Labels {
     const z = this.map.getZoom();
     const list = [...this.labels.values()];
     const at = list.map((L) => {
-      const p = this.map.project(L.lngLat);
       // metres per pixel at this latitude (512 px tiles)
-      const mpp = (40075016.686 * Math.cos((L.lngLat[1] * Math.PI) / 180)) / (512 * 2 ** z);
-      return { x: p.x, y: p.y, w: L.w, h: L.h, areaPx: (L.area * 1e6) / (mpp * mpp) };
+      const mpp = (40075016.686 * Math.cos((L.spots[0]![1] * Math.PI) / 180)) / (512 * 2 ** z);
+      return { spots: L.spots.map((s) => this.map.project(s)), w: L.w, h: L.h, areaPx: (L.area * 1e6) / (mpp * mpp) };
     });
     const dots = this.dots.filter((c) => c.zoom <= z).map((c) => this.map.project(c.coordinates));
-    const dys = place(at, dots);
+    const { clientWidth: w, clientHeight: h } = this.map.getContainer();
+    const places = place(at, dots, [0, 0, w, h], this.panels);
     list.forEach((L, i) => {
-      const dy = dys[i];
-      const hidden = dy == null;
-      if (L.hidden !== hidden) {
-        L.hidden = hidden;
-        L.el.classList.toggle("hidden", hidden);
+      const p = places[i];
+      if (L.hidden !== !p) {
+        L.hidden = !p;
+        L.el.classList.toggle("hidden", !p);
       }
-      if (!hidden && dy !== L.dy) {
-        L.dy = dy;
-        L.marker.setOffset([0, dy]);
+      if (!p) return;
+      const spot = L.spots[p.spot]!;
+      if (spot[0] !== L.at[0] || spot[1] !== L.at[1]) {
+        L.at = spot;
+        L.marker.setLngLat(spot);
+      }
+      if (p.dy !== L.dy) {
+        L.dy = p.dy;
+        L.marker.setOffset([0, p.dy]);
       }
     });
   }

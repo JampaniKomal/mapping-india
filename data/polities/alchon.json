@@ -1,0 +1,104 @@
+{
+  "id": "alchon",
+  "name": "Alchon Huns",
+  "short_name": "Alchon Huns",
+  "color": "#2c3e50",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alchon_Huns",
+  "wikidata": "Q21050766",
+  "summary": "Hunnic rulers (Toramana, Mihirakula) who broke Gupta power in the north-west.",
+  "capitals": [
+    {
+      "name": "Kapisa",
+      "coordinates": [69.28, 35],
+      "from": 385,
+      "to": 510
+    },
+    {
+      "name": "Sakala (Sialkot)",
+      "coordinates": [74.53, 32.49],
+      "from": 510,
+      "to": 532
+    }
+  ],
+  "territories": [
+    {
+      "from": 385,
+      "to": 460,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Alchon take over Kabul and its mint from the Sasanians.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan bamiyan ghazni urgun"
+    },
+    {
+      "from": 460,
+      "to": 495,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Gandhara, Taxila and the western Punjab taken from the Kidarites. (Smith 1914 p.310, 316-321)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu-region -kishtwar -bhadarwah kashmir-valley"
+    },
+    {
+      "from": 495,
+      "to": 515,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Toramana: the Punjab, Rajasthan and eastern Malwa (his inscription at Eran); seals found at Kausambi. (Smith 1914 p.310, 316-321)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region sirhind-region haryana jammu-region -kishtwar -bhadarwah kashmir-valley bikaner-region dhundhar mewat bhilsa sironj gird lalitpur saugor aligarh mathura agra"
+    },
+    {
+      "from": 515,
+      "to": 532,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Mihirakula at Sakala; his inscription at Gwalior. Defeated by Yashodharman about 528-532. (Smith 1914 p.310, 316-321)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region sirhind-region haryana jammu-region -kishtwar -bhadarwah kashmir-valley bikaner-region dhundhar mewat gwalior bhind sabalgarh narwar aligarh mathura agra"
+    },
+    {
+      "from": 532,
+      "to": 570,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Back to Kashmir and Gandhara. Mihirakula died about 540 (Smith). (Smith 1914 p.310, 316-321)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot jammu-region -kishtwar -bhadarwah kashmir-valley"
+    }
+  ]
+}

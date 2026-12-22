@@ -1,0 +1,243 @@
+{
+  "id": "kalachuri-tripuri",
+  "name": "Kalachuris of Tripuri",
+  "short_name": "Kalachuri",
+  "color": "#2f8f83",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalachuris_of_Tripuri",
+  "wikidata": "Q24883128",
+  "summary": "Kings of the upper Narmada and Baghelkhand, also called Kalachuris of Chedi.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 800,
+      "to": 850,
+      "note": "An inscription of Lakshmanaraja I (825-850) praises a Rashtrakuta king.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 850,
+      "to": 890,
+      "note": "An inscription of a son of Kokalla I suggests that he served Bhoja.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kalanjara (Kalinjar)",
+      "coordinates": [80.48, 25],
+      "from": 675,
+      "to": 750
+    },
+    {
+      "name": "Tripuri (Tewar)",
+      "coordinates": [79.85, 23.14],
+      "from": 750,
+      "to": 1212
+    }
+  ],
+  "territories": [
+    {
+      "from": 675,
+      "to": 750,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "One reconstruction has a king, Vamaraja, settle at Kalanjara in the late 7th century and move to Tripuri.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinjar panna satna jubbulpore katni"
+    },
+    {
+      "from": 750,
+      "to": 850,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Short inscriptions of Shankaragana I, dated by their letters to the 8th century.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "saugor damoh jubbulpore katni narsinghpur"
+    },
+    {
+      "from": 850,
+      "to": 915,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kokalla I is the first strong king. His daughter marries Krishna II of the Rashtrakutas and he marries a Chandela princess.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand -sidhi -singrauli dahala -balaghat -chhindwara -hoshangabad -harda -betul"
+    },
+    {
+      "from": 915,
+      "to": 973,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The kings of Tripuri spread over Baghelkhand and fight the Pratiharas and Chandelas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand dahala -chhindwara -hoshangabad -harda -betul"
+    },
+    {
+      "from": 973,
+      "to": 1034,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Rashtrakuta border districts are added. Munja of Malwa raids Tripuri late in the century. Dahala and the hills to its east. Gangeyadeva was recognised as overlord as far as Tirhut in 1019. (Smith 1914 p.390, 392)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand dahala -hoshangabad -harda"
+    },
+    {
+      "from": 1034,
+      "to": 1041,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gangeyadeva holds Benares by 1034.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand dahala -hoshangabad -harda ghazipur benares mirzapur"
+    },
+    {
+      "from": 1041,
+      "to": 1055,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Karna, king from about 1041. His many raids, as far as Kalinga and Bengal, brought little lasting land. (Smith 1914 p.392)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand dahala -hoshangabad -harda allahabad jaunpur ghazipur benares mirzapur"
+    },
+    {
+      "from": 1055,
+      "to": 1070,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Karna shares in the fall of Bhoja and holds most of the Chandela kingdom. (Smith 1914 p.392, 396)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand -datia -jhansi -orchha -lalitpur baghelkhand dahala -hoshangabad -harda fatehpur allahabad jaunpur ghazipur benares mirzapur"
+    },
+    {
+      "from": 1070,
+      "to": 1089,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Yashahkarna loses the west, but still holds the Benares country.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand dahala -hoshangabad -harda allahabad jaunpur ghazipur benares mirzapur"
+    },
+    {
+      "from": 1089,
+      "to": 1133,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Benares and Allahabad lost to the Gahadavalas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand dahala -hoshangabad -harda"
+    },
+    {
+      "from": 1133,
+      "to": 1158,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Land lost to Madanavarman the Chandela.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand -rewa -satna dahala -saugor -damoh -hoshangabad -harda"
+    },
+    {
+      "from": 1158,
+      "to": 1212,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "The Rewa hills regained; Kalachuri inscriptions there are of 1158 and 1159. The latest inscriptions are of 1181 and about 1210-12. After them no state is known in the Jabalpur country. (Smith 1914 p.394)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand dahala -saugor -damoh -hoshangabad -harda"
+    }
+  ]
+}

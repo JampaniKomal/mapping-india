@@ -1,0 +1,114 @@
+{
+  "id": "caliphal-sind",
+  "name": "Caliphal Provinces of Sindh and Makran",
+  "short_name": "Caliphate",
+  "color": "#8a9a3b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sind_(caliphal_province)",
+  "wikidata": "Q6608704",
+  "summary": "Lands beside and beyond the Indus ruled by governors of the caliphs.",
+  "capitals": [
+    {
+      "name": "Aror",
+      "coordinates": [68.95, 27.65],
+      "from": 712,
+      "to": 738
+    },
+    {
+      "name": "Mansura",
+      "coordinates": [68.78, 25.88],
+      "from": 738,
+      "to": 854
+    }
+  ],
+  "territories": [
+    {
+      "from": 651,
+      "to": 661,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Rashidun Caliphate",
+      "confidence": "low",
+      "note": "Governors of the first caliphs in Sistan and Makran. Smith puts the lasting conquest of Makran in 644. (Smith 1914 p.355)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sistan makran kharan-region"
+    },
+    {
+      "from": 661,
+      "to": 712,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Umayyad Caliphate",
+      "confidence": "low",
+      "note": "The frontier province next to Sindh. Bost was the base against the Zunbils; Khuzdar was taken and lost more than once. (Smith 1914 p.355)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bost sistan makran kharan-region khuzdar las-bela"
+    },
+    {
+      "from": 712,
+      "to": 750,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Umayyad Caliphate",
+      "confidence": "medium",
+      "note": "Muhammad ibn al-Qasim takes Debal, Aror and Multan. Later governors raid Gujarat and Rajasthan but keep no land there for long. (Smith 1914 p.355; Imperial Gazetteer vol. 2 p.351)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bost sistan makran kharan-region kalat-region dera-ghazi-khan rajanpur muzaffargarh mailsi multan bahawalpur rahim-yar-khan upper-sind lower-sind"
+    },
+    {
+      "from": 750,
+      "to": 854,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "name": "Abbasid Caliphate",
+      "confidence": "medium",
+      "note": "Governors sent by the Abbasid caliphs. Arab families of Mansura and Multan slowly take over the real power. (Imperial Gazetteer vol. 2 p.351)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bost sistan makran kharan-region kalat-region dera-ghazi-khan rajanpur muzaffargarh mailsi multan bahawalpur rahim-yar-khan upper-sind lower-sind"
+    },
+    {
+      "from": 854,
+      "to": 861,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "collapse",
+      "name": "Abbasid Caliphate",
+      "confidence": "low",
+      "note": "Mansura has its own amirs; the rest follows by 861. The Imperial Gazetteer counts caliphal rule in Sindh until 870-1. (Imperial Gazetteer vol. 2 p.351)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bost sistan makran kharan-region kalat-region dera-ghazi-khan rajanpur muzaffargarh mailsi multan bahawalpur rahim-yar-khan"
+    }
+  ]
+}

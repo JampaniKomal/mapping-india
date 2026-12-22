@@ -1,0 +1,145 @@
+{
+  "id": "alupa",
+  "name": "Alupa Dynasty",
+  "short_name": "Alupa",
+  "color": "#76c7cf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alupa_dynasty",
+  "wikidata": "Q4063076",
+  "summary": "Rulers of coastal South Kanara for a thousand years, mostly as feudatories.",
+  "overlords": [
+    {
+      "overlord": "kadamba",
+      "relation": "vassal",
+      "from": 450,
+      "to": 540,
+      "note": "Named with the Kadambas in the Halmidi inscription.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chalukya",
+      "relation": "vassal",
+      "from": 566,
+      "to": 650,
+      "note": "Submitted to the Chalukyas of Badami.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chalukya",
+      "relation": "vassal",
+      "from": 655,
+      "to": 757,
+      "note": "Feudatories of the Chalukyas of Badami.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 765,
+      "to": 973,
+      "note": "Passed to the Rashtrakutas with the rest of Karnataka.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1157,
+      "note": "Passed to the Western Chalukyas. Feudatories of the Western Chalukyas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "hoysala",
+      "relation": "vassal",
+      "from": 1192,
+      "to": 1300,
+      "note": "Under Hoysala overlordship, loosely.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "hoysala",
+      "relation": "vassal",
+      "from": 1303,
+      "to": 1343,
+      "note": "Ballala III subdued the coast about 1303.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1346,
+      "to": 1454,
+      "note": "Governors of Vijayanagara ruled beside the old family.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Mangalore",
+      "coordinates": [74.84, 12.87],
+      "from": 450,
+      "to": 750
+    },
+    {
+      "name": "Udyavara",
+      "coordinates": [74.74, 13.3],
+      "from": 750,
+      "to": 1000
+    },
+    {
+      "name": "Barakur",
+      "coordinates": [74.75, 13.47],
+      "from": 1000,
+      "to": 1454
+    }
+  ],
+  "territories": [
+    {
+      "from": 450,
+      "to": 930,
+      "date_precision": {
+        "from": "century",
+        "to": "decade"
+      },
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Alvakheda, the coast around Mangalore and Udupi. They ruled from Mangalore, at other times from Udyavara and Barkur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tuluva"
+    },
+    {
+      "from": 930,
+      "to": 1454,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The coast south of the Chandragiri river goes to the Mushika kings. Tuluva, the coast around Mangalore and Barakur. The last king known by name left an inscription at Mudabidri in 1444.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mangalore barkur"
+    }
+  ]
+}

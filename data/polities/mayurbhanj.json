@@ -1,0 +1,58 @@
+{
+  "id": "mayurbhanj",
+  "name": "Mayurbhanj State",
+  "short_name": "Mayurbhanj",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mayurbhanj_State",
+  "wikidata": "Q18127928",
+  "summary": "Largest of the hill states of Orissa, ruled by the Bhanja family.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Baripada",
+      "coordinates": [86.73, 21.94],
+      "from": 1803,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Taken into British protection with Orissa; a treaty follows in 1829. Area in 1909: 4,243 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mayurbhanj"
+    }
+  ]
+}

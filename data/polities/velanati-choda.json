@@ -1,0 +1,100 @@
+{
+  "id": "velanati-choda",
+  "name": "Velanati Chodas",
+  "short_name": "Velanati Choda",
+  "color": "#b7c44a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Velanati_Chodas",
+  "wikidata": "Q7918803",
+  "summary": "Telugu chiefs of the Guntur country who governed Vengi in the 12th century.",
+  "overlords": [
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1070,
+      "to": 1117,
+      "note": "Gonka I and his son governed for Kulottunga I.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1117,
+      "to": 1133,
+      "note": "Under the Chalukya governors of Vengi.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1133,
+      "to": 1163,
+      "note": "Governors of Vengi for the Cholas, more and more on their own.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Pithapuram",
+      "coordinates": [82.25, 17.12],
+      "from": 1186,
+      "to": 1207
+    }
+  ],
+  "territories": [
+    {
+      "from": 1070,
+      "to": 1133,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gonka I, known from 1076, and his successors at Chandavolu.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "guntur"
+    },
+    {
+      "from": 1133,
+      "to": 1195,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gonka II rules the coast from the Godavari to the Gundlakamma, by name for the Cholas. (Imperial Gazetteer vol. 2 p.340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khammam bhadrachalam vengi guntur palnad cumbum"
+    },
+    {
+      "from": 1195,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Prithvishvara, the last chief, ruled from Pithapuram. Ganapati of Warangal then takes the delta.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vengi guntur"
+    }
+  ]
+}

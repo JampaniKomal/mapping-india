@@ -1,0 +1,70 @@
+{
+  "id": "bahawalpur",
+  "name": "Bahawalpur State",
+  "short_name": "Bahawalpur",
+  "color": "#9f7b45",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bahawalpur_(princely_state)",
+  "wikidata": "Q800236",
+  "summary": "State of the Daudpotra nawabs along the Sutlej and the Indus.",
+  "overlords": [
+    {
+      "overlord": "durrani",
+      "relation": "vassal",
+      "from": 1752,
+      "to": 1802,
+      "note": "Paid tribute to the Afghan kings",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1833,
+      "to": 1858,
+      "note": "Subsidiary alliance of February 1833.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bahawalpur",
+      "coordinates": [71.68, 29.4],
+      "from": 1748,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1748,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "Founded by Bahawal Khan I, whose family came from Shikarpur in Sindh. Area in 1909: 15,000 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bahawalpur-region"
+    }
+  ]
+}

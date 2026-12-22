@@ -1,0 +1,246 @@
+{
+  "id": "hindu-shahi",
+  "name": "Hindu Shahis",
+  "short_name": "Hindu Shahi",
+  "color": "#e67e22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hindu_Shahis",
+  "wikidata": "Q4955540",
+  "summary": "Kings of Kabul, Gandhara and later the Punjab.",
+  "overlords": [
+    {
+      "overlord": "ghaznavid",
+      "relation": "tributary",
+      "from": 1011,
+      "to": 1013,
+      "note": "Anandapala made peace with Mahmud of Ghazni and paid a yearly tribute.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 822,
+      "to": 870
+    },
+    {
+      "name": "Udabhandapura (Hund)",
+      "coordinates": [72.43, 34.016],
+      "from": 870,
+      "to": 1002
+    },
+    {
+      "name": "Nandana",
+      "coordinates": [73.23, 32.73],
+      "from": 1002,
+      "to": 1014
+    },
+    {
+      "name": "Lahore",
+      "coordinates": [74.34, 31.55],
+      "from": 1015,
+      "to": 1021
+    }
+  ],
+  "territories": [
+    {
+      "from": 822,
+      "to": 870,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kallar, a minister, replaces the last Turk Shahi king. The date rests on an era that begins in 822; Smith puts the change after 870. (Smith 1914 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar gandhara swat dir bajaur bannu-region"
+    },
+    {
+      "from": 870,
+      "to": 880,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kabul lost to the Saffarids; the capital moves to Udabhandapura (Hund) on the Indus. (Smith 1914 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nangarhar gandhara swat dir bajaur bannu-region"
+    },
+    {
+      "from": 880,
+      "to": 921,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Lalliya and his successors recover Kabul. The first step into the northern Punjab is assumed here.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan -gardez nangarhar gandhara swat dir bajaur bannu-region rawalpindi salt-range"
+    },
+    {
+      "from": 921,
+      "to": 964,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Bhimadeva's kingdom, known from his coins and inscriptions.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan -gardez nangarhar gandhara yaghistan -kohistan -chitral bannu-region rawalpindi salt-range jhelum chaj"
+    },
+    {
+      "from": 964,
+      "to": 977,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jayapala's kingdom at its widest. Later writers give it as Laghman to Sirhind and Kashmir to Multan. (Oxford History 1923 p.189-190)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan -gardez nangarhar gandhara yaghistan -kohistan -chitral bannu-region rawalpindi salt-range jhelum chaj sialkot gujranwala gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+    },
+    {
+      "from": 977,
+      "to": 987,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kabul lost to Sabuktigin of Ghazni. (Oxford History 1923 p.189-190)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nangarhar gandhara yaghistan -kohistan -chitral bannu-region rawalpindi salt-range jhelum chaj sialkot gujranwala gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+    },
+    {
+      "from": 987,
+      "to": 999,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Laghman lost. Peshawar fell after a defeat about 991 but seems to have returned to Jayapala. (Oxford History 1923 p.189-190; Imperial Gazetteer vol. 2 p.311)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara yaghistan -kohistan -chitral rawalpindi salt-range jhelum chaj sialkot gujranwala gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+    },
+    {
+      "from": 999,
+      "to": 1002,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Anandapala annexes Lahore for his father Jayapala, whose kingdom ran from the Khyber to beyond the Sutlej. The capital was Hund on the Indus; another account names Bathinda. (Smith 1914 p.374; Oxford History 1923 p.189-190)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "igi1909",
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "gandhara yaghistan -kohistan -chitral rawalpindi salt-range jhelum chaj sialkot gujranwala sheikhupura lahore amritsar gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+    },
+    {
+      "from": 1002,
+      "to": 1010,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The land west of the Indus is lost after the battle near Peshawar in November 1001. (Oxford History 1923 p.191)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock hazara rawalpindi salt-range jhelum chaj sialkot gujranwala sheikhupura lahore amritsar gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+    },
+    {
+      "from": 1010,
+      "to": 1014,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Anandapala and his son Trilochanapala hold the Salt Range and the Punjab, with their seat at Nandana.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rawalpindi salt-range jhelum chaj sialkot gujranwala sheikhupura lahore amritsar gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+    },
+    {
+      "from": 1014,
+      "to": 1021,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Trilochanapala rules the eastern Punjab after the fall of Nandana.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chaj sialkot gujranwala sheikhupura lahore amritsar gurdaspur jullundur-region sirhind-region -ferozepore -faridkot -jind"
+    },
+    {
+      "from": 1021,
+      "to": 1026,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Bhimapala, the last king, holds out beyond the Sutlej until 1026. Another account ends the dynasty in 1021. (Smith 1914 p.374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region -ferozepore -faridkot -jind"
+    }
+  ]
+}

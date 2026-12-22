@@ -1,0 +1,40 @@
+{
+  "id": "jumla",
+  "name": "Jumla and the Baisi states",
+  "short_name": "Jumla",
+  "color": "#7d6608",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baise_Rajya",
+  "wikidata": "Q4848669",
+  "summary": "Hill kingdoms of the Karnali basin, with Jumla at their head.",
+  "capitals": [
+    {
+      "name": "Jumla",
+      "coordinates": [82.18, 29.27],
+      "from": 1404,
+      "to": 1526
+    },
+    {
+      "name": "Sinja",
+      "coordinates": [82, 29.4],
+      "from": 1526,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1404,
+      "to": 1790,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Baliraja, who married the last Khasa king's daughter, rules from about 1404. About twenty-two small states (Baisi) followed the old Khasa kingdom, led by the Kalyal kings of Jumla, and are drawn as one. Nepal annexed Jumla in 1789.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "salyan dailekh jumla humla"
+    }
+  ]
+}

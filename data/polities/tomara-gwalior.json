@@ -1,0 +1,81 @@
+{
+  "id": "tomara-gwalior",
+  "name": "Tomaras of Gwalior",
+  "short_name": "Tomara",
+  "color": "#52be80",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tomaras_of_Gwalior",
+  "wikidata": "Q48724793",
+  "summary": "Rajput rulers of the fort of Gwalior from 1394 to 1518.",
+  "overlords": [
+    {
+      "overlord": "jaunpur",
+      "relation": "tributary",
+      "from": 1465,
+      "to": 1479,
+      "note": "Paid Husain Shah of Jaunpur after a siege and helped him against Delhi. (Imperial Gazetteer vol. 2 p.375)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Gwalior",
+      "coordinates": [78.17, 26.23],
+      "from": 1394,
+      "to": 1518
+    }
+  ],
+  "territories": [
+    {
+      "from": 1394,
+      "to": 1504,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Vir Singh Tomar seizes the fort in 1394. Dungar Singh (1425-59) and Man Singh (1486-1516) are the best-known rulers.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dholpur gwalior bhind sabalgarh narwar"
+    },
+    {
+      "from": 1504,
+      "to": 1508,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Dholpur lost to Sikandar Lodi. (Imperial Gazetteer vol. 2 p.367)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gwalior bhind sabalgarh narwar"
+    },
+    {
+      "from": 1508,
+      "to": 1518,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Narwar lost in 1508. Man Singh's son gives up the fort to Ibrahim Lodi about 1518.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gwalior bhind sabalgarh"
+    }
+  ]
+}

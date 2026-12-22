@@ -1,0 +1,307 @@
+{
+  "id": "durrani",
+  "name": "Durrani Empire",
+  "short_name": "Durrani",
+  "color": "#7a8b99",
+  "wikipedia": "https://en.wikipedia.org/wiki/Durrani_Empire",
+  "wikidata": "Q467627",
+  "summary": "Afghan empire founded by Ahmad Shah at Kandahar in 1747; it once reached from Khurasan to Sirhind.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1839,
+      "to": 1842,
+      "note": "Shah Shuja was put back on the throne by a British army.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kandahar",
+      "coordinates": [65.71, 31.62],
+      "from": 1747,
+      "to": 1776
+    },
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 1776,
+      "to": 1823
+    },
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 1839,
+      "to": 1842
+    }
+  ],
+  "territories": [
+    {
+      "from": 1747,
+      "to": 1750,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Nadir Shah is murdered; Ahmad Shah, commander of his Afghans, is chosen king at Kandahar and takes Nadir's lands in the east. (Imperial Gazetteer vol. 2 p.409)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region zaranj rudbar quetta-region -quetta -marri-bugti gandhara -attock -tirah bannu derajat shikarpur jacobabad"
+    },
+    {
+      "from": 1750,
+      "to": 1752,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Herat falls after a long siege.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region quetta-region -quetta -marri-bugti gandhara -attock -tirah bannu derajat shikarpur jacobabad"
+    },
+    {
+      "from": 1752,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Punjab, Multan and Kashmir are won from the Mughals; Balkh is taken in the north. (Imperial Gazetteer vol. 15 on Kashmir; vol. 13 on Hazara)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat sind-sagar chaj rechna bari jullundur-region rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1757,
+      "to": 1758,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ahmad Shah occupies Delhi for a month and keeps Sirhind. (Imperial Gazetteer vol. 2 p.410)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat sind-sagar chaj rechna bari jullundur-region sirhind-region thanesar rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1758,
+      "to": 1760,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Marathas and Sikhs drive the Afghans out of the Punjab for about a year.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -attock -tirah hazara bannu derajat mianwali bhakkar muzaffargarh rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1760,
+      "to": 1764,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Punjab retaken; on 14 January 1761 Ahmad Shah defeats the Marathas at Panipat, then goes home. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat sind-sagar chaj rechna bari jullundur-region sirhind-region thanesar rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1764,
+      "to": 1765,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Sikhs take Sirhind.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat sind-sagar chaj rechna bari jullundur-region rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1765,
+      "to": 1772,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Sikhs hold Lahore and most of the Punjab; Multan, Kashmir and Peshawar stay Afghan. (Imperial Gazetteer vol. 16 on Lahore)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat mianwali bhakkar muzaffargarh mailsi multan rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1772,
+      "to": 1780,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ahmad Shah dies; Sikh chiefs hold Multan for eight years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat mianwali bhakkar muzaffargarh rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1780,
+      "to": 1793,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Timur Shah, ruling from Kabul, wins back Multan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat mianwali bhakkar muzaffargarh mailsi multan rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1793,
+      "to": 1813,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Timur Shah dies and his sons fight over the throne; the lands north of the Hindu Kush fall to local rulers.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region quetta-region -quetta -marri-bugti gandhara -tirah hazara bannu derajat mianwali bhakkar muzaffargarh mailsi multan rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1813,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Attock, the crossing of the Indus, is lost to Ranjit Singh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region sistan herat-region quetta-region -quetta -marri-bugti gandhara -attock -tirah hazara bannu derajat mianwali bhakkar muzaffargarh mailsi multan rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1818,
+      "to": 1819,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Barakzai brothers rise; Herat and Kandahar go their own way and the Sikhs take Multan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan gandhara -attock -tirah bannu derajat mianwali bhakkar rajauri punch bhimber kashmir-valley shikarpur jacobabad"
+    },
+    {
+      "from": 1819,
+      "to": 1821,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Kashmir is lost to the Sikhs. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan gandhara -attock -tirah bannu derajat mianwali bhakkar shikarpur jacobabad"
+    },
+    {
+      "from": 1821,
+      "to": 1823,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "A puppet king at Kabul until 1823, when the Barakzai brothers rule openly.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan gandhara -attock -tirah bannu shikarpur jacobabad"
+    },
+    {
+      "from": 1823,
+      "to": 1824,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Only Shikarpur, far to the south, is still held in the Durrani name.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "shikarpur jacobabad"
+    },
+    {
+      "from": 1839,
+      "to": 1842,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Durrani Empire (Shah Shuja restored)",
+      "confidence": "medium",
+      "note": "A British army puts Shah Shuja back at Kabul. The revolt of 1841 destroys the garrison, Shah Shuja is killed, and the British leave in 1842.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region quetta-region -quetta -marri-bugti kurram"
+    }
+  ]
+}

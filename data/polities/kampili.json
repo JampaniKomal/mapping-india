@@ -1,0 +1,35 @@
+{
+  "id": "kampili",
+  "name": "Kampili",
+  "short_name": "Kampili",
+  "color": "#00838f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kampili_kingdom",
+  "wikidata": "Q1446192",
+  "summary": "Short-lived kingdom on the Tungabhadra.",
+  "capitals": [
+    {
+      "name": "Kampili",
+      "coordinates": [76.6, 15.41],
+      "from": 1313,
+      "to": 1327
+    }
+  ],
+  "territories": [
+    {
+      "from": 1313,
+      "to": 1327,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Breaks away as the Seunas fall. Muhammad bin Tughluq destroyed it about 1327; Sewell (ch.2) puts this in 1334.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1900",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raichur-doab -shorapur bellary-region"
+    }
+  ]
+}

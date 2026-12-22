@@ -1,0 +1,46 @@
+{
+  "id": "kartid",
+  "name": "Kartids of Herat",
+  "short_name": "Kartid",
+  "color": "#6c3483",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kart_dynasty",
+  "wikidata": "Q1734616",
+  "summary": "Rulers of Herat in Khorasan under and after the Mongol Ilkhans of Persia.",
+  "overlords": [
+    {
+      "overlord": "mongol-empire",
+      "relation": "vassal",
+      "from": 1245,
+      "to": 1262,
+      "note": "The first ruler was confirmed by the Great Khan.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Herat",
+      "coordinates": [62.2, 34.35],
+      "from": 1245,
+      "to": 1381
+    }
+  ],
+  "territories": [
+    {
+      "from": 1245,
+      "to": 1381,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Shams al-Din Kart and his successors at Herat, vassals of the Mongol Ilkhans of Persia from the 1260s to 1335 and then independent, until Timur takes Herat in 1381.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "herat-region"
+    }
+  ]
+}

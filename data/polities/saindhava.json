@@ -1,0 +1,49 @@
+{
+  "id": "saindhava",
+  "name": "Saindhavas of Ghumli",
+  "short_name": "Saindhava",
+  "color": "#7f9c3b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saindhava",
+  "wikidata": "Q29877232",
+  "summary": "Rulers of western Saurashtra, known from copper plates found at Ghumli.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 816,
+      "to": 925,
+      "note": "The Gwalior inscription says Nagabhata II defeated the Saindhava king.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bhutambilika (Ghumli)",
+      "coordinates": [69.76, 21.88],
+      "from": 735,
+      "to": 925
+    }
+  ],
+  "territories": [
+    {
+      "from": 735,
+      "to": 925,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "founding",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "A family from Sindh. They beat off an Arab fleet in the 8th century, and their grants run to 915.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "okhamandal nawanagar porbandar morvi rajkot"
+    }
+  ]
+}

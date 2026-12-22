@@ -1,0 +1,51 @@
+{
+  "id": "bonai",
+  "name": "Bonai State",
+  "short_name": "Bonai",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bonai_State",
+  "wikidata": "Q892061",
+  "summary": "Small forest state on the Brahmani.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Once under Sambalpur; its own ruler dealt with the British from 1818-1827. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bonai"
+    }
+  ]
+}

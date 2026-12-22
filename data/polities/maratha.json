@@ -1,0 +1,806 @@
+{
+  "id": "maratha",
+  "name": "Maratha Confederacy",
+  "short_name": "Maratha",
+  "color": "#e67e22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maratha_Empire",
+  "wikidata": "Q83618",
+  "summary": "Shivaji's Maratha state, which under the Peshwas of Poona grew into the largest power of 18th-century India.",
+  "overlords": [
+    {
+      "overlord": "bijapur",
+      "relation": "vassal",
+      "from": 1647,
+      "to": 1659,
+      "note": "Shivaji's father Shahji served Bijapur, and Shivaji did so in name.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1665,
+      "to": 1670,
+      "note": "By the treaty of Purandar, until he took the forts back.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1802,
+      "to": 1818,
+      "note": "Subsidiary alliance signed at Bassein by the Peshwa. (Imperial Gazetteer vol. 2 p.443)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rajgad",
+      "coordinates": [73.68, 18.25],
+      "from": 1647,
+      "to": 1662
+    },
+    {
+      "name": "Raigad",
+      "coordinates": [73.44, 18.23],
+      "from": 1662,
+      "to": 1689
+    },
+    {
+      "name": "Gingee",
+      "coordinates": [79.39, 12.25],
+      "from": 1689,
+      "to": 1698
+    },
+    {
+      "name": "Satara",
+      "coordinates": [74.01, 17.69],
+      "from": 1698,
+      "to": 1700
+    },
+    {
+      "name": "Satara",
+      "coordinates": [74, 17.69],
+      "from": 1707,
+      "to": 1750
+    },
+    {
+      "name": "Poona",
+      "coordinates": [73.86, 18.52],
+      "from": 1750,
+      "to": 1818
+    }
+  ],
+  "territories": [
+    {
+      "from": 1647,
+      "to": 1657,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Shivaji took Torna and other forts near Poona from about 1646-47. (Imperial Gazetteer vol. 2 p.402 has 1648)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "poona"
+    },
+    {
+      "from": 1657,
+      "to": 1659,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "He took Javli in 1656, with the hill later called Raigad, and Kalyan and the coast below it in 1657.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "poona thana kolaba mahad"
+    },
+    {
+      "from": 1659,
+      "to": 1665,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "After Afzal Khan's death he took Wai, Vishalgad and the coast down to Rajapur. (Imperial Gazetteer vol. 24)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "poona satara thana kolaba mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1665,
+      "to": 1670,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "high",
+      "note": "By the treaty of Purandar he gave 23 forts to the Mughals and kept 12.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1670,
+      "to": 1674,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "He took the forts back in 1670. Surat was raided in 1664 and 1670 but never held.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "poona satara thana kolaba mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1674,
+      "to": 1677,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Panhala was taken in 1673 and Ponda in 1675. Shivaji was crowned at Raigad in June 1674. (Imperial Gazetteer vol. 2 p.440)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "poona satara phaltan kolhapur thana kolaba south-konkan -savantvadi -goa"
+    },
+    {
+      "from": 1677,
+      "to": 1689,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "In 1677-78 he took Gingee, Vellore and the Baramahal in the far south. This is the widest reach before 1707.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "poona satara phaltan kolhapur thana kolaba south-konkan -savantvadi -goa vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
+    },
+    {
+      "from": 1689,
+      "to": 1690,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Sambhaji was executed and Raigad taken in 1689. Rajaram went to Gingee; at home the hill and sea forts held out.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara kolhapur kolaba dabhol ratnagiri rajapur vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
+    },
+    {
+      "from": 1690,
+      "to": 1698,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "The Baramahal went to Mysore about 1690.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara kolhapur kolaba dabhol ratnagiri rajapur vellore tiruvannamalai gingee nadu-naadu"
+    },
+    {
+      "from": 1698,
+      "to": 1700,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Gingee fell in early 1698 and Rajaram returned to Satara. (Imperial Gazetteer vol. 2 p.404)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "satara kolhapur kolaba dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1700,
+      "to": 1706,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Satara was lost in 1700 and Panhala in 1701. Tarabai carried on the war, with the coast as the safest base.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kolaba dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1706,
+      "to": 1710,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Many forts were won back by 1706, such as Sinhgad (Imperial Gazetteer vol. 23). Shahu, Shivaji's grandson, is set free at Aurangzeb's death in 1707 and takes Satara. His armies already raise tribute far beyond this land, through Berar, Khandesh and Malwa. (Imperial Gazetteer vol. 2 p.440)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "satara phaltan kolhapur sangli kolaba mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1710,
+      "to": 1713,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Shahu holds Satara; his aunt Tarabai's party sets up a separate state at Kolhapur. (Imperial Gazetteer vol. 8 on Bombay)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara phaltan sangli kolaba mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1713,
+      "to": 1719,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "treaty",
+      "name": "Maratha Kingdom",
+      "confidence": "medium",
+      "note": "Kanhoji Angre, admiral of the fleet, rules Kolaba on his own under Shahu.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara phaltan sangli mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1719,
+      "to": 1723,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "name": "Maratha Kingdom",
+      "confidence": "high",
+      "note": "The Mughals recognise the home lands around Poona and the right to a quarter of the Deccan's revenue. The Gaekwads settle at Songadh. (Imperial Gazetteer vol. 8 on Bombay)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "songadh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1723,
+      "to": 1731,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Gained Champaner and Dohad from the Mughals.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "champaner dohad songadh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1731,
+      "to": 1732,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chhatrasal of Panna leaves a third of Bundelkhand to the Peshwa, Baji Rao I. (Imperial Gazetteer vol. 19 on Panna)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "champaner dohad songadh kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1732,
+      "to": 1734,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Malwa is shared out among the Peshwa's generals: Sindhia, Holkar and the Pawars of Dhar and Dewas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "champaner dohad songadh ujjain indore dewas dhar shajapur agar khargone kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1734,
+      "to": 1737,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Baroda and Navsari from the Mughals.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baroda champaner dohad navsari songadh ujjain indore dewas dhar shajapur agar khargone kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1737,
+      "to": 1739,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Baji Rao I reaches the suburbs of Delhi, then beats the Nizam at Bhopal; all of Malwa is his.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baroda champaner dohad navsari songadh malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh junnar poona satara phaltan sangli thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1739,
+      "to": 1740,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Bassein, capital of the Portuguese north, is captured. (Imperial Gazetteer vol. 2 p.451)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baroda champaner dohad navsari songadh malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1740,
+      "to": 1741,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Nagar Haveli.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1741,
+      "to": 1742,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raghuji Bhonsle's armies take Chhattisgarh and hold Trichinopoly and Madura for two years. (Imperial Gazetteer vol. 8 on the Central Provinces; vol. 16 on Madura)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone kalpi saugor damoh chhattisgarh -surguja -jashpur -korea -dharamjaigarh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur uraiyur ariyalur madurai theni"
+    },
+    {
+      "from": 1742,
+      "to": 1743,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Jhansi from Orchha; Harda from the Mughals.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi saugor damoh harda chhattisgarh -surguja -jashpur -korea -dharamjaigarh junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur uraiyur ariyalur madurai theni"
+    },
+    {
+      "from": 1743,
+      "to": 1747,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raghuji Bhonsle makes Nagpur his seat; the Nizam wins Trichinopoly back.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh nagpur wardha bhandara junnar poona satara phaltan sangli bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1747,
+      "to": 1751,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Gained Belgaum from Savanur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh nagpur wardha bhandara junnar poona satara phaltan sangli belgaum bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1751,
+      "to": 1752,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "After ten years of raids on Bengal, Alivardi Khan cedes Orissa to the Bhonsles of Nagpur. (Imperial Gazetteer vol. 19 on Orissa)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh nagpur-region junnar poona satara phaltan sangli belgaum bassein thana mahad dabhol ratnagiri rajapur balasore jajpur cuttack"
+    },
+    {
+      "from": 1752,
+      "to": 1753,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Hyderabad cedes Khandesh and the country around Nasik; in the north the Marathas take part of the Doab as payment for help.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli baroda champaner dohad navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1753,
+      "to": 1754,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Ahmedabad falls, ending Mughal rule in Gujarat; the Peshwa and the Gaekwad share the province.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -bhanpura -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1754,
+      "to": 1755,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Bhanpura from Jaipur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1755,
+      "to": 1756,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained most of the country around Gwalior from the Mughals.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala sangli belgaum bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1756,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Ajmer from Marwar; part of Kuntala from Savanur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana mahad dabhol ratnagiri rajapur mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1757,
+      "to": 1758,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Sira and Kolar from Hyderabad.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1758,
+      "to": 1760,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The widest reach: Maratha horsemen take Lahore and Attock and hold the Punjab for about a year, with a local governor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock rawalpindi salt-range jhelum chaj rechna bari jullundur-region sirhind-region thanesar ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj khargone gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh -ahmadnagar -pandharpur -sholapur -karmala south-maratha -kolhapur -jath -savanur -bijapur bassein thana mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1760,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "succession",
+      "confidence": "high",
+      "note": "The Nizam cedes Ahmadnagar, Burhanpur and Bijapur after the battle of Udgir, but Ahmad Shah Durrani has driven the Marathas from the Punjab.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer amreli central-gujarat -cambay navsari songadh nagar-haveli malwa -ratlam -rajgarh -narsinghgarh -jhabua -ali-rajpur bhilsa sironj nimar -barwani gird -bhind -chanderi jhansi kalpi dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -dharamjaigarh khandesh nagpur-region desh south-maratha -kolhapur -savanur bassein thana mahad dabhol ratnagiri rajapur sira kolar mainpuri etawah kannauj balasore jajpur cuttack"
+    },
+    {
+      "from": 1761,
+      "to": 1778,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The defeat at Panipat, on 14 January 1761 (13 January in the Gazetteer), ends the Peshwa's hold over his generals. From here Sindhia, Holkar, the Gaekwad and the Bhonsles are drawn as states of their own. (Imperial Gazetteer vol. 2 p.411, 441)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam nagar-haveli khandwa burhanpur jhansi kalpi saugor damoh khandesh desh south-maratha -kolhapur -savanur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1778,
+      "to": 1781,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mysore holds the country south of the Krishna, while the Marathas fight the British over the succession at Poona. (Imperial Gazetteer vol. 6 on Bagalkot)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam nagar-haveli jhansi kalpi saugor damoh khandesh desh sangli jath belgaum mudhol bijapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1781,
+      "to": 1783,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained part of Dahala from Garha.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam nagar-haveli jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh sangli jath belgaum mudhol bijapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1783,
+      "to": 1787,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost Nagar Haveli to the Portuguese.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh sangli jath belgaum mudhol bijapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1787,
+      "to": 1792,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Tipu Sultan hands back Badami and its country after a war. (Imperial Gazetteer vol. 6 on Bagalkot)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh south-maratha -kolhapur -dharwar -savanur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1792,
+      "to": 1799,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "A share of Tipu Sultan's northern lands, after the war fought together with the British and the Nizam.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam jhansi kalpi saugor damoh jubbulpore katni narsinghpur mandla khandesh desh south-maratha -kolhapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1799,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost part of Dahala to Nagpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam jhansi kalpi saugor damoh khandesh desh south-maratha -kolhapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1804,
+      "to": 1806,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Under British protection since the treaty of Bassein (1802). Jhansi's chief makes his own treaty with the Company. (Imperial Gazetteer vol. 2 p.443)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam kalpi saugor damoh khandesh desh south-maratha -kolhapur bassein thana mahad dabhol ratnagiri rajapur"
+    },
+    {
+      "from": 1806,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The last Peshwa, Baji Rao II, keeps the western Deccan and part of Gujarat until he attacks the British at Kirkee in 1817 and loses everything. (Imperial Gazetteer vol. 2 p.444)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ahmedabad viramgam saugor damoh khandesh desh south-maratha -kolhapur bassein thana mahad dabhol ratnagiri rajapur"
+    }
+  ]
+}

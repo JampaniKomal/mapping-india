@@ -1,0 +1,76 @@
+{
+  "id": "banswara",
+  "name": "Banswara State",
+  "short_name": "Banswara",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Banswara_State",
+  "wikidata": "Q806963",
+  "summary": "Southernmost of the Rajput states.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1577,
+      "to": 1730,
+      "note": "Submitted to Akbar about 1577.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1736,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 16 September 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Banswara",
+      "coordinates": [74.45, 23.55],
+      "from": 1527,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1527,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "The eastern half of the old kingdom of Vagad, for a younger son of Udai Singh. Split from Dungarpur about 1527. Area in 1909: 1,946 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "banswara"
+    }
+  ]
+}

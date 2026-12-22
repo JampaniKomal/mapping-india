@@ -1,0 +1,128 @@
+{
+  "id": "baroda",
+  "name": "Baroda State",
+  "short_name": "Baroda",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baroda_State",
+  "wikidata": "Q808575",
+  "summary": "State of the Gaekwads, in four separate blocks in Gujarat and Kathiawar.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1802,
+      "note": "Owed service to the Peshwa",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1802,
+      "to": 1858,
+      "note": "A subsidiary ally of the British. (Imperial Gazetteer vol. 2 p.443)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Songadh",
+      "coordinates": [73.56, 21.17],
+      "from": 1761,
+      "to": 1766
+    },
+    {
+      "name": "Patan",
+      "coordinates": [72.12, 23.85],
+      "from": 1766,
+      "to": 1779
+    },
+    {
+      "name": "Baroda",
+      "coordinates": [73.19, 22.3],
+      "from": 1779,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1766,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Gaekwads raided Gujarat from 1721 and shared Ahmedabad with the Peshwa from 1753; drawn on their own from the battle of Panipat.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli kaira baroda navsari songadh"
+    },
+    {
+      "from": 1766,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Damaji Gaekwad takes Patan and the north from the Babi nawabs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli patan mehsana kaira baroda navsari songadh"
+    },
+    {
+      "from": 1803,
+      "to": 1817,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Kaira goes to the Company to pay for British troops.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "amreli patan mehsana baroda navsari songadh"
+    },
+    {
+      "from": 1817,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Okhamandal, the land of the Vagher seafarers in the far west, is handed over after a British expedition. Area in 1909: 8,099 square miles (Imperial Gazetteer vol. 4 p.92). The Gaekwad state, in four separate blocks in Gujarat and Kathiawar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "okhamandal amreli patan mehsana baroda navsari songadh"
+    }
+  ]
+}

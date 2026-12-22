@@ -1,0 +1,85 @@
+{
+  "id": "partabgarh",
+  "name": "Partabgarh State",
+  "short_name": "Partabgarh",
+  "color": "#a97c43",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pratapgarh_State",
+  "wikidata": "Q175934",
+  "summary": "Small Rajput state between Mewar and Malwa.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1577,
+      "to": 1730,
+      "note": "Served the Mughal emperors and governors of Malwa.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "indore",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 5 October 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Deolia",
+      "coordinates": [74.66, 24.03],
+      "from": 1561,
+      "to": 1698
+    },
+    {
+      "name": "Partabgarh",
+      "coordinates": [74.78, 24.03],
+      "from": 1698,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1425,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Kshem Karn, a brother of the rana of Mewar, was driven out and settled in this country, called Kanthal, from about 1425. His family ruled at Deolia from 1514 and founded the town of Partabgarh in 1698. Area in 1909: 886 square miles (Imperial Gazetteer vol. 21 p.106).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "partabgarh"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "chutia",
+  "name": "Chutia Kingdom",
+  "short_name": "Chutia",
+  "color": "#1abc9c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chutia_kingdom",
+  "wikidata": "Q7650054",
+  "summary": "Kingdom of the upper Brahmaputra around Sadiya.",
+  "capitals": [
+    {
+      "name": "Sadiya",
+      "coordinates": [95.67, 27.83],
+      "from": 1200,
+      "to": 1523
+    }
+  ],
+  "territories": [
+    {
+      "from": 1200,
+      "to": 1512,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "By tradition founded in 1187. No inscription is older than the 14th century. Known from a few land grants of its kings and from later chronicles.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lakhimpur dibrugarh sadiya"
+    },
+    {
+      "from": 1512,
+      "to": 1523,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "At war with the Ahoms after Habung is lost. (Imperial Gazetteer vol. 16 Lakhimpur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dibrugarh sadiya"
+    }
+  ]
+}

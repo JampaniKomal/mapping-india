@@ -1,0 +1,46 @@
+{
+  "id": "bhanja",
+  "name": "Bhanjas of Khinjali",
+  "short_name": "Bhanja",
+  "color": "#f7b7a3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhanja_dynasty",
+  "wikidata": "Q105806999",
+  "summary": "Chiefs of the middle Mahanadi valley around Baudh.",
+  "overlords": [
+    {
+      "overlord": "bhauma-kara",
+      "relation": "vassal",
+      "from": 850,
+      "to": 930,
+      "note": "Named as feudatories in the inscriptions of the Bhauma-Karas.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dhritipura (Baudh)",
+      "coordinates": [84.32, 20.84],
+      "from": 850,
+      "to": 930
+    }
+  ],
+  "territories": [
+    {
+      "from": 850,
+      "to": 930,
+      "date_precision": "decade",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Khinjali, the hill country of Baudh and Phulbani, until the Somavamshis take it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baudh khondmals"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gakhar",
+  "name": "Gakhar chiefs of the Potwar",
+  "short_name": "Gakhars",
+  "color": "#a04000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gakhars",
+  "wikidata": "Q5517667",
+  "summary": "Chiefs of the Potwar hills between the Indus and the Jhelum, who held out against Sher Shah.",
+  "capitals": [
+    {
+      "name": "Pharwala",
+      "coordinates": [73.3, 33.61],
+      "from": 1540,
+      "to": 1555
+    }
+  ],
+  "territories": [
+    {
+      "from": 1540,
+      "to": 1555,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Sultan Sarang and his brother Adam held the Potwar against Sher Shah. The Gakhars kept their land under the Mughals before and after these years. (Imperial Gazetteer vol. 21)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock rawalpindi"
+    }
+  ]
+}

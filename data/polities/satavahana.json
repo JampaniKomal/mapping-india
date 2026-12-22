@@ -1,0 +1,136 @@
+{
+  "id": "satavahana",
+  "name": "Satavahana Empire",
+  "short_name": "Satavahana",
+  "color": "#229954",
+  "wikipedia": "https://en.wikipedia.org/wiki/Satavahana_dynasty",
+  "wikidata": "Q5257",
+  "summary": "Deccan dynasty based at Pratishthana; rivals of the Western Satraps.",
+  "capitals": [
+    {
+      "name": "Pratishthana (Paithan)",
+      "coordinates": [75.38, 19.48],
+      "from": 1,
+      "to": 225
+    },
+    {
+      "name": "Dhanyakataka (Amaravati)",
+      "coordinates": [80.36, 16.57],
+      "from": 130,
+      "to": 225
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 35,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Western and central Deccan. (Smith 1914 p.205-212)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana"
+    },
+    {
+      "from": 35,
+      "to": 124,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "North-west Deccan lost to Nahapana. Smith 1914 starts Nahapana's rule later (c. 60-90) and is not consistent on its end (124 or 126). (Smith 1914 p.205-212)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur jalgaon chalisgaon berar nagpur-region marathwada desh -nasik -junnar -sangamner -poona south-maratha south-konkan -mahad gulbarga-region raichur-doab telangana"
+    },
+    {
+      "from": 124,
+      "to": 130,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gautamiputra Satakarni defeats Nahapana. The Nashik inscription lists Saurashtra, Malwa, Vidarbha and Aparanta among his lands. (Smith 1914 p.205-212)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vagad kathiawar north-gujarat central-gujarat rewa-kantha lata malwa nimar khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana kurnool"
+    },
+    {
+      "from": 130,
+      "to": 150,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gujarat and Malwa lost to Chashtana; Vasishthiputra Pulumavi holds the lower Krishna. (Smith 1914 p.205-212)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nimar khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana vengi guntur-region kurnool cumbum adoni bellary-region banavasi-region"
+    },
+    {
+      "from": 150,
+      "to": 170,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "North Konkan and Nimar lost to Rudradaman. (Smith 1914 p.205-212)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandesh berar nagpur-region marathwada desh south-maratha south-konkan gulbarga-region raichur-doab telangana vengi guntur-region kurnool cumbum adoni bellary-region banavasi-region"
+    },
+    {
+      "from": 170,
+      "to": 203,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Yajna Sri Satakarni, the last great king, wins back north Konkan. (Smith 1914 p.205-212)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach nimar -barwani khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana vizagapatam vengi guntur-region kurnool cumbum adoni bellary-region banavasi-region"
+    },
+    {
+      "from": 203,
+      "to": 225,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Breaking up: the Abhiras take the north-west, the Chutus the south-west. (Smith 1914 p.205-212)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur-region marathwada desh -nasik -junnar -sangamner south-maratha -dharwar -savanur gulbarga-region raichur-doab telangana vengi guntur-region kurnool cumbum adoni bellary"
+    }
+  ]
+}

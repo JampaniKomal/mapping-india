@@ -1,6 +1,5 @@
 // npm run format              rewrite every data file in the one canonical layout (scripts/lib/format.mjs)
 // npm run format -- --check   change nothing; list the files that are not in it, exit 1 if any (CI runs this)
-// npm run format -- --era e3  only data/staging/e3/ (what an era drafter runs; other eras stay untouched)
 // Extra arguments name single files instead of every file under data/.
 import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -12,8 +11,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
 const R = readRegions(JSON.parse(readFileSync(join(root, "data", "regions", "regions.topo.json"), "utf8")));
 const check = argv.includes("--check");
-const eras = argv.includes("--era") ? argv[argv.indexOf("--era") + 1].split(",") : null;
-const named = argv.filter((a, i) => !a.startsWith("--") && argv[i - 1] !== "--era");
+const named = argv.filter((a) => !a.startsWith("--"));
 
 function walk(dir) {
   return readdirSync(dir).sort().flatMap((f) => {
@@ -23,9 +21,7 @@ function walk(dir) {
   });
 }
 
-const files = named.length ? named.map((f) => join(process.cwd(), f))
-  : eras ? eras.flatMap((e) => walk(join(root, "data", "staging", e)))
-  : walk(join(root, "data"));
+const files = named.length ? named.map((f) => join(process.cwd(), f)) : walk(join(root, "data"));
 let bad = 0, changed = 0;
 for (const file of files) {
   const rel = relative(root, file).replace(/\\/g, "/");

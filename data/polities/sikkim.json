@@ -1,0 +1,176 @@
+{
+  "id": "sikkim",
+  "name": "Kingdom of Sikkim",
+  "short_name": "Sikkim",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim",
+  "wikidata": "Q3960459",
+  "summary": "Himalayan kingdom of the Namgyal dynasty.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1817,
+      "to": 1858,
+      "note": "Its foreign relations placed under the Company by treaty. (Aitchison vol. 2)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1890,
+      "to": 1948,
+      "note": "British protection confirmed by the convention of 1890.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Yuksom",
+      "coordinates": [88.22, 27.37],
+      "from": 1642,
+      "to": 1670
+    },
+    {
+      "name": "Rabdentse",
+      "coordinates": [88.25, 27.3],
+      "from": 1670,
+      "to": 1788
+    },
+    {
+      "name": "Tumlong",
+      "coordinates": [88.58, 27.42],
+      "from": 1793,
+      "to": 1858
+    },
+    {
+      "name": "Gangtok",
+      "coordinates": [88.61, 27.33],
+      "from": 1894,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1642,
+      "to": 1700,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Phuntsog Namgyal was crowned at Yuksom in 1642. Early Sikkim is said to have reached into Limbuwan and the Chumbi valley.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "limbuwan sikkim-region"
+    },
+    {
+      "from": 1700,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bhutan took Kalimpong in a war of about 1700-06. With the Limbu country to the west. Bhutan had taken Kalimpong a few years before. (Aitchison vol. 2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909"
+      ],
+      "status": "draft",
+      "regions": "limbuwan sikkim-region -kalimpong"
+    },
+    {
+      "from": 1774,
+      "to": 1788,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Limbu country west of the Singalila ridge goes to Nepal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sikkim-region -kalimpong"
+    },
+    {
+      "from": 1788,
+      "to": 1792,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Gurkhas take the capital and hold the west of the kingdom; the king flees to Tibet. (Aitchison vol. 2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chumbi"
+    },
+    {
+      "from": 1793,
+      "to": 1815,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "After the war between Nepal and China the king returns and rules east of the Tista; Nepal keeps the west and Tibet the Chumbi valley. (Aitchison vol. 2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sikkim"
+    },
+    {
+      "from": 1815,
+      "to": 1835,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The British give back the lands taken by Nepal; the treaty was signed at Titalia in 1817. (Aitchison vol. 2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sikkim darjeeling"
+    },
+    {
+      "from": 1835,
+      "to": 1948,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The Darjeeling hill is granted to the Company; the plains below it are annexed in 1850 after a quarrel (Aitchison vol. 2). Area in 1909: 2,818 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sikkim"
+    }
+  ]
+}

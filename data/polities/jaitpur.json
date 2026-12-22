@@ -1,0 +1,45 @@
+{
+  "id": "jaitpur",
+  "name": "Jaitpur State",
+  "short_name": "Jaitpur",
+  "color": "#939139",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaitpur_State",
+  "wikidata": "Q1678787",
+  "summary": "Bundela state of Chhatrasal's second son, Jagat Raj.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1731,
+      "to": 1790,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jaitpur",
+      "coordinates": [79.57, 25.26],
+      "from": 1731,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1731,
+      "to": 1790,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Banda, Mahoba and the country between. Its later chiefs lost most of it in family wars before Ali Bahadur's conquest.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba banda"
+    }
+  ]
+}

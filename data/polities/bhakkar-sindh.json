@@ -1,0 +1,34 @@
+{
+  "id": "bhakkar-sindh",
+  "name": "Bukkur (upper Sindh)",
+  "short_name": "Bukkur",
+  "color": "#922b21",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bukkur",
+  "wikidata": "Q4895749",
+  "summary": "Upper Sindh under Sultan Mahmud Khan, ruled from the island fort of Bukkur, 1554-1574.",
+  "capitals": [
+    {
+      "name": "Bukkur",
+      "coordinates": [68.89, 27.69],
+      "from": 1554,
+      "to": 1574
+    }
+  ],
+  "territories": [
+    {
+      "from": 1554,
+      "to": 1574,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Sultan Mahmud held upper Sindh and Sibi after the Arghun realm split in 1554. Akbar's officers took over Bukkur when he died in 1574.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kachhi sibi rajanpur upper-sind"
+    }
+  ]
+}

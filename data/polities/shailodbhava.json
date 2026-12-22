@@ -1,0 +1,49 @@
+{
+  "id": "shailodbhava",
+  "name": "Shailodbhava Dynasty",
+  "short_name": "Shailodbhava",
+  "color": "#66b867",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shailodbhava_dynasty",
+  "wikidata": "Q48726306",
+  "summary": "Rulers of Kongoda, around Ganjam and Puri.",
+  "overlords": [
+    {
+      "overlord": "gauda",
+      "relation": "vassal",
+      "from": 605,
+      "to": 620,
+      "note": "Madhavaraja II names Shashanka as overlord in 619.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kongoda (Banapur)",
+      "coordinates": [85.17, 19.78],
+      "from": 560,
+      "to": 756
+    }
+  ],
+  "territories": [
+    {
+      "from": 560,
+      "to": 756,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kongoda, the coast around the Chilika lake. They fade from the records early in the 8th century and the Bhauma-Karas follow.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ganjam nayagarh"
+    }
+  ]
+}

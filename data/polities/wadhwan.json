@@ -1,0 +1,68 @@
+{
+  "id": "wadhwan",
+  "name": "Wadhwan State",
+  "short_name": "Wadhwan",
+  "color": "#cbb27d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wadhwan_State",
+  "wikidata": "Q180235",
+  "summary": "Jhala Rajput state on the road from Gujarat to Kathiawar.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Wadhwan",
+      "coordinates": [71.68, 22.7],
+      "from": 1730,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1730,
+      "to": 1948,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "An offshoot of Halvad, founded in 1630. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "wadhwan"
+    }
+  ]
+}

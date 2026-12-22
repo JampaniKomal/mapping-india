@@ -1,0 +1,115 @@
+{
+  "id": "multan",
+  "name": "Multan",
+  "short_name": "Multan",
+  "color": "#d4c04a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emirate_of_Multan",
+  "wikidata": "Q110442854",
+  "summary": "Multan and the lower Punjab under rulers of their own: Arab amirs, then Ismailis and, after Timur, Khizr Khan.",
+  "overlords": [
+    {
+      "overlord": "timurid",
+      "relation": "vassal",
+      "from": 1398,
+      "to": 1414,
+      "note": "Timur left Khizr Khan to govern Multan, Lahore and Dipalpur. (Imperial Gazetteer vol. 2 p.366-367)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Multan",
+      "coordinates": [71.47, 30.2],
+      "from": 861,
+      "to": 1010
+    },
+    {
+      "name": "Multan",
+      "coordinates": [71.47, 30.2],
+      "from": 1160,
+      "to": 1175
+    },
+    {
+      "name": "Multan",
+      "coordinates": [71.47, 30.2],
+      "from": 1398,
+      "to": 1414
+    }
+  ],
+  "territories": [
+    {
+      "from": 861,
+      "to": 959,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Multan (Banu Munabbih)",
+      "confidence": "low",
+      "note": "An Arab family rules from Multan. Al-Masudi described its court in 915. (Imperial Gazetteer vol. 2 p.351; Schwartzberg 1978 p.188)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dera-ghazi-khan rajanpur muzaffargarh mailsi multan bahawalpur-region -derawar"
+    },
+    {
+      "from": 959,
+      "to": 1010,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Multan (allies of the Fatimids)",
+      "confidence": "medium",
+      "note": "New rulers recognise the Fatimid caliphs. Ibn Hawqal found Multan still strong in 976; its limits to the north are assumed. Mahmud of Ghazni annexed it from Fateh Daud in 1010. (Imperial Gazetteer vol. 2 p.351; vol. 22 on Sind)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh jhang lyallpur montgomery mailsi multan bahawalpur-region -derawar"
+    },
+    {
+      "from": 1160,
+      "to": 1175,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Local Ismaili rulers held Multan again when Muhammad of Ghor took it in 1175. When their rule began, and how far it reached, is not known. (Imperial Gazetteer vol. 2 p.353)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh mailsi multan bahawalpur-region -derawar upper-sind"
+    },
+    {
+      "from": 1398,
+      "to": 1414,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Multan (Khizr Khan)",
+      "confidence": "medium",
+      "note": "Khizr Khan governs Multan, Dipalpur, Lahore and part of Sind for Timur, until he takes Delhi. (Imperial Gazetteer vol. 2 p.366-367)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh jhang lyallpur sheikhupura bari -amritsar -gurdaspur bahawalpur-region -derawar upper-sind"
+    }
+  ]
+}

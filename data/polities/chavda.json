@@ -1,0 +1,70 @@
+{
+  "id": "chavda",
+  "name": "Chavda Dynasty",
+  "short_name": "Chavda",
+  "color": "#f1a19f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chavda_dynasty",
+  "wikidata": "Q5088561",
+  "summary": "Rulers of north Gujarat before the Chaulukyas, also called Chapotkatas.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 816,
+      "to": 942,
+      "note": "Probably feudatories of the Gurjara-Pratiharas.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Panchasar",
+      "coordinates": [71.8, 23.5],
+      "from": 690,
+      "to": 765
+    },
+    {
+      "name": "Anahilapataka (Patan)",
+      "coordinates": [72.12, 23.85],
+      "from": 765,
+      "to": 942
+    }
+  ],
+  "territories": [
+    {
+      "from": 690,
+      "to": 765,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "founding",
+      "confidence": "low",
+      "note": "Chiefs at Panchasar in later chronicles. The Navsari inscription of 739 lists them among the peoples attacked by an Arab army.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "patan radhanpur"
+    },
+    {
+      "from": 765,
+      "to": 942,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Vanaraja is said to have founded Anahilapataka; the chronicles give 746 or 765. Medieval king lists are the main source.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "wagad patan radhanpur mehsana viramgam"
+    }
+  ]
+}

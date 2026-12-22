@@ -1,0 +1,175 @@
+{
+  "id": "thanjavur",
+  "name": "Thanjavur (Nayaks, then Marathas)",
+  "short_name": "Thanjavur",
+  "color": "#ac8632",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thanjavur_Maratha_kingdom",
+  "wikidata": "Q3530610",
+  "summary": "Kingdom of the Kaveri delta: Nayaks until 1673, then a branch of the Bhonsle family.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1532,
+      "to": 1646,
+      "note": "The Nayaks stayed loyal to the last emperors.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1687,
+      "to": 1724,
+      "note": "Tribute was claimed from Thanjavur after 1687. (Imperial Gazetteer vol. 2 p.404)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "carnatic",
+      "relation": "tributary",
+      "from": 1762,
+      "to": 1773,
+      "note": "Fixed yearly payment under a treaty of 1762.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1776,
+      "to": 1799,
+      "note": "Restored as a protected state. (Imperial Gazetteer vol. 23 on Tanjore)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Thanjavur",
+      "coordinates": [79.14, 10.79],
+      "from": 1532,
+      "to": 1673
+    },
+    {
+      "name": "Thanjavur",
+      "coordinates": [79.14, 10.79],
+      "from": 1675,
+      "to": 1773
+    },
+    {
+      "name": "Thanjavur",
+      "coordinates": [79.14, 10.79],
+      "from": 1776,
+      "to": 1799
+    }
+  ],
+  "territories": [
+    {
+      "from": 1532,
+      "to": 1620,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "treaty",
+      "name": "Nayaks of Thanjavur",
+      "confidence": "medium",
+      "note": "Sevappa Nayak was given the Kaveri delta in 1532.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cholamandalam -uraiyur -ariyalur -pudukkottai"
+    },
+    {
+      "from": 1620,
+      "to": 1658,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "name": "Nayaks of Thanjavur",
+      "confidence": "medium",
+      "note": "Raghunatha Nayak let the Danes build a fort at Tranquebar in 1620. (Imperial Gazetteer vol. 2 p.464)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "thanjavur puhar karaikal nagapattinam pattukkottai"
+    },
+    {
+      "from": 1658,
+      "to": 1673,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Nayaks of Thanjavur",
+      "confidence": "medium",
+      "note": "The Dutch took Nagapattinam from the Portuguese in 1658 (Imperial Gazetteer vol. 23 has 1660). Madurai took Thanjavur in 1673.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "thanjavur puhar karaikal pattukkottai"
+    },
+    {
+      "from": 1675,
+      "to": 1739,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Ekoji (Venkaji) Bhonsle, sent by Bijapur, took the city and stayed as its king. (Imperial Gazetteer vol. 23 has about 1674) A rich rice country, known for its library and music. (Imperial Gazetteer vol. 23 on Tanjore)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "thanjavur puhar karaikal pattukkottai"
+    },
+    {
+      "from": 1739,
+      "to": 1773,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Karaikal is ceded to the French. (Imperial Gazetteer vol. 2 p.471)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "thanjavur puhar pattukkottai"
+    },
+    {
+      "from": 1776,
+      "to": 1799,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The raja is restored by the British after three years. In 1799 they take over the government and leave him the fort; the title ends in 1855. (Imperial Gazetteer vol. 23 on Tanjore)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "thanjavur puhar pattukkottai"
+    }
+  ]
+}

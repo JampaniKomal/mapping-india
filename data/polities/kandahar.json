@@ -1,0 +1,55 @@
+{
+  "id": "kandahar",
+  "name": "Principality of Kandahar",
+  "short_name": "Kandahar",
+  "color": "#a5c0a4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Principality_of_Kandahar",
+  "wikidata": "Q28669042",
+  "summary": "State of the Dil brothers, half-brothers of Dost Mohammad of Kabul.",
+  "capitals": [
+    {
+      "name": "Kandahar",
+      "coordinates": [65.71, 31.62],
+      "from": 1818,
+      "to": 1839
+    },
+    {
+      "name": "Kandahar",
+      "coordinates": [65.71, 31.62],
+      "from": 1842,
+      "to": 1855
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1839,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Five Barakzai brothers take Kandahar as the Durrani empire breaks up.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region quetta-region -quetta -marri-bugti"
+    },
+    {
+      "from": 1842,
+      "to": 1855,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The brothers return after the British leave; Dost Mohammad of Kabul takes the city in 1855 (1856 in some accounts).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region quetta-region -quetta -marri-bugti"
+    }
+  ]
+}

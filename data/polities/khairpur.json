@@ -1,0 +1,83 @@
+{
+  "id": "khairpur",
+  "name": "Khairpur State",
+  "short_name": "Khairpur",
+  "color": "#ae9160",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khairpur_(princely_state)",
+  "wikidata": "Q3249587",
+  "summary": "State of a branch of the Talpurs in upper Sindh.",
+  "overlords": [
+    {
+      "overlord": "durrani",
+      "relation": "tributary",
+      "from": 1786,
+      "to": 1809,
+      "note": "Paid tribute to the Afghan kings",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1843,
+      "to": 1858,
+      "note": "Kept by Ali Murad after the conquest of Sindh.",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Khairpur",
+      "coordinates": [68.76, 27.53],
+      "from": 1786,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1786,
+      "to": 1843,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Mir Sohrab Khan's share of Sindh after the Talpurs took over. (Aitchison vol. 7)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "aror khairpur ghotki"
+    },
+    {
+      "from": 1843,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Reduced when the British take Sindh; Ali Murad Khan keeps Khairpur itself. (Aitchison vol. 7) Area in 1909: 6,050 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "khairpur"
+    }
+  ]
+}

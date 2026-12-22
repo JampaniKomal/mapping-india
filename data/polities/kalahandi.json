@@ -1,0 +1,67 @@
+{
+  "id": "kalahandi",
+  "name": "Kalahandi State",
+  "short_name": "Kalahandi",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalahandi_State",
+  "wikidata": "Q1535236",
+  "summary": "Naga dynasty state of the hills south-west of Sambalpur.",
+  "overlords": [
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1797,
+      "to": 1853,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1853,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bhawanipatna",
+      "coordinates": [83.17, 19.91],
+      "from": 1797,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1797,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Pays tribute to Nagpur directly once Sambalpur has fallen. Area in 1909: 3,745 square miles (Imperial Gazetteer vol. 4 p.102).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalahandi"
+    }
+  ]
+}

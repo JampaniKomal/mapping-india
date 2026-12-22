@@ -1,0 +1,64 @@
+{
+  "id": "jeypore",
+  "name": "Kingdom of Jeypore",
+  "short_name": "Jeypore",
+  "color": "#a3b18a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jeypore_Estate",
+  "wikidata": "Q85774522",
+  "summary": "Kingdom of the Koraput plateau, ruled from Nandapur and later Jeypore.",
+  "overlords": [
+    {
+      "overlord": "golconda",
+      "relation": "tributary",
+      "from": 1571,
+      "to": 1671,
+      "note": "Paid tribute to the Qutb Shahis.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "hyderabad",
+      "relation": "tributary",
+      "from": 1724,
+      "to": 1765,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1766,
+      "to": 1794,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jeypore",
+      "coordinates": [82.57, 18.87],
+      "from": 1675,
+      "to": 1794
+    }
+  ],
+  "territories": [
+    {
+      "from": 1541,
+      "to": 1794,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The kings of Nandapur had served the Gajapatis and acted alone once that family fell in 1541. The seat moved to Jeypore about 1675. The British destroyed its fort in 1775; it ended as a great landed estate under the Company.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jeypore umerkote rayagada"
+    }
+  ]
+}

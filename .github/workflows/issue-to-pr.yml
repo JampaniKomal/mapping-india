@@ -57,4 +57,4 @@ jobs:
           { tail -n +3 /tmp/result.md; echo; echo "Closes #$N. Proposed by @$AUTHOR."; } > /tmp/body.md
           gh pr create --title "$title" --body-file /tmp/body.md --head "issue-$N" || gh pr edit "issue-$N" --title "$title" --body-file /tmp/body.md
           # a pull request made by a workflow does not start the checks by itself
-          gh workflow run check.yml --ref "issue-$N"
+          gh workflow run check.yml --ref "issue-$N" -f base=main

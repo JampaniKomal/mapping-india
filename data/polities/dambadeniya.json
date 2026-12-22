@@ -1,0 +1,67 @@
+{
+  "id": "dambadeniya",
+  "name": "Kingdom of Dambadeniya",
+  "short_name": "Dambadeniya",
+  "color": "#5dade2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Dambadeniya",
+  "wikidata": "Q3136869",
+  "summary": "Sinhala kingdom of south-western Ceylon after the fall of Polonnaruwa.",
+  "capitals": [
+    {
+      "name": "Dambadeniya",
+      "coordinates": [80.15, 7.37],
+      "from": 1220,
+      "to": 1273
+    },
+    {
+      "name": "Yapahuwa",
+      "coordinates": [80.31, 7.82],
+      "from": 1273,
+      "to": 1284
+    },
+    {
+      "name": "Polonnaruwa",
+      "coordinates": [81, 7.94],
+      "from": 1287,
+      "to": 1300
+    },
+    {
+      "name": "Kurunegala",
+      "coordinates": [80.36, 7.49],
+      "from": 1300,
+      "to": 1341
+    }
+  ],
+  "territories": [
+    {
+      "from": 1215,
+      "to": 1236,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Sinhala princes hold out in the south-west against Magha. Vijayabahu III makes the rock of Dambadeniya his seat about 1220.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "maya-rata kandy-region"
+    },
+    {
+      "from": 1236,
+      "to": 1341,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Parakramabahu II regains Polonnaruwa and the south. Later kings also ruled from Yapahuwa and, for the last time, Polonnaruwa. Kings of the Dambadeniya line at Kurunegala. Chiefs of the forest country (Vanni) in the north and east were nearly independent.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "polonnaruwa puttalam maya-rata kandy-region ruhuna"
+    }
+  ]
+}

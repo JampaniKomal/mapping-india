@@ -1,0 +1,121 @@
+{
+  "id": "nolamba",
+  "name": "Nolambas",
+  "short_name": "Nolamba",
+  "color": "#e26633",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nolamba_dynasty",
+  "wikidata": "Q7048166",
+  "summary": "Rulers of south-eastern Karnataka who claimed Pallava descent.",
+  "overlords": [
+    {
+      "overlord": "western-ganga",
+      "relation": "vassal",
+      "from": 757,
+      "to": 788,
+      "note": "Feudatories of the Gangas under Shripurusha and Shivamara II.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 788,
+      "to": 970,
+      "note": "Direct vassals of the Rashtrakutas.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 977,
+      "to": 998,
+      "note": "Restored under Tailapa II.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Henjeru (Hemavati)",
+      "coordinates": [76.98, 14.05],
+      "from": 757,
+      "to": 970
+    },
+    {
+      "name": "Henjeru (Hemavati)",
+      "coordinates": [76.98, 14.05],
+      "from": 977,
+      "to": 998
+    }
+  ],
+  "territories": [
+    {
+      "from": 757,
+      "to": 816,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Simhapota and his son hold a small province around Hemavati. Their inscriptions are the main source.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda sira"
+    },
+    {
+      "from": 816,
+      "to": 874,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Many vassals gain ground after the death of Govinda III.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda chitradurga sira"
+    },
+    {
+      "from": 874,
+      "to": 970,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Mahendra I widens the state; its limit in the Salem uplands is uncertain. Nolambas and Gangas beat off an army from Vengi in the 930s. (Imperial Gazetteer vol. 2 p.332)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda chitradurga sira dharmapuri krishnagiri"
+    },
+    {
+      "from": 977,
+      "to": 998,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The family returns after the Ganga conquest and falls to Rajaraja I about 998.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda chitradurga sira dharmapuri krishnagiri"
+    }
+  ]
+}

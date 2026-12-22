@@ -1,0 +1,35 @@
+{
+  "id": "shitab-khan",
+  "name": "Shitab Khan of Warangal",
+  "short_name": "Shitab Khan",
+  "color": "#f48fb1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shitab_Khan",
+  "wikidata": "Q7499136",
+  "summary": "Telugu officer of the Bahmanis who made himself ruler of Warangal.",
+  "capitals": [
+    {
+      "name": "Warangal",
+      "coordinates": [79.6, 17.96],
+      "from": 1503,
+      "to": 1515
+    }
+  ],
+  "territories": [
+    {
+      "from": 1503,
+      "to": 1515,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Born Sitapathi Raju. An inscription has him at Warangal and Hanamkonda in 1503; he lost them to Golconda between 1512 and 1515. (Haig 1907 p.85)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "warangal khammam nalgonda"
+    }
+  ]
+}

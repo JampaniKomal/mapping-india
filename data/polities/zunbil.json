@@ -1,0 +1,46 @@
+{
+  "id": "zunbil",
+  "name": "Zunbils of Zabulistan",
+  "short_name": "Zunbil",
+  "color": "#8f64b7",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zunbil_dynasty",
+  "wikidata": "Q229780",
+  "summary": "Rulers of Zabulistan who held back the caliphs' armies for almost two centuries.",
+  "overlords": [
+    {
+      "overlord": "turk-shahi",
+      "relation": "vassal",
+      "from": 710,
+      "to": 720,
+      "note": "The Tang history calls Zabulistan a vassal of the king of Kabul in these years.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ghazni",
+      "coordinates": [68.42, 33.55],
+      "from": 680,
+      "to": 870
+    }
+  ],
+  "territories": [
+    {
+      "from": 680,
+      "to": 870,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A branch of the Turk Shahi family. They defeated Umayyad armies in 698-700, at times paid tribute, and fell to the Saffarids by 870.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "zabulistan kandahar-region -bost"
+    }
+  ]
+}

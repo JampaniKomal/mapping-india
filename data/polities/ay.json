@@ -1,0 +1,63 @@
+{
+  "id": "ay",
+  "name": "Ay Dynasty",
+  "short_name": "Ay",
+  "color": "#a5d5d9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ay_dynasty",
+  "wikidata": "Q3446126",
+  "summary": "Rulers of the south-western tip of the peninsula.",
+  "overlords": [
+    {
+      "overlord": "pandya",
+      "relation": "vassal",
+      "from": 788,
+      "to": 915,
+      "note": "A Pandya king took Vizhinjam in the late 8th century; the Ay kings then used Pandya names.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vizhinjam",
+      "coordinates": [76.99, 8.38],
+      "from": 788,
+      "to": 1004
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 844,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Ptolemy (2nd century) places the \"Aioi\" from the Pamba river to Cape Comorin; usually subject to the Pandyas. A buffer between the Pandyas and the Cheras. Their own copper plates begin in the later 9th century.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "quilon trivandrum nagercoil"
+    },
+    {
+      "from": 844,
+      "to": 1004,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The last Ay king known from records ruled about 911-920. Quilon and Alleppey may by then have been under Venad, a district of the Cheras. The last Ay kings, before the Cholas take Vizhinjam and the far south.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "travancore-region -kottayam -high-range"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "french-india",
+  "name": "French India",
+  "short_name": "French India",
+  "color": "#6a5acd",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_India",
+  "wikidata": "Q646374",
+  "summary": "French settlements, for a time the strongest rivals of the British.",
+  "capitals": [
+    {
+      "name": "Pondicherry",
+      "coordinates": [79.83, 11.93],
+      "from": 1674,
+      "to": 1693
+    },
+    {
+      "name": "Pondicherry",
+      "coordinates": [79.83, 11.93],
+      "from": 1697,
+      "to": 1761
+    },
+    {
+      "name": "Pondicherry",
+      "coordinates": [79.83, 11.93],
+      "from": 1763,
+      "to": 1778
+    },
+    {
+      "name": "Pondicherry",
+      "coordinates": [79.83, 11.93],
+      "from": 1783,
+      "to": 1793
+    },
+    {
+      "name": "Pondicherry",
+      "coordinates": [79.83, 11.93],
+      "from": 1816,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1674,
+      "to": 1690,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "founding",
+      "confidence": "high",
+      "note": "Francois Martin founded Pondicherry in 1674 on land granted by Bijapur's governor. (Imperial Gazetteer vol. 2 p.463)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pondicherry"
+    },
+    {
+      "from": 1690,
+      "to": 1693,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The French settled at Chandernagore in Bengal about 1690; the first post there was older. (Imperial Gazetteer vol. 2 p.463)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pondicherry chandernagore"
+    },
+    {
+      "from": 1693,
+      "to": 1697,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Dutch took Pondicherry in 1693. (Imperial Gazetteer vol. 2 p.463)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chandernagore"
+    },
+    {
+      "from": 1697,
+      "to": 1723,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Pondicherry was given back in 1697 and grew into the main French town. (Imperial Gazetteer vol. 2 p.463) Pondicherry, the capital, and a trading post at Chandernagore. (Imperial Gazetteer vol. 2 p.463)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pondicherry chandernagore"
+    },
+    {
+      "from": 1723,
+      "to": 1725,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Yanam from the Mughals.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry chandernagore"
+    },
+    {
+      "from": 1725,
+      "to": 1739,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Mahe from Kolathunadu.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry mahe chandernagore"
+    },
+    {
+      "from": 1739,
+      "to": 1746,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Gained Karaikal from Thanjavur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry karaikal mahe chandernagore"
+    },
+    {
+      "from": 1746,
+      "to": 1749,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Madras is captured by La Bourdonnais. (Imperial Gazetteer vol. 2 p.471)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam madras pondicherry karaikal mahe chandernagore"
+    },
+    {
+      "from": 1749,
+      "to": 1750,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Lost Madras to the East India Company.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry karaikal mahe chandernagore"
+    },
+    {
+      "from": 1750,
+      "to": 1753,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Dupleix, allied with one of the rival nawabs of the Carnatic, takes the great fort of Gingee. (Imperial Gazetteer vol. 2 p.472)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam gingee pondicherry karaikal mahe chandernagore"
+    },
+    {
+      "from": 1753,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The largest extent: the Northern Circars are granted by the Nizam to pay for Bussy's troops. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi guntur gingee pondicherry karaikal mahe chandernagore"
+    },
+    {
+      "from": 1757,
+      "to": 1759,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Chandernagore is lost to Clive. (Imperial Gazetteer vol. 2 p.475)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga vengi guntur gingee pondicherry karaikal mahe"
+    },
+    {
+      "from": 1759,
+      "to": 1761,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Circars are lost. Coote beats Lally at Wandiwash in 1760 and Pondicherry falls in January 1761. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam gingee pondicherry karaikal mahe"
+    },
+    {
+      "from": 1763,
+      "to": 1778,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Five towns given back at the peace of Paris, without the right to keep more than a few troops. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry karaikal mahe chandernagore"
+    },
+    {
+      "from": 1783,
+      "to": 1793,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Given back again after the American war. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry karaikal mahe chandernagore"
+    },
+    {
+      "from": 1816,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Given back for the last time after the wars with Napoleon. (Imperial Gazetteer vol. 2 p.474) Pondicherry, Karaikal, Yanam, Mahe and Chandernagore.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry karaikal mahe chandernagore"
+    }
+  ]
+}

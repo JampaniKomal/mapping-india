@@ -1,0 +1,136 @@
+{
+  "id": "kachari",
+  "name": "Kachari (Dimasa) Kingdom",
+  "short_name": "Kachari",
+  "color": "#d35400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dimasa_Kingdom",
+  "wikidata": "Q3632862",
+  "summary": "Dimasa kingdom of the Dhansiri and Kopili valleys.",
+  "overlords": [
+    {
+      "overlord": "ahom",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1765,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1824,
+      "to": 1854,
+      "note": "The raja came under British protection on 6 March 1824. (Aitchison vol. 2)",
+      "sources": [
+        "aitchison1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dimapur",
+      "coordinates": [93.73, 25.91],
+      "from": 1228,
+      "to": 1536
+    },
+    {
+      "name": "Maibang",
+      "coordinates": [93.14, 25.3],
+      "from": 1558,
+      "to": 1745
+    },
+    {
+      "name": "Khaspur",
+      "coordinates": [92.93, 24.9],
+      "from": 1745,
+      "to": 1832
+    }
+  ],
+  "territories": [
+    {
+      "from": 1228,
+      "to": 1536,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Ahom chronicles find the Kacharis south of the Brahmaputra in the 13th century; written records of their own are few. The ruins at Dimapur show a large town. They held the Dhansiri valley and the land up to the Kolong river.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nowgong cachar -khaspur"
+    },
+    {
+      "from": 1536,
+      "to": 1558,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "After the Ahoms took Dimapur in 1536 the kings moved into the hills.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "maibang"
+    },
+    {
+      "from": 1558,
+      "to": 1745,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "A new line of kings ruled from Maibang from about 1558. An Ahom army destroyed its forts in 1706.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dimapur maibang"
+    },
+    {
+      "from": 1745,
+      "to": 1832,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Khaspur in the plains joins the kingdom by marriage, and the court moves there.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cachar -mikir-hills"
+    },
+    {
+      "from": 1832,
+      "to": 1854,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The plains are annexed on 14 August 1832, two years after the last raja was murdered. Tularam Senapati keeps the northern hills; they are annexed in 1854. (Aitchison vol. 2; Imperial Gazetteer vol. 6 on Assam)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dimapur maibang"
+    }
+  ]
+}

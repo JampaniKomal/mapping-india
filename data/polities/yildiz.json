@@ -1,0 +1,57 @@
+{
+  "id": "yildiz",
+  "name": "Ghazni under Yildiz",
+  "short_name": "Yildiz",
+  "color": "#7fb3d5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Taj_al-Din_Yildiz",
+  "wikidata": "Q7676901",
+  "summary": "Ghazni and Kurram under Taj al-Din Yildiz, a former slave officer of Muhammad of Ghor.",
+  "capitals": [
+    {
+      "name": "Ghazni",
+      "coordinates": [68.42, 33.55],
+      "from": 1206,
+      "to": 1215
+    },
+    {
+      "name": "Lahore",
+      "coordinates": [74.34, 31.55],
+      "from": 1215,
+      "to": 1216
+    }
+  ],
+  "territories": [
+    {
+      "from": 1206,
+      "to": 1215,
+      "date_precision": "exact",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Yildiz rules from Ghazni and the Kurram valley, until the Khwarazm shah takes Ghazni in 1215. (Imperial Gazetteer vol. 2 p.355, 358)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara swat dir bajaur bannu-region"
+    },
+    {
+      "from": 1215,
+      "to": 1216,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Driven out of Ghazni, Yildiz takes Lahore. Iltutmish defeats him at Tarain on 15 February 1216. (Imperial Gazetteer vol. 2 p.358)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region"
+    }
+  ]
+}

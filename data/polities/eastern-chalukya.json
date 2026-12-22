@@ -1,0 +1,115 @@
+{
+  "id": "eastern-chalukya",
+  "name": "Eastern Chalukyas of Vengi",
+  "short_name": "Eastern Chalukya",
+  "color": "#85c1e9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eastern_Chalukyas",
+  "wikidata": "Q3765117",
+  "summary": "Branch set up in Vengi after Pulakeshin II's conquest of coastal Andhra.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 770,
+      "to": 848,
+      "note": "Vengi was by turns a vassal and free; the change of 848 is only one date in a long series of wars.",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 998,
+      "to": 1070,
+      "note": "Rajaraja I puts Shaktivarman on the throne of Vengi. Rajaraja I set Shaktivarman on the throne; later kings married into the Chola family. (Imperial Gazetteer vol. 2 p.334)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vengi",
+      "coordinates": [81.12, 16.8],
+      "from": 624,
+      "to": 1000
+    },
+    {
+      "name": "Rajahmundry",
+      "coordinates": [81.78, 17],
+      "from": 1022,
+      "to": 1063
+    }
+  ],
+  "territories": [
+    {
+      "from": 624,
+      "to": 848,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Coastal Andhra on both sides of the Krishna and Godavari. Smith 1914 has a viceroy at Vengi from 609 and independence c. 615. (Smith 1914 p.425) Vishnuvardhana IV submits to the Rashtrakutas about 770.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khammam bhadrachalam vizianagaram vizagapatam golugonda vengi guntur palnad"
+    },
+    {
+      "from": 848,
+      "to": 973,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Vijayaditya III takes Nellore from the Pallavas and claims to have burnt the Rashtrakuta capital. (Imperial Gazetteer vol. 2 p.331)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khammam bhadrachalam vizianagaram vizagapatam golugonda vengi guntur-region nellore udayagiri cumbum"
+    },
+    {
+      "from": 973,
+      "to": 998,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "name": "Vengi (Jata Choda Bhima)",
+      "confidence": "low",
+      "note": "Later records count 27 years without a lawful king. A Telugu Choda chief, Bhima, holds the country. (Imperial Gazetteer vol. 2 p.334)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khammam bhadrachalam golugonda vengi guntur-region nellore udayagiri cumbum"
+    },
+    {
+      "from": 998,
+      "to": 1070,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Shaktivarman I returns with a Chola army. (Imperial Gazetteer vol. 2 p.334; Oxford History 1923 p.211) The Vengi kingdom under Chola protection; the Western Chalukyas tried several times to win it. (Imperial Gazetteer vol. 2 p.334-335)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khammam bhadrachalam golugonda vengi guntur palnad cumbum"
+    }
+  ]
+}

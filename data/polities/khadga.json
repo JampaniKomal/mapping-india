@@ -1,0 +1,34 @@
+{
+  "id": "khadga",
+  "name": "Khadga Dynasty",
+  "short_name": "Khadga",
+  "color": "#c06c84",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khadga_dynasty",
+  "wikidata": "Q6398879",
+  "summary": "Kings of south-east Bengal.",
+  "capitals": [
+    {
+      "name": "Karmanta-vasaka",
+      "coordinates": [90.99, 23.55],
+      "from": 625,
+      "to": 716
+    }
+  ],
+  "territories": [
+    {
+      "from": 625,
+      "to": 716,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Known from copper plates and a Chinese pilgrim's account of King Rajabhata.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "faridpur bakarganj dacca samatata"
+    }
+  ]
+}

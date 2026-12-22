@@ -1,0 +1,38 @@
+{
+  "id": "madurai-sultanate",
+  "name": "Madurai Sultanate",
+  "short_name": "Madurai",
+  "color": "#9fa8da",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madurai_Sultanate",
+  "wikidata": "Q630910",
+  "summary": "Short-lived sultanate founded by Delhi's governor of the far south.",
+  "capitals": [
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.92],
+      "from": 1335,
+      "to": 1371
+    }
+  ],
+  "territories": [
+    {
+      "from": 1335,
+      "to": 1371,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jalaluddin Ahsan Khan breaks with Delhi in 1335. The end is dated 1371, 1372 or 1378. (Imperial Gazetteer vol. 2 p.343-344; vol. 16 Madura)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    }
+  ]
+}

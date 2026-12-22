@@ -1,0 +1,74 @@
+{
+  "id": "shilahara-north",
+  "name": "Shilaharas of North Konkan",
+  "short_name": "Shilahara (Thane)",
+  "color": "#e9c46a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shilahara_dynasty",
+  "wikidata": "Q1748614",
+  "summary": "Rulers of the north Konkan coast, at Thana.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 800,
+      "to": 973,
+      "note": "Set up under Govinda III.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1000,
+      "to": 1157,
+      "note": "Under the Western Chalukyas for most of this time.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sthanaka (Thane)",
+      "coordinates": [72.98, 19.22],
+      "from": 973,
+      "to": 1265
+    }
+  ],
+  "territories": [
+    {
+      "from": 800,
+      "to": 1026,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "First set up as vassals of the Rashtrakutas. In 997 Aparajita still regretted their fall; historians differ on whether he obeyed the Chalukyas. The coast from Bassein to Janjira. Bhoja of Malwa held it for a few years around 1020.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "north-konkan"
+    },
+    {
+      "from": 1026,
+      "to": 1265,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The coast to the south added after the southern Shilaharas fell. The Seunas annexed the kingdom about 1265.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "north-konkan mahad dabhol"
+    }
+  ]
+}

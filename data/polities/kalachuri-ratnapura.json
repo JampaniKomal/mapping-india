@@ -1,0 +1,106 @@
+{
+  "id": "kalachuri-ratnapura",
+  "name": "Kalachuris of Ratnapura (Ratanpur)",
+  "short_name": "Ratanpur",
+  "color": "#7cc6bd",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalachuris_of_Ratnapura",
+  "wikidata": "Q28065106",
+  "summary": "Branch of the Kalachuris in Dakshina Kosala, present-day Chhattisgarh.",
+  "overlords": [
+    {
+      "overlord": "kalachuri-tripuri",
+      "relation": "vassal",
+      "from": 995,
+      "to": 1114,
+      "note": "Younger branch, loyal to the kings of Tripuri. The branch began as governors for the kings of Tripuri.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Tummana",
+      "coordinates": [82.42, 22.58],
+      "from": 995,
+      "to": 1000
+    },
+    {
+      "name": "Ratnapura (Ratanpur)",
+      "coordinates": [82.17, 22.28],
+      "from": 1050,
+      "to": 1741
+    }
+  ],
+  "territories": [
+    {
+      "from": 995,
+      "to": 1114,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kalingaraja takes Dakshina Kosala about the year 1000, according to inscriptions of his descendants. Kalingaraja and his successors, first at Tummana, then at Ratnapura. (Smith 1914 p.390)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "raipur ratanpur raigarh sirpur sarangarh korba"
+    },
+    {
+      "from": 1114,
+      "to": 1220,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jajalladeva I calls himself independent in an inscription of 1114, after defeating the Naga king of Bastar. His successors fight the Eastern Gangas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chhattisgarh -surguja -jashpur -korea -dharamjaigarh sambalpur patna-state sonpur kalahandi khariar"
+    },
+    {
+      "from": 1220,
+      "to": 1400,
+      "date_precision": {
+        "from": "circa",
+        "to": "century"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "The lands on the Mahanadi in the east are lost to Anangabhima III of Odisha. Few records survive after about 1220. (Imperial Gazetteer vol. 8 on Bilaspur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chhattisgarh"
+    },
+    {
+      "from": 1400,
+      "to": 1741,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "About 1400 a younger branch settles at Raipur, under the elder one at Ratanpur, over a circle of forest chiefs. Mughal overlordship was slight and is not drawn. A Maratha army of Nagpur takes Ratanpur in 1741. (Imperial Gazetteer vol. 8 on Bilaspur and the Central Provinces)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chhattisgarh -surguja -jashpur -korea"
+    }
+  ]
+}

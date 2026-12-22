@@ -1,0 +1,475 @@
+{
+  "id": "mewar",
+  "name": "Mewar (Udaipur)",
+  "short_name": "Mewar",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar",
+  "wikidata": "Q17319155",
+  "summary": "Kingdom of the Guhilas, later the Sisodias, in southern Rajasthan.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 775,
+      "to": 943,
+      "note": "Feudatories until the time of Bhartripatta II and Allata.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chaulukya",
+      "relation": "vassal",
+      "from": 1151,
+      "to": 1207,
+      "note": "The Guhilas were at times under the kings of Gujarat, who held Chittor.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1615,
+      "to": 1679,
+      "note": "Peace of February 1615 (Imperial Gazetteer vol. 2 p.399 has 1614).",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1681,
+      "to": 1710,
+      "note": "Peace of 1681, after two years of war.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1736,
+      "to": 1761,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 13 January 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nagda",
+      "coordinates": [73.72, 24.73],
+      "from": 640,
+      "to": 948
+    },
+    {
+      "name": "Ahar",
+      "coordinates": [73.72, 24.59],
+      "from": 948,
+      "to": 1213
+    },
+    {
+      "name": "Chittor",
+      "coordinates": [74.64, 24.89],
+      "from": 1213,
+      "to": 1303
+    },
+    {
+      "name": "Chittor",
+      "coordinates": [74.65, 24.89],
+      "from": 1326,
+      "to": 1568
+    },
+    {
+      "name": "Udaipur",
+      "coordinates": [73.68, 24.58],
+      "from": 1568,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 640,
+      "to": 734,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Guhila chiefs around Nagda and Ahar. The first dated inscription of the family is of 646.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "udaipur kumbhalgarh"
+    },
+    {
+      "from": 734,
+      "to": 950,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Tradition: Bappa Rawal takes Chittor from the Mauryas in 728 or 734. The Imperial Gazetteer puts it after 770. (Imperial Gazetteer vol. 2 p.312)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "udaipur chittor kumbhalgarh"
+    },
+    {
+      "from": 950,
+      "to": 1018,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Independent under Allata and his successors. Munja of Malwa plundered Ahar later in the century. The Guhila kingdom around Ahar. Chittor may already have been in Paramara hands.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mewar-region"
+    },
+    {
+      "from": 1018,
+      "to": 1152,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Chittor held by the Paramaras of Malwa, later by the Chaulukyas of Gujarat.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mewar-region -chittor"
+    },
+    {
+      "from": 1152,
+      "to": 1213,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The hill country, while Chahamanas and Chaulukyas press in from both sides. Samantasimha lost the throne in the 1170s and founded Vagad.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "udaipur kumbhalgarh"
+    },
+    {
+      "from": 1213,
+      "to": 1303,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jaitrasimha regains Chittor and makes it the capital. He and his successors hold it against Delhi, Gujarat and Malwa. The last years of the elder line of the Guhila dynasty, ended by the siege of Chittor in 1303. (Imperial Gazetteer vol. 2 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "mewar-region -shahpura"
+    },
+    {
+      "from": 1303,
+      "to": 1326,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Mewar (Sisodia chiefs)",
+      "confidence": "low",
+      "note": "Chittor is a Delhi fort. The junior branch at Sisoda keeps up the fight from the hills; how much it held is not known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "udaipur kumbhalgarh"
+    },
+    {
+      "from": 1326,
+      "to": 1372,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Hammir Singh of the Sisodia branch takes Chittor again. 1326 is the usual date; the Imperial Gazetteer puts it towards the middle of the century. (Imperial Gazetteer vol. 24 Udaipur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mewar-region"
+    },
+    {
+      "from": 1372,
+      "to": 1438,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kshetra Singh (1364-82) takes Ajmer and Mandalgarh; the year is an estimate within his reign.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "godwar ajmer kishangarh mewar-region"
+    },
+    {
+      "from": 1438,
+      "to": 1453,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Rana Kumbha holds Mandore, the seat of Marwar, for fifteen years, and claims Ranthambore and other forts taken from Malwa and Nagaur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur pali godwar tonk ranthambore ajmer kishangarh mewar-region"
+    },
+    {
+      "from": 1453,
+      "to": 1519,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mandore goes back to Rao Jodha. Malwa twice took Mandalgarh and for a time the country up to Ajmer; the two sides' accounts disagree. (Imperial Gazetteer vol. 2 p.380; vol. 24 Udaipur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region"
+    },
+    {
+      "from": 1519,
+      "to": 1528,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rana Sanga captures the sultan of Malwa near Gagron in 1519. He held or led most of eastern Rajputana and, through Medini Rai at Chanderi and Silhadi at Raisen, the forts of northern Malwa. This is the widest reach of Mewar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur neemuch bhanpura raisen bhilsa sironj sheopur guna chanderi"
+    },
+    {
+      "from": 1528,
+      "to": 1532,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sanga lost to Babur at Khanwa in 1527 and died in 1528. Babur took Chanderi, and Raisen went its own way.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur neemuch bhanpura sheopur"
+    },
+    {
+      "from": 1532,
+      "to": 1535,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bahadur Shah of Gujarat took the Malwa forts, Ranthambore and Ajmer in 1532-33 and besieged Chittor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "godwar tonk mewar-region"
+    },
+    {
+      "from": 1535,
+      "to": 1542,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gujarat sacked Chittor in 1535 (Imperial Gazetteer vol. 24 has 1534) but had to leave when Humayun came. Ajmer and Tonk went to Marwar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "godwar ranthambore mewar-region sheopur"
+    },
+    {
+      "from": 1542,
+      "to": 1568,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ranthambore was lost to Sher Shah in 1542. He also took Chittor for a time. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "godwar mewar-region"
+    },
+    {
+      "from": 1568,
+      "to": 1576,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Akbar took Chittor in 1568. The rana ruled the western hills from Udaipur. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "udaipur kumbhalgarh"
+    },
+    {
+      "from": 1576,
+      "to": 1586,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rana Pratap was beaten at Haldighati in June 1576 and lost Kumbhalgarh, but fought on from the hills. (Imperial Gazetteer vol. 24)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "udaipur"
+    },
+    {
+      "from": 1586,
+      "to": 1615,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Pratap had won back most of Mewar by the late 1580s, but not Chittor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "udaipur bhilwara kumbhalgarh"
+    },
+    {
+      "from": 1615,
+      "to": 1770,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "By the peace of 1615 Amar Singh accepted Mughal overlordship and got Chittor back, on terms that it was not to be fortified again. Mewar was free of the Mughals in practice after the rising of 1708-1710. In the later 18th century armies of Sindhia and Holkar wore it down.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909"
+      ],
+      "status": "draft",
+      "regions": "godwar mewar-region -shahpura"
+    },
+    {
+      "from": 1770,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Godwar, the rich country west of the hills, is lent to Marwar during a civil war and never comes back. (Tod vol. 1 ch. 16) Area in 1909: 12,691 square miles (Imperial Gazetteer vol. 4 p.94). Accepted British protection in 1818.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "tod1829",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "mewar-region -shahpura"
+    }
+  ]
+}

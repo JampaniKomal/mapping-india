@@ -1,0 +1,38 @@
+{
+  "id": "langah",
+  "name": "Langah Sultanate of Multan",
+  "short_name": "Multan",
+  "color": "#d4c04a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Langah_Sultanate",
+  "wikidata": "Q110608382",
+  "summary": "Sultanate of Multan and the lower Punjab in the 15th and early 16th centuries.",
+  "capitals": [
+    {
+      "name": "Multan",
+      "coordinates": [71.47, 30.2],
+      "from": 1445,
+      "to": 1528
+    }
+  ],
+  "territories": [
+    {
+      "from": 1445,
+      "to": 1528,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A Qureshi shaikh is chosen as ruler in 1443, and the Langah chiefs replace him in 1445 or 1454. The lands west of the Indus were granted to Baloch settlers about 1470 (Imperial Gazetteer vol. 2 p.370-371). The Arghuns of Sindh took Multan in 1528.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dera-ismail-khan dera-ghazi-khan bhakkar muzaffargarh jhang mailsi multan bahawalpur-region -derawar"
+    }
+  ]
+}

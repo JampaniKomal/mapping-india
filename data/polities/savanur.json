@@ -1,0 +1,86 @@
+{
+  "id": "savanur",
+  "name": "Nawabs of Savanur",
+  "short_name": "Savanur",
+  "color": "#9d8189",
+  "wikipedia": "https://en.wikipedia.org/wiki/Savanur_State",
+  "wikidata": "Q1607154",
+  "summary": "State of a Miana Afghan family between the Krishna and the Tungabhadra.",
+  "overlords": [
+    {
+      "overlord": "hyderabad",
+      "relation": "vassal",
+      "from": 1724,
+      "to": 1756,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1756,
+      "to": 1786,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Savanur",
+      "coordinates": [75.33, 14.97],
+      "from": 1724,
+      "to": 1786
+    }
+  ],
+  "territories": [
+    {
+      "from": 1724,
+      "to": 1747,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Mughal governors since the 1680s, now ruling on their own under the Nizam. (Imperial Gazetteer vol. 6 on Bagalkot)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "south-maratha -kolhapur -sangli -jath -bijapur"
+    },
+    {
+      "from": 1747,
+      "to": 1756,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Belgaum and other forts go to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami mudhol"
+    },
+    {
+      "from": 1756,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Peshwa takes most of the state. (Imperial Gazetteer vol. 6 on Bagalkot) After Tipu Sultan's attack in 1786 only the town and a pension are left; the family kept these until 1947.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "savanur"
+    }
+  ]
+}

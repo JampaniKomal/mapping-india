@@ -1,0 +1,85 @@
+{
+  "id": "kamata",
+  "name": "Kamata Kingdom",
+  "short_name": "Kamata",
+  "color": "#c39bd3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+  "wikidata": "Q3932032",
+  "summary": "Kingdom between the Karatoya and the Brahmaputra, heir to western Kamarupa.",
+  "capitals": [
+    {
+      "name": "Kamatapur",
+      "coordinates": [89.35, 26.15],
+      "from": 1257,
+      "to": 1498
+    }
+  ],
+  "territories": [
+    {
+      "from": 1257,
+      "to": 1365,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Sandhya and his successors, called lords of Kamata. Kings known mostly from later chronicles. How early the capital moved to Kamatapur is disputed.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata gauhati darrang"
+    },
+    {
+      "from": 1365,
+      "to": 1440,
+      "date_precision": "decade",
+      "begin_change": "collapse",
+      "end_change": "succession",
+      "name": "Kamata (Bhuyan chiefs)",
+      "confidence": "low",
+      "note": "After an invasion by Sikandar Shah of Bengal, landowning chiefs called Bhuyans hold power.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata"
+    },
+    {
+      "from": 1440,
+      "to": 1480,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Kamata (Khen dynasty)",
+      "confidence": "low",
+      "note": "The Khen line takes the throne about 1440.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata"
+    },
+    {
+      "from": 1480,
+      "to": 1498,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kamata (Khen dynasty)",
+      "confidence": "low",
+      "note": "Nilambar, the last Khen king, reaches beyond Guwahati before Husain Shah of Bengal takes Kamatapur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur kamata gauhati darrang"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "abhira",
+  "name": "Abhira Dynasty",
+  "short_name": "Abhira",
+  "color": "#f4d03f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abhira_dynasty",
+  "wikidata": "Q104830201",
+  "summary": "Successors of the Satavahanas in the north-western Deccan.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 203,
+      "to": 275,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Ishvarasena's inscription at Nashik. The dynasty may have lasted to c. 370; its limits are not known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach khandesh nasik junnar sangamner north-konkan"
+    }
+  ]
+}

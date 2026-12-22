@@ -1,0 +1,75 @@
+{
+  "id": "nawanagar",
+  "name": "Nawanagar State",
+  "short_name": "Nawanagar",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nawanagar_State",
+  "wikidata": "Q1545942",
+  "summary": "Jadeja state on the north-west coast of the Saurashtra peninsula, founded in 1540.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1730,
+      "note": "After the battle of Bhuchar Mori in 1591.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1812,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1812,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jamnagar",
+      "coordinates": [70.07, 22.47],
+      "from": 1540,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1540,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Jam Rawal of Kutch founded Nawanagar in 1540. It was almost always at war with its neighbours or the Mughals, and paid the emperors tribute in Shah Jahan's time. Area in 1909: 3,791 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nawanagar"
+    }
+  ]
+}

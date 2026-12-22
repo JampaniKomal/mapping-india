@@ -388,8 +388,8 @@ Guna 24.70 77.20
 Chanderi 24.60 77.95
 == bundelkhand | Bundelkhand
 Datia 25.70 78.50 a=2360
-Jhansi 25.40 78.75
-Orchha 24.85 78.85
+Jhansi 25.45 78.57 25.45 78.95
+Orchha 24.85 78.85 25.33 78.66
 Lalitpur 24.65 78.45
 Kalpi 26.05 79.45
 Mahoba 25.55 79.75
@@ -576,10 +576,10 @@ Chitradurga 14.25 76.50
 Sira 13.80 76.90
 Tumkur 13.30 77.05
 == banavasi-region | Banavasi and the Malnad
-Banavasi 14.60 74.95
+Banavasi 14.54 75.02
 Shimoga 13.95 75.55
 Bednur 13.85 75.05
-Karwar 14.85 74.30
+Karwar 14.85 74.30 14.73 74.80
 Honavar 14.25 74.50
 == hoysala-nad | Hoysala country
 Halebidu 13.05 76.05
@@ -600,7 +600,7 @@ Bekal 12.45 75.10
 == tondaimandalam | Tondaimandalam
 Kanchipuram 12.80 79.80
 Madras 13.08 80.25 r=11
-Vellore 12.85 79.10
+Vellore 12.85 79.10 12.90 79.33
 Tiruvannamalai 12.30 78.95
 Gingee 12.20 79.45
 Pulicat 13.45 80.05
@@ -650,7 +650,7 @@ Cochin 10.00 76.32 a=2000
 Trichur 10.50 76.30 a=1530
 == travancore-region | Travancore
 Kottayam 9.60 76.60 a=4400
-Alleppey 9.40 76.42
+Alleppey 9.40 76.42 9.18 76.51
 High Range 9.95 77.05 a=3900
 Quilon 8.95 76.75 a=4600
 Trivandrum 8.55 76.98
@@ -832,7 +832,7 @@ Chittagong 22.45 91.85
 Ramu 21.45 92.10
 Chittagong Hill Tracts 22.55 92.25
 == tripura-region | Tripura
-Agartala 23.83 91.28 23.60 91.65 a=5300
+Agartala 23.83 91.28 23.53 91.48 a=5300
 Kailashahar 24.15 92.00 a=5280
 == kamata | Kamata (Cooch Behar and the Duars)
 Cooch Behar 26.25 89.45 a=3380
@@ -858,7 +858,7 @@ Khaspur 24.80 92.80
 Mikir Hills 25.95 93.20
 == khasi-garo | Khasi, Jaintia and Garo hills
 Khasi Hills 25.55 91.60 a=10100
-Jaintia 25.40 92.30
+Jaintia 25.40 92.30 25.14 92.13
 Garo Hills 25.52 90.40
 == naga-hills | Naga hills
 Kohima 25.67 94.15

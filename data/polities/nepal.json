@@ -1,0 +1,321 @@
+{
+  "id": "nepal",
+  "name": "Kingdom of Nepal",
+  "short_name": "Nepal",
+  "color": "#a93226",
+  "wikipedia": "https://en.wikipedia.org/wiki/History_of_Nepal",
+  "wikidata": "Q1648546",
+  "summary": "Kingdom of the Kathmandu valley, under several dynasties.",
+  "overlords": [
+    {
+      "overlord": "tibetan-empire",
+      "relation": "vassal",
+      "from": 643,
+      "to": 703,
+      "note": "Narendradeva returned to the throne with Tibetan help. Subject to Tibet until a revolt in 703; Smith has it still dependent early in the 8th century.",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "oxford1923"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kathmandu valley",
+      "coordinates": [85.32, 27.7],
+      "from": 400,
+      "to": 1300
+    },
+    {
+      "name": "Bhaktapur",
+      "coordinates": [85.43, 27.67],
+      "from": 1300,
+      "to": 1707
+    },
+    {
+      "name": "Kathmandu",
+      "coordinates": [85.31, 27.7],
+      "from": 1482,
+      "to": 1948
+    },
+    {
+      "name": "Patan",
+      "coordinates": [85.32, 27.67],
+      "from": 1482,
+      "to": 1707
+    }
+  ],
+  "territories": [
+    {
+      "from": 400,
+      "to": 879,
+      "date_precision": "circa",
+      "end_change": "succession",
+      "name": "Nepal (Licchavi dynasty)",
+      "confidence": "medium",
+      "note": "The Kathmandu valley and the hills around it. Nepal kept its autonomy under Samudragupta's suzerainty (c. 350) and depended on Tibet from the 640s until 703. (Smith 1914 p.279, 366-367; Oxford History 1923 p.175)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "oxford1923"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha chitwan"
+    },
+    {
+      "from": 879,
+      "to": 1200,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "name": "Nepal (Thakuri kings)",
+      "confidence": "low",
+      "note": "The Nepal era starts on 20 October 879. The Thakuri kings are placed after it, but the change of dynasty has no firm date. (Smith 1914 p.367) Several short lines of kings, known from manuscripts and inscriptions. Rule outside the valley is uncertain.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha chitwan"
+    },
+    {
+      "from": 1200,
+      "to": 1482,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "name": "Nepal (Malla dynasty)",
+      "confidence": "medium",
+      "note": "Ari Malla starts the Malla line about 1200. An earthquake in 1255 killed King Abhaya Malla. Raided by the Khasa kings and, in 1345-46, by Ilyas Shah of Bengal. Jayasthiti Malla brought the valley under one hand from 1382.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley"
+    },
+    {
+      "from": 1482,
+      "to": 1553,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "unknown",
+      "name": "Malla kingdoms of the Nepal valley",
+      "confidence": "medium",
+      "note": "After Yaksha Malla's death in 1482 his sons divide the valley into Bhaktapur, Kathmandu and Patan (and, for a time, Banepa). The kingdoms are drawn as one; their limits on the trade roads shifted often.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley"
+    },
+    {
+      "from": 1553,
+      "to": 1744,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "name": "Malla kingdoms of the Nepal valley",
+      "confidence": "medium",
+      "note": "Three rival Malla kingdoms, Kathmandu, Patan and Bhaktapur, share the valley and the trade with Tibet. They are drawn as one; their limits on the trade roads shifted often.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley -makwanpur"
+    },
+    {
+      "from": 1744,
+      "to": 1768,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Malla kingdoms of the Nepal valley",
+      "confidence": "medium",
+      "note": "Nuwakot, on the road to Tibet, is lost to Gorkha. Prithvi Narayan Shah then closes the valley in for more than twenty years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathmandu dolakha"
+    },
+    {
+      "from": 1768,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "high",
+      "note": "Prithvi Narayan Shah of Gorkha takes Kathmandu and Patan in 1768 and Bhadgaon in 1769, and makes Kathmandu his capital. The country is now called Nepal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha chitwan simraungadh"
+    },
+    {
+      "from": 1774,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "medium",
+      "note": "The Kirat hills and the plains of the east as far as the Tista's feeders are added.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha kirat chitwan simraungadh janakpur saptari"
+    },
+    {
+      "from": 1786,
+      "to": 1788,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "medium",
+      "note": "Kaski, Parbat and other small kingdoms of the west are annexed.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha kaski parbat pyuthan kirat nepal-tarai -naya-muluk -lumbini"
+    },
+    {
+      "from": 1788,
+      "to": 1790,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "medium",
+      "note": "Sikkim is overrun. A war with Tibet and China follows in 1788-1792. (Aitchison vol. 2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha kaski parbat pyuthan kirat nepal-tarai -naya-muluk -lumbini sikkim darjeeling"
+    },
+    {
+      "from": 1790,
+      "to": 1793,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "high",
+      "note": "Kumaon falls early in 1790, after Jumla and Doti. (Imperial Gazetteer vol. 12 on Garhwal)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kumaon -darma nepal-valley gandaki -palpa karnali kirat nepal-tarai -lumbini sikkim darjeeling"
+    },
+    {
+      "from": 1793,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "medium",
+      "note": "An army sent by the Qing court comes within a day's march of Kathmandu in 1792 and peace is made. Nepal keeps the part of Sikkim west of the Tista, with Darjeeling. (Aitchison vol. 2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kumaon -darma nepal-valley gandaki -palpa karnali kirat nepal-tarai -lumbini darjeeling"
+    },
+    {
+      "from": 1804,
+      "to": 1815,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "high",
+      "note": "The widest reach: Garhwal, Dehra Dun and the Simla hills as far as the Sutlej. Palpa, the last independent kingdom of the middle hills, is absorbed between 1804 and 1806. (Imperial Gazetteer vol. 12 on Garhwal)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "simla sirmur nalagarh dehra-dun kumaon -darma garhwal nepal-valley gandaki karnali kirat nepal-tarai darjeeling"
+    },
+    {
+      "from": 1815,
+      "to": 1816,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "high",
+      "note": "The British drive the Gurkhas from Kumaon, Garhwal and the Simla hills. (Imperial Gazetteer vol. 2 p.494)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gandaki karnali kirat nepal-tarai"
+    },
+    {
+      "from": 1816,
+      "to": 1860,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "high",
+      "note": "By the treaty of Sugauli, 4 March 1816, Nepal gives up its conquests in the west and in Sikkim and part of the plains. Jang Bahadur Rana takes power in 1846; his family rules as prime ministers for a century. (Imperial Gazetteer vol. 2 p.494)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gandaki karnali kirat nepal-tarai -naya-muluk"
+    },
+    {
+      "from": 1860,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "high",
+      "note": "The western Tarai returned by the British after the revolt of 1857. Independent, with a British Resident at Kathmandu. (Imperial Gazetteer vol. 4 p.92)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gandaki karnali kirat nepal-tarai"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "chandela",
+  "name": "Chandelas of Jejakabhukti",
+  "short_name": "Chandela",
+  "color": "#3a5ba0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chandela_Empire",
+  "wikidata": "Q2039087",
+  "summary": "Kings of Jejakabhukti (Bundelkhand); builders of the temples at Khajuraho.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 836,
+      "to": 950,
+      "note": "Tributary to Bhoja and his successors.",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Khajuraho",
+      "coordinates": [79.92, 24.85],
+      "from": 831,
+      "to": 1055
+    },
+    {
+      "name": "Mahoba",
+      "coordinates": [79.87, 25.29],
+      "from": 1070,
+      "to": 1206
+    },
+    {
+      "name": "Kalinjar",
+      "coordinates": [80.49, 24.99],
+      "from": 1206,
+      "to": 1504
+    }
+  ],
+  "territories": [
+    {
+      "from": 831,
+      "to": 925,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nannuka, the first king, held a small area around Khajuraho; Mahoba was taken about 831. (Imperial Gazetteer vol. 2 p.312; Smith 1914 p.390)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba khajuraho panna"
+    },
+    {
+      "from": 925,
+      "to": 950,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Yashovarman takes the great fort of Kalinjar. (Imperial Gazetteer vol. 2 p.312)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mahoba banda kalinjar khajuraho panna"
+    },
+    {
+      "from": 950,
+      "to": 1055,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Dhanga rules up to the Yamuna and his inscriptions name no overlord. (Smith 1914 p.381, 391) Vidyadhara and his successors. Kalinjar submitted to Mahmud of Ghazni in 1023 but stayed Chandela. (Smith 1914 p.392; Oxford History 1923 p.186, 188)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "oxford1923"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand"
+    },
+    {
+      "from": 1055,
+      "to": 1070,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Karna of Tripuri took most of the kingdom for more than ten years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "datia jhansi orchha lalitpur"
+    },
+    {
+      "from": 1070,
+      "to": 1133,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kirttivarman restores the kingdom. (Oxford History 1923 p.188)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand"
+    },
+    {
+      "from": 1133,
+      "to": 1158,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Madanavarman (about 1128-65) rules the widest Chandela kingdom; in 1134 he was staying at Bhilsa.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand rewa satna saugor damoh"
+    },
+    {
+      "from": 1158,
+      "to": 1206,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Prithviraja III raided Mahoba in 1182. Qutb ud-Din Aibak took Kalinjar and Mahoba in 1202-03. (Smith 1914 p.387, 393; Imperial Gazetteer vol. 2 p.354)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand saugor damoh"
+    },
+    {
+      "from": 1206,
+      "to": 1212,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Trailokyavarman wins Kalinjar back within a few years; Kalpi stays with Delhi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand -kalpi saugor damoh"
+    },
+    {
+      "from": 1212,
+      "to": 1250,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Land taken from the last Kalachuris of Tripuri; chiefs there name Trailokyavarman as overlord.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand -kalpi rewa satna saugor damoh katni"
+    },
+    {
+      "from": 1250,
+      "to": 1299,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Viravarman and Bhojavarman rule as local kings. (Smith 1914 p.394)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand -kalpi saugor damoh katni"
+    },
+    {
+      "from": 1299,
+      "to": 1309,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The north-west goes to Delhi. Hammiravarman's last inscription is of 1308; the next year a record near Damoh names the sultan of Delhi instead.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bundelkhand -datia -jhansi -kalpi saugor damoh katni"
+    },
+    {
+      "from": 1309,
+      "to": 1504,
+      "date_precision": {
+        "from": "century",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The Chandelas \"lingered on in Bundelkhand as purely local chiefs until the sixteenth century\". (Smith 1914 p.394)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinjar khajuraho panna"
+    }
+  ]
+}

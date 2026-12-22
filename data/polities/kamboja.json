@@ -1,0 +1,58 @@
+{
+  "id": "kamboja",
+  "name": "Kamboja Pala Dynasty",
+  "short_name": "Kamboja",
+  "color": "#9c6644",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kamboja_Pala_dynasty",
+  "wikidata": "Q12957820",
+  "summary": "Kings of west and north Bengal in the later 10th century; their origin is debated.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 950,
+      "to": 966,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Rajyapala and his sons issue plates from Priyangu, a place not yet identified.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "radha"
+    },
+    {
+      "from": 966,
+      "to": 988,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A pillar inscription at Dinajpur, usually dated 966, names a Kamboja lord of Gauda. (Smith 1914 p.399)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "varendra -rangpur radha"
+    },
+    {
+      "from": 988,
+      "to": 1023,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "North Bengal lost to Mahipala I. Dharmapala of Dandabhukti, defeated by Rajendra Chola's army about 1023, was probably of this family.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "radha"
+    }
+  ]
+}

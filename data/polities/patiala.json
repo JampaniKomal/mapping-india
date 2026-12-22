@@ -1,0 +1,112 @@
+{
+  "id": "patiala",
+  "name": "Patiala State",
+  "short_name": "Patiala",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patiala_State",
+  "wikidata": "Q917553",
+  "summary": "Largest of the Phulkian Sikh states of the Punjab.",
+  "overlords": [
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1785,
+      "to": 1803,
+      "note": "Paid tribute to Sindhia",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1809,
+      "to": 1858,
+      "note": "British protection from 1809.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Patiala",
+      "coordinates": [76.39, 30.34],
+      "from": 1764,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1764,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ala Singh was recognised as raja by Ahmad Shah Durrani in 1762; after 1764 Patiala is his and his grandson's own.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "patiala bhatinda"
+    },
+    {
+      "from": 1774,
+      "to": 1783,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Hissar and Sirsa are held for nine years. (Imperial Gazetteer vol. 13 on Hissar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "patiala bhatinda hissar sirsa"
+    },
+    {
+      "from": 1783,
+      "to": 1858,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The famine of 1783 empties Hissar and the Sikhs withdraw. (Imperial Gazetteer vol. 13 on Hissar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "patiala bhatinda"
+    },
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Area in 1909: 5,412 square miles (Imperial Gazetteer vol. 4 p.100). The largest of the Phulkian states, in several pieces.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "patiala bhatinda narnaul"
+    }
+  ]
+}

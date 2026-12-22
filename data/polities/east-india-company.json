@@ -1,0 +1,947 @@
+{
+  "id": "east-india-company",
+  "name": "East India Company",
+  "short_name": "East India Company",
+  "color": "#e07b84",
+  "wikipedia": "https://en.wikipedia.org/wiki/East_India_Company",
+  "wikidata": "Q83164",
+  "summary": "English trading company that became the ruler of most of India by 1858.",
+  "capitals": [
+    {
+      "name": "Madras",
+      "coordinates": [80.29, 13.08],
+      "from": 1640,
+      "to": 1707
+    },
+    {
+      "name": "Bombay",
+      "coordinates": [72.84, 18.94],
+      "from": 1687,
+      "to": 1707
+    },
+    {
+      "name": "Calcutta",
+      "coordinates": [88.35, 22.57],
+      "from": 1690,
+      "to": 1858
+    }
+  ],
+  "territories": [
+    {
+      "from": 1640,
+      "to": 1665,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "A grant of 1639 let the Company build Fort St George at Madras in 1640. Its older posts at Surat and Masulipatam were only trading houses. (Imperial Gazetteer vol. 2 p.457)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "madras"
+    },
+    {
+      "from": 1665,
+      "to": 1690,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "founding",
+      "confidence": "high",
+      "note": "Bombay came from Portugal to the English king in 1665, and to the Company in 1668. (Imperial Gazetteer vol. 2 p.459)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bombay madras"
+    },
+    {
+      "from": 1690,
+      "to": 1746,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Job Charnock settled at Calcutta in August 1690. The districts are drawn far larger than the towns. (Imperial Gazetteer vol. 2 p.460) Three fortified trading towns: Bombay, Madras and Calcutta. (Imperial Gazetteer vol. 2 p.457-460)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bombay madras calcutta"
+    },
+    {
+      "from": 1746,
+      "to": 1749,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The French take Madras in September 1746. (Imperial Gazetteer vol. 2 p.471)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay calcutta"
+    },
+    {
+      "from": 1749,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Madras is given back under the peace of Aix-la-Chapelle. (Imperial Gazetteer vol. 2 p.472)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay madras calcutta"
+    },
+    {
+      "from": 1757,
+      "to": 1759,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Clive retakes Calcutta from the nawab of Bengal, captures French Chandernagore and wins at Plassey; the new nawab grants the Twenty-four Parganas. (Imperial Gazetteer vol. 2 p.475-477)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay madras chandernagore calcutta twenty-four-parganas"
+    },
+    {
+      "from": 1759,
+      "to": 1760,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Masulipatam is stormed in April 1759 and the French lose the Northern Circars. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay masulipatam madras chandernagore calcutta twenty-four-parganas"
+    },
+    {
+      "from": 1760,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Burdwan, Midnapore and Chittagong are granted by the nawab Mir Qasim. (Imperial Gazetteer vol. 2 p.478)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay masulipatam madras dhalbhum burdwan midnapore chandernagore calcutta twenty-four-parganas chittagong ramu"
+    },
+    {
+      "from": 1761,
+      "to": 1763,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Pondicherry surrenders in January 1761: the end of French hopes of an Indian empire. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay masulipatam yanam madras pondicherry karaikal mahe dhalbhum burdwan midnapore chandernagore calcutta twenty-four-parganas chittagong ramu"
+    },
+    {
+      "from": 1763,
+      "to": 1765,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The French towns are given back at the peace of Paris. The nawab of the Carnatic grants the country around Madras. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay masulipatam kanchipuram madras pulicat dhalbhum burdwan midnapore calcutta twenty-four-parganas chittagong ramu"
+    },
+    {
+      "from": 1765,
+      "to": 1766,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The emperor grants the Company the diwani, the revenue rights, of Bengal, Bihar and part of Orissa on 12 August 1765. A nawab stays at Murshidabad in name. (Imperial Gazetteer vol. 2 p.480)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay masulipatam kanchipuram madras pulicat magadha tirhut anga palamau hazaribagh manbhum dhalbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong ramu goalpara"
+    },
+    {
+      "from": 1766,
+      "to": 1771,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Nizam cedes the Northern Circars, except Guntur. (Imperial Gazetteer Hyderabad p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi -yanam kanchipuram madras pulicat magadha tirhut anga palamau hazaribagh manbhum dhalbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong ramu goalpara"
+    },
+    {
+      "from": 1771,
+      "to": 1772,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Ranchi and Lohardaga from Chotanagpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi -yanam kanchipuram madras pulicat magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong ramu goalpara"
+    },
+    {
+      "from": 1772,
+      "to": 1773,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Broach (until then a state of its own).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "broach bombay kalinga vengi -yanam kanchipuram madras pulicat magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong ramu goalpara"
+    },
+    {
+      "from": 1773,
+      "to": 1775,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Jalpaiguri from Cooch Behar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "broach bombay kalinga vengi -yanam kanchipuram madras pulicat magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong ramu jalpaiguri goalpara"
+    },
+    {
+      "from": 1775,
+      "to": 1778,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Awadh cedes Benares and its country.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "broach bombay kalinga vengi -yanam kanchipuram madras pulicat purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong ramu jalpaiguri goalpara"
+    },
+    {
+      "from": 1778,
+      "to": 1781,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The French towns are taken again; France has joined the American war against Britain. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "broach bombay kalinga vengi kanchipuram madras pulicat pondicherry karaikal mahe purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha vanga samatata sylhet-region chittagong ramu jalpaiguri goalpara"
+    },
+    {
+      "from": 1781,
+      "to": 1783,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Dutch port of Nagapattinam is captured.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "broach bombay kalinga vengi kanchipuram madras pulicat pondicherry karaikal nagapattinam mahe purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha vanga samatata sylhet-region chittagong ramu jalpaiguri goalpara"
+    },
+    {
+      "from": 1783,
+      "to": 1787,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The French towns are given back; Broach goes to Sindhia after the treaty of Salbai (1782). (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi -yanam kanchipuram madras pulicat nagapattinam purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong ramu jalpaiguri goalpara"
+    },
+    {
+      "from": 1787,
+      "to": 1788,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The Chakma chief of the Chittagong hills makes peace and pays a tribute in cotton.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi -yanam kanchipuram madras pulicat nagapattinam purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1788,
+      "to": 1792,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Guntur from Hyderabad.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi -yanam guntur kanchipuram madras pulicat nagapattinam purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1792,
+      "to": 1793,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "From the war with Tipu Sultan: Malabar, Salem, Baramahal and Dindigul. (Imperial Gazetteer vol. 17 on Malabar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi -yanam guntur kanchipuram madras pulicat salem dharmapuri krishnagiri nagapattinam dindigul malabar -wynad -mahe purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1793,
+      "to": 1794,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The French towns are taken for the third time. (Imperial Gazetteer vol. 2 p.474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi guntur kanchipuram madras pulicat pondicherry salem dharmapuri krishnagiri karaikal nagapattinam dindigul malabar -wynad purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1794,
+      "to": 1795,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained part of Western Orissa from Jeypore.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi guntur kanchipuram madras pulicat pondicherry salem dharmapuri krishnagiri karaikal nagapattinam dindigul malabar -wynad purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1795,
+      "to": 1799,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Gained Ramnad (until then a state of its own).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi guntur kanchipuram madras pulicat pondicherry salem dharmapuri krishnagiri karaikal nagapattinam dindigul ramnad malabar -wynad purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1799,
+      "to": 1800,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Tipu Sultan's Kanara, Coimbatore and Wynad, and the government of Thanjavur. (Imperial Gazetteer vol. 2 p.490)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bombay kalinga vengi guntur banavasi karwar honavar tuluva kanchipuram madras pulicat pondicherry kongu thanjavur puhar karaikal nagapattinam pattukkottai dindigul ramnad malabar purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1800,
+      "to": 1801,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Nizam cedes the Ceded Districts (Bellary, Cuddapah); the nawab of Surat is pensioned. (Imperial Gazetteer Hyderabad p.16; Imperial Gazetteer vol. 8 on Bombay)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "surat bombay kalinga vengi guntur rayalaseema -kurnool -chandragiri -chittoor bellary-region banavasi karwar honavar tuluva kanchipuram madras pulicat pondicherry kongu thanjavur puhar karaikal nagapattinam pattukkottai dindigul ramnad malabar purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga jharkhand -singhbhum jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1801,
+      "to": 1802,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The whole Carnatic, and half of Awadh by the treaty of Lucknow. (Imperial Gazetteer vol. 2 p.489)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "surat bombay kalinga vengi guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam nadu-naadu kongu cholamandalam -tranquebar -pudukkottai pandya-nadu malabar mainpuri etawah kannauj-region rohilkhand -rampur purvanchal magadha tirhut anga jharkhand -singhbhum jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1802,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Gained Etah and Farrukhabad from the nawabs of Farrukhabad.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "surat bombay kalinga vengi guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam nadu-naadu kongu cholamandalam -tranquebar -pudukkottai pandya-nadu malabar etah mainpuri etawah farrukhabad kannauj-region rohilkhand -rampur purvanchal magadha tirhut anga jharkhand -singhbhum jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1803,
+      "to": 1804,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "From Sindhia, the Bhonsles and the Gaekwad: Delhi, Agra and the Doab, Broach, coastal Orissa and Kaira. The Mughal emperor is now a pensioner. (Imperial Gazetteer vol. 2 p.412, 443)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar kaira broach surat bombay kalinga vengi guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam nadu-naadu kongu cholamandalam -tranquebar -pudukkottai pandya-nadu malabar upper-doab -dehra-dun braj kannauj-region rohilkhand -rampur purvanchal magadha tirhut anga jharkhand -singhbhum balasore jajpur cuttack jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1804,
+      "to": 1815,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Banda and the east of Bundelkhand.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar kaira broach surat mahoba banda bombay kalinga vengi guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam nadu-naadu kongu cholamandalam -tranquebar -pudukkottai pandya-nadu malabar upper-doab -dehra-dun braj kannauj-region rohilkhand -rampur purvanchal magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1815,
+      "to": 1816,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Kumaon, eastern Garhwal and Dehra Dun, from the war with Nepal. (Imperial Gazetteer vol. 2 p.494)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar kaira broach surat mahoba banda bombay kalinga vengi guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam nadu-naadu kongu cholamandalam -tranquebar -pudukkottai pandya-nadu malabar upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1816,
+      "to": 1818,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The French towns are handed back for good. (Imperial Gazetteer vol. 2 p.474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar kaira broach surat mahoba banda bombay kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1818,
+      "to": 1823,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Peshwa's lands in the western Deccan and Gujarat, the Narmada valley from Nagpur and Ajmer from Sindhia, after the last Maratha war. (Imperial Gazetteer vol. 2 p.444)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1823,
+      "to": 1825,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Gained Khandwa and Burhanpur from Gwalior.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+    },
+    {
+      "from": 1825,
+      "to": 1826,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Burmese are driven from Assam. (Imperial Gazetteer vol. 6 on Assam)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh mikir-hills"
+    },
+    {
+      "from": 1826,
+      "to": 1832,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Arakan and Tenasserim are ceded by Burma at Yandabo, 24 February 1826. (Imperial Gazetteer vol. 2 p.498)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh mikir-hills arakan tavoy mergui"
+    },
+    {
+      "from": 1832,
+      "to": 1833,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Khaspur from the Kachari kingdom.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh khaspur mikir-hills arakan tavoy mergui"
+    },
+    {
+      "from": 1833,
+      "to": 1834,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "Upper Assam is given back to an Ahom prince for five years. (Imperial Gazetteer vol. 6 on Assam)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills arakan tavoy mergui"
+    },
+    {
+      "from": 1834,
+      "to": 1835,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Coorg is annexed after a short war. (Aitchison vol. 9)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills arakan tavoy mergui"
+    },
+    {
+      "from": 1835,
+      "to": 1836,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Jaintia (until then a state of its own); Darjeeling from Sikkim.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1836,
+      "to": 1837,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Ghumsur from the hill states of Orissa.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1837,
+      "to": 1838,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Singhbhum.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1838,
+      "to": 1839,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained most of Upper Assam from the Ahoms.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1839,
+      "to": 1840,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Kurnool (until then a state of its own); Dibrugarh from Matak.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol bassein thana bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1840,
+      "to": 1842,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Kolaba (until then a state of its own); Kalpi from Jalaun.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat khandwa burhanpur kalpi mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1842,
+      "to": 1843,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Gained Dangs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar ajmer ahmedabad viramgam kaira broach surat dangs khandwa burhanpur kalpi mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1843,
+      "to": 1844,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Sindh is conquered by Charles Napier. (Imperial Gazetteer vol. 2 p.502)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar upper-sind -khairpur lower-sind ajmer ahmedabad viramgam kaira broach surat dangs khandwa burhanpur kalpi mahoba banda dahala -balaghat -chhindwara -harda khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1844,
+      "to": 1845,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Lalitpur and Harda from Gwalior.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar upper-sind -khairpur lower-sind ajmer ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda dahala -balaghat -chhindwara khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1845,
+      "to": 1846,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Tranquebar and Serampore are bought from Denmark. (Imperial Gazetteer vol. 2 p.464)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar upper-sind -khairpur lower-sind ajmer ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda dahala -balaghat -chhindwara khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1846,
+      "to": 1848,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The Jullundur Doab and Kangra, from the first Sikh war, and most of the small states south of the Sutlej. (Imperial Gazetteer vol. 2 p.503)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda dahala -balaghat -chhindwara khandesh desh -satara -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1848,
+      "to": 1849,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "Satara: the first of Dalhousie's annexations of states whose ruler left no son of his own. (Imperial Gazetteer vol. 2 p.506)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda dahala -balaghat -chhindwara khandesh desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1849,
+      "to": 1853,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The Punjab, on 29 March 1849, and Sambalpur. (Imperial Gazetteer vol. 2 p.505)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda dahala -balaghat -chhindwara khandesh desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul sambalpur jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan tavoy mergui"
+    },
+    {
+      "from": 1853,
+      "to": 1854,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Lower Burma (taken in 1852), Nagpur and Jhansi are annexed; Berar and the Raichur Doab are taken over from the Nizam. (Imperial Gazetteer vol. 2 p.506-507)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan toungoo lower-burma"
+    },
+    {
+      "from": 1854,
+      "to": 1855,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gained Dimapur and Maibang from the Kachari kingdom.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan toungoo lower-burma"
+    },
+    {
+      "from": 1855,
+      "to": 1856,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "Gained Khondmals from Baudh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan toungoo lower-burma"
+    },
+    {
+      "from": 1856,
+      "to": 1858,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "succession",
+      "confidence": "high",
+      "note": "Awadh is annexed. In May 1857 the Company's Indian soldiers rise at Meerut; much of the Ganga plain, Delhi, Lucknow and Jhansi are out of its hands for months, until the summer of 1858. (Imperial Gazetteer vol. 2 p.507-513)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia naya-muluk darjeeling arakan toungoo lower-burma"
+    }
+  ]
+}

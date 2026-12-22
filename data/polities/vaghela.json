@@ -1,0 +1,58 @@
+{
+  "id": "vaghela",
+  "name": "Vaghela Dynasty",
+  "short_name": "Vaghela",
+  "color": "#e74c3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vaghela_dynasty",
+  "wikidata": "Q7908475",
+  "summary": "Last kings of Gujarat before Delhi's rule, from a family of Chaulukya ministers.",
+  "capitals": [
+    {
+      "name": "Dhavalakka (Dholka)",
+      "coordinates": [72.44, 22.73],
+      "from": 1244,
+      "to": 1299
+    },
+    {
+      "name": "Anahilapataka (Patan)",
+      "coordinates": [72.1, 23.85],
+      "from": 1244,
+      "to": 1299
+    }
+  ],
+  "territories": [
+    {
+      "from": 1244,
+      "to": 1294,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Visaladeva takes the throne from the last Chaulukya king. Inscriptions reach from Abu to Saurashtra and eastern Kutch.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "wagad kathiawar north-gujarat central-gujarat rewa-kantha lata"
+    },
+    {
+      "from": 1294,
+      "to": 1299,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Chudasamas act as independent kings in Saurashtra. Delhi takes Gujarat in 1299 and Karna, the last king, flees.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "wagad somnath wadhwan dhrangadhra diu north-gujarat central-gujarat rewa-kantha lata"
+    }
+  ]
+}

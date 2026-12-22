@@ -1,0 +1,46 @@
+{
+  "id": "pratihara-mandore",
+  "name": "Pratiharas of Mandavyapura",
+  "short_name": "Pratihara (Mandore)",
+  "color": "#e495a4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pratiharas_of_Mandavyapura",
+  "wikidata": "Q28169311",
+  "summary": "Older Pratihara family of the Jodhpur country.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 775,
+      "to": 865,
+      "note": "Became feudatories of the imperial Pratiharas.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Medantaka (Merta)",
+      "coordinates": [74.03, 26.65],
+      "from": 730,
+      "to": 865
+    }
+  ],
+  "territories": [
+    {
+      "from": 730,
+      "to": 865,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Known from inscriptions of 837 and 861. Mandore was their first seat and Merta their later one.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur phalodi merta"
+    }
+  ]
+}

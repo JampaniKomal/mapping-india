@@ -1,0 +1,31 @@
+{
+  "id": "sasanian",
+  "name": "Sasanian Empire (eastern provinces)",
+  "short_name": "Sasanian",
+  "color": "#8d7b68",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sasanian_Empire",
+  "wikidata": "Q83891",
+  "summary": "Persian empire; only its provinces next to India are drawn.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 230,
+      "to": 651,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Sakastan, Turan and Makuran, provinces listed in Shapur I's inscription of 262 CE. Its claim to \"Hind\" (Sindh) is not drawn. Later control is poorly known; Smith has Makran in Arab hands from 644. The empire ends when Yazdegerd III is killed near Merv in 651. (Smith 1914 p.355)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "sistan makran kharan-region kalat-region"
+    }
+  ]
+}

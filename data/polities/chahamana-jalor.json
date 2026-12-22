@@ -1,0 +1,109 @@
+{
+  "id": "chahamana-jalor",
+  "name": "Chahamanas of Jalor",
+  "short_name": "Jalor Chahamana",
+  "color": "#abebc6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chahamanas_of_Jalor",
+  "wikidata": "Q24896841",
+  "summary": "Branch of the Chahamanas at Jalor, in south-western Rajasthan.",
+  "overlords": [
+    {
+      "overlord": "chaulukya",
+      "relation": "vassal",
+      "from": 1181,
+      "to": 1211,
+      "note": "Kirtipala and Samarasimha recognised the kings of Gujarat.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jalor",
+      "coordinates": [72.62, 25.35],
+      "from": 1181,
+      "to": 1311
+    }
+  ],
+  "territories": [
+    {
+      "from": 1181,
+      "to": 1211,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kirtipala, a prince of Nadol, takes Jalor from the Paramaras.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jalor"
+    },
+    {
+      "from": 1211,
+      "to": 1226,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Udayasimha takes Nadol, Bhinmal and Mandore while Delhi is weak.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jodhpur pali jalor bhinmal godwar"
+    },
+    {
+      "from": 1226,
+      "to": 1243,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mandore lost to Iltutmish. Udayasimha rules until 1257.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor bhinmal godwar"
+    },
+    {
+      "from": 1243,
+      "to": 1291,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Rathores settle at Pali.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jalor bhinmal godwar"
+    },
+    {
+      "from": 1291,
+      "to": 1311,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Samantasimha and then Kanhadadeva rule from Jalor. The army of Delhi crosses their land on the way to Gujarat in 1299, takes Siwana from a neighbour in 1308 and Jalor itself in 1311.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor bhinmal godwar"
+    }
+  ]
+}

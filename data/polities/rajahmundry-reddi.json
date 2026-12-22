@@ -1,0 +1,52 @@
+{
+  "id": "rajahmundry-reddi",
+  "name": "Reddis of Rajahmundry",
+  "short_name": "Rajahmundry",
+  "color": "#5dade2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reddi_Kingdom",
+  "wikidata": "Q5102103",
+  "summary": "Younger branch of the Reddis on the lower Godavari.",
+  "capitals": [
+    {
+      "name": "Rajahmundry",
+      "coordinates": [81.79, 17],
+      "from": 1395,
+      "to": 1448
+    }
+  ],
+  "territories": [
+    {
+      "from": 1395,
+      "to": 1424,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Soon independent of Kondavidu in practice.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vengi -masulipatam -bezwada"
+    },
+    {
+      "from": 1424,
+      "to": 1448,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "After Kondavidu falls this branch holds the delta with help from Vijayanagara, until Kapilendra of Orissa takes it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vengi"
+    }
+  ]
+}

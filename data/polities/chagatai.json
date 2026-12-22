@@ -1,0 +1,76 @@
+{
+  "id": "chagatai",
+  "name": "Chagatai Khanate (Afghan lands)",
+  "short_name": "Chagatai",
+  "color": "#b9c65a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chagatai_Khanate",
+  "wikidata": "Q487829",
+  "summary": "Mongol khanate of Central Asia; only its lands south of the Hindu Kush are drawn.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1262,
+      "to": 1266,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Mongol troops known as Qara'unas or Neguderis control the land from Kandahar to the Indus after the Mongol Empire divides.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region gandhara -kohat -kurram rawalpindi"
+    },
+    {
+      "from": 1266,
+      "to": 1327,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Held by the Qara'unas, Mongol troops settled around Ghazni and Kabul under princes of the Chagatai house. They moved against the Punjab in most decades and reached Delhi in 1299 and 1303.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region gandhara bannu-region rawalpindi"
+    },
+    {
+      "from": 1327,
+      "to": 1347,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "After Tarmashirin's raid of about 1327 the Indus is taken as the border with Delhi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region gandhara bannu-region"
+    },
+    {
+      "from": 1347,
+      "to": 1383,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Qara'unas (western Chagatai)",
+      "confidence": "low",
+      "note": "The khanate splits. In its western half the amirs of the Qara'unas rule until Timur defeats them (1370) and reaches Kandahar (1383).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region gandhara bannu-region"
+    }
+  ]
+}

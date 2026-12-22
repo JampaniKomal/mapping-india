@@ -1,0 +1,37 @@
+{
+  "id": "varman-bengal",
+  "name": "Varman Dynasty",
+  "short_name": "Varman",
+  "color": "#c39bd3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Varman_dynasty",
+  "wikidata": "Q1109008",
+  "summary": "Kings of east Bengal, ruling from Vikramapura.",
+  "capitals": [
+    {
+      "name": "Vikramapura",
+      "coordinates": [90.5, 23.55],
+      "from": 1050,
+      "to": 1150
+    }
+  ],
+  "territories": [
+    {
+      "from": 1050,
+      "to": 1150,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Jatavarman and his successors, known from a few copper plates. The last, Bhojavarman, ruled in the early 12th century.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vanga samatata"
+    }
+  ]
+}

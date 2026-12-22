@@ -1,0 +1,49 @@
+{
+  "id": "gersoppa",
+  "name": "Gersoppa (Chennabhairadevi)",
+  "short_name": "Gersoppa",
+  "color": "#a04000",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rani_Chennabhairadevi",
+  "wikidata": "Q114670764",
+  "summary": "Small pepper kingdom on the coast around Honavar and Bhatkal.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1565,
+      "to": 1606,
+      "note": "Under Vijayanagara in name.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Gersoppa",
+      "coordinates": [74.74, 14.24],
+      "from": 1565,
+      "to": 1606
+    }
+  ],
+  "territories": [
+    {
+      "from": 1565,
+      "to": 1606,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Queen Chennabhairadevi ruled from 1552 to 1606 and fought the Portuguese in 1559 and 1570. Keladi then took her lands.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "honavar"
+    }
+  ]
+}

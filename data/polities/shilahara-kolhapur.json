@@ -1,0 +1,88 @@
+{
+  "id": "shilahara-kolhapur",
+  "name": "Shilaharas of Kolhapur",
+  "short_name": "Shilahara (Kolhapur)",
+  "color": "#e07a5f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shilahara_dynasty",
+  "wikidata": "Q1748614",
+  "summary": "Rulers of the Kolhapur country, on the edge of the Deccan.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 940,
+      "to": 973,
+      "note": "Began late in the Rashtrakuta period.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1157,
+      "note": "Listed among the Western Chalukya vassals at the end of the century. Named among the Chalukya vassals. (Imperial Gazetteer vol. 2 p.335)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kolhapur",
+      "coordinates": [74.24, 16.7],
+      "from": 940,
+      "to": 1000
+    },
+    {
+      "name": "Karad",
+      "coordinates": [74.18, 17.29],
+      "from": 1026,
+      "to": 1100
+    },
+    {
+      "name": "Kolhapur",
+      "coordinates": [74.24, 16.7],
+      "from": 1100,
+      "to": 1216
+    }
+  ],
+  "territories": [
+    {
+      "from": 940,
+      "to": 1026,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Jatiga I is the first chief of this branch. (Imperial Gazetteer vol. 2 p.335) Karad and Kolhapur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara kolhapur"
+    },
+    {
+      "from": 1026,
+      "to": 1216,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "With part of the south Konkan. Bhoja II, the last king, built or repaired Panhala and other forts. The Seunas took the kingdom about 1216.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara kolhapur sangli ratnagiri rajapur"
+    }
+  ]
+}

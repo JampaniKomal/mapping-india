@@ -1,0 +1,79 @@
+{
+  "id": "talpur",
+  "name": "Talpur Mirs of Sindh",
+  "short_name": "Talpur",
+  "color": "#b5838d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Talpur_dynasty",
+  "wikidata": "Q19569014",
+  "summary": "Baloch family that took Sindh from the Kalhoras and shared it among its branches.",
+  "overlords": [
+    {
+      "overlord": "durrani",
+      "relation": "vassal",
+      "from": 1783,
+      "to": 1809,
+      "note": "Paid tribute to the Afghan kings, more and more rarely.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Hyderabad (Sindh)",
+      "coordinates": [68.37, 25.39],
+      "from": 1783,
+      "to": 1843
+    }
+  ],
+  "territories": [
+    {
+      "from": 1783,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "high",
+      "note": "Mir Fateh Ali Khan defeats the last Kalhora at Halani.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-sind -shikarpur -jacobabad lower-sind"
+    },
+    {
+      "from": 1786,
+      "to": 1824,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The family divides Sindh: Hyderabad, Mirpur and Khairpur, the last drawn on its own. (Aitchison vol. 7)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "larkana lower-sind"
+    },
+    {
+      "from": 1824,
+      "to": 1843,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Shikarpur is taken from the Afghans. Charles Napier defeats the Mirs at Miani in 1843 and Sindh is annexed. (Imperial Gazetteer vol. 2 p.502)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "shikarpur jacobabad larkana lower-sind"
+    }
+  ]
+}

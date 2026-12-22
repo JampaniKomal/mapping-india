@@ -1,0 +1,109 @@
+{
+  "id": "qabacha",
+  "name": "Multan and Uch under Qabacha",
+  "short_name": "Qabacha",
+  "color": "#58d68d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nasir_ad-Din_Qabacha",
+  "wikidata": "Q6967114",
+  "summary": "Multan, Uch and upper Sindh under Nasir ad-Din Qabacha, a former slave officer of Muhammad of Ghor.",
+  "capitals": [
+    {
+      "name": "Multan",
+      "coordinates": [71.47, 30.2],
+      "from": 1206,
+      "to": 1228
+    },
+    {
+      "name": "Uch",
+      "coordinates": [71.06, 29.24],
+      "from": 1206,
+      "to": 1228
+    }
+  ],
+  "territories": [
+    {
+      "from": 1206,
+      "to": 1211,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Qabacha governs Multan and Sindh and rules there on his own after 1206. (Imperial Gazetteer vol. 2 p.355)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh jhang mailsi multan bahawalpur-region upper-sind sehwan"
+    },
+    {
+      "from": 1211,
+      "to": 1215,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lahore and the eastern Punjab taken after Aibak's death in November 1210. (Imperial Gazetteer vol. 2 p.357-358)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh chaj rechna bari jullundur-region bahawalpur-region upper-sind sehwan"
+    },
+    {
+      "from": 1215,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lahore lost to Yildiz for about a year.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh jhang mailsi multan bahawalpur-region upper-sind sehwan"
+    },
+    {
+      "from": 1216,
+      "to": 1217,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lahore regained for a few months after Yildiz's defeat, then lost to Iltutmish.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh chaj rechna bari jullundur-region bahawalpur-region upper-sind sehwan"
+    },
+    {
+      "from": 1217,
+      "to": 1228,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Qabacha holds Multan, Uch and Sindh until Iltutmish takes them; Uch submits on 6 May 1228. (Imperial Gazetteer vol. 2 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh jhang mailsi multan bahawalpur-region upper-sind sehwan"
+    }
+  ]
+}

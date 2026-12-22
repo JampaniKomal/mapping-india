@@ -1,0 +1,38 @@
+{
+  "id": "sindh-brahmin",
+  "name": "Brahmin Dynasty of Sindh",
+  "short_name": "Brahmin (Sindh)",
+  "color": "#117a65",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chach_dynasty",
+  "wikidata": "Q15156207",
+  "summary": "Chach's line, rulers of Sindh until the Arab conquest of 712.",
+  "capitals": [
+    {
+      "name": "Aror",
+      "coordinates": [68.95, 27.65],
+      "from": 632,
+      "to": 712
+    }
+  ],
+  "territories": [
+    {
+      "from": 632,
+      "to": 712,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chach takes the throne of the Rais. The Chachnama also gives him Makran, not drawn. (Smith 1914 p.355) Chach and his son Dahir. Dahir was killed in June 712 fighting Muhammad ibn al-Qasim.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dera-ghazi-khan rajanpur muzaffargarh mailsi multan bahawalpur rahim-yar-khan upper-sind lower-sind"
+    }
+  ]
+}

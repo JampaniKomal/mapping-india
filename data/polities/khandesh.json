@@ -1,0 +1,98 @@
+{
+  "id": "khandesh",
+  "name": "Khandesh (Farooqui dynasty)",
+  "short_name": "Khandesh",
+  "color": "#d35400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Farooqui_dynasty",
+  "wikidata": "Q5436526",
+  "summary": "Small sultanate of the Tapti valley under the Farooqi family.",
+  "overlords": [
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "tributary",
+      "from": 1418,
+      "to": 1526,
+      "note": "Nasir Khan swore loyalty to Ahmad Shah; an attempt to shake off Gujarat in the later 15th century failed. (Imperial Gazetteer vol. 2 p.392)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1577,
+      "to": 1601,
+      "note": "Raja Ali Khan accepted Akbar as overlord in 1577.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Thalner",
+      "coordinates": [74.95, 21.25],
+      "from": 1382,
+      "to": 1400
+    },
+    {
+      "name": "Burhanpur",
+      "coordinates": [76.23, 21.31],
+      "from": 1400,
+      "to": 1601
+    }
+  ],
+  "territories": [
+    {
+      "from": 1382,
+      "to": 1400,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Malik Raja, granted Thalner by Firuz Shah in 1370, rules on his own by 1382. (Imperial Gazetteer vol. 2 p.392)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandesh -baglan"
+    },
+    {
+      "from": 1400,
+      "to": 1519,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nasir Khan takes Asirgarh and founds Burhanpur. Nandurbar was often in dispute with Gujarat. (Imperial Gazetteer vol. 2 p.392)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh -baglan"
+    },
+    {
+      "from": 1519,
+      "to": 1601,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Tapti valley between Malwa and the Deccan, with the great fort of Asirgarh, and southern Nimar once Malwa collapses. Akbar took Burhanpur in 1599 and Asirgarh in January 1601.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nimar -khandwa khandesh -baglan"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "khayaravala",
+  "name": "Khayaravala Dynasty",
+  "short_name": "Khayaravala",
+  "color": "#a93262",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khayaravala_dynasty",
+  "wikidata": "Q85774236",
+  "summary": "Chiefs of the Rohtas hills, first under the Gahadavalas.",
+  "overlords": [
+    {
+      "overlord": "gahadavala",
+      "relation": "vassal",
+      "from": 1150,
+      "to": 1194,
+      "note": "Pratapadhavala's inscriptions show him under the king of Kannauj.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1150,
+      "to": 1226,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Pratapadhavala (1158, 1169) and his successors left inscriptions around Rohtas, the last in 1223.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohtas palamau"
+    }
+  ]
+}

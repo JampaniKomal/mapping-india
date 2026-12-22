@@ -1,0 +1,49 @@
+{
+  "id": "chowta",
+  "name": "Chowtas and other chiefs of Tulu Nadu",
+  "short_name": "Chowta (Ullal)",
+  "color": "#633974",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chowta_dynasty_(Tulu_Nadu)",
+  "wikidata": "Q104877034",
+  "summary": "Small chiefs of the coast around Mangalore, such as the Chowtas of Ullal and Puttige.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1565,
+      "to": 1606,
+      "note": "Local chiefs under Vijayanagara.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ullal",
+      "coordinates": [74.84, 12.81],
+      "from": 1565,
+      "to": 1606
+    }
+  ],
+  "territories": [
+    {
+      "from": 1565,
+      "to": 1606,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Queen Abbakka of Ullal fought the Portuguese, who held a fort at Mangalore from 1568. The chiefs came under Keladi after about 1606.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mangalore"
+    }
+  ]
+}

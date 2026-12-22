@@ -1,0 +1,1755 @@
+{
+  "id": "mughal",
+  "name": "Mughal Empire",
+  "short_name": "Mughal",
+  "color": "#2e7d4f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mughal_Empire",
+  "wikidata": "Q33296",
+  "summary": "Empire founded by Babur in 1526; from Akbar's time to 1707 it ruled most of the subcontinent.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1772,
+      "to": 1785,
+      "note": "Shah Alam II came back to Delhi in 1772 with Maratha help. (Imperial Gazetteer vol. 2 p.411)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "vassal",
+      "from": 1785,
+      "to": 1803,
+      "note": "Mahadji Sindhia and his officers ruled in the emperor's name. (Imperial Gazetteer vol. 2 p.412)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 1504,
+      "to": 1526
+    },
+    {
+      "name": "Agra",
+      "coordinates": [78.02, 27.18],
+      "from": 1526,
+      "to": 1540
+    },
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 1540,
+      "to": 1555
+    },
+    {
+      "name": "Delhi",
+      "coordinates": [77.23, 28.66],
+      "from": 1555,
+      "to": 1558
+    },
+    {
+      "name": "Agra",
+      "coordinates": [78.02, 27.18],
+      "from": 1558,
+      "to": 1571
+    },
+    {
+      "name": "Fatehpur Sikri",
+      "coordinates": [77.66, 27.09],
+      "from": 1571,
+      "to": 1585
+    },
+    {
+      "name": "Lahore",
+      "coordinates": [74.31, 31.59],
+      "from": 1585,
+      "to": 1598
+    },
+    {
+      "name": "Agra",
+      "coordinates": [78.02, 27.18],
+      "from": 1598,
+      "to": 1648
+    },
+    {
+      "name": "Delhi",
+      "coordinates": [77.23, 28.66],
+      "from": 1648,
+      "to": 1803
+    }
+  ],
+  "territories": [
+    {
+      "from": 1504,
+      "to": 1519,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Kabul (Babur)",
+      "confidence": "medium",
+      "note": "Babur, a Timurid prince driven out of Fergana, takes Kabul and Ghazni in 1504.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan"
+    },
+    {
+      "from": 1519,
+      "to": 1522,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Kabul (Babur)",
+      "confidence": "medium",
+      "note": "Campaigns of 1519 in Bajaur, Peshawar and across the Indus. Badakhshan and Kunduz were held by his kinsmen under him.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan tokharistan badakhshan gandhara bannu-region"
+    },
+    {
+      "from": 1522,
+      "to": 1526,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Kabul (Babur)",
+      "confidence": "medium",
+      "note": "Kandahar surrenders in 1522 after a long siege. From here Babur marches on Delhi in the winter of 1525-26.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region"
+    },
+    {
+      "from": 1526,
+      "to": 1527,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Babur already held Kabul and Kandahar. He won the Lodi lands at Panipat on 21 April 1526. Drawn after the battle; many forts submitted only over the next year. (Imperial Gazetteer vol. 2 p.394)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur gwalior bhind sabalgarh narwar kalpi upper-doab braj rohilkhand"
+    },
+    {
+      "from": 1527,
+      "to": 1528,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "After Khanwa (16 March 1527) Babur took Mewat, and his troops reached Kannauj, Lucknow and Jaunpur. (Imperial Gazetteer vol. 2 p.394)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand hardoi lucknow unao rae-bareli sultanpur partabgarh-oudh jaunpur"
+    },
+    {
+      "from": 1528,
+      "to": 1529,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Babur took Chanderi in January 1528. Multan fell to the Arghuns that year and passed to the Mughals by 1530.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region tokharistan badakhshan gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gird -sheopur kalpi upper-doab braj kannauj-region rohilkhand hardoi lucknow unao rae-bareli sultanpur partabgarh-oudh jaunpur"
+    },
+    {
+      "from": 1529,
+      "to": 1535,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The battle of the Ghaghra (May 1529) brought in the land up to the Bihar border. Badakhshan had its own prince from about now and is left out.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gird -sheopur kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1535,
+      "to": 1536,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Humayun beat Bahadur Shah near Mandsaur and overran Malwa and Gujarat. The Imperial Gazetteer puts Gujarat in November 1534. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli jhalawar north-gujarat central-gujarat rewa-kantha lata -dharampur malwa bhopal-region -bhopal khandwa gird -sheopur kalpi harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1536,
+      "to": 1538,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gujarat and Malwa were lost again within about a year.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1538,
+      "to": 1539,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Humayun took Chunar, reached Gaur, the Bengal capital, and held north and west Bengal for some months. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra tirhut -saran -champaran anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+    },
+    {
+      "from": 1539,
+      "to": 1540,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sher Khan beat Humayun at Chausa on 26 June 1539. Bengal and the east up to Kannauj were lost. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj rohilkhand"
+    },
+    {
+      "from": 1540,
+      "to": 1545,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Kabul under Kamran Mirza",
+      "confidence": "medium",
+      "note": "Humayun lost again near Kannauj in May 1540 and left India. His brothers Kamran and Askari kept Kabul and Kandahar. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara -attock bannu-region"
+    },
+    {
+      "from": 1545,
+      "to": 1554,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "unknown",
+      "name": "Humayun at Kabul",
+      "confidence": "medium",
+      "note": "With Persian help Humayun took Kandahar and Kabul from his brothers in 1545. Kabul changed hands again in 1547-48. (Imperial Gazetteer vol. 2 p.397)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region gandhara -attock bannu-region"
+    },
+    {
+      "from": 1554,
+      "to": 1555,
+      "date_precision": "exact",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "name": "Humayun at Kabul",
+      "confidence": "medium",
+      "note": "With Persian help Humayun took Kandahar and Kabul from his brothers in 1545. Kabul changed hands again in 1547-48. (Imperial Gazetteer vol. 2 p.397)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region quetta gandhara -attock bannu-region"
+    },
+    {
+      "from": 1555,
+      "to": 1556,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Humayun won at Sirhind in June 1555 and was back in Delhi on 23 July. He held the Punjab, Delhi and Agra. (Imperial Gazetteer vol. 2 p.397)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region quetta gandhara bannu-region dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli kalpi upper-doab braj rohilkhand"
+    },
+    {
+      "from": 1556,
+      "to": 1558,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Akbar succeeded in 1556 and Kabul went to his half-brother. Hemu held Delhi for a month before the second battle of Panipat (5 November 1556).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region quetta attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli kalpi upper-doab braj rohilkhand"
+    },
+    {
+      "from": 1558,
+      "to": 1561,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ajmer, Nagaur, Gwalior and Jaunpur were won back between 1556 and 1558. Persia took Kandahar in 1558. (Imperial Gazetteer vol. 2 p.397)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana nagaur tonk mewat -karauli ajmer-region gird -guna -chanderi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1561,
+      "to": 1564,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Akbar's army beat Baz Bahadur of Malwa in March 1561. He returned briefly in 1562, and the Imperial Gazetteer dates the conquest 1564. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana nagaur tonk mewat -karauli ajmer-region jhalawar malwa bhopal-region -bhopal khandwa gird kalpi harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1564,
+      "to": 1568,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rani Durgavati of Garha was beaten in 1564. Garha was later handed back in return for forts, shown here as Bhopal, Saugor and Damoh. Jodhpur was taken the same year.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali tonk mewat -karauli ajmer-region jhalawar malwa bhopal-region khandwa gird kalpi saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1568,
+      "to": 1569,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chittor fell in early 1568 and eastern Mewar came under Mughal officers. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali godwar tonk mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar malwa bhopal-region khandwa gird kalpi saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1569,
+      "to": 1573,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The forts of Ranthambore and Kalinjar were taken in 1569-70. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1573,
+      "to": 1574,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Akbar conquered Gujarat in 1572-73. Sorath, the south of the peninsula, stayed with local nobles. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock dera-ismail-khan dera-ghazi-khan sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1574,
+      "to": 1576,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Patna and the Bengal capital Tanda fell in 1574. Bhakkar in upper Sindh came over the same year. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana upper-sind jodhpur nagaur merta didwana pali godwar tonk ranthambore mewat -karauli ajmer-region chittor bhilwara shahpura jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+    },
+    {
+      "from": 1576,
+      "to": 1583,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Daud Karrani was beaten and killed at Rajmahal in July 1576, but chiefs kept the eastern delta. In the west Siwana, Jalor and Kumbhalgarh were taken.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind marwar-region -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+    },
+    {
+      "from": 1583,
+      "to": 1585,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "succession",
+      "confidence": "high",
+      "note": "Akbar gave Jodhpur back to Udai Singh of Marwar in August 1583.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+    },
+    {
+      "from": 1585,
+      "to": 1586,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Mirza Hakim died in 1585 and Kabul was joined to the empire.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region mewar-region -udaipur jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+    },
+    {
+      "from": 1586,
+      "to": 1592,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Kashmir was annexed in October 1586 (Imperial Gazetteer vol. 15 has 1586; vol. 2 p.398 has 1587). Mewar had by now won back its hills and Bhilwara.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar wadhwan dhrangadhra morvi north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+    },
+    {
+      "from": 1592,
+      "to": 1595,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Orissa was annexed in 1592. Lower Sindh and Sorath were taken in 1591-93. (Imperial Gazetteer vol. 2 p.398; vol. 19)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+    },
+    {
+      "from": 1595,
+      "to": 1596,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Kandahar was handed over by its Persian governor in 1595 (Imperial Gazetteer vol. 2 p.398 has 1594). Sibi was taken the same year.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+    },
+    {
+      "from": 1596,
+      "to": 1600,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Ahmadnagar gave up Berar after the siege of 1595-96. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+    },
+    {
+      "from": 1600,
+      "to": 1601,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The fort of Ahmadnagar fell in the summer of 1600. The rest of that kingdom went on from its western forts. (Imperial Gazetteer vol. 2 p.398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region khandwa gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+    },
+    {
+      "from": 1601,
+      "to": 1610,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Asirgarh, the last fort of Khandesh, surrendered in January 1601.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+    },
+    {
+      "from": 1610,
+      "to": 1612,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Malik Ambar, minister of Ahmadnagar, won back the city and the land around it. (Imperial Gazetteer vol. 2 p.399)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra -pabna radha nadia twenty-four-parganas"
+    },
+    {
+      "from": 1612,
+      "to": 1615,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Islam Khan had subdued the chiefs of eastern Bengal and Sylhet by 1612, and took western Kamrup from the Koch in 1612-13.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -jodhpur -pali -mallani -sirohi tonk ranthambore mewat -karauli ajmer-region chittor shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1615,
+      "to": 1617,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Mewar made peace in February 1615 and got Chittor back. (Imperial Gazetteer vol. 2 p.399 has 1614)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind phalodi nagaur merta didwana jalor bhinmal tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha parbhani hingoli upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1617,
+      "to": 1622,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Prince Khurram took back Ahmadnagar in 1617. By 1619 the raja of Marwar held Merta, Phalodi and Jalor again, as grants for service.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1622,
+      "to": 1631,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Persia retook Kandahar in 1622. The Dun valley passes to Garhwal at about this time.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura jhalawar kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1631,
+      "to": 1633,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Shah Jahan made Kota a state of its own in 1631; Jhalawar is drawn with it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha paithan jalna bir parbhani hingoli ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1633,
+      "to": 1636,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Daulatabad, then the seat of the Ahmadnagar kings, was taken in 1633.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha marathwada -nander -osmanabad -udgir ahmadnagar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1636,
+      "to": 1638,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Ahmadnagar came to an end. The empire took its north and Bijapur its south and coast. Bijapur and Golconda agreed to pay tribute. (Imperial Gazetteer vol. 2 pp.400-401)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh -baglan berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1638,
+      "to": 1646,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Kandahar was handed over again by its Persian governor (Imperial Gazetteer vol. 2 p.401 has 1637), and Baglan was annexed.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1646,
+      "to": 1647,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Shah Jahan's armies held Balkh and Badakhshan in 1646-47. (Imperial Gazetteer vol. 2 p.401)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region balkh-region tokharistan faizabad-badakhshan kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1647,
+      "to": 1649,
+      "date_precision": "exact",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The army gave up Balkh and went back to Kabul in 1647. (Imperial Gazetteer vol. 2 p.401)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kandahar-region kachhi quetta pishin sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1649,
+      "to": 1657,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Persia retook Kandahar in 1649. Three sieges up to 1653 failed to win it back. (Imperial Gazetteer vol. 2 p.401)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada -osmanabad nasik junnar ahmadnagar sangamner upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1657,
+      "to": 1658,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Bidar and Kalyani were taken from Bijapur in 1657. (Imperial Gazetteer vol. 2 p.401)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati"
+    },
+    {
+      "from": 1658,
+      "to": 1661,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Ahoms took Gauhati during the war of succession between Shah Jahan's sons. (Imperial Gazetteer vol. 6)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara"
+    },
+    {
+      "from": 1661,
+      "to": 1662,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Palamau was taken from the Cheros in 1661.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara"
+    },
+    {
+      "from": 1662,
+      "to": 1665,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Mir Jumla marched up the Brahmaputra in 1662. The lower valley up to Darrang is shown as Mughal; upper Assam went back to its king by a treaty of January 1663. (Imperial Gazetteer vol. 2 p.402; vol. 6)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati darrang"
+    },
+    {
+      "from": 1665,
+      "to": 1666,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "By the treaty of Purandar (June 1665) Shivaji gave up 23 forts around Poona and Kalyan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region goalpara gauhati darrang"
+    },
+    {
+      "from": 1666,
+      "to": 1667,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The governor of Bengal took Chittagong from Arakan in January 1666.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati darrang"
+    },
+    {
+      "from": 1667,
+      "to": 1669,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The Ahoms retook Gauhati in November 1667 and held it at Saraighat in 1671. (Imperial Gazetteer vol. 6 puts this about 1664)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh harda khandesh berar wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1669,
+      "to": 1670,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Gond kingdom of Deogarh was put under direct Mughal rule in August 1669.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner poona thana kolaba kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1670,
+      "to": 1675,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "high",
+      "note": "Shivaji won back the forts he had given up.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird bundelkhand -datia -jhansi -orchha -lalitpur saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1675,
+      "to": 1679,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "Chhatrasal Bundela, at war with the empire since 1671, made Panna his seat in 1675. (Imperial Gazetteer vol. 19)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi mahoba banda kalinjar saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1679,
+      "to": 1680,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Marwar was put under Mughal officers after Jaswant Singh died in December 1678, and a long war with its Rathor nobles began. Gauhati came back to the empire in 1679. (Imperial Gazetteer vol. 2 p.403)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi mahoba banda kalinjar saugor damoh chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati"
+    },
+    {
+      "from": 1680,
+      "to": 1682,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chhatrasal held Mahoba, Kalinjar and the Saugor country by about 1680.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara gauhati"
+    },
+    {
+      "from": 1682,
+      "to": 1686,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The battle of Itakhuli in 1682 ended Mughal rule in Kamrup.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi chhindwara harda betul khandesh berar nagpur wardha marathwada nasik junnar ahmadnagar sangamner kalyani bidar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1686,
+      "to": 1687,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Bijapur surrendered in September 1686. Its lands down to Sira and Bangalore are shown as Mughal. Deogarh was given back to its own raja. (Imperial Gazetteer vol. 2 p.403)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -poona -satara -phaltan south-maratha -kolhapur gulbarga-region raichur-doab kurnool adoni penukonda bellary-region sira tumkur bangalore kolar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1687,
+      "to": 1689,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Golconda fell in September 1687, and with it Telangana, the coast and the land down to Kanchipuram. Bangalore went to Mysore. (Imperial Gazetteer vol. 2 p.403)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -poona -satara -phaltan south-maratha -kolhapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1689,
+      "to": 1690,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Sambhaji was executed in March 1689 and Raigad was taken. Poona and Kalyan were Mughal; the Marathas kept most hill and sea forts.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1690,
+      "to": 1698,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The English settled at Calcutta in August 1690 and the French at Chandernagore. (Imperial Gazetteer vol. 2 p.460)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan kachhi sibi gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar kanchipuram pulicat upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1698,
+      "to": 1700,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gingee fell in early 1698 after eight years (Imperial Gazetteer vol. 2 p.404). Sibi and Kachhi pass to Kalat at about this time.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara south-maratha -kolhapur thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1700,
+      "to": 1706,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Satara was taken in 1700 and Panhala in 1701, in Aurangzeb's last campaigns.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh south-maratha thana mahad gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1706,
+      "to": 1707,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Marathas took back Satara, Panhala and other forts. (Imperial Gazetteer vol. 23)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind marwar-region -mallani -godwar -sirohi tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1707,
+      "to": 1708,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "high",
+      "note": "The empire at the death of Aurangzeb, near its largest. In the Deccan and the far south its hold was contested by the Marathas. (Imperial Gazetteer vol. 2 p.404)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind lower-sind nagaur tonk ranthambore mewat -karauli ajmer-region shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1708,
+      "to": 1709,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Rajput princes rise after Aurangzeb's death: Marwar and Amber take back Nagaur and Sambhar. The Kalhoras govern part of Sindh as imperial officers. (Imperial Gazetteer vol. 22 on Sambhar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1709,
+      "to": 1710,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Kalat-i-Ghilzai to the Hotaks.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur-region nellore-region rayalaseema bellary-region sira kolar tondaimandalam -madras -pondicherry nadu-naadu upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1710,
+      "to": 1714,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Palnad, Ongole, Nellore, Chandragiri, Chittoor and other districts to the Carnatic.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1714,
+      "to": 1715,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost part of Braj and Kannauj to the nawabs of Farrukhabad.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1715,
+      "to": 1717,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Palanpur (now a state of its own).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum dhalbhum balasore jajpur cuttack varendra radha -chandernagore -calcutta vanga samatata sylhet-region chittagong goalpara"
+    },
+    {
+      "from": 1717,
+      "to": 1719,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Murshid Quli Khan governs Bengal and Orissa from Murshidabad, more and more as his own ruler; tribute still goes to Delhi. (Imperial Gazetteer vol. 2 p.474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley upper-sind -larkana lower-sind -sehwan tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari songadh malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -satara -phaltan south-maratha -kolhapur -sangli thana gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1719,
+      "to": 1721,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Sayyid brothers, ruling through young emperors, grant the Marathas their home lands and a share of the Deccan's revenue. The Kalhoras take most of upper Sindh. (Imperial Gazetteer vol. 22 on Sindh)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1721,
+      "to": 1722,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Bareilly and Budaun to Rohilkhand.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore mewat -karauli ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1722,
+      "to": 1723,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Saadat Khan makes Awadh his own; Badan Singh, a Jat chief, founds Bharatpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -diu north-gujarat -palanpur central-gujarat rewa-kantha broach surat navsari malwa bhopal-region nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1723,
+      "to": 1724,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Bhavnagar (now a state of its own); Champaner and Dohad to the Marathas; most of Bhopal to Bhopal; Yanam to the French.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa bhilsa sironj nimar gird kalpi harda khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan south-maratha -kolhapur -sangli gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur rayalaseema -chandragiri -chittoor bellary-region sira kolar upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1724,
+      "to": 1728,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "high",
+      "note": "Nizam-ul-Mulk defeats the imperial governor at Shakar Kheda and keeps the six Deccan provinces, still in the emperor's name. (Imperial Gazetteer vol. 2 p.407)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun purvanchal -basti -gorakhpur -azamgarh magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1728,
+      "to": 1729,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost most of Benares to Awadh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1729,
+      "to": 1730,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Bhanpura to Jaipur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer kishangarh shahpura kathiawar -okhamandal -nawanagar -bhavnagar -diu north-gujarat -palanpur central-gujarat -champaner -dohad rewa-kantha broach surat navsari malwa -bhanpura bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1730,
+      "to": 1731,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Kishangarh, Shahpura, Porbandar, Palitana, Wadhwan, Dhrangadhra, Morvi, Gondal, Rajpipla, Bariya and Lunawada (now states of their own); Junagadh and Somnath to Junagadh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli rajkot north-gujarat -palanpur central-gujarat -champaner -dohad chhota-udaipur broach surat navsari malwa -bhanpura bhilsa sironj khargone barwani gird kalpi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1731,
+      "to": 1732,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Idar (now a state of its own); Kalpi to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli rajkot patan radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach surat navsari malwa -bhanpura bhilsa sironj khargone barwani gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1732,
+      "to": 1733,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Marathas hold most of Malwa, and its Rajput chiefs pay them. The formal grant followed in 1741.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach surat navsari jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun magadha tirhut anga palamau hazaribagh manbhum"
+    },
+    {
+      "from": 1733,
+      "to": 1734,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Surat (now a state of its own); Magadha, Tirhut, Anga and part of Jharkhand to Bengal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana central-gujarat -champaner -dohad chhota-udaipur broach navsari jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1734,
+      "to": 1735,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Baroda and Navsari to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur broach jaora mandsaur neemuch bhilsa sironj gird harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1735,
+      "to": 1736,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Chanderi (now a state of its own).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur broach jaora mandsaur neemuch bhilsa sironj gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah kannauj-region -kannauj rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1736,
+      "to": 1737,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Broach (now a state of its own); Cawnpore to Awadh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley thatta debal badin umarkot thar tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur jaora mandsaur neemuch bhilsa sironj gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1737,
+      "to": 1738,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost most of Lower Sind to the Kalhoras; part of Malwa, Bhilsa and Sironj to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1738,
+      "to": 1739,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Nadir Shah of Persia takes Kandahar and Kabul, and in 1739 defeats the Mughal army and sacks Delhi. (Imperial Gazetteer vol. 2 p.408)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "gandhara hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1739,
+      "to": 1740,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The lands west of the Indus are ceded to Nadir Shah. The Gazetteer adds the Punjab and Multan, but Mughal governors kept these, sending tribute. (Imperial Gazetteer vol. 2 p.409)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana rajauri punch bhimber kashmir-valley tonk ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1740,
+      "to": 1742,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Narnaul and Tonk to Jaipur; Bhind to Dholpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -bhind -chanderi harda upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad rohilkhand -bareilly -budaun"
+    },
+    {
+      "from": 1742,
+      "to": 1743,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Harda to the Marathas; most of Rohilkhand to Rohilkhand.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur ajmer amreli patan radhanpur mehsana ahmedabad viramgam kaira cambay chhota-udaipur gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad bijnor"
+    },
+    {
+      "from": 1743,
+      "to": 1748,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost Chhota Udaipur (now a state of its own); Ajmer to Marwar; Amreli to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur patan radhanpur mehsana ahmedabad viramgam kaira cambay gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah fatehpur allahabad bijnor"
+    },
+    {
+      "from": 1748,
+      "to": 1752,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost Cambay (now a state of its own); Bahawalpur to Bahawalpur; Fatehpur and Allahabad to Awadh; Bijnor to Rohilkhand.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "attock hazara sind-sagar chaj rechna bari jullundur-region sirhind-region haryana -narnaul rajauri punch bhimber kashmir-valley ranthambore alwar dholpur patan radhanpur mehsana ahmedabad viramgam kaira gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra etawah"
+    },
+    {
+      "from": 1752,
+      "to": 1753,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "independence",
+      "confidence": "high",
+      "note": "Ahmad Shah Durrani takes the Punjab and Kashmir. (Imperial Gazetteer vol. 15 on Kashmir; vol. 16 on Lahore)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana -narnaul ranthambore alwar dholpur patan radhanpur mehsana ahmedabad viramgam kaira gird -bhind -chanderi upper-doab -dehra-dun aligarh mathura agra"
+    },
+    {
+      "from": 1753,
+      "to": 1755,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost most of North Gujarat to Radhanpur; part of Central Gujarat to the Marathas; Aligarh and Mathura to Bharatpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana -narnaul ranthambore alwar dholpur gird -bhind -chanderi upper-doab -dehra-dun agra"
+    },
+    {
+      "from": 1755,
+      "to": 1756,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Lost most of the country around Gwalior to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana -narnaul ranthambore alwar dholpur upper-doab -dehra-dun agra"
+    },
+    {
+      "from": 1756,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Alwar to Bharatpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana -narnaul ranthambore dholpur upper-doab -dehra-dun agra"
+    },
+    {
+      "from": 1757,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ahmad Shah Durrani occupies Delhi and keeps Sirhind. Najib-ud-Daula, a Rohilla, takes the upper Doab. (Imperial Gazetteer vol. 2 p.410)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar -narnaul ranthambore dholpur bulandshahr agra"
+    },
+    {
+      "from": 1761,
+      "to": 1764,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Little more than Delhi is left after the third battle of Panipat, and Najib-ud-Daula runs it. The emperor, Shah Alam II, lives in exile in the east. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -thanesar -gurgaon -narnaul ranthambore"
+    },
+    {
+      "from": 1764,
+      "to": 1765,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost Karnal to the Sikh chiefs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "hissar sirsa rohtak delhi ranthambore"
+    },
+    {
+      "from": 1765,
+      "to": 1773,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "By treaty with the Company, Shah Alam II gets Allahabad and lives there under British protection until 1771. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hissar sirsa rohtak delhi fatehpur allahabad"
+    },
+    {
+      "from": 1773,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Back in Delhi since 1772; Allahabad has been sold to Awadh. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hissar sirsa rohtak delhi"
+    },
+    {
+      "from": 1774,
+      "to": 1785,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mirza Najaf Khan wins back Agra and the country around Delhi for the emperor. (Imperial Gazetteer vol. 2 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohtak gurgaon delhi dholpur meerut bulandshahr aligarh mathura agra"
+    },
+    {
+      "from": 1785,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Only Delhi, where Sindhia rules in the emperor's name. In 1788 a Rohilla chief blinds Shah Alam II. British troops take Delhi in 1803: the emperors keep their title and palace, on a pension, until 1857. (Imperial Gazetteer vol. 2 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "delhi"
+    }
+  ]
+}

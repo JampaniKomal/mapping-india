@@ -1,6 +1,6 @@
 // The site (PLAN phase 3). Source in web/, built into site/ beside the folders that are not built
 // by Vite: data/ (npm run build), basemap/ and fonts/ (committed).
-//   npm run dev        dev server at http://localhost:5175 (run `npm run build -- --staging` first)
+//   npm run dev        dev server at http://localhost:5175 (run `npm run build` first)
 //   npm run build:web  writes site/index.html and site/assets/ (and nothing else in site/)
 // Every path is relative (base "./"), so the same build works at / locally and at /mapping-india/
 // on GitHub Pages. The dev server serves site/data, site/basemap and site/fonts at /data/,

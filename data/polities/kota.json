@@ -1,0 +1,104 @@
+{
+  "id": "kota",
+  "name": "Kota State",
+  "short_name": "Kota",
+  "color": "#d9b26f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kota_State",
+  "wikidata": "Q1785349",
+  "summary": "Hara Chauhan state on the Chambal.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1631,
+      "to": 1738,
+      "note": "Created by an order of Shah Jahan.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1738,
+      "to": 1761,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1817,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1817,
+      "to": 1858,
+      "note": "Treaty of 26 December 1817. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kota",
+      "coordinates": [75.83, 25.18],
+      "from": 1631,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1631,
+      "to": 1838,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "high",
+      "note": "Kota with Baran and the Jhalawar country, which was part of Kota until 1838. A branch of Bundi since the 17th century. Its minister Zalim Singh kept it safe from about 1771 by paying every side.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909"
+      ],
+      "status": "draft",
+      "regions": "hadoti -bundi"
+    },
+    {
+      "from": 1838,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "high",
+      "note": "A third of the state is cut off for Zalim Singh's descendants. (Aitchison vol. 3) Area in 1909: 5,684 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kota baran"
+    }
+  ]
+}

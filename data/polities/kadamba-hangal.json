@@ -1,0 +1,90 @@
+{
+  "id": "kadamba-hangal",
+  "name": "Kadambas of Hangal",
+  "short_name": "Kadamba (Hangal)",
+  "color": "#a1887f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kadambas_of_Hangal",
+  "wikidata": "Q16851326",
+  "summary": "Feudatory family of the Banavasi country.",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1026,
+      "to": 1157,
+      "note": "Named among the Chalukya vassals. (Imperial Gazetteer vol. 2 p.335)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "kalachuri-kalyani",
+      "relation": "vassal",
+      "from": 1165,
+      "to": 1184,
+      "note": "Under Bijjala's family after the fall of Kalyani.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "seuna",
+      "relation": "vassal",
+      "from": 1232,
+      "to": 1296,
+      "note": "Kamadeva and his successors under the Seunas.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Hangal",
+      "coordinates": [75.12, 14.77],
+      "from": 1026,
+      "to": 1216
+    },
+    {
+      "name": "Banavasi",
+      "coordinates": [75.02, 14.53],
+      "from": 1216,
+      "to": 1296
+    }
+  ],
+  "territories": [
+    {
+      "from": 1026,
+      "to": 1216,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Banavasi and Hangal. Ballala II besieged Hangal in 1196.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "savanur banavasi-region"
+    },
+    {
+      "from": 1216,
+      "to": 1296,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Hangal is lost; the family holds the Malnad until the Hoysalas take it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region"
+    }
+  ]
+}

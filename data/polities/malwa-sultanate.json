@@ -1,0 +1,220 @@
+{
+  "id": "malwa-sultanate",
+  "name": "Malwa Sultanate",
+  "short_name": "Malwa",
+  "color": "#85c1e9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Malwa_Sultanate",
+  "wikidata": "Q937879",
+  "summary": "Sultanate founded by the last Tughlaq governor of Malwa.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1392,
+      "to": 1401,
+      "note": "Dilawar Khan was still governor in name.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dhar",
+      "coordinates": [75.3, 22.6],
+      "from": 1392,
+      "to": 1405
+    },
+    {
+      "name": "Mandu",
+      "coordinates": [75.4, 22.35],
+      "from": 1405,
+      "to": 1531
+    },
+    {
+      "name": "Mandu",
+      "coordinates": [75.42, 22.34],
+      "from": 1536,
+      "to": 1542
+    },
+    {
+      "name": "Mandu",
+      "coordinates": [75.42, 22.34],
+      "from": 1555,
+      "to": 1561
+    }
+  ],
+  "territories": [
+    {
+      "from": 1392,
+      "to": 1401,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Malwa (Dilawar Khan)",
+      "confidence": "medium",
+      "note": "Dilawar Khan governs from Dhar. (Imperial Gazetteer vol. 2 p.379)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "malwa bhopal-region nimar -burhanpur guna chanderi lalitpur"
+    },
+    {
+      "from": 1401,
+      "to": 1423,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Malwa Sultanate (Ghuri dynasty)",
+      "confidence": "medium",
+      "note": "Dilawar Khan calls himself king in 1401. His son Hoshang Shah moves to Mandu, founds Hoshangabad, and is a prisoner of Gujarat for a year (1407-08). (Imperial Gazetteer vol. 2 p.379)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "malwa bhopal-region nimar -burhanpur guna chanderi lalitpur hoshangabad harda"
+    },
+    {
+      "from": 1423,
+      "to": 1436,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Malwa Sultanate (Ghuri dynasty)",
+      "confidence": "medium",
+      "note": "Gagron taken from the Khichi Chauhans in 1423. Hoshang also made the rulers of Kherla and Kalpi his vassals. (Imperial Gazetteer vol. 2 p.379)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur hoshangabad harda"
+    },
+    {
+      "from": 1436,
+      "to": 1467,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "treaty",
+      "name": "Malwa Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Mahmud Khalji, the strongest sultan of Malwa, fights Mewar, Gujarat, the Bahmanis and Jaunpur. The eastern limit is uncertain. (Imperial Gazetteer vol. 2 p.379-380)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda"
+    },
+    {
+      "from": 1467,
+      "to": 1505,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "independence",
+      "name": "Malwa Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "A treaty with the Bahmanis leaves Kherla (Betul) to Malwa. (Imperial Gazetteer vol. 2 p.380)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda betul"
+    },
+    {
+      "from": 1505,
+      "to": 1513,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Malwa Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "The Bundelas take over the country east of Chanderi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa bhopal-region nimar -burhanpur guna chanderi saugor damoh hoshangabad harda betul"
+    },
+    {
+      "from": 1513,
+      "to": 1519,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Malwa Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Civil war: Medini Rai governs in Mahmud Khalji II's name, and Garha takes the south-east.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa bhopal-region -bhopal nimar -burhanpur guna chanderi harda"
+    },
+    {
+      "from": 1519,
+      "to": 1531,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "After the defeat near Gagron only the west and centre are left, and those with Gujarat's help. (Imperial Gazetteer vol. 2 p.380) The last Khalji sultan held the centre of Malwa. Mewar and local chiefs held the forts to the north and east. (Imperial Gazetteer vol. 17)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "malwa -mandsaur -neemuch -bhanpura sehore khandwa harda"
+    },
+    {
+      "from": 1536,
+      "to": 1542,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Qadir Shah",
+      "confidence": "medium",
+      "note": "A former officer of the sultans, Mallu Khan, took the title Qadir Shah when the Mughals left. Sher Shah removed him in 1542.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa sehore khandwa harda"
+    },
+    {
+      "from": 1555,
+      "to": 1561,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Baz Bahadur",
+      "confidence": "medium",
+      "note": "Baz Bahadur, son of the Sur governor, made himself king as Sur rule broke up. Akbar's army beat him in March 1561.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhalawar malwa bhopal-region -bhopal khandwa guna chanderi harda"
+    }
+  ]
+}

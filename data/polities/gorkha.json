@@ -1,0 +1,67 @@
+{
+  "id": "gorkha",
+  "name": "Gorkha Kingdom",
+  "short_name": "Gorkha",
+  "color": "#6e8b3d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gorkha_kingdom",
+  "wikidata": "Q3332217",
+  "summary": "Hill kingdom west of the Nepal valley, founded by Drabya Shah in 1559.",
+  "capitals": [
+    {
+      "name": "Gorkha",
+      "coordinates": [84.63, 28],
+      "from": 1559,
+      "to": 1768
+    }
+  ],
+  "territories": [
+    {
+      "from": 1559,
+      "to": 1744,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Drabya Shah took the hill fort of Gorkha in 1559. The kingdom stayed small until the 1740s. One of about two dozen small kingdoms of the Gandaki hills.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gorkha"
+    },
+    {
+      "from": 1744,
+      "to": 1762,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Prithvi Narayan Shah takes Nuwakot, the first step of his conquests.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nuwakot gorkha"
+    },
+    {
+      "from": 1762,
+      "to": 1768,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Makwanpur and the plains below it are taken. In 1768 the kings move to Kathmandu.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nuwakot makwanpur gorkha chitwan simraungadh"
+    }
+  ]
+}

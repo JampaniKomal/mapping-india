@@ -46,10 +46,14 @@ export interface Border {
   to: number;
   /** a display name for these years, e.g. a new dynasty */
   name?: string;
+  /** the map label for these years, where the state's own would be out of its time ("Amber" for Jaipur) */
+  short_name?: string;
   confidence: Confidence;
   km2: number;
   /** [lon, lat] to hang the label on */
   at: [number, number];
+  /** a big state's other places for its label, for when the first is off screen or under a panel */
+  also?: [number, number][];
   /** the districts it is made of, by number (scripts/lib/regions.mjs) */
   districts: number[];
 }

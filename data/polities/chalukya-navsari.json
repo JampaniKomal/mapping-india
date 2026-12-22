@@ -1,0 +1,47 @@
+{
+  "id": "chalukya-navsari",
+  "name": "Chalukyas of Navasarika",
+  "short_name": "Navsari Chalukya",
+  "color": "#a6b2f8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chalukyas_of_Navasarika",
+  "wikidata": "Q55606934",
+  "summary": "Branch of the Badami Chalukyas that governed south Gujarat.",
+  "overlords": [
+    {
+      "overlord": "chalukya",
+      "relation": "vassal",
+      "from": 668,
+      "to": 740,
+      "note": "Appointed by their relatives, the kings of Badami.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Navasarika (Navsari)",
+      "coordinates": [72.93, 20.95],
+      "from": 668,
+      "to": 740
+    }
+  ],
+  "territories": [
+    {
+      "from": 668,
+      "to": 740,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Vikramaditya I gives the north-west to his brother Dharashraya. In 739 his son Pulakeshin beat an Arab army near Navsari. (Schwartzberg 1978 p.188)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach nasik north-konkan"
+    }
+  ]
+}

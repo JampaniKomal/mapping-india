@@ -1,0 +1,311 @@
+{
+  "id": "hyderabad",
+  "name": "Hyderabad State",
+  "short_name": "Hyderabad",
+  "color": "#d9b26f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hyderabad_State",
+  "wikidata": "Q1240096",
+  "summary": "The Nizam's state, the largest and richest princely state of the Deccan.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1724,
+      "to": 1748,
+      "note": "The first Nizam ruled as the emperor's governor of the Deccan. (Imperial Gazetteer vol. 2 p.404-407)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1798,
+      "to": 1858,
+      "note": "Subsidiary alliance of 1798. (Imperial Gazetteer vol. 2 p.488)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Aurangabad",
+      "coordinates": [75.34, 19.88],
+      "from": 1724,
+      "to": 1763
+    },
+    {
+      "name": "Hyderabad",
+      "coordinates": [78.47, 17.38],
+      "from": 1763,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1724,
+      "to": 1743,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Nizam-ul-Mulk beats the imperial governor at Shakar Kheda and keeps the Mughal Deccan. The Marathas collect a share of its revenue. (Imperial Gazetteer vol. 2 p.407; Imperial Gazetteer Hyderabad p.15)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur khandesh berar wardha marathwada desh -junnar -poona -satara -phaltan jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni gooty penukonda bellary-region sira kolar"
+    },
+    {
+      "from": 1743,
+      "to": 1746,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The first Nizam at his strongest; his authority over the nawabs of Kurnool, Cuddapah, Savanur and the Carnatic is loose.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur khandesh berar marathwada desh -junnar -poona -satara -phaltan jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni gooty penukonda bellary-region sira kolar"
+    },
+    {
+      "from": 1746,
+      "to": 1752,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost Gooty and Penukonda to Gooty.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur khandesh berar marathwada desh -junnar -poona -satara -phaltan jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni bellary-region sira kolar"
+    },
+    {
+      "from": 1752,
+      "to": 1753,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "After the first Nizam's death in 1748 his sons fight for the throne with French and Maratha help; Khandesh goes to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana kalinga -ganjam vengi -yanam guntur cumbum adoni bellary-region sira kolar"
+    },
+    {
+      "from": 1753,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Northern Circars are given to the French to pay for Bussy's troops, who keep Salabat Jang on the throne. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana cumbum adoni bellary-region sira kolar"
+    },
+    {
+      "from": 1757,
+      "to": 1759,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Sira and Kolar to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana cumbum adoni bellary-region"
+    },
+    {
+      "from": 1759,
+      "to": 1760,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The French lose the Circars; the British keep Masulipatam and the rest returns to the Nizam in name. (Imperial Gazetteer vol. 2 p.473)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur berar marathwada ahmadnagar pandharpur sholapur karmala jath bijapur gulbarga-region raichur-doab telangana kalinga vengi -masulipatam -yanam guntur cumbum adoni bellary-region"
+    },
+    {
+      "from": 1760,
+      "to": 1766,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Ahmadnagar, Bijapur and Burhanpur are lost to the Marathas after Udgir.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana kalinga vengi -masulipatam -yanam guntur cumbum adoni bellary-region"
+    },
+    {
+      "from": 1766,
+      "to": 1776,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Northern Circars are ceded to the Company. (Imperial Gazetteer Hyderabad p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana guntur cumbum adoni bellary-region"
+    },
+    {
+      "from": 1776,
+      "to": 1788,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Haidar Ali of Mysore takes Bellary. Nagpur and Hyderabad share the revenue of Berar.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana guntur cumbum adoni"
+    },
+    {
+      "from": 1788,
+      "to": 1792,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost Guntur to the East India Company.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana cumbum adoni"
+    },
+    {
+      "from": 1792,
+      "to": 1799,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "A share of Tipu Sultan's lands: Cuddapah and the country south of the Krishna. (Imperial Gazetteer Hyderabad p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igihyd1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana cumbum adoni cuddapah siddhavatam madanapalle"
+    },
+    {
+      "from": 1799,
+      "to": 1800,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "More of Mysore after Tipu Sultan's death; all of it is passed to the British a year later. (Imperial Gazetteer Hyderabad p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana rayalaseema -kurnool -chandragiri -chittoor bellary-region"
+    },
+    {
+      "from": 1800,
+      "to": 1853,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Ceded Districts go to the Company to pay for the British force at Hyderabad. The Nizam alone holds Berar from 1803. (Imperial Gazetteer Hyderabad p.16; Imperial Gazetteer vol. 2 p.491)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "berar marathwada gulbarga-region raichur-doab telangana"
+    },
+    {
+      "from": 1853,
+      "to": 1860,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Berar, Osmanabad and the Raichur Doab are placed under British administration to pay for the Nizam's debts. (Imperial Gazetteer Hyderabad p.17; Imperial Gazetteer vol. 4 p.92)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "marathwada -osmanabad gulbarga-region telangana"
+    },
+    {
+      "from": 1860,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Osmanabad and the Raichur Doab restored in 1860. Berar stayed under British administration, from 1902 on a permanent lease. Area in 1909: 82,698 square miles. (Imperial Gazetteer vol. 4 p.92)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "marathwada gulbarga-region raichur-doab telangana"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "orchha",
+  "name": "Orchha State",
+  "short_name": "Orchha",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orchha_State",
+  "wikidata": "Q668415",
+  "summary": "Bundela kingdom on the Betwa river.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1577,
+      "to": 1735,
+      "note": "Submitted after the invasion of 1577; Bir Singh Deo was made raja by Jahangir in 1605. (Imperial Gazetteer vol. 19)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1742,
+      "to": 1812,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1812,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Garh Kundar",
+      "coordinates": [78.91, 25.49],
+      "from": 1398,
+      "to": 1507
+    },
+    {
+      "name": "Orchha",
+      "coordinates": [78.64, 25.35],
+      "from": 1507,
+      "to": 1526
+    },
+    {
+      "name": "Garh Kundar",
+      "coordinates": [78.88, 25.49],
+      "from": 1526,
+      "to": 1531
+    },
+    {
+      "name": "Orchha",
+      "coordinates": [78.64, 25.35],
+      "from": 1531,
+      "to": 1783
+    },
+    {
+      "name": "Tikamgarh",
+      "coordinates": [78.83, 24.74],
+      "from": 1783,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1398,
+      "to": 1505,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Bundelas of Garh Kundar",
+      "confidence": "low",
+      "note": "Bundela chiefs at the fort of Kundar since the late 13th century by their own tradition; drawn from Delhi's collapse.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhansi orchha"
+    },
+    {
+      "from": 1505,
+      "to": 1626,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Rudra Pratap (from 1501) moves the capital to Orchha on the Betwa. The Bundela chiefs moved their seat to Orchha in 1531.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "datia jhansi orchha lalitpur"
+    },
+    {
+      "from": 1626,
+      "to": 1735,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Datia was split off for a son of Bir Singh Deo, who died in 1627. (Imperial Gazetteer vol. 19) The senior Bundela state.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jhansi orchha lalitpur"
+    },
+    {
+      "from": 1735,
+      "to": 1742,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The branch at Chanderi goes its own way.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jhansi orchha"
+    },
+    {
+      "from": 1742,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "The Marathas take the west of the state and build up Jhansi. Area in 1909: 2,080 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "orchha"
+    }
+  ]
+}

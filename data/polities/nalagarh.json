@@ -1,0 +1,93 @@
+{
+  "id": "nalagarh",
+  "name": "Nalagarh State",
+  "short_name": "Nalagarh",
+  "color": "#e8cc8c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nalagarh_State",
+  "wikidata": "Q139746535",
+  "summary": "Small Rajput state (also called Hindur) at the foot of the Simla hills.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1752,
+      "note": "Tributary of the Mughals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "Restored by the British in 1815.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nalagarh",
+      "coordinates": [76.72, 31.04],
+      "from": 1526,
+      "to": 1804
+    },
+    {
+      "name": "Nalagarh",
+      "coordinates": [76.72, 31.04],
+      "from": 1815,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1100,
+      "to": 1804,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "By its own account founded about 1100 by a son of the raja of Kahlur. Raja Alam Chand is said to have met Timur in 1399 and to have been left in peace.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nalagarh"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Restored after the Gurkhas are driven out. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nalagarh"
+    }
+  ]
+}

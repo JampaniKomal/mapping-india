@@ -198,13 +198,22 @@ export function boxOfBorder(atlas: Atlas, border: Border): Box {
   );
 }
 
-/** Every state that held a district, in order of years; neighbouring spans of one state are joined. */
-export function historyOf(atlas: Atlas, district: number): { state: number; from: number; to: number }[] {
-  const out: { state: number; from: number; to: number }[] = [];
+/** A state's land over some years, by the name it went by then. */
+export interface Span {
+  state: number;
+  name: string;
+  from: number;
+  to: number;
+}
+/** Every state that held a district, in order of years. Neighbouring spans of one state are joined
+ * while its name stays the same: a new dynasty starts a new one. */
+export function historyOf(atlas: Atlas, district: number): Span[] {
+  const out: Span[] = [];
   for (const b of atlas.borders.filter((x) => x.districts.includes(district)).sort((a, b) => a.from - b.from)) {
     const last = out[out.length - 1];
-    if (last && last.state === b.state && last.to === b.from) last.to = b.to;
-    else out.push({ state: b.state, from: b.from, to: b.to });
+    const name = b.name ?? atlas.states[b.state]!.name;
+    if (last && last.state === b.state && last.name === name && last.to === b.from) last.to = b.to;
+    else out.push({ state: b.state, name, from: b.from, to: b.to });
   }
   return out;
 }

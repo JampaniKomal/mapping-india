@@ -1,0 +1,84 @@
+{
+  "id": "musunuri",
+  "name": "Musunuri Nayakas",
+  "short_name": "Musunuri",
+  "color": "#85c1e9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Musunuri_Nayakas",
+  "wikidata": "Q6943543",
+  "summary": "Telugu chiefs who drove out Delhi's governor and ruled from Warangal.",
+  "overlords": [
+    {
+      "overlord": "bahmani",
+      "relation": "tributary",
+      "from": 1350,
+      "to": 1368,
+      "note": "Agreed to pay the Bahmanis after losing Kaulas in 1350, though the two were often at war. (Haig 1907 p.73)",
+      "sources": [
+        "haig1907",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Warangal",
+      "coordinates": [79.6, 17.96],
+      "from": 1336,
+      "to": 1368
+    }
+  ],
+  "territories": [
+    {
+      "from": 1330,
+      "to": 1336,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Prolaya Nayaka leads the chiefs of the lower Godavari against Delhi's governors.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhadrachalam vengi -masulipatam -bezwada"
+    },
+    {
+      "from": 1336,
+      "to": 1364,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "low",
+      "note": "Kapaya Nayaka takes Warangal. He led many chiefs rather than a firm state, so the limits are rough. Haig gives other dates for the event.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -indur vengi -masulipatam -bezwada"
+    },
+    {
+      "from": 1364,
+      "to": 1368,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Golconda is given up to the Bahmanis in a peace. Kapaya is killed in battle by the Recherla chiefs in 1368. (Haig 1907 p.78)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana -golconda -medak -indur"
+    }
+  ]
+}

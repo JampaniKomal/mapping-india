@@ -10,7 +10,7 @@ export const fmtYear = (y: number): string => (y < 0 ? `${-y} BCE` : `${y} CE`);
 
 export function fmtArea(km2: number): string {
   if (km2 >= 1e6) return `${(km2 / 1e6).toFixed(1)} million km²`;
-  if (km2 >= 1e4) return `${Math.round(km2 / 1000)},000 km²`;
+  if (km2 >= 9950) return `${Math.round(km2 / 1000)},000 km²`;
   return `${Math.max(1, Math.round(km2 / 100)) * 100} km²`;
 }
 

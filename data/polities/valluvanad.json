@@ -1,0 +1,27 @@
+{
+  "id": "valluvanad",
+  "name": "Valluvanad",
+  "short_name": "Valluvanad",
+  "color": "#c8a2c8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Valluvanad",
+  "wikidata": "Q3595848",
+  "summary": "Kingdom of inland Malabar, south-east of Calicut.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1124,
+      "to": 1280,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Valluvakonatiri chiefs in the hills and on the Ponnani river after the Chera kingdom breaks up. The date of their loss to Calicut is uncertain.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "malappuram palghat"
+    }
+  ]
+}

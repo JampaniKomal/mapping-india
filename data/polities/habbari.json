@@ -1,0 +1,35 @@
+{
+  "id": "habbari",
+  "name": "Habbari Amirs of Mansura",
+  "short_name": "Habbari",
+  "color": "#3b8f7a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Habbari_Emirate",
+  "wikidata": "Q5636647",
+  "summary": "Arab family that ruled Sindh from Mansura.",
+  "capitals": [
+    {
+      "name": "Mansura",
+      "coordinates": [68.78, 25.88],
+      "from": 854,
+      "to": 1026
+    }
+  ],
+  "territories": [
+    {
+      "from": 854,
+      "to": 1026,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Umar al-Habbari takes over Sindh and stays subject to the caliph in name only. Aror kept a raja of its own under Mansura. (Imperial Gazetteer vol. 2 p.351) The last Habbari emirs at Mansura. Their end is dated 1010, 1024 or 1026 in different accounts.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-sind lower-sind"
+    }
+  ]
+}

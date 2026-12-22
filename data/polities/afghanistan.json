@@ -1,0 +1,171 @@
+{
+  "id": "afghanistan",
+  "name": "Emirate and Kingdom of Afghanistan",
+  "short_name": "Afghanistan",
+  "color": "#8a9a5b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emirate_of_Afghanistan",
+  "wikidata": "Q1335260",
+  "summary": "State of the Barakzai rulers of Kabul, neighbour of British India.",
+  "capitals": [
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 1823,
+      "to": 1839
+    },
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 1842,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1823,
+      "to": 1834,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Principality of Kabul",
+      "short_name": "Kabul",
+      "confidence": "medium",
+      "note": "The Barakzai brothers rule Kabul and Peshawar; Dost Mohammad is master of Kabul from 1826. His brothers at Peshawar pay tribute to the Sikhs.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan gandhara -attock -tirah"
+    },
+    {
+      "from": 1834,
+      "to": 1839,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Emirate of Kabul",
+      "short_name": "Kabul",
+      "confidence": "medium",
+      "note": "Ranjit Singh takes Peshawar. Dost Mohammad calls himself emir.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kurram"
+    },
+    {
+      "from": 1842,
+      "to": 1850,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Emirate of Kabul",
+      "short_name": "Kabul",
+      "confidence": "medium",
+      "note": "Dost Mohammad returns after the First Afghan War.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kurram"
+    },
+    {
+      "from": 1850,
+      "to": 1855,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Emirate of Kabul",
+      "short_name": "Kabul",
+      "confidence": "medium",
+      "note": "Balkh, north of the Hindu Kush, is brought under Kabul.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan balkh-region -termez kurram"
+    },
+    {
+      "from": 1855,
+      "to": 1859,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kandahar is joined to Kabul; a treaty of friendship with the British is signed the same year. Dost Mohammad Khan at Kabul, Kandahar and Balkh. The tribes of the Sulaiman hills were hardly governed by anyone.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region farah shindand balkh-region -termez quetta-region -quetta -marri-bugti kurram"
+    },
+    {
+      "from": 1859,
+      "to": 1863,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kunduz, the last independent khanate north of the Hindu Kush, is taken.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region farah shindand balkh-region -termez tokharistan -khuttal quetta-region -quetta -marri-bugti kurram"
+    },
+    {
+      "from": 1863,
+      "to": 1879,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Dost Mohammad takes Herat in May 1863, two weeks before his death.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region zaranj farah herat-region balkh-region -termez tokharistan -khuttal faizabad-badakhshan quetta-region -quetta -marri-bugti kurram"
+    },
+    {
+      "from": 1879,
+      "to": 1895,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "After the treaty of Gandamak Pishin, Sibi and Kurram are British; until 1919 Britain directs its foreign affairs. (Imperial Gazetteer vol. 2 p.518)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan bamiyan-region zabulistan kandahar-region zaranj farah herat-region balkh-region -termez tokharistan -khuttal faizabad-badakhshan"
+    },
+    {
+      "from": 1895,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "Kafiristan and the Wakhan added; spheres agreed with British India in 1893. Fully independent from 1919.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region zaranj farah herat-region balkh-region -termez tokharistan -khuttal faizabad-badakhshan wakhan"
+    }
+  ]
+}

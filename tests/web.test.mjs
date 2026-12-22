@@ -129,6 +129,15 @@ test("web: a place's history lists its holders in order and joins one state's sp
   assert.deepEqual(spans("s1"), []);
 });
 
+test("web: a place's history starts a new span when its state takes a new name", () => {
+  const A = atlas();
+  A.borders.find((b) => b.state === A.byId.get("a") && b.from === 20).name = "House of A";
+  assert.deepEqual(
+    historyOf(A, id(A, "n1")).map((s) => `${s.name} ${s.from}-${s.to}`),
+    [`${A.states[A.byId.get("a")].name} 0-20`, "House of A 20-30"],
+  );
+});
+
 test("web: a border's box, to fly to", () => {
   const A = atlas();
   assert.deepEqual(boxOfBorder(A, A.borders.find((b) => b.from === 20)), [80, 24, 82, 25]);
@@ -161,22 +170,37 @@ test("web: a colour appears as itself and leaves as itself, never through black"
 });
 
 test("web: labels place largest first, step off capital dots, and hide when they do not fit", () => {
-  const L = (x, y, areaPx, w = 60, h = 14) => ({ x, y, w, h, areaPx });
+  const L = (x, y, areaPx, w = 60, h = 14) => ({ spots: [{ x, y }], w, h, areaPx });
+  const dys = (...args) => place(...args).map((p) => p && p.dy);
   // a big state's label sits on a dot: it moves above it (negative offset)
-  assert.ok(place([L(100, 100, 1e6)], [{ x: 100, y: 100 }])[0] < 0);
+  assert.ok(dys([L(100, 100, 1e6)], [{ x: 100, y: 100 }])[0] < 0);
   // no dot: it stays centred
-  assert.deepEqual(place([L(100, 100, 1e6)], []), [0]);
+  assert.deepEqual(dys([L(100, 100, 1e6)], []), [0]);
   // the space above the dot is taken by a bigger state's label: it goes below instead
-  const [, below] = place([L(100, 80, 1e7), L(100, 100, 1e6)], [{ x: 100, y: 100 }]);
+  const [, below] = dys([L(100, 80, 1e7), L(100, 100, 1e6)], [{ x: 100, y: 100 }]);
   assert.ok(below > 0, `offset ${below}`);
-  // two labels on the same spot: the bigger state keeps it and the other hides, whatever the order
-  assert.deepEqual(place([L(100, 100, 1e6), L(100, 100, 1e5)], []), [0, null]);
-  assert.deepEqual(place([L(100, 100, 1e5), L(100, 100, 1e6)], []), [null, 0]);
+  // two labels on the same spot: the bigger state keeps it and a small one hides, whatever the order
+  assert.deepEqual(dys([L(100, 100, 1e6), L(100, 100, 3000)], []), [0, null]);
+  assert.deepEqual(dys([L(100, 100, 3000), L(100, 100, 1e6)], []), [null, 0]);
+  // between two dots there is no room one step up or down: a state with enough land steps twice as far
+  const dots = [{ x: 90, y: 92 }, { x: 110, y: 108 }];
+  assert.ok(Math.abs(dys([L(100, 100, 1e5)], dots)[0]) > 20);
+  assert.deepEqual(dys([L(100, 100, 3000)], dots), [null]);
   // a state smaller on screen than half its label hides
-  assert.deepEqual(place([L(100, 100, 60 * 14 * 0.4)], []), [null]);
+  assert.deepEqual(dys([L(100, 100, 60 * 14 * 0.4)], []), [null]);
   // boxed in on all three spots: hides
   const crowd = [L(100, 70, 1e7, 200, 40), L(100, 100, 1e7, 200, 40), L(100, 130, 1e7, 200, 40)];
-  assert.equal(place([...crowd, L(100, 100, 1e5)], []).at(-1), null);
+  assert.equal(dys([...crowd, L(100, 100, 1e5)], []).at(-1), null);
+});
+
+test("web: a big state's label takes its first spot that is on screen and not under a panel", () => {
+  const screen = [0, 0, 800, 600], title = [0, 0, 300, 100];
+  const spots = (...at) => place([{ spots: at.map(([x, y]) => ({ x, y })), w: 60, h: 14, areaPx: 1e6 }], [], screen, [title])[0];
+  assert.deepEqual(spots([400, 300], [500, 300]), { spot: 0, dy: 0 }, "the first is fine");
+  assert.deepEqual(spots([280, 50], [500, 300]), { spot: 1, dy: 0 }, "the first is under the title");
+  assert.deepEqual(spots([-200, 300], [790, 300], [500, 300]), { spot: 2, dy: 0 }, "the first is off screen, the second cut by its edge");
+  assert.deepEqual(spots([-200, 300], [-500, 300]), { spot: 0, dy: 0 }, "none on screen: the first, for when the map is dragged");
+  assert.equal(spots([280, 50]), null, "half a name under a panel is worse than none");
 });
 
 // --- timeline (3.2) ---------------------------------------------------------------------------------
@@ -235,8 +259,8 @@ test("web: 'Edit this border' and 'Report a mistake' open the right page on GitH
   assert.match(issue.searchParams.get("whats_wrong"), /Viewed year 400: https:\/\/x\.test\/\?year=400/);
   // the build passes each state's file on; every one must exist, with / separators
   const root = fileURLToPath(new URL("..", import.meta.url));
-  for (const { file } of buildAtlas(loadData(root, { staging: true })).notes.states) {
+  for (const { file } of buildAtlas(loadData(root)).notes.states) {
     assert.ok(existsSync(join(root, file)), file);
-    assert.match(file, /^data\/(staging\/e\d|polities)\/[a-z0-9-]+\.json$/);
+    assert.match(file, /^data\/polities\/[a-z0-9-]+\.json$/);
   }
 });

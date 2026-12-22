@@ -1,0 +1,67 @@
+{
+  "id": "phaltan",
+  "name": "Phaltan State",
+  "short_name": "Phaltan",
+  "color": "#cbb27d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phaltan_State",
+  "wikidata": "Q7180358",
+  "summary": "Maratha state of the Nimbalkar family.",
+  "overlords": [
+    {
+      "overlord": "satara",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1848,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1848,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Phaltan",
+      "coordinates": [74.43, 17.99],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Old allies of Shivaji's house. One of the smaller states; its land is approximate. Drawn with Aundh and parts of Bhor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "phaltan"
+    }
+  ]
+}

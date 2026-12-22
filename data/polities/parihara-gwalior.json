@@ -1,0 +1,38 @@
+{
+  "id": "parihara-gwalior",
+  "name": "Pariharas of Gwalior",
+  "short_name": "Parihara",
+  "color": "#7d9a2f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gwalior_Fort",
+  "wikidata": "Q2487545",
+  "summary": "Parihara chiefs who held Gwalior fort in the early 13th century.",
+  "capitals": [
+    {
+      "name": "Gwalior",
+      "coordinates": [78.17, 26.23],
+      "from": 1211,
+      "to": 1232
+    }
+  ],
+  "territories": [
+    {
+      "from": 1211,
+      "to": 1232,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The fort slipped from Delhi's hands after Aibak's death. Iltutmish took it back on 13 December 1232. (Imperial Gazetteer vol. 2 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gwalior bhind sabalgarh"
+    }
+  ]
+}

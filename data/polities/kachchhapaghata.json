@@ -1,0 +1,92 @@
+{
+  "id": "kachchhapaghata",
+  "name": "Kachchhapaghatas of Gwalior",
+  "short_name": "Kachchhapaghata",
+  "color": "#d98880",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kachchhapaghata_dynasty",
+  "wikidata": "Q24951845",
+  "summary": "Rulers of Gwalior, Dubkund and Narwar in the 10th to 12th centuries.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 950,
+      "to": 977,
+      "note": "First served the Pratiharas of Kannauj.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chandela",
+      "relation": "vassal",
+      "from": 977,
+      "to": 1035,
+      "note": "Vajradaman fought for Dhanga of the Chandelas. The chief of Dubkund fought for the Chandela king Vidyadhara.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Gopadri (Gwalior)",
+      "coordinates": [78.17, 26.22],
+      "from": 977,
+      "to": 1196
+    }
+  ],
+  "territories": [
+    {
+      "from": 950,
+      "to": 977,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Lakshmana is the first known chief. The family had an early seat at Sihonia, north of Gwalior.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhind"
+    },
+    {
+      "from": 977,
+      "to": 1130,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Vajradaman takes the fort of Gwalior from the king of Kannauj; the date comes from an inscription of 977 (Smith 1914 p.381). There were three branches, at Gwalior, Dubkund and Narwar. (Imperial Gazetteer vol. 13 on the Kachwahas)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gird -guna -chanderi"
+    },
+    {
+      "from": 1130,
+      "to": 1196,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Gwalior under Kachchhapaghata kings in some inscriptions (to 1194) and Parihara chiefs in others. The fort surrendered in 1196. (Smith 1914 p.389)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gwalior bhind sabalgarh"
+    }
+  ]
+}

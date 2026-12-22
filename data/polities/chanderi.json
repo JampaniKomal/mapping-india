@@ -1,0 +1,45 @@
+{
+  "id": "chanderi",
+  "name": "Chanderi (Bundela)",
+  "short_name": "Chanderi",
+  "color": "#967116",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chanderi",
+  "wikidata": "Q860192",
+  "summary": "Bundela state between the Betwa and the Sind.",
+  "overlords": [
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1811,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chanderi",
+      "coordinates": [78.14, 24.71],
+      "from": 1735,
+      "to": 1811
+    }
+  ],
+  "territories": [
+    {
+      "from": 1735,
+      "to": 1811,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A branch of Orchha that had held Chanderi for the Mughals. Sindhia's general takes the fort in 1811.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chanderi lalitpur"
+    }
+  ]
+}

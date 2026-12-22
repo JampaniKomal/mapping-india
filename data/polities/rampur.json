@@ -1,0 +1,65 @@
+{
+  "id": "rampur",
+  "name": "Rampur State",
+  "short_name": "Rampur",
+  "color": "#e2b257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rampur_State",
+  "wikidata": "Q3454186",
+  "summary": "State of the Rohilla nawabs of Rampur.",
+  "overlords": [
+    {
+      "overlord": "awadh",
+      "relation": "vassal",
+      "from": 1774,
+      "to": 1801,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1801,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rampur",
+      "coordinates": [79.03, 28.8],
+      "from": 1774,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1774,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Left to Faizullah Khan, a son of the first Rohilla nawab, when Awadh annexes the rest. Area in 1909: 899 square miles (Imperial Gazetteer vol. 4 p.99).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rampur"
+    }
+  ]
+}

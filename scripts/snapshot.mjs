@@ -1,9 +1,9 @@
-// node scripts/snapshot.mjs --years 1300,1335,1400 [--data e3-draft] [--tag e3] [--size 1600x1000]
+// node scripts/snapshot.mjs --years 1300,1335,1400 [--data try] [--tag before] [--size 1600x1000]
 //   [--view 68,8,98,37]   optional lon/lat box to zoom to (west,south,east,north)
 //   [--map-only]          hide the title, panel and timeline
 // Photographs the site at each year to out/snapshots/<tag>-<year>.png, so you can look at borders
 // without opening a browser. `--data` names the folder in site/data/ (default `atlas`); build it
-// first with `node scripts/build.mjs --era e3 --out e3-draft`, and the site with `npm run build:web`.
+// first with `node scripts/build.mjs --out try`, and the site with `npm run build:web`.
 import { mkdirSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -23,7 +23,7 @@ if (!years.length || years.some((y) => !Number.isInteger(y))) {
   process.exit(1);
 }
 if (!/^[\w-]+$/.test(folder) || !existsSync(join(root, "site", "data", folder, "borders.json"))) {
-  console.error(`site/data/${folder}/ missing: build it first (node scripts/build.mjs --era <era> --out ${folder})`);
+  console.error(`site/data/${folder}/ missing: build it first (node scripts/build.mjs --out ${folder})`);
   process.exit(1);
 }
 if (!existsSync(join(root, "site", "index.html"))) {

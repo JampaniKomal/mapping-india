@@ -1,0 +1,27 @@
+{
+  "id": "harikela",
+  "name": "Harikela",
+  "short_name": "Harikela",
+  "color": "#99b898",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harikela",
+  "wikidata": "Q4495832",
+  "summary": "Kingdom of the Chittagong coast and Sylhet.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 750,
+      "to": 900,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Named by Chinese travellers and by Arab traders. Where it lay was not always the same in the sources.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sylhet-region chittagong agartala"
+    }
+  ]
+}

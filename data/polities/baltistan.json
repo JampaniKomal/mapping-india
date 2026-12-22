@@ -1,0 +1,59 @@
+{
+  "id": "baltistan",
+  "name": "Baltistan (the Maqpons of Skardu)",
+  "short_name": "Baltistan",
+  "color": "#8fb8de",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baltistan",
+  "wikidata": "Q805804",
+  "summary": "Upper Indus valley around Skardu, under the Maqpon rulers and their neighbours.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "tributary",
+      "from": 1430,
+      "to": 1470,
+      "note": "Taken by Zain-ul-Abidin of Kashmir; the start is an estimate within his reign.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1637,
+      "to": 1707,
+      "note": "Shah Jahan's governor of Kashmir took Skardu in 1637.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Skardu",
+      "coordinates": [75.63, 35.3],
+      "from": 1500,
+      "to": 1840
+    }
+  ],
+  "territories": [
+    {
+      "from": 1150,
+      "to": 1840,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "By tradition the Maqpon family began to rule at Skardu in the 12th century. Shigar and Khaplu had rulers of their own; Ali Sher Khan Anchan of Skardu led them all about 1600. The Dogras of Jammu conquered them in 1840.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baltistan"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "samma",
+  "name": "Samma Dynasty",
+  "short_name": "Samma",
+  "color": "#2d8659",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samma_dynasty",
+  "wikidata": "Q27260",
+  "summary": "Rulers of Sind at Thatta, who took over from the Soomras in the 14th century.",
+  "overlords": [
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "tributary",
+      "from": 1361,
+      "to": 1388,
+      "note": "Submitted to Firuz Shah after his campaign of 1361; for how long is not recorded. (Imperial Gazetteer vol. 2 p.364, 370)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Thatta",
+      "coordinates": [67.92, 24.75],
+      "from": 1351,
+      "to": 1520
+    }
+  ],
+  "territories": [
+    {
+      "from": 1351,
+      "to": 1398,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Sammas replace the Soomras about 1351; another volume of the same gazetteer says 1333. (Imperial Gazetteer vol. 2 p.370; vol. 22 Sind)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-sind -sehwan"
+    },
+    {
+      "from": 1398,
+      "to": 1445,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Sehwan goes to the Sammas after Delhi's collapse in 1398.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-sind"
+    },
+    {
+      "from": 1445,
+      "to": 1520,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bukkur and the upper country join in the mid 15th century. Under Jam Nizamuddin (1461-1508) an army from Kandahar was beaten near Sibi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kachhi sibi upper-sind lower-sind"
+    },
+    {
+      "from": 1520,
+      "to": 1522,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "After Shah Beg Arghun enters Thatta, Jam Feroz keeps lower Sind for a short time. (Imperial Gazetteer vol. 2 p.370)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-sind -sehwan"
+    }
+  ]
+}

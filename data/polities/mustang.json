@@ -1,0 +1,45 @@
+{
+  "id": "mustang",
+  "name": "Kingdom of Mustang (Lo)",
+  "short_name": "Mustang",
+  "color": "#76b5c5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Upper_Mustang",
+  "wikidata": "Q28307",
+  "summary": "Small kingdom of Lo on the upper Kali Gandaki.",
+  "overlords": [
+    {
+      "overlord": "jumla",
+      "relation": "tributary",
+      "from": 1707,
+      "to": 1790,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Lo Manthang",
+      "coordinates": [83.96, 29.18],
+      "from": 1378,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1378,
+      "to": 1790,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ame Pal makes Lo independent about 1380 and builds the walled town. Lo and Dolpo, held by his kin, lay on the salt road from Tibet. Jumla took tribute from them at times; Nepal took over about 1790, and the king of Lo kept his title.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mustang dolpo"
+    }
+  ]
+}

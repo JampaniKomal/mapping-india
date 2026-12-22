@@ -1,0 +1,816 @@
+{
+  "id": "delhi-sultanate",
+  "name": "Delhi Sultanate",
+  "short_name": "Delhi Sultanate",
+  "color": "#a04bc0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+  "wikidata": "Q229411",
+  "summary": "The largest state of north India from 1206 to 1526, ruled by five dynasties in turn.",
+  "overlords": [
+    {
+      "overlord": "timurid",
+      "relation": "tributary",
+      "from": 1414,
+      "to": 1421,
+      "note": "Khizr Khan took no royal title at Delhi and ruled in the name of Timur's son Shah Rukh.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Lahore",
+      "coordinates": [74.34, 31.55],
+      "from": 1206,
+      "to": 1211
+    },
+    {
+      "name": "Delhi",
+      "coordinates": [77.23, 28.61],
+      "from": 1211,
+      "to": 1327
+    },
+    {
+      "name": "Daulatabad",
+      "coordinates": [75.21, 19.94],
+      "from": 1327,
+      "to": 1335
+    },
+    {
+      "name": "Delhi",
+      "coordinates": [77.21, 28.61],
+      "from": 1335,
+      "to": 1506
+    },
+    {
+      "name": "Agra",
+      "coordinates": [78.02, 27.18],
+      "from": 1506,
+      "to": 1526
+    }
+  ],
+  "territories": [
+    {
+      "from": 1206,
+      "to": 1211,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "collapse",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Qutb ud-Din Aibak rules the Ghurid lands in India from Lahore after June 1206. (Imperial Gazetteer vol. 2 p.355, 357)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "salt-range jhelum chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner jodhpur nagaur merta didwana pali godwar jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
+    },
+    {
+      "from": 1211,
+      "to": 1217,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Iltutmish holds Delhi and the plain as far as Benares. Lahore, Gwalior and Jalor are lost after Aibak's death. (Imperial Gazetteer vol. 2 p.357-358)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana bhatner nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
+    },
+    {
+      "from": 1217,
+      "to": 1226,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Lahore taken from Qabacha in the winter of 1216-17.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -mirzapur -sonbhadra"
+    },
+    {
+      "from": 1226,
+      "to": 1228,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Ranthambore (1226) and Mandore (1227) taken. The ruler of Bengal submitted in 1225 and was removed in 1227. (Imperial Gazetteer vol. 2 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
+    },
+    {
+      "from": 1228,
+      "to": 1232,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Qabacha's lands from Multan to Sindh taken in 1228, and the Punjab as far as the Jhelum. (Imperial Gazetteer vol. 2 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
+    },
+    {
+      "from": 1232,
+      "to": 1241,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Gwalior taken on 13 December 1232. Marches to Bhilsa and Ujjain in 1234-35 brought no lasting rule. (Imperial Gazetteer vol. 2 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad birbhum burdwan"
+    },
+    {
+      "from": 1241,
+      "to": 1266,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "low",
+      "note": "A Mongol army sacks Lahore in December 1241 and the western Punjab stays contested. Ranthambore and south-west Bengal are lost. Multan and Sindh change hands several times. (Imperial Gazetteer vol. 2 p.360)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat muzaffargarh jhang montgomery mailsi multan jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad"
+    },
+    {
+      "from": 1266,
+      "to": 1281,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "low",
+      "note": "Balban rebuilds Lahore and holds the Punjab with forts and garrisons. Bengal's governor Tughral rebels in the late 1270s.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -gaya purnea bhagalpur rajmahal varendra -rangpur murshidabad"
+    },
+    {
+      "from": 1281,
+      "to": 1287,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Balban defeats Tughral about 1281 and makes his son Bughra Khan governor of Bengal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk nadia twenty-four-parganas jessore khulna"
+    },
+    {
+      "from": 1287,
+      "to": 1290,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "succession",
+      "name": "Delhi Sultanate (Mamluk dynasty)",
+      "confidence": "medium",
+      "note": "Bengal becomes a separate kingdom under Bughra Khan after Balban's death.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1290,
+      "to": 1299,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Jalal ud-Din Khalji takes the throne in 1290; his nephew Ala ud-Din follows in 1296 after a raid on Devagiri. (Imperial Gazetteer vol. 2 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region gwalior bhind sabalgarh kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1299,
+      "to": 1301,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Ala ud-Din Khalji's generals take Gujarat from the Vaghelas in 1299. (Imperial Gazetteer vol. 8, Bombay Presidency) Alauddin Khalji's realm: the Punjab to the Indus, the Ganga plain to Bihar, eastern Rajasthan and the newly taken Gujarat. (Imperial Gazetteer vol. 2 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana jhunjhunu sikar bairat mewat ajmer-region somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari gwalior bhind sabalgarh narwar datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1301,
+      "to": 1303,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Ranthambore taken from the Chahamanas in July 1301, and with it the country along the Chambal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region shahpura hadoti -jhalawar somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari gird -guna -chanderi datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1303,
+      "to": 1305,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Chittor taken in 1303 and renamed Khizrabad. Only the plains of Mewar are shown; the hills to the west were not held. (Imperial Gazetteer vol. 2 p.362; vol. 24 Udaipur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti -jhalawar somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari gird -guna -chanderi datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1305,
+      "to": 1309,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Malwa: the Paramara king was killed in 1305 and Mandu taken in November; the north-east around Bhilsa held out a little longer. (Imperial Gazetteer vol. 17 Mandu gives 1304)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari malwa bhopal-region -bhilsa nimar -burhanpur gird datia jhansi kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1309,
+      "to": 1311,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Most of Bundelkhand: a 1309 inscription near Damoh names Alauddin as sovereign, where Chandela kings were named before. Malik Kafur's march to Warangal in 1309-10 brought tribute, not land.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner jodhpur nagaur merta didwana dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari malwa bhopal-region -bhilsa nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1311,
+      "to": 1313,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Siwana (1308) and Jalor (1311) taken in Marwar. Kafur's march to the far south in 1311 was a raid and set up no lasting rule. (Imperial Gazetteer vol. 2 p.363)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat broach surat navsari malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1313,
+      "to": 1320,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "annexation",
+      "end_change": "succession",
+      "name": "Delhi Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Devagiri annexed in 1313. It broke away in the troubles after Alauddin's death (1316) and was retaken in 1317 or 1318; the sources differ. (Imperial Gazetteer vol. 2 p.343)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "sewell1900",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1320,
+      "to": 1323,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Ghiyath al-Din Tughluq founds a new dynasty in 1320. (Imperial Gazetteer vol. 2 p.363-364)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1323,
+      "to": 1324,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Warangal falls and the Telugu country is annexed; the army goes on to Madurai. The year is 1321, 1322 or 1323 depending on the source. (Imperial Gazetteer vol. 2 p.364, 382; Haig 1907 p.72)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909",
+        "haig1907",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr"
+    },
+    {
+      "from": 1324,
+      "to": 1326,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Bengal brought under governors named from Delhi, and Tirhut taken on the way back, in 1324. (Imperial Gazetteer vol. 2 p.372)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region chittor bhilwara shahpura hadoti somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1326,
+      "to": 1327,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Hammir Singh wins back Chittor about 1326.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region shorapur telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1327,
+      "to": 1330,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Widest extent. Muhammad bin Tughluq takes Kampili and moves the capital to Daulatabad. The Hoysala capital was sacked, but the Hoysala kingdom was not annexed. (Imperial Gazetteer vol. 2 p.343, 364)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana vengi guntur palnad nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor bellary-region nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1330,
+      "to": 1335,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Local chiefs drive the governors out of coastal Andhra about 1330.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana -bhadrachalam nellore-region kurnool adoni gooty cuddapah siddhavatam bellary-region nadu-naadu cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1335,
+      "to": 1336,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "The governor of Madurai declares himself sultan (1335). The capital goes back to Delhi. (Imperial Gazetteer vol. 2 p.343, 364)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab telangana -bhadrachalam nellore-region kurnool adoni gooty cuddapah siddhavatam bellary-region upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1336,
+      "to": 1338,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Warangal and the Tungabhadra country are lost: the Musunuri chiefs and the founders of Vijayanagara rule there. (Imperial Gazetteer vol. 2 p.382; Sewell ch.2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "sewell1900",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha -dharwar -savanur -gadag -badami north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab -koppal indur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha saran champaran purnea bhagalpur rajmahal varendra -rangpur radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1338,
+      "to": 1347,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Bengal breaks away under rulers at Sonargaon and Lakhnauti. By 1344 little was left in the Deccan \"except Deogiri\" (Firishta, quoted in Imperial Gazetteer vol. 2 p.344).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan berar nagpur wardha bhandara marathwada desh south-maratha -dharwar -savanur -gadag -badami north-konkan -jawhar mahad dabhol gulbarga-region raichur-doab -koppal indur upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1347,
+      "to": 1372,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "The Deccan is lost to the Bahmani sultans. Firuz Shah (1351-88) founds Hisar and Jaunpur; his marches on Bengal, Orissa and Sind did not add land. (Imperial Gazetteer vol. 2 p.364)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana upper-sind sehwan bhatner marwar-region -phalodi -mallani -sirohi dhundhar -jaipur -dausa mewat -karauli ajmer-region jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1372,
+      "to": 1382,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Mewat is left to its own chief in 1372; Ajmer goes to Mewar under Kshetra Singh (1364-82) and Jalor to an Afghan family about 1373.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal dhundhar -jaipur -dausa bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar gird bundelkhand -kalinjar -khajuraho -panna saugor damoh khandesh -baglan bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1382,
+      "to": 1384,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Khandesh goes its own way under Malik Raja (by 1382).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal dhundhar -jaipur -dausa bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1384,
+      "to": 1392,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "The Kaimkhani nawabs at Fatehpur and Jhunjhunu date their own rule from 1384.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal tonk ranthambore bairat bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur malwa bhopal-region nimar -burhanpur gird bundelkhand -kalinjar -khajuraho -panna saugor damoh bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1392,
+      "to": 1394,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "medium",
+      "note": "Four sultans in as many years after Firuz Shah's death in 1388. Dilawar Khan governs Malwa almost as a king from 1392.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali bhinmal tonk ranthambore bairat bharatpur dholpur sambhar jhalawar baran somnath wadhwan dhrangadhra north-gujarat central-gujarat lata -dharampur gird -guna -chanderi bundelkhand -lalitpur -kalinjar -khajuraho -panna saugor damoh bassein thana bombay upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1394,
+      "to": 1395,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "unknown",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "low",
+      "note": "Jaunpur, Gujarat, Gwalior and Lahore break away. Two rival sultans, at Delhi and Firozabad, share what is left. (Imperial Gazetteer vol. 2 p.365-366)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna -sialkot bari -lahore jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner jodhpur nagaur merta didwana pali tonk ranthambore bairat bharatpur sambhar jhalawar baran sheopur bundelkhand -lalitpur -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj cawnpore rohilkhand"
+    },
+    {
+      "from": 1395,
+      "to": 1398,
+      "date_precision": "exact",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "low",
+      "note": "Jaunpur, Gujarat, Gwalior and Lahore break away. Two rival sultans, at Delhi and Firozabad, share what is left. (Imperial Gazetteer vol. 2 p.365-366)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat sind-sagar chaj rechna -sialkot bari -lahore jullundur-region sirhind-region bahawalpur-region haryana -gurgaon upper-sind sehwan bhatner nagaur merta didwana tonk ranthambore bairat bharatpur sambhar jhalawar baran sheopur bundelkhand -lalitpur -kalinjar -khajuraho -panna saugor damoh upper-doab braj kannauj cawnpore rohilkhand"
+    },
+    {
+      "from": 1398,
+      "to": 1414,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "name": "Delhi Sultanate (Tughlaq dynasty)",
+      "confidence": "low",
+      "note": "Timur sacks Delhi in December 1398. The last Tughlaqs and their minister Mallu Iqbal hold only the country around the city. (Imperial Gazetteer vol. 2 p.366-367)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana -gurgaon upper-doab aligarh mathura agra etah moradabad budaun"
+    },
+    {
+      "from": 1414,
+      "to": 1445,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Sayyid dynasty)",
+      "confidence": "medium",
+      "note": "Khizr Khan, governor of Multan, takes Delhi in May 1414 and joins it to the Punjab. Etawah, Katehr (Rohilkhand), Bayana and Mewat paid only when an army came. (Imperial Gazetteer vol. 2 p.367)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "derajat bhakkar muzaffargarh shahpur rechna -sialkot bari jullundur-region sirhind-region bahawalpur-region -derawar haryana -gurgaon upper-sind bharatpur upper-doab braj moradabad rampur bareilly budaun"
+    },
+    {
+      "from": 1445,
+      "to": 1451,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "succession",
+      "name": "Delhi Sultanate (Sayyid dynasty)",
+      "confidence": "medium",
+      "note": "Multan is lost. The Punjab is in the hands of Bahlul Lodi, who still calls himself the sultan's governor. (Imperial Gazetteer vol. 2 p.367, 370)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana -gurgaon bharatpur upper-doab braj moradabad rampur bareilly budaun"
+    },
+    {
+      "from": 1451,
+      "to": 1479,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Lodi dynasty)",
+      "confidence": "medium",
+      "note": "Bahlul Lodi takes Delhi in 1451. Etawah, Koil, Bayana and Kannauj change sides several times in his long war with Jaunpur. (Imperial Gazetteer vol. 2 p.367, 374)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur upper-doab braj rohilkhand -shahjahanpur -pilibhit"
+    },
+    {
+      "from": 1479,
+      "to": 1495,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Lodi dynasty)",
+      "confidence": "medium",
+      "note": "Jaunpur conquered; sources date it between 1476 and 1488. At Bahlul's death in 1489 his kingdom ran \"from Delhi to Benares\". (Imperial Gazetteer vol. 2 p.367, 375)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur kalpi mahoba banda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    },
+    {
+      "from": 1495,
+      "to": 1504,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Lodi dynasty)",
+      "confidence": "medium",
+      "note": "Sikandar Lodi drives the last Jaunpur sultan out of Bihar and agrees a border with Bengal. (Imperial Gazetteer vol. 2 p.367)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur kalpi mahoba banda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1504,
+      "to": 1508,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Lodi dynasty)",
+      "confidence": "medium",
+      "note": "Dholpur taken from Gwalior, and Agra made the main seat (about 1506). (Imperial Gazetteer vol. 2 p.367)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1508,
+      "to": 1518,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Lodi dynasty)",
+      "confidence": "medium",
+      "note": "Narwar taken from the Tomaras of Gwalior in 1508.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1518,
+      "to": 1523,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "name": "Delhi Sultanate (Lodi dynasty)",
+      "confidence": "medium",
+      "note": "Ibrahim Lodi takes Gwalior about 1518. In the same years he lost battles to Rana Sanga of Mewar at Khatoli and Dholpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1523,
+      "to": 1526,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Delhi Sultanate (Lodi dynasty)",
+      "confidence": "medium",
+      "note": "Bihar breaks away under the Lohani governors. The nobles of the Punjab invite Babur, who meets Ibrahim at Panipat in April 1526.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sind-sagar -bhakkar -muzaffargarh chaj rechna -jhang bari -mailsi -multan jullundur-region sirhind-region haryana bharatpur dholpur gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra"
+    }
+  ]
+}

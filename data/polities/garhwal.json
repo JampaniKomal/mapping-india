@@ -1,0 +1,164 @@
+{
+  "id": "garhwal",
+  "name": "Garhwal Kingdom",
+  "short_name": "Garhwal",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Garhwal_kingdom",
+  "wikidata": "Q1381495",
+  "summary": "Hill kingdom at the sources of the Ganga.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1655,
+      "to": 1740,
+      "note": "Sent tribute after campaigns by Shah Jahan's army.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "Restored by the British in 1815.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Devalgarh, then Srinagar",
+      "coordinates": [78.8, 30.22],
+      "from": 1358,
+      "to": 1804
+    },
+    {
+      "name": "Tehri",
+      "coordinates": [78.48, 30.38],
+      "from": 1815,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1200,
+      "to": 1358,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "name": "Small states of Garhwal",
+      "confidence": "low",
+      "note": "By tradition many small chiefs, each with a fort, and not yet one kingdom; the word Garhwal means \"land of forts\".",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhwal"
+    },
+    {
+      "from": 1358,
+      "to": 1622,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Ajay Pal is said to have united the chiefs in 1358; the date comes from the family roll. The Panwar kings had joined the 52 small hill forts of Garhwal into one kingdom.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhwal"
+    },
+    {
+      "from": 1622,
+      "to": 1757,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Dun valley is drawn with Garhwal from the reign of Mahipat Shah, who became king in 1622; the true date is not known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dehra-dun garhwal"
+    },
+    {
+      "from": 1757,
+      "to": 1770,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Dehra Dun is lost to Najib-ud-Daula of Saharanpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhwal"
+    },
+    {
+      "from": 1770,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Dehra Dun regained after Najib-ud-Daula's death. The Gurkhas overrun the kingdom in 1803-04. (Imperial Gazetteer vol. 12 on Garhwal)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dehra-dun garhwal"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British give the western half back to the king, who builds a new capital at Tehri, and keep the eastern half and Dehra Dun. Area in 1909: 4,180 square miles (Imperial Gazetteer vol. 4 p.99).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tehri uttarkashi"
+    }
+  ]
+}

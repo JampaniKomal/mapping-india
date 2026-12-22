@@ -1,0 +1,85 @@
+{
+  "id": "soomra",
+  "name": "Soomra Kingdom of Sindh",
+  "short_name": "Soomra",
+  "color": "#d2b4de",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soomra_dynasty",
+  "wikidata": "Q3042057",
+  "summary": "Local dynasty of lower Sindh from the 11th to the 14th century.",
+  "overlords": [
+    {
+      "overlord": "ghaznavid",
+      "relation": "vassal",
+      "from": 1026,
+      "to": 1053,
+      "note": "Lower Sindh was subject to Ghazni until the Soomras ended their allegiance in 1053. (Imperial Gazetteer vol. 22, Sind)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "ghurid",
+      "relation": "vassal",
+      "from": 1182,
+      "to": 1206,
+      "note": "A Ghurid army took Debal and the coast in 1182-83. (Imperial Gazetteer vol. 2 p.353)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "qabacha",
+      "relation": "vassal",
+      "from": 1206,
+      "to": 1228,
+      "note": "Qabacha is said to have controlled the coast of Sindh as well as Sehwan and Multan.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "delhi-sultanate",
+      "relation": "vassal",
+      "from": 1228,
+      "to": 1236,
+      "note": "The Soomra ruler submitted to Iltutmish when Uch and Multan fell.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1026,
+      "to": 1206,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Soomra chiefs in lower Sindh, first under Ghazni, on their own from about 1053. Written sources for them are few. (Imperial Gazetteer vol. 22, Sind)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-sind"
+    },
+    {
+      "from": 1206,
+      "to": 1351,
+      "date_precision": "circa",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "The delta and the lower Indus. Sehwan was held by the rulers of Multan and later by Delhi. Chiefs of the Indus delta; their capital, Muhammad Tur, has not been located for certain. The upper country was under Delhi. (Imperial Gazetteer vol. 2 p.370)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "lower-sind -sehwan"
+    }
+  ]
+}

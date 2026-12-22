@@ -1,0 +1,70 @@
+{
+  "id": "kongu-chera",
+  "name": "Kongu Cheras",
+  "short_name": "Kongu Chera",
+  "color": "#8a7540",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kongu_Chera_dynasty",
+  "wikidata": "Q85846337",
+  "summary": "Chera line of the Kongu uplands around Karur.",
+  "overlords": [
+    {
+      "overlord": "pandya",
+      "relation": "vassal",
+      "from": 730,
+      "to": 897,
+      "note": "Under Pandya overlords for much of the 8th and 9th centuries.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vanchi (Karur)",
+      "coordinates": [78.08, 10.96],
+      "from": 590,
+      "to": 897
+    },
+    {
+      "name": "Vanchi (Karur)",
+      "coordinates": [78.08, 10.96],
+      "from": 949,
+      "to": 993
+    }
+  ],
+  "territories": [
+    {
+      "from": 590,
+      "to": 897,
+      "date_precision": {
+        "from": "century",
+        "to": "circa"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Known from inscriptions in the Karur and Erode country. How they were related to the Cheras of the coast is not clear.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kongu -dharmapuri -krishnagiri -nilgiri"
+    },
+    {
+      "from": 949,
+      "to": 993,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Local rule again while the Cholas are weak.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kongu -dharmapuri -krishnagiri -nilgiri"
+    }
+  ]
+}

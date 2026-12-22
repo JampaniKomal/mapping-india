@@ -11,6 +11,7 @@
 // shares the right preview. Preview tags need the site's public address: `homepage` in package.json.
 // Pictures come from the built site in Chrome (scripts/lib/browser.mjs), with the panels hidden.
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
+import { availableParallelism } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { startServer } from "./serve.mjs";
@@ -125,10 +126,13 @@ export async function webp(p, png, quality) {
 }
 
 // WebP quality of the posters. With the bold relief (21 Dec 2026) the biggest was 109 KB at 0.7, which
-// broke the 250 KB app budget; at 0.55 it is 94 KB. A poster shows only until the map has drawn.
-const POSTER_QUALITY = 0.55;
+// broke the 250 KB app budget; at 0.55 it was 94 KB. With the whole timeline (22 Dec) the fullest map was 105 KB, so
+// 0.42 now. A poster shows only until the map has drawn.
+const POSTER_QUALITY = 0.42;
 
+// The panels away, and no fades: a picture can be taken as soon as the map is idle.
 const HIDE = `#app > :not(.map), .poster, .maplibregl-control-container { display: none !important; }
+.lbl { transition: none !important; }
 #share-card { position: fixed; left: 28px; bottom: 28px; padding: 18px 26px 20px; border-radius: 14px;
   background: rgba(248, 243, 232, 0.94); box-shadow: 0 6px 24px rgba(42, 32, 23, 0.2); color: #2b2118; }
 #share-card .t { font: 600 22px/1.1 var(--serif); }
@@ -146,14 +150,14 @@ export async function open(browser, base, viewport, year, view) {
 
 export async function setYear(p, year) {
   await p.evaluate((y) => window.atlas.setYear(y, false), year);
-  await p.waitForTimeout(400); // the labels' fade
   await idle(p);
+  await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r())))); // the labels
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const atlasFile = join(site, "data", "atlas", "borders.json");
   if (!existsSync(join(site, "index.html")) || !existsSync(atlasFile)) {
-    console.error("Build first: `npm run build -- --staging` and `npm run build:web`.");
+    console.error("Build first: `npm run build` and `npm run build:web`.");
     process.exit(1);
   }
   const { borders } = JSON.parse(readFileSync(atlasFile, "utf8"));
@@ -177,21 +181,25 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const server = await startServer(site, 0);
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = await launchChrome();
-  let bytes = 0;
+  let bytes = 0, done = 0;
   const posters = new Set();
-  try {
+  // Several pairs of pages (wide and tall) share the work: each takes the next decade that is waiting.
+  const lanes = Math.min(3, Math.ceil(availableParallelism() / 4) + 1);
+  const queue = [...list];
+  const lane = async () => {
     const [wide, tall] = await Promise.all([open(browser, base, WIDE, first), open(browser, base, TALL, first)]);
-    for (const d of list) {
+    for (let d = queue.shift(); d !== undefined; d = queue.shift()) {
       const year = Math.max(d, first);
-      await Promise.all([setYear(wide, year), setYear(tall, year)]);
+      await setYear(wide, year);
       const { names, poster } = await wide.evaluate(() => {
         const { now, data, debug } = window.atlas;
-        return { names: now().borders.map((b) => data.states[b.state].name), poster: `m${debug().stage}` };
+        return { names: now().borders.map((b) => b.name || data.states[b.state].name), poster: `m${debug().stage}` };
       });
       const description = describe(d, first, names);
       const files = { [`${d}.jpg`]: await picture(wide, { year: `${year} CE`, line: "Who held which land in South Asia" }) };
       if (!posters.has(poster)) {
         posters.add(poster);
+        await setYear(tall, year);
         files[`${poster}-wide.webp`] = await webp(wide, await picture(wide), POSTER_QUALITY);
         files[`${poster}-tall.webp`] = await webp(tall, await picture(tall), POSTER_QUALITY);
       }
@@ -204,8 +212,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
         mkdirSync(join(site, String(d)), { recursive: true });
         writeFileSync(join(site, String(d), "index.html"), html);
       } else writeFileSync(join(site, "index.html"), html);
-      if (process.stdout.isTTY) process.stdout.write(`\r${d}s: ${list.indexOf(d) + 1}/${list.length}`);
+      if (process.stdout.isTTY) process.stdout.write(`\r${++done}/${list.length} decades`);
     }
+  };
+  try {
+    await Promise.all(Array.from({ length: lanes }, lane));
   } finally {
     await browser.close();
     server.close();

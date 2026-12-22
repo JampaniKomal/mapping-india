@@ -1,0 +1,242 @@
+{
+  "id": "gurjara-pratihara",
+  "name": "Gurjara-Pratihara Dynasty",
+  "short_name": "Gurjara-Pratihara",
+  "color": "#b5402f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pratihara_dynasty",
+  "wikidata": "Q5324",
+  "summary": "Dynasty that ruled much of north India from Kannauj in the 9th and 10th centuries.",
+  "capitals": [
+    {
+      "name": "Bhinmal",
+      "coordinates": [72.27, 25],
+      "from": 730,
+      "to": 816
+    },
+    {
+      "name": "Ujjain",
+      "coordinates": [75.78, 23.18],
+      "from": 730,
+      "to": 800
+    },
+    {
+      "name": "Kannauj",
+      "coordinates": [79.92, 27.05],
+      "from": 816,
+      "to": 1019
+    }
+  ],
+  "territories": [
+    {
+      "from": 730,
+      "to": 775,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nagabhata I turns back an Arab army. One history seats him at Bhinmal, another at Ujjain, so both are drawn. (Oxford History 1923 p.182; Schwartzberg 1978 p.188)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor bhinmal mallani godwar sirohi palanpur ujjain indore dewas dhar ratlam jaora shajapur"
+    },
+    {
+      "from": 775,
+      "to": 800,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Vatsaraja rules Marwar and Malwa and wins battles in the Ganges plain, until the Rashtrakuta Dhruva defeats him about 786. (Schwartzberg 1978 p.188)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar bhilwara shahpura hadoti palanpur malwa"
+    },
+    {
+      "from": 800,
+      "to": 816,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Govinda III of the Deccan defeats Nagabhata II and takes Malwa. (Schwartzberg 1978 p.188; Smith 1914 p.429)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "schwartzberg1978",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar bhilwara shahpura hadoti palanpur"
+    },
+    {
+      "from": 816,
+      "to": 836,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nagabhata II takes Kannauj about 816 and makes it the capital. (Oxford History 1923 p.182; Smith 1914 p.378)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "smith1914",
+        "schwartzberg1978",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar mewat bhilwara shahpura hadoti palanpur malwa gird upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 836,
+      "to": 865,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "First half of the reign of Mihira Bhoja, called master of the land from Gwalior to the Himalayas. (Oxford History 1923 p.183; Imperial Gazetteer vol. 2 p.310)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar mewat bhilwara shahpura partabgarh hadoti palanpur idar malwa bhopal-region gird bundelkhand -mahoba -khajuraho -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 865,
+      "to": 885,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Bhoja's empire from the Sutlej and the dry bed of the Hakra to the lower Narmada. (Oxford History 1923 p.183; Smith 1914 p.379; Imperial Gazetteer vol. 2 p.310)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar mewat bhilwara shahpura partabgarh hadoti somnath amreli bhavnagar palitana wadhwan dhrangadhra diu palanpur idar malwa bhopal-region gird bundelkhand -mahoba -khajuraho -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 885,
+      "to": 925,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Mahendrapala and Mahipala keep the empire; a vassal at Wadhwan dates by Mahipala in 914. In 916 the Rashtrakutas sack Kannauj but do not stay. (Oxford History 1923 p.183, 189; Smith 1914 p.380)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana -rohtak -gurgaon -delhi bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar mewat bhilwara shahpura partabgarh hadoti somnath amreli bhavnagar palitana wadhwan dhrangadhra diu palanpur idar malwa bhopal-region gird bundelkhand -mahoba -khajuraho -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 925,
+      "to": 950,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "collapse",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Gujarat, Dhar and Kalinjar slip away and the vassals grow strong. (Smith 1914 p.380-381)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana -rohtak -gurgaon -delhi bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar mewat bhilwara shahpura partabgarh hadoti malwa -indore -dhar -jhabua -ali-rajpur bhopal-region gird datia jhansi orchha lalitpur kalpi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 950,
+      "to": 977,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Chandelas, Paramaras, Chahamanas and Guhilas now act as kings of their own. (Smith 1914 p.381; Oxford History 1923 p.189-190)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "oxford1923",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ranthambore bairat dausa mewat gird -bhind saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 977,
+      "to": 988,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gwalior lost to Vajradaman of the Kachchhapaghatas; the Yamuna is the Chandela border. (Smith 1914 p.381)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ranthambore bairat dausa mewat saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 988,
+      "to": 1019,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Rajyapala's shrunken kingdom, from Benares to eastern Rajasthan. Mahmud of Ghazni took Kannauj in January 1019. (Imperial Gazetteer vol. 2 p.313; Smith 1914 p.383)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bairat dausa alwar saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand awadh basti azamgarh jaunpur benares"
+    },
+    {
+      "from": 1019,
+      "to": 1041,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "The court moved to Bari, beyond the Ganga. Trilochanapala made a grant near Allahabad in 1027; Yashahpala, the last known king, appears in 1036. (Smith 1914 p.383-384)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "farrukhabad kannauj-region awadh basti azamgarh jaunpur"
+    }
+  ]
+}

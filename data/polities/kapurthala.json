@@ -1,0 +1,69 @@
+{
+  "id": "kapurthala",
+  "name": "Kapurthala State",
+  "short_name": "Kapurthala",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kapurthala_State",
+  "wikidata": "Q1728782",
+  "summary": "State of the Ahluwalia family in the Jullundur Doab.",
+  "overlords": [
+    {
+      "overlord": "sikh-empire",
+      "relation": "vassal",
+      "from": 1802,
+      "to": 1846,
+      "note": "Fateh Singh Ahluwalia was Ranjit Singh's junior ally",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1846,
+      "to": 1858,
+      "note": "Under the British after the First Sikh War.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kapurthala",
+      "coordinates": [75.38, 31.38],
+      "from": 1777,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1777,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "Jassa Singh Ahluwalia, a leader of the Sikh misls, took the town between 1774 and 1779. Area in 1909: 630 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kapurthala"
+    }
+  ]
+}

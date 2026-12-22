@@ -1,0 +1,68 @@
+{
+  "id": "chhatarpur",
+  "name": "Chhatarpur State",
+  "short_name": "Chhatarpur",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chhatarpur_State",
+  "wikidata": "Q1071493",
+  "summary": "State founded by Sone Shah Ponwar, a general of Panna.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1790,
+      "to": 1804,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1806,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chhatarpur",
+      "coordinates": [79.59, 24.92],
+      "from": 1785,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1785,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "He takes the west of Panna for himself during a civil war. Area in 1909: 1,115 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "khajuraho"
+    }
+  ]
+}

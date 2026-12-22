@@ -1,0 +1,91 @@
+{
+  "id": "bhopal",
+  "name": "Bhopal State",
+  "short_name": "Bhopal",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhopal_State",
+  "wikidata": "Q855044",
+  "summary": "State founded by an Afghan soldier; ruled by four women in a row from 1819 to 1926.",
+  "overlords": [
+    {
+      "overlord": "hyderabad",
+      "relation": "vassal",
+      "from": 1723,
+      "to": 1737,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1737,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bhopal",
+      "coordinates": [77.41, 23.26],
+      "from": 1723,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1723,
+      "to": 1809,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Dost Mohammad Khan, a soldier of fortune in Mughal service, builds a state between 1709 and 1723 and makes Bhopal his seat.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhopal sehore raisen hoshangabad"
+    },
+    {
+      "from": 1809,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "Hoshangabad is lost to the Marathas of Nagpur after a three months' siege. (Imperial Gazetteer vol. 13 on Hoshangabad) Area in 1909: 6,859 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bhopal sehore raisen"
+    }
+  ]
+}

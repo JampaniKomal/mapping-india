@@ -1,0 +1,66 @@
+{
+  "id": "palpa",
+  "name": "Palpa and the Chaubisi states",
+  "short_name": "Palpa",
+  "color": "#c8741d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Palpa",
+  "wikidata": "Q97693171",
+  "summary": "Hill kingdoms of the Gandaki basin, with Palpa the strongest.",
+  "capitals": [
+    {
+      "name": "Tansen",
+      "coordinates": [83.55, 27.87],
+      "from": 1500,
+      "to": 1804
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1553,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The first ruler with firm dates is Mukunda Sen (1518-53), who led the hill states of the Gandaki country and raided the Kathmandu valley in 1524. Those smaller states are drawn with it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palpa parbat pyuthan dang lumbini"
+    },
+    {
+      "from": 1553,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "After Mukunda Sen the country broke into about two dozen small states, drawn as one. Kaski was among them. Palpa, Kaski, Parbat, Pyuthan and others, each a few valleys wide, drawn together.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kaski palpa parbat pyuthan dang lumbini"
+    },
+    {
+      "from": 1786,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The other kingdoms are annexed by Nepal; Palpa stays its ally for some years, then is absorbed.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palpa lumbini"
+    }
+  ]
+}

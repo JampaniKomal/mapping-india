@@ -1,18 +1,42 @@
 {
+  "aitchison1909": {
+    "citation": "Aitchison, C. U. A Collection of Treaties, Engagements and Sanads relating to India and Neighbouring Countries. 4th ed. Calcutta: Superintendent of Government Printing, 1909 (public domain). Volume numbers in a border's note.",
+    "url": null
+  },
+  "haig1907": {
+    "citation": "Haig, T. W. Historic Landmarks of the Deccan. Allahabad: Pioneer Press, 1907 (public domain).",
+    "url": "https://en.wikisource.org/wiki/Historic_Landmarks_of_the_Deccan"
+  },
+  "igi1909": {
+    "citation": "Imperial Gazetteer of India, new edition. Oxford: Clarendon Press, 1907–1909 (public domain). Volume 2 for history, and the articles on each state. Volume and page numbers in a border's note.",
+    "url": "https://dsal.uchicago.edu/reference/gazetteer/"
+  },
+  "igihyd1909": {
+    "citation": "Imperial Gazetteer of India, Provincial Series: Hyderabad State. Calcutta: Superintendent of Government Printing, 1909 (public domain). Page numbers in a border's note.",
+    "url": "https://archive.org/details/hyderabadstate00hydeuoft"
+  },
+  "oxford1923": {
+    "citation": "Smith, Vincent A. The Oxford History of India, from the Earliest Times to the End of 1911. 2nd ed. Oxford: Clarendon Press, 1923 (public domain). Page numbers in a border's note.",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Asia/India/_Texts/OXFHOI/home.html"
+  },
   "schwartzberg1978": {
     "citation": "Schwartzberg, Joseph E. (ed.). A Historical Atlas of South Asia. University of Chicago Press, 1978 (2nd impr. 1992).",
     "url": "https://dsal.uchicago.edu/reference/schwartzberg/"
   },
-  "singh2008": {
-    "citation": "Singh, Upinder. A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century. Pearson Longman, 2008.",
-    "url": null
+  "sewell1900": {
+    "citation": "Sewell, Robert. A Forgotten Empire (Vijayanagar): A Contribution to the History of India. London: Swan Sonnenschein, 1900 (public domain). Page numbers in a border's note.",
+    "url": "https://www.gutenberg.org/ebooks/3310"
   },
   "smith1914": {
     "citation": "Smith, Vincent A. The Early History of India, from 600 B.C. to the Muhammadan Conquest. 3rd ed. Oxford: Clarendon Press, 1914 (public domain). Page numbers in a border's note.",
     "url": "https://archive.org/details/earlyhistoryofin00smit"
   },
+  "tod1829": {
+    "citation": "Tod, James. Annals and Antiquities of Rajasthan. 1829-1832; edited by William Crooke, 1920 (public domain). Chapters of the Annals of Mewar in a border's note.",
+    "url": "https://www.ibiblio.org/britishraj/Tod1/index.html"
+  },
   "wikipedia": {
-    "citation": "English Wikipedia, the state's own article (linked from its panel), for facts and dates only; read December 2026. The modern view where it differs from Smith 1914; both are given in the note.",
+    "citation": "English Wikipedia, the state's own article, for facts and dates only; read December 2026.",
     "url": null
   }
 }

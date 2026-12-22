@@ -1,0 +1,48 @@
+{
+  "id": "kalpi",
+  "name": "Kalpi",
+  "short_name": "Kalpi",
+  "color": "#795548",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalpi",
+  "wikidata": "Q2281643",
+  "summary": "Small state on the Yamuna between Delhi, Jaunpur and Malwa.",
+  "overlords": [
+    {
+      "overlord": "malwa-sultanate",
+      "relation": "vassal",
+      "from": 1432,
+      "to": 1469,
+      "note": "Taken by Hoshang in 1432 and left to a kinsman; still tributary under Mahmud Khalji. (Imperial Gazetteer vol. 2 p.379-380)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kalpi",
+      "coordinates": [79.74, 26.12],
+      "from": 1398,
+      "to": 1479
+    }
+  ],
+  "territories": [
+    {
+      "from": 1398,
+      "to": 1479,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Fought over by Jaunpur and Malwa, and held between them by its own khans until Bahlul Lodi took it. (Imperial Gazetteer vol. 2 p.374, 379)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalpi mahoba"
+    }
+  ]
+}

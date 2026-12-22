@@ -1,0 +1,47 @@
+{
+  "id": "kabul-mirza-hakim",
+  "name": "Kabul under Mirza Hakim",
+  "short_name": "Kabul (Mirza Hakim)",
+  "color": "#d98880",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mirza_Muhammad_Hakim",
+  "wikidata": "Q6874895",
+  "summary": "Kabul under Akbar's half-brother Mirza Muhammad Hakim, 1556-1585.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1556,
+      "to": 1585,
+      "note": "Under Akbar in name; he marched into the Punjab in 1566 and 1581.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kabul",
+      "coordinates": [69.17, 34.53],
+      "from": 1556,
+      "to": 1585
+    }
+  ],
+  "territories": [
+    {
+      "from": 1556,
+      "to": 1585,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Mirza Hakim, still a child, held Kabul, Ghazni and Peshawar from 1556. Drawn apart because he often acted on his own. (Imperial Gazetteer vol. 2 p.398 counts Kabul as Akbar's from 1566)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar zabulistan gandhara -attock bannu-region"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "deva-bengal",
+  "name": "Deva Dynasty of Bengal",
+  "short_name": "Deva",
+  "color": "#aeb6bf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Deva_dynasty",
+  "wikidata": "Q4156330",
+  "summary": "Kings of Samatata, east of the Meghna, in the 13th century.",
+  "capitals": [
+    {
+      "name": "Vikramapura",
+      "coordinates": [90.5, 23.55],
+      "from": 1255,
+      "to": 1287
+    }
+  ],
+  "territories": [
+    {
+      "from": 1204,
+      "to": 1231,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The first Devas around present-day Comilla, as Sena power shrinks.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "samatata"
+    },
+    {
+      "from": 1231,
+      "to": 1255,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Damodaradeva, whose copper plates of 1231-43 come from Comilla and Chittagong.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "samatata chittagong"
+    },
+    {
+      "from": 1255,
+      "to": 1287,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Dasharathadeva moves to Vikramapura. He is probably the \"Danuj Rai\" who met Balban in 1281.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "faridpur bakarganj dacca samatata chittagong"
+    },
+    {
+      "from": 1287,
+      "to": 1303,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Dhaka side goes to the sultans of Lakhnauti step by step. Kings known from a few copper plates. They vanish from the record as the sultans of Lakhnauti reach the east.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bakarganj samatata"
+    }
+  ]
+}

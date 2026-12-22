@@ -10,8 +10,8 @@ const sources = { s1: { citation: "Some atlas" } };
 const regions = miniRegions();
 const run = (polities, events = []) => validate({ polities, sources, events, regions });
 
-test("the repo's own data passes, drafts included", () => {
-  const data = loadData(root, { staging: true });
+test("the repo's own data passes", () => {
+  const data = loadData(root);
   assert.ok(data.polities.length > 0, "no data found");
   assert.deepEqual(validate(data).errors, []);
 });
@@ -102,6 +102,9 @@ test("short_name is required and short", () => {
   const { errors, warnings } = run([polity({ short_name: "A Very Long State Name Here" })]);
   assert.deepEqual(errors, []);
   assert.match(warnings.join(), /short_name" is 27 characters/);
+  // a border can have a map label of its own
+  assert.match(run([polity({}, { short_name: "" })]).errors.join(), /"short_name" \(optional map label/);
+  assert.match(run([polity({}, { short_name: "A Very Long State Name Here" })]).warnings.join(), /territory 0 .*"short_name" is 27 characters/);
 });
 
 test("wikidata must be a Q id; missing is only a warning", () => {
@@ -119,7 +122,7 @@ test("summary over 160 characters gives a warning", () => {
 test("date_precision, begin_change, end_change and method", () => {
   const ok = (t) => assert.deepEqual(run([polity({}, t)]).errors, []);
   const bad = (t, re) => assert.match(run([polity({}, t)]).errors.join(), re);
-  ok({ date_precision: "circa", begin_change: "conquest", end_change: "era-edge", method: "drawn from located places" });
+  ok({ date_precision: "circa", begin_change: "conquest", end_change: "unknown", method: "drawn from located places" });
   ok({ date_precision: { from: "exact", to: "century" } });
   ok({ date_precision: { to: "decade" } });
   bad({ date_precision: "about" }, /date_precision/);

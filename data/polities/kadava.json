@@ -1,0 +1,50 @@
+{
+  "id": "kadava",
+  "name": "Kadava Chiefs",
+  "short_name": "Kadava",
+  "color": "#4e8a9e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kadava_dynasty",
+  "wikidata": "Q6345221",
+  "summary": "Tamil chiefs of the South Arcot country who claimed Pallava descent.",
+  "overlords": [
+    {
+      "overlord": "pandya",
+      "relation": "vassal",
+      "from": 1258,
+      "to": 1279,
+      "note": "Submitted to Jatavarman Sundara Pandya.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sendamangalam",
+      "coordinates": [79.35, 11.75],
+      "from": 1231,
+      "to": 1279
+    }
+  ],
+  "territories": [
+    {
+      "from": 1231,
+      "to": 1279,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kopperunjinga I and II. The first imprisoned the Chola king in 1231-32, until a Hoysala army set him free. (Imperial Gazetteer vol. 2 p.342)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tiruvannamalai gingee pondicherry nadu-naadu"
+    }
+  ]
+}

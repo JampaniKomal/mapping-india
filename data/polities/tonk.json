@@ -1,0 +1,69 @@
+{
+  "id": "tonk",
+  "name": "Tonk State",
+  "short_name": "Tonk",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tonk_State",
+  "wikidata": "Q914031",
+  "summary": "State of Amir Khan, a Pashtun general of Holkar, in several separate pieces.",
+  "overlords": [
+    {
+      "overlord": "indore",
+      "relation": "vassal",
+      "from": 1806,
+      "to": 1817,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1817,
+      "to": 1858,
+      "note": "Treaty of November 1817. (Imperial Gazetteer vol. 23 on Tonk)",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Tonk",
+      "coordinates": [75.79, 26.17],
+      "from": 1806,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1806,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "Holkar gives Sironj, then Tonk, to Amir Khan, leader of the largest Pindari and Pathan army of the day. The state lies in several pieces; the largest are drawn. Area in 1909: 2,553 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tonk sironj"
+    }
+  ]
+}

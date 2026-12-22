@@ -1,0 +1,97 @@
+{
+  "id": "timurid",
+  "name": "Timurid Empire",
+  "short_name": "Timurid",
+  "color": "#93461f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Timurid_Empire",
+  "wikidata": "Q484195",
+  "summary": "Empire of Timur and his descendants; only its provinces next to India are drawn.",
+  "capitals": [
+    {
+      "name": "Herat",
+      "coordinates": [62.2, 34.34],
+      "from": 1405,
+      "to": 1507
+    }
+  ],
+  "territories": [
+    {
+      "from": 1381,
+      "to": 1383,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Timur takes Herat in 1381. The heart of his empire, around Samarkand, lies outside this map.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "herat-region"
+    },
+    {
+      "from": 1383,
+      "to": 1469,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Kandahar taken in 1383. Timur's grandson Pir Muhammad governed Kabul, Ghazni and Kandahar; the hold on the valleys down to the Indus was loose.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region gandhara bannu-region"
+    },
+    {
+      "from": 1469,
+      "to": 1479,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "name": "Timurid princes (Herat and Kabul)",
+      "confidence": "medium",
+      "note": "After Abu Sa'id's death two branches rule separately: Husayn Bayqara at Herat and Ulugh Beg II at Kabul and Ghazni. The Peshawar valley is left to Pashtun tribes.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region herat-region"
+    },
+    {
+      "from": 1479,
+      "to": 1502,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Timurid princes (Herat and Kabul)",
+      "confidence": "medium",
+      "note": "Kandahar passes to the Arghun governor, who soon acts on his own.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region zabulistan herat-region"
+    },
+    {
+      "from": 1502,
+      "to": 1507,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Timurid princes (Herat)",
+      "confidence": "medium",
+      "note": "Kabul is lost after Ulugh Beg II's death (1502), and the Uzbeks take Herat in 1507.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "herat-region"
+    }
+  ]
+}

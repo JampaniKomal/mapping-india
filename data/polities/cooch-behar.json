@@ -1,0 +1,133 @@
+{
+  "id": "cooch-behar",
+  "name": "Cooch Behar State",
+  "short_name": "Cooch Behar",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cooch_Behar_State",
+  "wikidata": "Q509572",
+  "summary": "Western branch of the Koch kingdom, from the division of 1581.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1609,
+      "to": 1657,
+      "note": "King Lakshmi Narayan accepted Mughal overlordship.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1664,
+      "to": 1707,
+      "note": "By the peace of 1664.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1711,
+      "to": 1757,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "bhutan",
+      "relation": "vassal",
+      "from": 1765,
+      "to": 1773,
+      "note": "Bhutan chose its kings",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1773,
+      "to": 1858,
+      "note": "Treaty of April 1773. (Aitchison vol. 1)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Cooch Behar",
+      "coordinates": [89.45, 26.32],
+      "from": 1581,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1581,
+      "to": 1680,
+      "date_precision": {
+        "from": "exact",
+        "to": "decade"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nara Narayan's lands were divided at the Sankosh river in 1581. Mir Jumla annexed Cooch Behar in 1661, but its king was back by 1664.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cooch-behar jalpaiguri western-duars"
+    },
+    {
+      "from": 1680,
+      "to": 1773,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Bhutan took over the western Duars at the foot of the hills in the late 1600s. The date is not certain. Squeezed between the Mughals, who took its southern districts by 1711, and Bhutan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909"
+      ],
+      "status": "draft",
+      "regions": "cooch-behar jalpaiguri"
+    },
+    {
+      "from": 1773,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The raja asks the Company for help against Bhutan and accepts its protection; Jalpaiguri becomes British (Aitchison vol. 1). Area in 1909: 1,307 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "cooch-behar"
+    }
+  ]
+}

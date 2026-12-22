@@ -1,0 +1,69 @@
+{
+  "id": "dewas",
+  "name": "Dewas States",
+  "short_name": "Dewas",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dewas_State",
+  "wikidata": "Q1207105",
+  "summary": "Maratha state in Malwa ruled by two branches of the Pawar family side by side.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1818,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 12 December 1818.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dewas",
+      "coordinates": [76.05, 22.96],
+      "from": 1761,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Granted to two brothers in 1728; drawn on its own from the battle of Panipat. One of the smaller states; its land is approximate. Two branches of one family ruled side by side.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dewas"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "raigarh",
+  "name": "Raigarh State",
+  "short_name": "Raigarh",
+  "color": "#a97c43",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raigarh_State",
+  "wikidata": "Q932393",
+  "summary": "Gond state north-west of Sambalpur.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Raigarh",
+      "coordinates": [83.4, 21.9],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "One of the old \"eighteen forts\"; under the British after the last Maratha war. Area in 1909: 1,486 square miles (Imperial Gazetteer vol. 4 p.102).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raigarh"
+    }
+  ]
+}

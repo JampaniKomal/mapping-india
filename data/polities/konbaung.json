@@ -1,0 +1,176 @@
+{
+  "id": "konbaung",
+  "name": "Burma (Konbaung dynasty)",
+  "short_name": "Burma",
+  "color": "#16a085",
+  "wikipedia": "https://en.wikipedia.org/wiki/Konbaung_dynasty",
+  "wikidata": "Q1062422",
+  "summary": "Last kingdom of Burma, 1752-1885.",
+  "capitals": [
+    {
+      "name": "Shwebo",
+      "coordinates": [95.7, 22.57],
+      "from": 1752,
+      "to": 1765
+    },
+    {
+      "name": "Ava",
+      "coordinates": [95.98, 21.86],
+      "from": 1765,
+      "to": 1783
+    },
+    {
+      "name": "Amarapura",
+      "coordinates": [96.05, 21.9],
+      "from": 1783,
+      "to": 1821
+    },
+    {
+      "name": "Ava",
+      "coordinates": [95.98, 21.86],
+      "from": 1821,
+      "to": 1842
+    },
+    {
+      "name": "Amarapura",
+      "coordinates": [96.05, 21.9],
+      "from": 1842,
+      "to": 1857
+    },
+    {
+      "name": "Mandalay",
+      "coordinates": [96.08, 21.98],
+      "from": 1857,
+      "to": 1886
+    }
+  ],
+  "territories": [
+    {
+      "from": 1752,
+      "to": 1757,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Alaungpaya, a village headman, rises after the fall of the old Burmese kingdom of Ava.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-burma shan -karenni"
+    },
+    {
+      "from": 1757,
+      "to": 1785,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Alaungpaya takes Pegu and unites the Irrawaddy valley.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-burma shan -karenni lower-burma"
+    },
+    {
+      "from": 1785,
+      "to": 1819,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Arakan conquered at the turn of 1784-85; many Arakanese flee into Bengal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "arakan upper-burma shan -karenni lower-burma"
+    },
+    {
+      "from": 1819,
+      "to": 1821,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Manipur is taken. (Aitchison vol. 2)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "manipur-region arakan upper-burma shan -karenni lower-burma"
+    },
+    {
+      "from": 1821,
+      "to": 1825,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Assam, entered in 1817 and 1819, is ruled directly from 1821. (Imperial Gazetteer vol. 6 on Assam)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-assam upper-assam -dibrugarh mikir-hills manipur-region arakan upper-burma shan -karenni lower-burma"
+    },
+    {
+      "from": 1825,
+      "to": 1826,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Driven out of Assam by British troops in the first war with Britain. (Imperial Gazetteer vol. 6 on Assam)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "manipur-region arakan upper-burma shan -karenni lower-burma"
+    },
+    {
+      "from": 1826,
+      "to": 1853,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "By the treaty of Yandabo, 24 February 1826, Burma gives up Assam, Manipur, Arakan and Tenasserim. (Imperial Gazetteer vol. 2 p.498)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-burma shan -karenni lower-burma -tavoy -mergui"
+    },
+    {
+      "from": 1853,
+      "to": 1886,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "Lower Burma is annexed by the British after a second war, in 1852-53. King Mindon builds Mandalay as his new capital in 1857. A war of three weeks in November 1885 ends the kingdom. (Imperial Gazetteer vol. 2 p.521)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "upper-burma -toungoo shan -karenni"
+    }
+  ]
+}

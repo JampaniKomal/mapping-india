@@ -1,0 +1,37 @@
+{
+  "id": "koch-hajo",
+  "name": "Koch Hajo (Kamrup)",
+  "short_name": "Koch Hajo",
+  "color": "#85c1e9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Koch_Hajo",
+  "wikidata": "Q6424763",
+  "summary": "Eastern branch of the Koch kingdom, from the division of 1581.",
+  "capitals": [
+    {
+      "name": "Barnagar",
+      "coordinates": [90.89, 26.49],
+      "from": 1581,
+      "to": 1612
+    }
+  ],
+  "territories": [
+    {
+      "from": 1581,
+      "to": 1612,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raghudev ruled the lands east of the Sankosh. The Mughals beat his son Parikshit in 1612-13 and the Ahoms took the east.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goalpara eastern-duars lower-assam -nowgong"
+    }
+  ]
+}

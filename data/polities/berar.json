@@ -1,0 +1,50 @@
+{
+  "id": "berar",
+  "name": "Berar Sultanate",
+  "short_name": "Berar",
+  "color": "#94b447",
+  "wikipedia": "https://en.wikipedia.org/wiki/Berar_Sultanate",
+  "wikidata": "Q818666",
+  "summary": "Imad Shahi sultanate, one of the five that followed the Bahmani kingdom.",
+  "capitals": [
+    {
+      "name": "Ellichpur",
+      "coordinates": [77.51, 21.26],
+      "from": 1490,
+      "to": 1504
+    },
+    {
+      "name": "Gawilgarh",
+      "coordinates": [77.33, 21.37],
+      "from": 1504,
+      "to": 1526
+    },
+    {
+      "name": "Ellichpur",
+      "coordinates": [77.51, 21.26],
+      "from": 1526,
+      "to": 1574
+    }
+  ],
+  "territories": [
+    {
+      "from": 1490,
+      "to": 1574,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Fathullah Imad-ul-Mulk rules on his own from 1490, or from 1484 by the Imperial Gazetteer. (Imperial Gazetteer vol. 2 p.383, 391) The Imad Shahi sultans held Berar and the country east to Nagpur. Ahmadnagar annexed it in 1574.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha parbhani hingoli"
+    }
+  ]
+}

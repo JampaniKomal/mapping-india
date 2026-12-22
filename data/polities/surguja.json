@@ -1,0 +1,100 @@
+{
+  "id": "surguja",
+  "name": "Surguja State",
+  "short_name": "Surguja",
+  "color": "#bf9a62",
+  "wikipedia": "https://en.wikipedia.org/wiki/Surguja_State",
+  "wikidata": "Q2368545",
+  "summary": "Large forest state between Chota Nagpur and Rewa.",
+  "overlords": [
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1758,
+      "to": 1818,
+      "note": "A Maratha army made it pay in 1758. (Imperial Gazetteer vol. 23 on Surguja)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ambikapur",
+      "coordinates": [83.2, 23.12],
+      "from": 1572,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1572,
+      "to": 1741,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Raksels, driven from Palamau by the Cheros in 1572, are shown at Surguja from then. Their own tradition is much older. With its dependants Jashpur, Korea and later Udaipur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "surguja jashpur korea"
+    },
+    {
+      "from": 1741,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "low",
+      "note": "The country around Dharamjaigarh is held by a branch of the family.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "surguja jashpur korea dharamjaigarh"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Ceded to the British by Nagpur; its former dependants are treated as separate states. (Imperial Gazetteer vol. 23 on Surguja) Area in 1909: 6,055 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "surguja"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "reddi",
+  "name": "Reddi Kingdom of Kondavidu",
+  "short_name": "Reddi",
+  "color": "#7dcea0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reddi_Kingdom",
+  "wikidata": "Q5102103",
+  "summary": "Kingdom of the lower Krishna and the coast south of it.",
+  "capitals": [
+    {
+      "name": "Addanki",
+      "coordinates": [79.97, 15.81],
+      "from": 1324,
+      "to": 1364
+    },
+    {
+      "name": "Kondavidu",
+      "coordinates": [80.26, 16.26],
+      "from": 1364,
+      "to": 1424
+    }
+  ],
+  "territories": [
+    {
+      "from": 1324,
+      "to": 1330,
+      "date_precision": {
+        "from": "circa",
+        "to": "decade"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Prolaya Vema Reddi sets himself up at Addanki about 1325.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ongole"
+    },
+    {
+      "from": 1330,
+      "to": 1364,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Spreads over the lower Krishna and inland to Srisailam.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "masulipatam bezwada guntur-region cumbum"
+    },
+    {
+      "from": 1364,
+      "to": 1386,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The capital is moved to the fort of Kondavidu, in what year is not known, and rule reaches the Godavari.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vengi guntur-region cumbum"
+    },
+    {
+      "from": 1386,
+      "to": 1395,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "The south and west are lost to Vijayanagara.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vengi guntur palnad"
+    },
+    {
+      "from": 1395,
+      "to": 1424,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A younger branch rules at Rajahmundry from 1395. Vijayanagara annexes Kondavidu in 1424; the Imperial Gazetteer has the dynasty there from 1328 to 1482. (Imperial Gazetteer vol. 15 Kondavid)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "masulipatam bezwada guntur palnad"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "palamau",
+  "name": "Cheros of Palamau",
+  "short_name": "Palamau",
+  "color": "#c94f7c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chero_chieftaincy",
+  "wikidata": "Q61995075",
+  "summary": "Chero kingdom of the forested hills between Bihar and the Ranchi plateau.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1642,
+      "to": 1661,
+      "note": "Pratap Rai agreed to pay after a siege.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Palamau",
+      "coordinates": [84.23, 23.89],
+      "from": 1572,
+      "to": 1661
+    }
+  ],
+  "territories": [
+    {
+      "from": 1572,
+      "to": 1661,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Bhagwant Rai drove out the Raksels in 1572 and founded the Chero line. The governor of Bihar took the forts in 1661.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "palamau"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "danish-india",
+  "name": "Danish India",
+  "short_name": "Danish India",
+  "color": "#b5524a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danish_India",
+  "wikidata": "Q912382",
+  "summary": "Danish trading settlements, chiefly Tranquebar.",
+  "capitals": [
+    {
+      "name": "Tranquebar",
+      "coordinates": [79.85, 11.03],
+      "from": 1620,
+      "to": 1845
+    }
+  ],
+  "territories": [
+    {
+      "from": 1620,
+      "to": 1845,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Nayak of Thanjavur let the Danes settle at Tranquebar in 1620. Serampore near Calcutta, from 1755, is too small to draw. Denmark sold both to the Company in 1845. (Imperial Gazetteer vol. 2 p.464)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tranquebar"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "portuguese-india",
+  "name": "Portuguese India",
+  "short_name": "Portuguese India",
+  "color": "#3d7cc9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Portuguese_India",
+  "wikidata": "Q323904",
+  "summary": "Portuguese state in Asia: Goa, ports on the west coast and, for a time, the lowlands of Ceylon.",
+  "capitals": [
+    {
+      "name": "Goa (Old Goa)",
+      "coordinates": [73.91, 15.5],
+      "from": 1510,
+      "to": 1526
+    },
+    {
+      "name": "Goa",
+      "coordinates": [73.91, 15.5],
+      "from": 1530,
+      "to": 1759
+    },
+    {
+      "name": "Panjim",
+      "coordinates": [73.83, 15.5],
+      "from": 1759,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1510,
+      "to": 1535,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Afonso de Albuquerque takes Goa in 1510; it became the capital in 1530. Forts at Cochin (1503), Cannanore (1505) and other ports stood in the land of local kings and are not drawn. (Imperial Gazetteer vol. 2 p.386, 447-448)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goa"
+    },
+    {
+      "from": 1535,
+      "to": 1559,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bahadur Shah of Gujarat ceded Bassein with Bombay in December 1534 and Diu in 1535. (Imperial Gazetteer vol. 2 p.449)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "diu bassein bombay goa"
+    },
+    {
+      "from": 1559,
+      "to": 1597,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Daman was taken in 1559. (Imperial Gazetteer vol. 2 p.450)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein bombay goa"
+    },
+    {
+      "from": 1597,
+      "to": 1619,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The kingdom of Kotte passed to Portugal when its last king died. Its lowlands were not firmly held until about 1620.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein bombay goa puttalam maya-rata matara"
+    },
+    {
+      "from": 1619,
+      "to": 1640,
+      "date_precision": "exact",
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jaffna was annexed in 1619. Trincomalee and Batticaloa, fortified in the 1620s, are drawn with Kandy.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein bombay goa jaffna-region puttalam maya-rata matara"
+    },
+    {
+      "from": 1640,
+      "to": 1656,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Dutch took Galle and Negombo in 1640. Hooghly, a Portuguese town in Bengal, had been lost to the Mughals in 1632.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein bombay goa jaffna-region puttalam kurunegala kotte ratnapura"
+    },
+    {
+      "from": 1656,
+      "to": 1658,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Colombo fell to the Dutch in May 1656.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein bombay goa jaffna mannar"
+    },
+    {
+      "from": 1658,
+      "to": 1665,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Mannar and Jaffna, the last Portuguese posts in Ceylon, fell in 1658.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein bombay goa"
+    },
+    {
+      "from": 1665,
+      "to": 1739,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bombay, promised to England in 1661, was handed over in 1665. (Imperial Gazetteer vol. 2 p.459) Goa, Daman, Diu and the \"Province of the North\" around Bassein. (Imperial Gazetteer vol. 2 p.448-451)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein goa"
+    },
+    {
+      "from": 1739,
+      "to": 1783,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Bassein and the northern province are lost to the Marathas. (Imperial Gazetteer vol. 2 p.451)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman goa"
+    },
+    {
+      "from": 1783,
+      "to": 1788,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The Marathas grant Nagar Haveli, inland from Daman, as payment for a captured ship; Dadra is bought in 1785.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman nagar-haveli goa"
+    },
+    {
+      "from": 1788,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "The New Conquests, the hill country around Goa, are complete: taken between 1746 and 1788 from local chiefs. Goa with the New Conquests, Daman with Nagar Haveli, and Diu.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "diu daman nagar-haveli goa goa-new-conquests"
+    }
+  ]
+}

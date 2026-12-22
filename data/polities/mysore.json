@@ -1,0 +1,480 @@
+{
+  "id": "mysore",
+  "name": "Kingdom of Mysore",
+  "short_name": "Mysore",
+  "color": "#e8cc8c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore",
+  "wikidata": "Q266923",
+  "summary": "Kingdom of the Wodeyars in southern Karnataka, a great power under Haidar Ali and Tipu Sultan.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1565,
+      "to": 1612,
+      "note": "The Wodeyars paid the viceroy at Srirangapatna, and stopped by 1612-13.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1687,
+      "to": 1724,
+      "note": "Chikka Devaraja made terms with Aurangzeb after 1687. Sent tribute to the Mughal Deccan.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1799,
+      "to": 1858,
+      "note": "Subsidiary treaty of 1799. (Imperial Gazetteer vol. 2 p.490)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Mysore",
+      "coordinates": [76.65, 12.3],
+      "from": 1565,
+      "to": 1610
+    },
+    {
+      "name": "Srirangapatna",
+      "coordinates": [76.7, 12.41],
+      "from": 1610,
+      "to": 1799
+    },
+    {
+      "name": "Mysore",
+      "coordinates": [76.65, 12.31],
+      "from": 1799,
+      "to": 1948
+    },
+    {
+      "name": "Bangalore",
+      "coordinates": [77.59, 12.97],
+      "from": 1831,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1565,
+      "to": 1610,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Wodeyars were small chiefs around Mysore. Drawn apart from the defeat of Vijayanagara in 1565, though they still paid tribute.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mysore"
+    },
+    {
+      "from": 1610,
+      "to": 1646,
+      "date_precision": {
+        "from": "exact",
+        "to": "decade"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raja Wodeyar took Srirangapatna in 1610 and moved his seat there.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mysore talakad terakanambi"
+    },
+    {
+      "from": 1646,
+      "to": 1673,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Channapatna is shown with Mysore from the end of Vijayanagara. The true date is not clear; its own chiefs are listed until 1669.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gangavadi -bangalore -kolar"
+    },
+    {
+      "from": 1673,
+      "to": 1687,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Dodda Devaraja (1659-73) won Erode and Dharapuram from Madurai. The year is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gangavadi -bangalore -kolar erode coimbatore dharapuram"
+    },
+    {
+      "from": 1687,
+      "to": 1690,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Mughals took Bangalore in July 1687 and passed it to Chikka Devaraja for money.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur gangavadi -kolar erode coimbatore dharapuram"
+    },
+    {
+      "from": 1690,
+      "to": 1736,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. The kingdom built up by Chikka Devaraja Wodeyar, who had died in 1704.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu gangavadi -kolar kongu -karur -nilgiri"
+    },
+    {
+      "from": 1736,
+      "to": 1742,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Karur from the Nayaks of Madurai.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu gangavadi -kolar kongu -nilgiri"
+    },
+    {
+      "from": 1742,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Dindigul is taken from the wreck of the Madurai kingdom; Haidar Ali later commands there.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu gangavadi -kolar kongu -nilgiri dindigul"
+    },
+    {
+      "from": 1761,
+      "to": 1763,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Haidar Ali, the army's commander, takes control of the state and wins Sira; the Wodeyar kings keep the throne only.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur halebidu gangavadi kongu -nilgiri dindigul"
+    },
+    {
+      "from": 1763,
+      "to": 1764,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Haidar Ali conquers Keladi (Bednore) and its ports on the west coast.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur banavasi-region -karwar halebidu chikmagalur gangavadi tuluva kongu -nilgiri dindigul"
+    },
+    {
+      "from": 1764,
+      "to": 1766,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The chief of Sonda is driven out. (Imperial Gazetteer vol. 23 on Sonda)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu -nilgiri dindigul"
+    },
+    {
+      "from": 1766,
+      "to": 1768,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Malabar conquered; it rises again within two years. (Imperial Gazetteer vol. 17 on Malabar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1768,
+      "to": 1774,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "War with the British and the Marathas: the Malabar chiefs are free again for some years. (Imperial Gazetteer vol. 17 on Malabar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul wynad palghat"
+    },
+    {
+      "from": 1774,
+      "to": 1776,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Malabar conquered again. (Imperial Gazetteer vol. 17 on Malabar)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1776,
+      "to": 1778,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gooty, held by the Maratha chief Murari Rao, and Bellary are taken.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gooty penukonda bellary-region sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1778,
+      "to": 1779,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The border reaches the Krishna. (Imperial Gazetteer vol. 6 on Bagalkot)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar gadag badami gooty penukonda bellary-region sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1779,
+      "to": 1780,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Chitradurga and Cuddapah are conquered. (Imperial Gazetteer vol. 10 on Chitaldroog)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1780,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "At its largest. Haidar Ali invades the Carnatic and beats a British force at Pollilur; he dies in 1782 and Tipu Sultan follows him.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1786,
+      "to": 1787,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Gained Savanur (until then a state of its own).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1787,
+      "to": 1790,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Lost Gadag and Badami to the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1790,
+      "to": 1792,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Lost Coorg (now a state of its own).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1792,
+      "to": 1799,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The treaty of Seringapatam: Tipu Sultan gives half his lands to the British, the Nizam and the Marathas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gooty penukonda bellary-region nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu -salem -dharmapuri -krishnagiri wynad"
+    },
+    {
+      "from": 1799,
+      "to": 1831,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Tipu Sultan dies defending Seringapatam. The British put a Wodeyar child on the throne of a smaller kingdom and share the rest with the Nizam. (Imperial Gazetteer vol. 2 p.490)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nolambavadi shimoga bednur halebidu chikmagalur gangavadi"
+    },
+    {
+      "from": 1831,
+      "to": 1881,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "name": "Mysore (under British commissioners)",
+      "confidence": "high",
+      "note": "After a revolt the British take over the government; the raja keeps his title and a British commission runs the state. (Imperial Gazetteer vol. 2 p.519)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nolambavadi shimoga bednur halebidu chikmagalur gangavadi"
+    },
+    {
+      "from": 1881,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Rule handed back to the Wodeyars on 25 March 1881. Area in 1909: 29,444 square miles. (Imperial Gazetteer vol. 2 p.519; vol. 4 p.92)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nolambavadi shimoga bednur halebidu chikmagalur gangavadi"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "polonnaruwa",
+  "name": "Kingdom of Polonnaruwa",
+  "short_name": "Polonnaruwa",
+  "color": "#5b2c6f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Polonnaruwa",
+  "wikidata": "Q3167772",
+  "summary": "Kingdom of Ceylon with its capital at Polonnaruwa.",
+  "capitals": [
+    {
+      "name": "Polonnaruwa",
+      "coordinates": [81, 7.94],
+      "from": 1070,
+      "to": 1236
+    }
+  ],
+  "territories": [
+    {
+      "from": 1029,
+      "to": 1070,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Princes of Rohana",
+      "confidence": "low",
+      "note": "Kassapa and then several short-lived kings hold the south-east against the Cholas. Vijayabahu I rules here from 1055. (Imperial Gazetteer vol. 2 p.340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ruhuna"
+    },
+    {
+      "from": 1070,
+      "to": 1111,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Vijayabahu I takes Polonnaruwa in 1070 and unites the island.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 1111,
+      "to": 1153,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "name": "Divided kingdom of Polonnaruwa",
+      "confidence": "low",
+      "note": "Rival branches of one family rule: kings at Polonnaruwa in the north, princes in the south-west and in Rohana. The map shows them together.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 1153,
+      "to": 1215,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Parakramabahu I and Nissanka Malla rule the whole island. An army is sent to Madurai about 1166. (Imperial Gazetteer vol. 2 p.340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 1215,
+      "to": 1236,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kalinga Magha at Polonnaruwa",
+      "confidence": "medium",
+      "note": "Magha, from Kalinga, lands with soldiers from Kerala and takes the north; Sinhala kings move to the south-west.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rajarata"
+    }
+  ]
+}

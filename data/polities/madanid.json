@@ -1,0 +1,59 @@
+{
+  "id": "madanid",
+  "name": "Ma'danids of Makran",
+  "short_name": "Ma'danid",
+  "color": "#a98467",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ma'danid_dynasty",
+  "wikidata": "Q6720615",
+  "summary": "Local rulers of Makran in the 10th and 11th centuries.",
+  "overlords": [
+    {
+      "overlord": "saffarid",
+      "relation": "tributary",
+      "from": 900,
+      "to": 912,
+      "note": "Made to pay tribute by a Saffarid army in 907-8.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "ghaznavid",
+      "relation": "tributary",
+      "from": 977,
+      "to": 1078,
+      "note": "Accepted the overlordship of Sabuktigin of Ghazni. Accepted the overlordship of Sabuktigin of Ghazni; Sultan Mahmud settled a quarrel between two brothers here.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kech (Turbat)",
+      "coordinates": [63.05, 26],
+      "from": 900,
+      "to": 1078
+    }
+  ],
+  "territories": [
+    {
+      "from": 900,
+      "to": 1078,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The Banu Ma'dan rule from Kech with the title maharaja. In 971 they had to recognise the Buyids of Persia for a time, and later they were bound to Ghazni until about 1078.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "makran"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "bastar",
+  "name": "Bastar",
+  "short_name": "Bastar",
+  "color": "#e2b257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bastar_State",
+  "wikidata": "Q810557",
+  "summary": "Kingdom founded, by tradition, by a brother of the last Kakatiya king.",
+  "overlords": [
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1780,
+      "to": 1853,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1853,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bastar",
+      "coordinates": [81.94, 19.21],
+      "from": 1526,
+      "to": 1707
+    },
+    {
+      "name": "Jagdalpur",
+      "coordinates": [82.03, 19.07],
+      "from": 1707,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1324,
+      "to": 1541,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Annamdev is said to have come here after the fall of Warangal. The Jeypore plateau, which had rulers of its own at Nandapur, is drawn with it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bastar jeypore umerkote"
+    },
+    {
+      "from": 1541,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "treaty",
+      "confidence": "low",
+      "note": "The Jeypore plateau had its own kings at Nandapur. No clear change of limits is known after this. One of the largest and least known states of the time, with Kanker on its northern edge.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bastar"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Kanker is a separate tributary of Nagpur from here. Area in 1909: 13,062 square miles (Imperial Gazetteer vol. 4 p.102).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bastar -kanker"
+    }
+  ]
+}

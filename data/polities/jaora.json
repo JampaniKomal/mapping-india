@@ -1,0 +1,57 @@
+{
+  "id": "jaora",
+  "name": "Jaora State",
+  "short_name": "Jaora",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaora_State",
+  "wikidata": "Q1683106",
+  "summary": "State of a Pashtun officer of Holkar, made in 1818.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of Mandsaur, 1818.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jaora",
+      "coordinates": [75.13, 23.64],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "confidence": "high",
+      "note": "Given to Ghafur Khan, son-in-law of Amir Khan of Tonk, by the treaty of Mandsaur. Area in 1909: 568 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaora"
+    }
+  ]
+}

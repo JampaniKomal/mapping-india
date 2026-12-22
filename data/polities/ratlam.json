@@ -1,0 +1,78 @@
+{
+  "id": "ratlam",
+  "name": "Ratlam State",
+  "short_name": "Ratlam",
+  "color": "#e8cc8c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ratlam_State",
+  "wikidata": "Q1604981",
+  "summary": "Rathor Rajput state in western Malwa.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1732,
+      "to": 1761,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1819,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1819,
+      "to": 1858,
+      "note": "Protection from 5 January 1819.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ratlam",
+      "coordinates": [75.04, 23.33],
+      "from": 1732,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1732,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "It began with a Mughal grant of the 1650s; when the Marathas took Malwa its raja paid them and kept his land. Its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ratlam"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "later-gupta",
+  "name": "Later Guptas of Magadha",
+  "short_name": "Later Gupta",
+  "color": "#b9770e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Later_Gupta_dynasty",
+  "wikidata": "Q28116147",
+  "summary": "A separate line ruling Magadha after the imperial Guptas.",
+  "capitals": [
+    {
+      "name": "Pataliputra",
+      "coordinates": [85.14, 25.61],
+      "from": 550,
+      "to": 606
+    }
+  ],
+  "territories": [
+    {
+      "from": 550,
+      "to": 606,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Magadha and its neighbours. Some kings of the line are placed in Malwa by the sources. (Smith 1914 p.312-313)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gorakhpur azamgarh ghazipur ballia benares magadha tirhut bhagalpur hazaribagh"
+    },
+    {
+      "from": 647,
+      "to": 700,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Adityasena makes himself independent after Harsha's death. His inscription at Aphsad gives the family line. (Smith 1914 p.313; Oxford History 1923 p.184-185)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha bhagalpur dumka"
+    },
+    {
+      "from": 700,
+      "to": 731,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The last known king, Jivitagupta II, was probably the king of Magadha killed by Yashovarman of Kannauj.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha"
+    }
+  ]
+}

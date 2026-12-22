@@ -1,0 +1,132 @@
+{
+  "id": "bikaner",
+  "name": "Kingdom of Bikaner",
+  "short_name": "Bikaner",
+  "color": "#c08a3e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Bikaner",
+  "wikidata": "Q859966",
+  "summary": "Rathor kingdom in the northern desert of Rajputana.",
+  "overlords": [
+    {
+      "overlord": "sur",
+      "relation": "vassal",
+      "from": 1544,
+      "to": 1555,
+      "note": "The family had joined Sher Shah against Marwar.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1570,
+      "to": 1740,
+      "note": "The raja joined Akbar in 1570. (Imperial Gazetteer vol. 2 p.402 notes a new submission in 1661)",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "Treaty of 9 March 1818. (Aitchison vol. 3)",
+      "sources": [
+        "aitchison1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bikaner",
+      "coordinates": [73.31, 28.02],
+      "from": 1488,
+      "to": 1542
+    },
+    {
+      "name": "Bikaner",
+      "coordinates": [73.32, 28.02],
+      "from": 1544,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1465,
+      "to": 1488,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bika, a son of Rao Jodha, leaves Jodhpur in 1465 and wins over the Jat and Bhati chiefs of the desert.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bikaner pugal"
+    },
+    {
+      "from": 1488,
+      "to": 1542,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The city of Bikaner is founded in 1488. The hold on Bhatner in the north came and went. The desert kingdom founded by a branch of the Jodhpur family.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bikaner-region"
+    },
+    {
+      "from": 1542,
+      "to": 1544,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Maldeo of Marwar took Bikaner in 1542. The family held on in the north-west.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhatner pugal"
+    },
+    {
+      "from": 1544,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "The family returned after Sher Shah beat Marwar in 1544. The limits hardly changed after that. Its rajas had served the Mughals; the deserts kept the Marathas away. Area in 1909: 23,311 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bikaner-region"
+    }
+  ]
+}

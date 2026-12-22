@@ -1,0 +1,141 @@
+{
+  "id": "madurai-nayak",
+  "name": "Nayaks of Madurai",
+  "short_name": "Madurai",
+  "color": "#b56576",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty",
+  "wikidata": "Q1530838",
+  "summary": "Dynasty that ruled the far south of the Tamil country from Madurai and Tiruchirappalli.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1529,
+      "to": 1640,
+      "note": "The nayaks of the Tamil country paid the emperors into the 1630s.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1707,
+      "to": 1724,
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.92],
+      "from": 1529,
+      "to": 1616
+    },
+    {
+      "name": "Tiruchirappalli",
+      "coordinates": [78.69, 10.8],
+      "from": 1616,
+      "to": 1634
+    },
+    {
+      "name": "Madurai",
+      "coordinates": [78.12, 9.92],
+      "from": 1634,
+      "to": 1665
+    },
+    {
+      "name": "Tiruchirappalli",
+      "coordinates": [78.69, 10.8],
+      "from": 1665,
+      "to": 1736
+    }
+  ],
+  "territories": [
+    {
+      "from": 1529,
+      "to": 1604,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Viswanatha Nayak governed Madurai, Tiruchirappalli and the Coimbatore country. (Imperial Gazetteer vol. 16 lists these lands, and dates the line from about 1550)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kongu -dharmapuri -krishnagiri -nilgiri uraiyur ariyalur pudukkottai pandya-nadu"
+    },
+    {
+      "from": 1604,
+      "to": 1673,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Sethupati chiefs were set over the Ramnad coast about 1604-05.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kongu -dharmapuri -krishnagiri -nilgiri uraiyur ariyalur pandya-nadu -sivaganga -ramnad"
+    },
+    {
+      "from": 1673,
+      "to": 1675,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Madurai took Thanjavur in 1673. The Coimbatore country passes to Mysore at about this time.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "salem karur cholamandalam -tranquebar -nagapattinam -pudukkottai pandya-nadu -sivaganga -ramnad"
+    },
+    {
+      "from": 1675,
+      "to": 1690,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ekoji, a half-brother of Shivaji, took Thanjavur in 1675.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "salem karur uraiyur ariyalur pandya-nadu -sivaganga -ramnad"
+    },
+    {
+      "from": 1690,
+      "to": 1736,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Mysore took Salem after 1687. The last Nayaks rule from Trichinopoly. After a quarrel over the throne Chanda Sahib of the Carnatic tricks the queen, Minakshi, out of the fort in 1736.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "karur uraiyur ariyalur pandya-nadu -sivaganga -ramnad"
+    }
+  ]
+}

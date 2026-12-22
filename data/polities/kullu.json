@@ -1,0 +1,94 @@
+{
+  "id": "kullu",
+  "name": "Kingdom of Kullu",
+  "short_name": "Kullu",
+  "color": "#58b19f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kullu",
+  "wikidata": "Q83442",
+  "summary": "Hill state of the upper Beas valley.",
+  "overlords": [
+    {
+      "overlord": "chamba",
+      "relation": "vassal",
+      "from": 700,
+      "to": 850,
+      "note": "Chamba tradition says Meru Varman and his heirs held Kullu for six generations.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1752,
+      "note": "Tributary of the Mughals.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1809,
+      "to": 1840,
+      "note": "Ranjit Singh levied tribute. (Imperial Gazetteer vol. 16 on Kulu)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Naggar",
+      "coordinates": [77.17, 32.12],
+      "from": 1526,
+      "to": 1660
+    },
+    {
+      "name": "Sultanpur",
+      "coordinates": [77.11, 31.96],
+      "from": 1660,
+      "to": 1840
+    }
+  ],
+  "territories": [
+    {
+      "from": 630,
+      "to": 1684,
+      "date_precision": {
+        "from": "century",
+        "to": "decade"
+      },
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kuluta of the old texts, and Xuanzang's Kiu-lu-to. The names of its kings come only from family chronicles written much later. It held the upper Beas valley.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kullu"
+    },
+    {
+      "from": 1684,
+      "to": 1840,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Bidhi Singh won Spiti from Ladakh in the late 1600s, when Ladakh was at war with Tibet, and Lahaul at about the same time (about 1700 in the Imperial Gazetteer). The Sikhs annexed the kingdom about 1840. (Imperial Gazetteer vol. 16 on Kulu and Lahul)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kullu lahaul spiti"
+    }
+  ]
+}

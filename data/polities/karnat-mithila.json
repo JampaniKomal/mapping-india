@@ -1,0 +1,35 @@
+{
+  "id": "karnat-mithila",
+  "name": "Karnats of Mithila",
+  "short_name": "Karnat",
+  "color": "#7a6652",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karnats_of_Mithila",
+  "wikidata": "Q12418527",
+  "summary": "Kings of Mithila, north of the Ganga, of a family from Karnataka.",
+  "capitals": [
+    {
+      "name": "Simraungadh",
+      "coordinates": [85.12, 26.89],
+      "from": 1097,
+      "to": 1324
+    }
+  ],
+  "territories": [
+    {
+      "from": 1097,
+      "to": 1324,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nanyadeva founded Simraungadh in 1097. Later kings paid tribute to Bengal or Delhi at times but kept their kingdom. (Smith 1914 p.419) Harisimhadeva flees to the hills when Ghiyath al-Din Tughluq's army takes Simraungadh on its way home from Bengal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tirhut -purnea simraungadh janakpur"
+    }
+  ]
+}

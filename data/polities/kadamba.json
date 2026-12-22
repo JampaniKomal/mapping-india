@@ -1,0 +1,67 @@
+{
+  "id": "kadamba",
+  "name": "Kadamba Dynasty",
+  "short_name": "Kadamba",
+  "color": "#af7ac5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kadamba_dynasty",
+  "wikidata": "Q1479952",
+  "summary": "Founded by Mayurasharma; one of the first native dynasties of Karnataka.",
+  "capitals": [
+    {
+      "name": "Banavasi",
+      "coordinates": [75.02, 14.53],
+      "from": 345,
+      "to": 543
+    }
+  ],
+  "territories": [
+    {
+      "from": 345,
+      "to": 430,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mayurasharma's kingdom around Banavasi. (Smith 1914 p.423)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur gadag harpanahalli chitradurga banavasi-region"
+    },
+    {
+      "from": 430,
+      "to": 543,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Widest under Kakusthavarma and Ravivarma: north-west Karnataka and Goa. (Smith 1914 p.423)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur gadag goa goa-new-conquests koppal vijayanagara harpanahalli chitradurga banavasi-region chikmagalur"
+    },
+    {
+      "from": 543,
+      "to": 566,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The north lost to the Chalukyas of Badami; Banavasi falls to Kirtivarman I. (Smith 1914 p.423)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goa goa-new-conquests harpanahalli chitradurga banavasi-region chikmagalur"
+    }
+  ]
+}

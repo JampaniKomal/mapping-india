@@ -1,0 +1,42 @@
+{
+  "id": "sambuvaraya",
+  "name": "Sambuvaraya Chiefs",
+  "short_name": "Sambuvaraya",
+  "color": "#1f618d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sambuvarayar",
+  "wikidata": "Q7409124",
+  "summary": "Chiefs of the country around Kanchi in the 14th century.",
+  "overlords": [
+    {
+      "overlord": "kakatiya",
+      "relation": "tributary",
+      "from": 1316,
+      "to": 1323,
+      "note": "Kanchi was tributary to Prataparudra from 1316; the source does not name the local ruler. (Imperial Gazetteer vol. 2 p.343)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1316,
+      "to": 1363,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A family that had served the Cholas. Two of its chiefs, of 1322 and 1337, dated inscriptions in their own years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chandragiri chittoor tondaimandalam -tiruvannamalai"
+    }
+  ]
+}

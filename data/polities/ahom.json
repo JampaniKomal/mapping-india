@@ -1,0 +1,270 @@
+{
+  "id": "ahom",
+  "name": "Ahom Kingdom",
+  "short_name": "Ahom",
+  "color": "#b03a2e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+  "wikidata": "Q2308237",
+  "summary": "Kingdom of the Ahom kings in the Brahmaputra valley, 1228-1826.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1833,
+      "to": 1838,
+      "note": "Purandar Singha held upper Assam and paid the Company a yearly sum. (Imperial Gazetteer vol. 6 on Assam)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Charaideo",
+      "coordinates": [94.88, 26.94],
+      "from": 1253,
+      "to": 1397
+    },
+    {
+      "name": "Garhgaon",
+      "coordinates": [94.74, 26.94],
+      "from": 1540,
+      "to": 1707
+    },
+    {
+      "name": "Rangpur (Sibsagar)",
+      "coordinates": [94.63, 26.97],
+      "from": 1707,
+      "to": 1794
+    },
+    {
+      "name": "Jorhat",
+      "coordinates": [94.2, 26.75],
+      "from": 1794,
+      "to": 1821
+    },
+    {
+      "name": "Jorhat",
+      "coordinates": [94.2, 26.75],
+      "from": 1833,
+      "to": 1838
+    }
+  ],
+  "territories": [
+    {
+      "from": 1228,
+      "to": 1253,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sukapha, a Tai prince, crosses the Patkai hills and settles south of the Brahmaputra. (Smith 1914 p.370)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhgaon"
+    },
+    {
+      "from": 1253,
+      "to": 1512,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Sukapha builds his seat at Charaideo, south of the Brahmaputra, in 1253. The kingdom stays small for a century.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhgaon jorhat"
+    },
+    {
+      "from": 1512,
+      "to": 1523,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Suhungmung annexes Habung on the north bank in 1512.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhgaon jorhat lakhimpur"
+    },
+    {
+      "from": 1523,
+      "to": 1536,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Chutia kingdom is annexed in 1523 and Ahom families are settled at Sadiya. (Imperial Gazetteer vol. 6 Assam) Upper Assam, with Sadiya in the east, taken from the Chutiyas in 1523-24.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-assam"
+    },
+    {
+      "from": 1536,
+      "to": 1612,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Ahoms sacked Dimapur in 1536, and the Kolong river became the border with the Kacharis. (Imperial Gazetteer vol. 6)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nowgong upper-assam mikir-hills"
+    },
+    {
+      "from": 1612,
+      "to": 1658,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Darrang came under the Ahoms, with a Koch prince as their vassal, when Koch Hajo fell. Wars with the Mughals ended in 1639 with a border on the Barnadi river. (Imperial Gazetteer vol. 6)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "lower-assam -gauhati upper-assam mikir-hills"
+    },
+    {
+      "from": 1658,
+      "to": 1662,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "King Jayadhwaj Singha took Gauhati in 1658. (Imperial Gazetteer vol. 6)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "lower-assam upper-assam mikir-hills"
+    },
+    {
+      "from": 1662,
+      "to": 1667,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Mir Jumla took even the capital, Garhgaon, in 1662. By the treaty of January 1663 the Ahoms gave up the land west of the Bharali river. (Imperial Gazetteer vol. 6)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tezpur nowgong upper-assam mikir-hills"
+    },
+    {
+      "from": 1667,
+      "to": 1679,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Gauhati was retaken in November 1667 and held at the battle of Saraighat in 1671.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-assam upper-assam mikir-hills"
+    },
+    {
+      "from": 1679,
+      "to": 1682,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A governor handed Gauhati to the Mughals in 1679 during quarrels at the Ahom court.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-assam -gauhati upper-assam mikir-hills"
+    },
+    {
+      "from": 1682,
+      "to": 1805,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gadadhar Singha's army won at Itakhuli in 1682, and the Manas river became the border with the Mughals. At its strongest under Rudra Singha, who had also made the kings of Cachar and Jaintia submit. From 1769 the Moamoria risings empty and divide the country.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "lower-assam upper-assam mikir-hills"
+    },
+    {
+      "from": 1805,
+      "to": 1821,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Moamoria leader is recognised as ruler of the Matak country in the east.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lower-assam upper-assam -dibrugarh mikir-hills"
+    },
+    {
+      "from": 1833,
+      "to": 1838,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "The British give upper Assam back to an Ahom prince, Purandar Singha, and annex it in 1838 when he cannot pay. (Imperial Gazetteer vol. 6 on Assam)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "garhgaon jorhat lakhimpur"
+    }
+  ]
+}

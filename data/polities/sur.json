@@ -1,0 +1,190 @@
+{
+  "id": "sur",
+  "name": "Sur Empire",
+  "short_name": "Sur Empire",
+  "color": "#8e5ea2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sur_Empire",
+  "wikidata": "Q373650",
+  "summary": "Empire of the Afghan ruler Sher Shah and his heirs, which held north India from 1540 to 1555.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1534,
+      "to": 1537,
+      "note": "Sher Khan submitted to Humayun in name in 1532. (Imperial Gazetteer vol. 2 p.395)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sasaram",
+      "coordinates": [84.03, 24.95],
+      "from": 1534,
+      "to": 1540
+    },
+    {
+      "name": "Delhi",
+      "coordinates": [77.23, 28.66],
+      "from": 1540,
+      "to": 1555
+    },
+    {
+      "name": "Chunar",
+      "coordinates": [82.9, 25.13],
+      "from": 1555,
+      "to": 1558
+    }
+  ],
+  "territories": [
+    {
+      "from": 1534,
+      "to": 1539,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sher Khan, guardian of the young ruler of Bihar, became its master after beating Bengal's army in 1534.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha saran champaran"
+    },
+    {
+      "from": 1539,
+      "to": 1540,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "He took Gaur, the Bengal capital, and beat Humayun at Chausa in June 1539. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kannauj-region awadh purvanchal -sonbhadra magadha tirhut anga varendra -pabna radha -midnapore -tamluk nadia twenty-four-parganas"
+    },
+    {
+      "from": 1540,
+      "to": 1542,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "After Kannauj (May 1540) he took Agra, Delhi and the Punjab as far as the salt range (Imperial Gazetteer vol. 2 p.395). Multan followed in 1541, though Baloch tribes overran it until 1543.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dera-ismail-khan dera-ghazi-khan sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana mewat -karauli gwalior bhind sabalgarh narwar kalpi upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha tirhut anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1542,
+      "to": 1543,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Malwa and Ranthambore were taken in 1542. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dera-ismail-khan dera-ghazi-khan sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana ranthambore mewat -karauli jhalawar malwa sehore khandwa gird -guna -chanderi kalpi harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha tirhut anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1543,
+      "to": 1544,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Raisen surrendered in 1543, and Chanderi is shown with it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dera-ismail-khan dera-ghazi-khan sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana ranthambore mewat -karauli jhalawar malwa bhopal-region -bhopal khandwa gird kalpi harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha tirhut anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1544,
+      "to": 1545,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Sher Shah beat the army of Marwar at Sammel in January 1544 and held Jodhpur, Ajmer and Nagaur. Chittor also submitted. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dera-ismail-khan dera-ghazi-khan sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana jodhpur nagaur merta didwana pali jalor tonk ranthambore mewat -karauli ajmer-region jhalawar malwa bhopal-region -bhopal khandwa gird kalpi harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha tirhut anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1545,
+      "to": 1553,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Sher Shah was killed at the siege of Kalinjar in May 1545. Maldeo of Marwar won Jodhpur back in July. (Imperial Gazetteer vol. 2 p.395)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dera-ismail-khan dera-ghazi-khan sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana nagaur tonk ranthambore mewat -karauli ajmer-region jhalawar malwa bhopal-region -bhopal khandwa gird kalpi mahoba banda kalinjar harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha tirhut anga varendra radha -midnapore -tamluk vanga samatata sylhet-region"
+    },
+    {
+      "from": 1553,
+      "to": 1555,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Islam Shah died in October 1553 (Imperial Gazetteer vol. 2 p.396 has 1554). The family split, and the governor of Bengal made himself king.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dera-ismail-khan dera-ghazi-khan sind-sagar -rawalpindi chaj rechna bari jullundur-region sirhind-region bahawalpur-region -derawar haryana nagaur tonk ranthambore mewat -karauli ajmer-region jhalawar malwa bhopal-region -bhopal khandwa gird kalpi mahoba banda kalinjar harda upper-doab braj kannauj-region rohilkhand awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    },
+    {
+      "from": 1555,
+      "to": 1558,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Adil Shah and Hemu",
+      "confidence": "medium",
+      "note": "Humayun took back the Punjab, Delhi and Agra. Adil Shah held on in the east with his general Hemu, and Afghan chiefs kept Jaunpur until about 1558.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagaur tonk ajmer-region gird -guna -chanderi kannauj-region awadh purvanchal -sonbhadra magadha -monghyr saran champaran"
+    }
+  ]
+}

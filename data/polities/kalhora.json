@@ -1,0 +1,120 @@
+{
+  "id": "kalhora",
+  "name": "Kalhora Nawabs of Sindh",
+  "short_name": "Kalhora",
+  "color": "#c06c84",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalhora_dynasty",
+  "wikidata": "Q6352367",
+  "summary": "Religious family that rose to rule Sindh in the 18th century.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1708,
+      "to": 1739,
+      "note": "Governors for the Mughals.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "afsharid",
+      "relation": "tributary",
+      "from": 1739,
+      "to": 1747,
+      "note": "Paid 20 lakh rupees a year to Nadir Shah. (Imperial Gazetteer vol. 22 on Sindh)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "durrani",
+      "relation": "vassal",
+      "from": 1748,
+      "to": 1783,
+      "note": "Tributary of Ahmad Shah and Timur Shah.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Khudabad",
+      "coordinates": [67.75, 26.63],
+      "from": 1708,
+      "to": 1768
+    },
+    {
+      "name": "Hyderabad (Sindh)",
+      "coordinates": [68.37, 25.39],
+      "from": 1768,
+      "to": 1783
+    }
+  ],
+  "territories": [
+    {
+      "from": 1708,
+      "to": 1719,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Yar Muhammad Kalhora governs the country around Larkana for the Mughals.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "larkana sehwan"
+    },
+    {
+      "from": 1719,
+      "to": 1737,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Shikarpur and most of upper Sindh are won. (Imperial Gazetteer vol. 22 on Sindh)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "upper-sind sehwan mansura nawabshah nerun"
+    },
+    {
+      "from": 1737,
+      "to": 1740,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nur Muhammad governs Thatta and the delta too: all Sindh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-sind lower-sind"
+    },
+    {
+      "from": 1740,
+      "to": 1783,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Shikarpur is lost when Nadir Shah invades Sindh. Ghulam Shah founds Hyderabad in 1768. (Imperial Gazetteer vol. 22 on Sindh)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "upper-sind -shikarpur -jacobabad lower-sind"
+    }
+  ]
+}

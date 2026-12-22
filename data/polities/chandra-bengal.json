@@ -1,0 +1,49 @@
+{
+  "id": "chandra-bengal",
+  "name": "Chandra Dynasty of Bengal",
+  "short_name": "Chandra",
+  "color": "#3aa17e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chandra_dynasty",
+  "wikidata": "Q5032034",
+  "summary": "Kings of south-east Bengal.",
+  "capitals": [
+    {
+      "name": "Vikrampur",
+      "coordinates": [90.5, 23.55],
+      "from": 930,
+      "to": 1050
+    }
+  ],
+  "territories": [
+    {
+      "from": 895,
+      "to": 930,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The family rises on the coast of south-east Bengal. Its first kings are little known.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bakarganj samatata"
+    },
+    {
+      "from": 930,
+      "to": 1050,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Srichandra rules from Vikrampur; his Paschimbhag plate gives land in Sylhet. Ladahachandra and Govindachandra. The Chola army of about 1023 and Karna of Tripuri both attacked them.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vanga samatata sylhet-region"
+    }
+  ]
+}

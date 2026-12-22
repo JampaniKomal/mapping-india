@@ -1,0 +1,87 @@
+{
+  "id": "kahlur",
+  "name": "Kahlur (Bilaspur)",
+  "short_name": "Bilaspur",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bilaspur_State_(princely_state)",
+  "wikidata": "Q860407",
+  "summary": "Hill state on the lower Sutlej, later named after its new capital, Bilaspur.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1707,
+      "to": 1752,
+      "note": "Tributary of the Mughals",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "nepal",
+      "relation": "tributary",
+      "from": 1804,
+      "to": 1815,
+      "note": "Called in the Gurkhas against Kangra",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "British protection from 1815.",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kahlur",
+      "coordinates": [76.83, 31.32],
+      "from": 1526,
+      "to": 1663
+    },
+    {
+      "name": "Bilaspur",
+      "coordinates": [76.75, 31.33],
+      "from": 1663,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1100,
+      "to": 1948,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "short_name": "Kahlur",
+      "confidence": "low",
+      "note": "Its family roll goes back much further, but nothing of the time confirms it. The rajas held both banks of the Sutlej where it leaves the hills. Dip Chand moved the seat to Bilaspur about 1663; the British confirmed the state in 1815. Its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kahlur"
+    }
+  ]
+}

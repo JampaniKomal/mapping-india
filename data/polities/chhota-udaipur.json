@@ -1,0 +1,67 @@
+{
+  "id": "chhota-udaipur",
+  "name": "Chhota Udaipur State",
+  "short_name": "Chhota Udaipur",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chhota_Udaipur_State",
+  "wikidata": "Q17986421",
+  "summary": "Chauhan Rajput state of the hills east of Baroda.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1822,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1822,
+      "to": 1858,
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chhota Udaipur",
+      "coordinates": [74.01, 22.31],
+      "from": 1743,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1743,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded by a descendant of the last rajas of Champaner. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chhota-udaipur"
+    }
+  ]
+}

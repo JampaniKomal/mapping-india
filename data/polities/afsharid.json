@@ -1,0 +1,90 @@
+{
+  "id": "afsharid",
+  "name": "Persia under Nadir Shah",
+  "short_name": "Nadir Shah",
+  "color": "#9a7d4f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Afsharid_Iran",
+  "wikidata": "Q63149558",
+  "summary": "Empire of Nadir Shah of Iran; only its eastern provinces are drawn.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1736,
+      "to": 1738,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Nadir has himself crowned Shah of Iran.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sistan herat-region"
+    },
+    {
+      "from": 1738,
+      "to": 1739,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Kandahar falls in March and Kabul in June 1738. (Imperial Gazetteer vol. 2 p.408)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan zabulistan kandahar-region sistan herat-region"
+    },
+    {
+      "from": 1739,
+      "to": 1740,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Nadir Shah sacks Delhi and leaves with the Peacock Throne; the Mughals cede him the lands west of the Indus. (Imperial Gazetteer vol. 2 p.408-409)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan zabulistan kandahar-region sistan herat-region gandhara -attock -tirah bannu derajat"
+    },
+    {
+      "from": 1740,
+      "to": 1747,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Nadir Shah marches through Sindh and makes the Kalhoras pay tribute; he is murdered in 1747. (Imperial Gazetteer vol. 22 on Sindh)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar -kafiristan zabulistan kandahar-region sistan herat-region quetta-region -quetta -marri-bugti gandhara -attock -tirah bannu derajat shikarpur jacobabad"
+    },
+    {
+      "from": 1747,
+      "to": 1750,
+      "date_precision": "circa",
+      "begin_change": "collapse",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nadir's grandson at Mashhad still holds Herat for a while.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "farah herat-region"
+    }
+  ]
+}

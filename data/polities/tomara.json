@@ -1,0 +1,92 @@
+{
+  "id": "tomara",
+  "name": "Tomaras of Delhi",
+  "short_name": "Tomara",
+  "color": "#1abc9c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tomaras_of_Delhi",
+  "wikidata": "Q12432642",
+  "summary": "Rulers of Delhi and present-day Haryana before the Chahamanas.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 885,
+      "to": 950,
+      "note": "A Tomara is named under Mahendrapala I in an inscription at Pehowa.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "chahamana",
+      "relation": "vassal",
+      "from": 1152,
+      "to": 1192,
+      "note": "The Tomara chief of Delhi stayed on under the Chahamana king.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dhillika (Delhi)",
+      "coordinates": [77.2, 28.52],
+      "from": 950,
+      "to": 1192
+    }
+  ],
+  "territories": [
+    {
+      "from": 885,
+      "to": 950,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Tradition has Delhi founded in 736. The first certain trace of the family is the Pehowa inscription of about 890.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rohtak gurgaon delhi"
+    },
+    {
+      "from": 950,
+      "to": 1152,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Delhi and the land around it, independent after the Pratihara decline. One source dates the founding of Delhi to 993-4, and an inscription of Anangapala is dated 1052. Hansi and Thanesar were in Ghaznavid hands from 1037 to 1043. (Oxford History 1923 p.195; Smith 1914 p.386)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "igi1909",
+        "wikipedia",
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "jind haryana -sirsa meerut"
+    },
+    {
+      "from": 1152,
+      "to": 1192,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Delhi under Chahamana overlordship. After the second battle of Tarain the last chief submitted to the Ghurids, and he was removed in 1193.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jind haryana -hissar -sirsa meerut"
+    }
+  ]
+}

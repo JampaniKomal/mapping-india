@@ -1,0 +1,156 @@
+{
+  "id": "bharatpur",
+  "name": "Bharatpur State",
+  "short_name": "Bharatpur",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bharatpur_State",
+  "wikidata": "Q854850",
+  "summary": "Jat kingdom west of Agra, strongest under Suraj Mal.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1722,
+      "to": 1753,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "gwalior",
+      "relation": "tributary",
+      "from": 1785,
+      "to": 1803,
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1805,
+      "to": 1858,
+      "note": "Treaty after the siege of 1805; the fort was stormed in 1826. (Imperial Gazetteer vol. 2 p.492)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bharatpur",
+      "coordinates": [77.49, 27.22],
+      "from": 1722,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1722,
+      "to": 1753,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Badan Singh becomes raja with the help of Jaipur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bharatpur"
+    },
+    {
+      "from": 1753,
+      "to": 1756,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Suraj Mal takes Aligarh and Mathura while the Mughal court fights itself.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bharatpur aligarh mathura"
+    },
+    {
+      "from": 1756,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The fort of Alwar is taken.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "alwar bharatpur aligarh mathura"
+    },
+    {
+      "from": 1761,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Suraj Mal captures Agra in June 1761 and rules from the Jumna to the edge of Delhi. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gurgaon mewat -karauli bulandshahr aligarh mathura agra"
+    },
+    {
+      "from": 1774,
+      "to": 1775,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "high",
+      "note": "Najaf Khan wins Agra and Mathura back for the emperor. (Imperial Gazetteer vol. 2 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "alwar bharatpur"
+    },
+    {
+      "from": 1775,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "independence",
+      "confidence": "high",
+      "note": "Alwar is lost. The fort of Bharatpur beats off four British assaults in 1805. Area in 1909: 1,982 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bharatpur"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "sikh-empire",
+  "name": "Sikh Empire",
+  "short_name": "Sikh Empire",
+  "color": "#f0b429",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sikh_Empire",
+  "wikidata": "Q83572",
+  "summary": "Ranjit Singh's kingdom of Lahore, the last large independent state in India.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1846,
+      "to": 1849,
+      "note": "A British Resident at Lahore after the First Sikh War. (Imperial Gazetteer vol. 2 p.503-504)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Lahore",
+      "coordinates": [74.34, 31.55],
+      "from": 1799,
+      "to": 1849
+    }
+  ],
+  "territories": [
+    {
+      "from": 1799,
+      "to": 1802,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Ranjit Singh, aged eighteen, takes Lahore from the chiefs who had shared it. (Imperial Gazetteer vol. 2 p.503)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gujranwala sheikhupura lahore"
+    },
+    {
+      "from": 1802,
+      "to": 1809,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Amritsar is added; Ranjit Singh was crowned Maharaja in 1801.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gujranwala sheikhupura lahore amritsar"
+    },
+    {
+      "from": 1809,
+      "to": 1813,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The treaty of Amritsar fixes the Sutlej as the border with the British. In the same year Kangra is taken from the Gurkhas. (Imperial Gazetteer vol. 2 p.503)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra nurpur"
+    },
+    {
+      "from": 1813,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Attock is won from the Afghans, and Rawalpindi the next year. (Imperial Gazetteer vol. 21 on Rawalpindi)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock rawalpindi salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra nurpur"
+    },
+    {
+      "from": 1818,
+      "to": 1819,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Multan is stormed and Hazara annexed. (Imperial Gazetteer vol. 13 on Hazara)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock hazara sind-sagar -mianwali -bhakkar chaj rechna bari jullundur hoshiarpur kangra nurpur"
+    },
+    {
+      "from": 1819,
+      "to": 1821,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Kashmir conquered after a battle at Shopian. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock hazara sind-sagar -mianwali -bhakkar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 1821,
+      "to": 1823,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The country between the Jhelum and the Indus, and the Derajat beyond it, are added.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock hazara derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 1823,
+      "to": 1834,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bannu pays tribute, collected by armies sent every few years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 1834,
+      "to": 1840,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Peshawar, tributary since 1823, is annexed. (Imperial Gazetteer vol. 2 p.503)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 1840,
+      "to": 1842,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kulu is annexed the year after Ranjit Singh's death; Dogra troops serve the Lahore court in Ladakh and Baltistan.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 1842,
+      "to": 1846,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "A garrison at Gilgit. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi rajauri punch bhimber kashmir-valley gilgit astor"
+    },
+    {
+      "from": 1846,
+      "to": 1849,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "high",
+      "note": "After the First Sikh War the Jullundur Doab and Kangra go to the British and Kashmir to Gulab Singh of Jammu. The rest is annexed on 29 March 1849. (Imperial Gazetteer vol. 2 p.503-505)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari"
+    }
+  ]
+}

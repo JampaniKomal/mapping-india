@@ -1,0 +1,50 @@
+{
+  "id": "sonda",
+  "name": "Nayakas of Sonda",
+  "short_name": "Sonda",
+  "color": "#8e5ea2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sonda,_Karnataka",
+  "wikidata": "Q7553262",
+  "summary": "Small kingdom on the hills and coast around Karwar.",
+  "overlords": [
+    {
+      "overlord": "bijapur",
+      "relation": "vassal",
+      "from": 1565,
+      "to": 1674,
+      "note": "Paid tribute to Bijapur.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sonda",
+      "coordinates": [74.8, 14.73],
+      "from": 1707,
+      "to": 1764
+    }
+  ],
+  "territories": [
+    {
+      "from": 1565,
+      "to": 1764,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Arasappa Nayaka founded the line in 1555, or in 1590 by the Imperial Gazetteer. Shivaji held Karwar for some years after 1675. Haidar Ali conquered it in 1763-64, and the raja found shelter in Goa. (Imperial Gazetteer vol. 23 on Sonda)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "karwar"
+    }
+  ]
+}

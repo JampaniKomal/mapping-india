@@ -1,0 +1,219 @@
+{
+  "id": "awadh",
+  "name": "Awadh (Oudh)",
+  "short_name": "Awadh",
+  "color": "#7d594f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oudh_State",
+  "wikidata": "Q18129046",
+  "summary": "Mughal province that became a rich state under its nawabs, later kings, of Faizabad and Lucknow.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1722,
+      "to": 1764,
+      "note": "The nawabs held high office at the Mughal court; Safdar Jang was the emperor's chief minister.",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1765,
+      "to": 1856,
+      "note": "Allied with, and more and more controlled by, the Company after the defeat at Buxar. (Imperial Gazetteer vol. 2 p.411)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Faizabad",
+      "coordinates": [82.14, 26.77],
+      "from": 1722,
+      "to": 1775
+    },
+    {
+      "name": "Lucknow",
+      "coordinates": [80.95, 26.85],
+      "from": 1775,
+      "to": 1856
+    }
+  ],
+  "territories": [
+    {
+      "from": 1722,
+      "to": 1728,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Saadat Khan is made governor of Awadh and founds a line of hereditary rulers.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "awadh basti gorakhpur azamgarh"
+    },
+    {
+      "from": 1728,
+      "to": 1736,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The country around Benares is added; its rajas collect the revenue for the nawab.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "awadh purvanchal"
+    },
+    {
+      "from": 1736,
+      "to": 1748,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "Gained Cawnpore from the Mughals.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cawnpore awadh purvanchal"
+    },
+    {
+      "from": 1748,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Safdar Jang becomes governor of Allahabad as well.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kannauj-region -kannauj awadh purvanchal"
+    },
+    {
+      "from": 1761,
+      "to": 1765,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "After Panipat, Shuja-ud-Daulah takes the Doab as far as Etawah; for some years he reaches towards Aligarh. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mainpuri etawah kannauj-region awadh purvanchal"
+    },
+    {
+      "from": 1765,
+      "to": 1773,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Beaten at Buxar in 1764, Shuja-ud-Daulah gets Awadh back from the Company but gives up Allahabad to the emperor. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mainpuri etawah kannauj cawnpore awadh purvanchal"
+    },
+    {
+      "from": 1773,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Allahabad is bought back from the Company.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mainpuri etawah kannauj-region awadh purvanchal"
+    },
+    {
+      "from": 1774,
+      "to": 1775,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "With a hired British brigade the nawab conquers Rohilkhand. (Imperial Gazetteer vol. 2 p.411)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mainpuri etawah kannauj-region rohilkhand -rampur awadh purvanchal"
+    },
+    {
+      "from": 1775,
+      "to": 1801,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Benares and its country pass to the Company; the capital moves to Lucknow.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mainpuri etawah kannauj-region rohilkhand -rampur awadh basti gorakhpur azamgarh"
+    },
+    {
+      "from": 1801,
+      "to": 1816,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "By the treaty of Lucknow more than half the state goes to the Company. (Imperial Gazetteer vol. 2 p.489)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "awadh"
+    },
+    {
+      "from": 1816,
+      "to": 1856,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The western Tarai, won from Nepal, is passed to Awadh. The ruler takes the title of king in 1819; Dalhousie annexes the kingdom in 1856. (Imperial Gazetteer vol. 2 p.507)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "awadh naya-muluk"
+    }
+  ]
+}
