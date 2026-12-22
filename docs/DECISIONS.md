@@ -53,10 +53,16 @@ Komal: "Antigravity cooked", and then "do all necessary steps, dont ask me alway
 - **Said more plainly:** the README and [REGIONS.md](REGIONS.md) call the districts "pieces of land", because "districts" had puzzled Komal: they are not the districts of any government.
 - **Standing rule:** finished and checked work in this repo is committed and pushed without asking. Going public is still a separate yes.
 
-### Open: Komal can overrule
+### Two history questions, settled
 
-- **Delhi in 1857** stays with the Company, with an event and a note about the rising. It was held by the rebels for four months.
-- **Mysore, 1831-1881,** stays a state of its own, "Mysore (under British commissioners)", and is not coloured British.
+Duet had left both for Komal, who answered: "the history choices you make those". Both stay as drawn.
+
+- **Delhi in 1857 stays with the Company.** The map shows one holder a year, the one that held a place longest, and the rebels held Delhi for about four months. The rising is an event, and the Company's note says that Delhi, Lucknow and Jhansi were out of its hands. Not chosen: a Mughal Delhi for one year, which would look as if the Company had lost it for all of 1857.
+- **Mysore, 1831-1881, stays a state of its own,** named "Mysore (under British commissioners)", with the British strip. The raja kept his title, the kingdom was never annexed, and it was handed back in 1881. Not chosen: British colour for those fifty years.
+
+### Next
+
+- Komal tries the map on a real phone. Going public is for later; nothing is planned until Komal brings it up.
 
 ### Checked
 
