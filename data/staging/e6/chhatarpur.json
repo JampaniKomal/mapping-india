@@ -1,0 +1,45 @@
+{
+  "id": "chhatarpur",
+  "name": "Chhatarpur State",
+  "short_name": "Chhatarpur",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chhatarpur_State",
+  "wikidata": "Q1071493",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chhatarpur",
+      "coordinates": [79.59, 24.92],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 1,115 square miles (Imperial Gazetteer, vol. 4 p.93).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "khajuraho"
+    }
+  ]
+}

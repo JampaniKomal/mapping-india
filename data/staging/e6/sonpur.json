@@ -1,0 +1,45 @@
+{
+  "id": "sonpur",
+  "name": "Sonepur State",
+  "short_name": "Sonepur",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sonepur_State",
+  "wikidata": "Q1798703",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sonepur",
+      "coordinates": [83.92, 20.83],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 906 square miles (Imperial Gazetteer, vol. 4 p.102).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sonpur"
+    }
+  ]
+}

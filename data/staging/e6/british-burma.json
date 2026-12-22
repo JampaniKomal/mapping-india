@@ -1,0 +1,33 @@
+{
+  "id": "british-burma",
+  "name": "British Burma",
+  "short_name": "British Burma",
+  "color": "#f0b0a8",
+  "wikipedia": "https://en.wikipedia.org/wiki/British_rule_in_Burma",
+  "wikidata": "Q2376315",
+  "summary": "Burma as a separate British colony after 1937.",
+  "capitals": [
+    {
+      "name": "Rangoon",
+      "coordinates": [96.15, 16.8],
+      "from": 1937,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1937,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Separated from British India on 1 April 1937. Mostly held by Japan from 1942 to 1945.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "arakan upper-burma shan lower-burma"
+    }
+  ]
+}

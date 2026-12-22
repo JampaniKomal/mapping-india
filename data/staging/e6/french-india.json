@@ -1,0 +1,33 @@
+{
+  "id": "french-india",
+  "name": "French India",
+  "short_name": "French India",
+  "color": "#6a5acd",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_India",
+  "wikidata": "Q646374",
+  "summary": "Five small French settlements governed from Pondicherry.",
+  "capitals": [
+    {
+      "name": "Pondicherry",
+      "coordinates": [79.83, 11.93],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Pondicherry, Karaikal, Yanam, Mahe and Chandernagore.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "yanam pondicherry karaikal mahe chandernagore"
+    }
+  ]
+}

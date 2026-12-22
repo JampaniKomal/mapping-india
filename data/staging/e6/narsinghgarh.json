@@ -1,0 +1,46 @@
+{
+  "id": "narsinghgarh",
+  "name": "Narsinghgarh State",
+  "short_name": "Narsinghgarh",
+  "color": "#bf9a62",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narsinghgarh_State",
+  "wikidata": "Q976913",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Narsinghgarh",
+      "coordinates": [77.09, 23.7],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "medium",
+      "note": "One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "narsinghgarh"
+    }
+  ]
+}

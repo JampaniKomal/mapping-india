@@ -1,0 +1,45 @@
+{
+  "id": "bashahr",
+  "name": "Bashahr State",
+  "short_name": "Bashahr",
+  "color": "#e2b257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bushahr_(princely_state)",
+  "wikidata": "Q809955",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rampur",
+      "coordinates": [77.63, 31.45],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 3,820 square miles (Imperial Gazetteer, vol. 7 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bashahr kinnaur"
+    }
+  ]
+}

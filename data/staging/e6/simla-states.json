@@ -1,0 +1,39 @@
+{
+  "id": "simla-states",
+  "name": "Simla Hill States",
+  "short_name": "Simla Hills",
+  "color": "#bf9a62",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hill_States_of_India",
+  "wikidata": "Q1130797",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "medium",
+      "note": "One of the smaller states; its land is approximate. About twenty small states around Simla, such as Keonthal, Jubbal and Baghal, drawn together.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "simla"
+    }
+  ]
+}

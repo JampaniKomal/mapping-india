@@ -1,0 +1,46 @@
+{
+  "id": "ratlam",
+  "name": "Ratlam State",
+  "short_name": "Ratlam",
+  "color": "#e8cc8c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ratlam_State",
+  "wikidata": "Q1604981",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ratlam",
+      "coordinates": [75.04, 23.33],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "medium",
+      "note": "One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ratlam"
+    }
+  ]
+}

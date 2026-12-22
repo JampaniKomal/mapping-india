@@ -1,0 +1,45 @@
+{
+  "id": "tripura",
+  "name": "Tripura (Hill Tippera)",
+  "short_name": "Tripura",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Twipra_Kingdom",
+  "wikidata": "Q1620265",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Agartala",
+      "coordinates": [91.28, 23.83],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 4,086 square miles (Imperial Gazetteer, vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tripura-region"
+    }
+  ]
+}

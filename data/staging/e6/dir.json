@@ -1,0 +1,45 @@
+{
+  "id": "dir",
+  "name": "Dir State",
+  "short_name": "Dir",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dir_(princely_state)",
+  "wikidata": "Q3243592",
+  "summary": "Pashtun khanate on the road to Chitral.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1895,
+      "to": 1948,
+      "note": "Under the Malakand Agency.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dir",
+      "coordinates": [71.88, 35.21],
+      "from": 1895,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1895,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The khans of Dir, recognised by the British when the road to Chitral was opened.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dir"
+    }
+  ]
+}

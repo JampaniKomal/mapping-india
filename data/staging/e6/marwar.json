@@ -1,0 +1,45 @@
+{
+  "id": "marwar",
+  "name": "Marwar (Jodhpur State)",
+  "short_name": "Marwar",
+  "color": "#a97c43",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar",
+  "wikidata": "Q6207845",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jodhpur",
+      "coordinates": [73.02, 26.29],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 34,963 square miles (Imperial Gazetteer, vol. 4 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -sirohi"
+    }
+  ]
+}

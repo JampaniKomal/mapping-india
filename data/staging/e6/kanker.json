@@ -1,0 +1,46 @@
+{
+  "id": "kanker",
+  "name": "Kanker State",
+  "short_name": "Kanker",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kanker_State",
+  "wikidata": "Q12816977",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kanker",
+      "coordinates": [81.49, 20.27],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "medium",
+      "note": "One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kanker"
+    }
+  ]
+}

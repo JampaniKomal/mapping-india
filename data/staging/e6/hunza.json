@@ -1,0 +1,45 @@
+{
+  "id": "hunza",
+  "name": "Hunza and Nagar",
+  "short_name": "Hunza",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hunza_(princely_state)",
+  "wikidata": "Q14957246",
+  "summary": "Two small mountain states on the upper Hunza river.",
+  "overlords": [
+    {
+      "overlord": "jammu-and-kashmir",
+      "relation": "tributary",
+      "from": 1891,
+      "to": 1948,
+      "note": "Under the Maharaja's suzerainty after the British campaign of 1891.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Baltit",
+      "coordinates": [74.67, 36.32],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "era-edge",
+      "confidence": "medium",
+      "note": "Self-governing valleys; from 1891 within the Gilgit Agency.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hunza"
+    }
+  ]
+}

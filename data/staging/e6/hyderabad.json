@@ -1,0 +1,62 @@
+{
+  "id": "hyderabad",
+  "name": "Hyderabad State",
+  "short_name": "Hyderabad",
+  "color": "#d9b26f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hyderabad_State",
+  "wikidata": "Q1240096",
+  "summary": "The Nizam's state, the largest and richest princely state of the Deccan.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Hyderabad",
+      "coordinates": [78.47, 17.38],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1860,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Berar, Osmanabad and the Raichur Doab are under British administration since 1853. (IGI Hyderabad 1909; IGI vol. 4 p.92)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "marathwada -osmanabad gulbarga-region telangana"
+    },
+    {
+      "from": 1860,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Osmanabad and the Raichur Doab restored in 1860. Berar stayed under British administration, from 1902 on a permanent lease. Area in 1909: 82,698 square miles. (IGI vol. 4 p.92)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "marathwada gulbarga-region raichur-doab telangana"
+    }
+  ]
+}

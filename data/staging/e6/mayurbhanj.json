@@ -1,0 +1,45 @@
+{
+  "id": "mayurbhanj",
+  "name": "Mayurbhanj State",
+  "short_name": "Mayurbhanj",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mayurbhanj_State",
+  "wikidata": "Q18127928",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Baripada",
+      "coordinates": [86.73, 21.94],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 4,243 square miles (Imperial Gazetteer, vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "mayurbhanj"
+    }
+  ]
+}

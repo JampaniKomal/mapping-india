@@ -1,0 +1,45 @@
+{
+  "id": "garhwal",
+  "name": "Garhwal Kingdom (Tehri)",
+  "short_name": "Tehri Garhwal",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Garhwal_kingdom",
+  "wikidata": "Q1381495",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Tehri",
+      "coordinates": [78.48, 30.38],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 4,180 square miles (Imperial Gazetteer, vol. 4 p.99). The western half of the old kingdom, left to its kings after 1815; the eastern half became British Garhwal.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tehri uttarkashi"
+    }
+  ]
+}

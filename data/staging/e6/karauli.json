@@ -1,0 +1,45 @@
+{
+  "id": "karauli",
+  "name": "Karauli State",
+  "short_name": "Karauli",
+  "color": "#d9b26f",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karauli_State",
+  "wikidata": "Q6368814",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Karauli",
+      "coordinates": [77.02, 26.5],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 1,242 square miles (Imperial Gazetteer, vol. 4 p.95).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "karauli"
+    }
+  ]
+}

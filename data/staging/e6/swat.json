@@ -1,0 +1,45 @@
+{
+  "id": "swat",
+  "name": "Swat State",
+  "short_name": "Swat",
+  "color": "#bf9a62",
+  "wikipedia": "https://en.wikipedia.org/wiki/Swat_(princely_state)",
+  "wikidata": "Q3246260",
+  "summary": "State of the Swat valley, founded in the 20th century.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1926,
+      "to": 1948,
+      "note": "Recognised by the British in 1926.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Saidu Sharif",
+      "coordinates": [72.36, 34.75],
+      "from": 1917,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1917,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded by Miangul Abdul Wadud; earlier the valley's clans governed themselves.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "swat"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "gangpur",
+  "name": "Gangpur State",
+  "short_name": "Gangpur",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gangpur_State",
+  "wikidata": "Q16838406",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sundargarh",
+      "coordinates": [84.04, 22.12],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 2,518 square miles (Imperial Gazetteer, vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "gangpur"
+    }
+  ]
+}

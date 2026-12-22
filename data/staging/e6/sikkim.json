@@ -1,0 +1,46 @@
+{
+  "id": "sikkim",
+  "name": "Kingdom of Sikkim",
+  "short_name": "Sikkim",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim",
+  "wikidata": "Q3960459",
+  "summary": "Himalayan kingdom of the Namgyal dynasty.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1890,
+      "to": 1948,
+      "note": "British protection confirmed by the convention of 1890.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Gangtok",
+      "coordinates": [88.61, 27.33],
+      "from": 1894,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Darjeeling had passed to the British in 1835. Area in 1909: 2,818 square miles. (IGI vol. 4 p.98)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sikkim"
+    }
+  ]
+}

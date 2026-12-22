@@ -1,0 +1,46 @@
+{
+  "id": "jawhar",
+  "name": "Jawhar State",
+  "short_name": "Jawhar",
+  "color": "#e2b257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jawhar_State",
+  "wikidata": "Q11927430",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jawhar",
+      "coordinates": [73.23, 19.91],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "medium",
+      "note": "One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jawhar"
+    }
+  ]
+}

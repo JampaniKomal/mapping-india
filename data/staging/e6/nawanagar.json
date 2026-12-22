@@ -1,0 +1,45 @@
+{
+  "id": "nawanagar",
+  "name": "Nawanagar State",
+  "short_name": "Nawanagar",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nawanagar_State",
+  "wikidata": "Q1545942",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jamnagar",
+      "coordinates": [70.06, 22.47],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 3,791 square miles (Imperial Gazetteer, vol. 4 p.97).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nawanagar"
+    }
+  ]
+}

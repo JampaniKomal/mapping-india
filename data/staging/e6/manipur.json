@@ -1,0 +1,62 @@
+{
+  "id": "manipur",
+  "name": "Manipur",
+  "short_name": "Manipur",
+  "color": "#c79452",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manipur_(princely_state)",
+  "wikidata": "Q889030",
+  "summary": "Kingdom of the Imphal valley and the hills around it.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1891,
+      "to": 1948,
+      "note": "Princely state after the war of 1891.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Imphal",
+      "coordinates": [93.94, 24.81],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1891,
+      "date_precision": "circa",
+      "begin_change": "era-edge",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Independent, bound to the British by the treaties made after the Burmese wars.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "manipur-region"
+    },
+    {
+      "from": 1891,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "British troops took Imphal in 1891, then set up a new Raja under a Political Agent. Area in 1909: 8,456 square miles. (IGI vol. 2 p.523; vol. 4 p.103)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "manipur-region"
+    }
+  ]
+}

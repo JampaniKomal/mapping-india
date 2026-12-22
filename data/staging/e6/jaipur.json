@@ -1,0 +1,45 @@
+{
+  "id": "jaipur",
+  "name": "Jaipur State",
+  "short_name": "Jaipur",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Amber",
+  "wikidata": "Q6124144",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jaipur",
+      "coordinates": [75.79, 26.92],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 15,579 square miles (Imperial Gazetteer, vol. 4 p.94). Includes Shekhawati, whose chiefs were under Jaipur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dhundhar -tonk sambhar"
+    }
+  ]
+}

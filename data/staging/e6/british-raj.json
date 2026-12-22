@@ -1,0 +1,197 @@
+{
+  "id": "british-raj",
+  "name": "British Raj",
+  "short_name": "British Raj",
+  "color": "#e07b84",
+  "wikipedia": "https://en.wikipedia.org/wiki/British_Raj",
+  "wikidata": "Q129286",
+  "summary": "British India under the Crown, 1858 to 1947; the princely states are drawn on their own.",
+  "capitals": [
+    {
+      "name": "Calcutta",
+      "coordinates": [88.36, 22.57],
+      "from": 1858,
+      "to": 1911
+    },
+    {
+      "name": "Delhi",
+      "coordinates": [77.21, 28.61],
+      "from": 1911,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1860,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Crown takes over all the East India Company's land. Berar, Osmanabad and the Raichur Doab were Hyderabad's, assigned to British administration in 1853. (IGI vol. 2 p.515; vol. 4 p.92)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia naya-muluk darjeeling arakan lower-burma andamans"
+    },
+    {
+      "from": 1860,
+      "to": 1865,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Osmanabad and the Raichur Doab go back to Hyderabad, and the western Tarai to Nepal, after the revolt of 1857. (IGI vol. 2 p.515)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan lower-burma andamans"
+    },
+    {
+      "from": 1865,
+      "to": 1879,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The Duars annexed after the war with Bhutan. (IGI vol. 2 p.516)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills darjeeling kalimpong arakan lower-burma islands"
+    },
+    {
+      "from": 1879,
+      "to": 1886,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The treaty of Gandamak gives the British the Bolan, Pishin and Kurram; Quetta was leased from Kalat. (IGI vol. 2 p.518)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "quetta-region -loralai -zhob gandhara -tirah hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills kohima darjeeling kalimpong arakan lower-burma islands"
+    },
+    {
+      "from": 1886,
+      "to": 1895,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Upper Burma annexed on 1 January 1886; Zhob, Loralai and the Lushai hills follow by 1890. (IGI vol. 2 p.521)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "quetta-region gandhara -tirah hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills kohima mokokchung lushai-hills darjeeling kalimpong arakan upper-burma shan lower-burma islands"
+    },
+    {
+      "from": 1895,
+      "to": 1899,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The agreement of 1893 with Afghanistan fixes spheres; the tribal lands of the north-west frontier come under British political agents but govern themselves. (IGI vol. 2 p.525)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chagai quetta-region gandhara bajaur hazara bannu-region derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills naga-hills -tuensang lushai-hills darjeeling kalimpong arakan upper-burma shan lower-burma islands"
+    },
+    {
+      "from": 1899,
+      "to": 1914,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The agreement of 1893 with Afghanistan fixes spheres; the tribal lands of the north-west frontier come under British political agents but govern themselves. Bengal was divided in 1905 and reunited in 1912. (IGI vol. 2 p.525–529)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nushki chagai quetta-region gandhara bajaur hazara bannu-region derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills naga-hills -tuensang lushai-hills darjeeling kalimpong arakan upper-burma shan lower-burma islands"
+    },
+    {
+      "from": 1914,
+      "to": 1935,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The North-East Frontier Tracts, south of the line agreed with Tibet in 1914, are claimed but hardly administered.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nushki chagai quetta-region gandhara bajaur hazara bannu-region derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills naga-hills lushai-hills north-east-frontier darjeeling kalimpong arakan upper-burma shan lower-burma islands"
+    },
+    {
+      "from": 1935,
+      "to": 1937,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Gilgit leased from Jammu and Kashmir for sixty years.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nushki chagai quetta-region gandhara bajaur hazara bannu-region derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi gilgit chilas yasin upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills naga-hills lushai-hills north-east-frontier darjeeling kalimpong arakan upper-burma shan lower-burma islands"
+    },
+    {
+      "from": 1937,
+      "to": 1947,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Burma becomes a separate colony on 1 April 1937. Japan held the Andaman and Nicobar islands from 1942 to 1945.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nushki chagai quetta-region gandhara bajaur hazara bannu-region derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi gilgit chilas yasin upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills naga-hills lushai-hills north-east-frontier darjeeling kalimpong islands"
+    },
+    {
+      "from": 1947,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The last map: British India on the eve of independence and partition on 15 August 1947. Gilgit was handed back to Jammu and Kashmir in July.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nushki chagai quetta-region gandhara bajaur hazara bannu-region derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul kangra-hills -chamba -mandi upper-sind -khairpur lower-sind ajmer central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -phaltan south-maratha -kolhapur -sangli -jath -mudhol north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema bellary-region banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region kamata -cooch-behar lower-assam upper-assam cachar jaintia garo-hills naga-hills lushai-hills north-east-frontier darjeeling kalimpong islands"
+    }
+  ]
+}

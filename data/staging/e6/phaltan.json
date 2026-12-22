@@ -1,0 +1,46 @@
+{
+  "id": "phaltan",
+  "name": "Phaltan State",
+  "short_name": "Phaltan",
+  "color": "#cbb27d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phaltan_State",
+  "wikidata": "Q7180358",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Phaltan",
+      "coordinates": [74.43, 17.99],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "medium",
+      "note": "One of the smaller states; its land is approximate. Drawn with Aundh and parts of Bhor.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "phaltan"
+    }
+  ]
+}

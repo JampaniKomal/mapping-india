@@ -1,0 +1,45 @@
+{
+  "id": "dhenkanal",
+  "name": "Dhenkanal State",
+  "short_name": "Dhenkanal",
+  "color": "#dcc199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dhenkanal_State",
+  "wikidata": "Q1207641",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dhenkanal",
+      "coordinates": [85.6, 20.66],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 1,463 square miles (Imperial Gazetteer, vol. 4 p.98).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dhenkanal"
+    }
+  ]
+}

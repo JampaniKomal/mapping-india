@@ -1,0 +1,45 @@
+{
+  "id": "bharatpur",
+  "name": "Bharatpur State",
+  "short_name": "Bharatpur",
+  "color": "#c2a24e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bharatpur_State",
+  "wikidata": "Q854850",
+  "summary": "Princely state under British paramountcy.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bharatpur",
+      "coordinates": [77.49, 27.22],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "Area in 1909: 1,982 square miles (Imperial Gazetteer, vol. 4 p.94).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bharatpur"
+    }
+  ]
+}

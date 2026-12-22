@@ -1,0 +1,33 @@
+{
+  "id": "british-ceylon",
+  "name": "British Ceylon",
+  "short_name": "British Ceylon",
+  "color": "#ec9aa0",
+  "wikipedia": "https://en.wikipedia.org/wiki/British_Ceylon",
+  "wikidata": "Q918153",
+  "summary": "Crown colony of Ceylon.",
+  "capitals": [
+    {
+      "name": "Colombo",
+      "coordinates": [79.85, 6.93],
+      "from": 1858,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1858,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "era-edge",
+      "confidence": "high",
+      "note": "The whole island, a Crown colony apart from British India.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
+    }
+  ]
+}
