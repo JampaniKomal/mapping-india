@@ -59,19 +59,26 @@ export function describe(before, after, R) {
     const a = A.get(id), b = B.get(id);
     const ta = (a?.territories ?? []).map((t) => ({ ...t, set: expand(t.regions, R).set })), tb = (b?.territories ?? []).map((t) => ({ ...t, set: expand(t.regions, R).set }));
     const cuts = [...new Set([...ta, ...tb].flatMap((t) => [t.from, t.to]))].sort((x, y) => x - y);
+    const polityMeta = (p) => JSON.stringify(p && { ...p, territories: undefined });
+    const borderCore = (t) => {
+      const { regions, from, to, begin_change, end_change, set, ...rest } = t;
+      return JSON.stringify(rest);
+    };
+    let details = Boolean(a && b && polityMeta(a) !== polityMeta(b));
     let last = null;
     for (let i = 0; i + 1 < cuts.length; i++) {
       const [y, to] = [cuts[i], cuts[i + 1]];
-      const at = (list) => list.find((t) => t.from <= y && y < t.to)?.set ?? [];
-      const was = at(ta), is = at(tb);
+      const wt = ta.find((t) => t.from <= y && y < t.to);
+      const it = tb.find((t) => t.from <= y && y < t.to);
+      if (wt && it && (borderCore(wt) !== borderCore(it) || (wt.from === it.from && wt.begin_change !== it.begin_change) || (wt.to === it.to && wt.end_change !== it.end_change))) details = true;
+      const was = wt?.set ?? [], is = it?.set ?? [];
       const plus = is.filter((d) => !was.includes(d)), minus = was.filter((d) => !is.includes(d));
       if (!plus.length && !minus.length) { last = null; continue; }
       const key = `${plus}|${minus}`;
       if (last?.key === key) last.to = to;
       else rows.push((last = { key, name: (b ?? a).name, from: y, to, plus, minus, was: km2Of(was, R), is: km2Of(is, R), size: km2Of([...plus, ...minus], R) }));
     }
-    const words = (p) => JSON.stringify(p && { ...p, territories: p.territories.map(({ regions, from, to, ...t }) => t) });
-    if (a && b && words(a) !== words(b)) texts.push(b.name);
+    if (details) texts.push(b.name);
   }
   rows.sort((x, y) => y.size * (y.to - y.from) - x.size * (x.to - x.from));
   const km = (n) => `${Math.round(n / 1000).toLocaleString("en-US")},000 km²`.replace(/^0,000/, "under 1,000");
