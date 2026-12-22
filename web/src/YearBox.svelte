@@ -32,7 +32,7 @@
     if (Number.isNaN(y)) return;
     const c = Math.max(min, Math.min(max, y));
     clearTimeout(noteTimer);
-    note = c !== y ? `Borders are drawn for ${min}–${max} CE so far` : "";
+    note = c !== y ? `Borders are drawn for ${min}–${max} CE` : "";
     if (note) noteTimer = setTimeout(() => (note = ""), 3500);
     onjump?.();
     year = c;
