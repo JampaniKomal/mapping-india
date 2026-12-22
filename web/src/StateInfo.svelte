@@ -2,6 +2,7 @@
   // One state's details: what it was, its shape in this year with confidence and sources, and the
   // links to Wikipedia, to report a mistake and to edit the border's file on GitHub.
   import type { AtlasData, Now } from "./map/index.ts";
+  import { overlordAt } from "./map/era.ts";
   import { changeText, editUrl, fmtSpan, fmtYear, issueUrl } from "./panels.ts";
 
   interface Props {
@@ -9,15 +10,28 @@
     data: AtlasData;
     now: Now;
     onclose: () => void;
+    /** jump to a state (overlord or vassal/tributary) */
+    onselect: (id: string) => void;
     /** jump to a year the state is on the map */
     ongo: (year: number) => void;
   }
-  let { id, data, now, onclose, ongo }: Props = $props();
+  let { id, data, now, onclose, onselect, ongo }: Props = $props();
 
   const p = $derived(data.polities.get(id));
   const shape = $derived(now.shapes.find((s) => s.polity === id));
   const t = $derived(shape?.territory);
-  const sources = $derived((t?.sources ?? []).map((k) => ({ key: k, ...data.sources[k] })));
+  const ov = $derived(overlordAt(p, now.year));
+  const ovp = $derived(ov ? data.polities.get(ov.overlord) : undefined);
+  const subjects = $derived(
+    now.shapes.flatMap((s) => {
+      const sp = data.polities.get(s.polity);
+      const so = overlordAt(sp, now.year);
+      return sp && so?.overlord === id ? [{ polity: sp, relation: so.relation }] : [];
+    }),
+  );
+  const sources = $derived(
+    [...new Set([...(t?.sources ?? []), ...(ov?.sources ?? [])])].map((k) => ({ key: k, ...data.sources[k] })),
+  );
   const change = $derived(t ? changeText(t) : null);
 </script>
 
@@ -34,6 +48,14 @@
       <div class="snapshot">
         <p class="when"><b>{t.name ? `${t.name} · ` : ""}{fmtSpan(t)}</b></p>
         {#if t.note}<p>{t.note}</p>{/if}
+        {#if ov}
+          <p class="rel">
+            <span class="swatch rel-sw" style:background={ovp?.color ?? "#888"}></span>
+            {ov.relation === "vassal" ? "Vassal of" : "Tributary to"}
+            {#if ovp}<button class="link" onclick={() => onselect(ovp.id)}>{ovp.name}</button>{:else}{ov.overlord}{/if}
+            ({fmtSpan(ov)}){#if ov.note} · {ov.note}{/if}
+          </p>
+        {/if}
         {#if change}<p class="muted">{change}</p>{/if}
         <p class="badges">
           <span class="badge {t.confidence}">{t.confidence} confidence</span>
@@ -56,6 +78,18 @@
         <p>Not on the map in {fmtYear(now.year)}.</p>
         {#if p.from != null}<button class="link" onclick={() => ongo(p.from!)}>Go to {fmtYear(p.from)}</button>{/if}
       </div>
+    {/if}
+
+    {#if subjects.length}
+      <h3>Vassals and tributaries</h3>
+      <p class="subjects">
+        {#each subjects as sub (sub.polity.id)}
+          <button class="chip" onclick={() => onselect(sub.polity.id)}>
+            <span class="swatch" style:background={sub.polity.color}></span>
+            {sub.polity.short_name} · {sub.relation}
+          </button>
+        {/each}
+      </p>
     {/if}
 
     <p class="actions">
@@ -147,6 +181,35 @@
     cursor: pointer;
     color: var(--accent);
     text-decoration: underline;
+  }
+  .rel-sw {
+    display: inline-block;
+    vertical-align: -2px;
+    margin-right: 4px;
+  }
+  .subjects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 0 0 4px;
+  }
+  .chip {
+    all: unset;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font: 12px/1.3 var(--sans);
+    padding: 3px 8px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: var(--paper);
+  }
+  .chip:hover {
+    background: var(--paper-2);
+  }
+  .chip:focus-visible {
+    outline: 2px solid var(--accent);
   }
   .actions {
     display: flex;

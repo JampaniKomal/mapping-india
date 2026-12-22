@@ -85,6 +85,16 @@ export interface EraFile extends Topology {
   territories: Territory[];
 }
 
+/** A dated period in which a state was a vassal or tributary of another (PLAN D7). */
+export interface Overlord {
+  overlord: string;
+  relation: "vassal" | "tributary";
+  from: number;
+  to: number;
+  note?: string;
+  sources?: string[];
+}
+
 /** polities.json: one entry per state, without its borders. */
 export interface Polity {
   id: string;
@@ -94,6 +104,8 @@ export interface Polity {
   wikipedia?: string;
   wikidata?: string;
   summary?: string;
+  /** dated vassal/tributary periods (from <= year < to) */
+  overlords?: Overlord[];
   /** the data files this state comes from, repo-relative (one per era folder while in staging) */
   files?: string[];
   /** its first and last year on the map ([from, to)) */
