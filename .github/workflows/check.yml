@@ -1,11 +1,16 @@
-# Runs on every pull request: validates the data and makes sure the site builds.
-# A PR with a broken border (open ring, bad dates, missing source...) gets a red X with the exact error.
+# Runs on every pull request: checks the data, tests the code, and makes sure the site builds. A mistake
+# in a border gets a red X with the exact error. The Checks page says in words what changes on the map,
+# and pictures of the years that change (before and after) are attached as "map-pictures".
 name: Check data
 
 on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch: # issue-to-pr.yml starts it for the pull requests it makes
+
+permissions:
+  contents: read
 
 jobs:
   check:
@@ -17,19 +22,44 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Data files in the canonical layout (fix with "npm run format")
+      - name: Data files in the one layout (fix with "npm run format")
         run: npm run format -- --check
-      - name: Validate data
-        run: npm run validate -- --staging
+      - name: Check the data
+        run: npm run validate
       - name: Unit tests
         run: npm test
-      - name: Build the data (era files)
-        run: npm run build -- --staging
+      - name: Build the data
+        run: npm run build
       - name: Type-check the site (web/)
         run: npm run check:web
       - name: Build the site
         run: npm run build:web
-      - name: Size budgets (app before the map engine, each era file)
+      - name: Size budgets
         run: npm run budgets
-      # Screenshots (npm run screenshots) join when Actions is turned back on (PLAN 4.3): the runner
-      # needs its own Linux baselines first, since text is drawn by the operating system.
+      # Screenshots (npm run screenshots) join once the runner has its own Linux baselines, since text
+      # is drawn by the operating system.
+
+      - uses: actions/checkout@v4
+        if: github.event_name == 'pull_request'
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - name: What changes on the map
+        if: github.event_name == 'pull_request'
+        run: node scripts/diff.mjs base | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Pictures of the years that change
+        if: github.event_name == 'pull_request'
+        run: |
+          years=$(node scripts/diff.mjs base --years)
+          if [ -n "$years" ]; then
+            (cd base && node scripts/build.mjs)
+            cp -r base/site/data/atlas site/data/before
+            node scripts/snapshot.mjs --data before --tag before --map-only --years "$years"
+            node scripts/snapshot.mjs --tag after --map-only --years "$years"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with:
+          name: map-pictures
+          path: out/snapshots
+          if-no-files-found: ignore

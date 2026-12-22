@@ -1,29 +1,59 @@
-# Contributing borders
+# Helping with the map
 
-The map is only as good as its sources. Every change needs one.
+The map is only as good as its sources. Anyone can improve it, and most changes need no code at all.
+
+## The easy way: the editor on the map
+
+1. Open the map, go to the year, and select the state.
+2. Choose **Suggest a border change**. Every district appears. Click the ones the state held, or didn't. For a state the map doesn't have, use **Add a missing state** under the list.
+3. Name your source, with the page, and choose **Send on GitHub**. A filled-in form opens; read it once more and send it. You need a free GitHub account.
+
+If a maintainer approves it, a pull request is made for you, with your name in the credits.
+
+For a wrong date, name or sentence, use **Report a mistake** in the state's panel.
 
 ## Ground rules
 
-1. **Cite it.** Every territory lists at least one key from `data/sources.json`. Add a new source there if needed. In the PR, say which page or plate you used.
-2. **Be honest about certainty.** Use `"confidence": "low"` when historians disagree or the evidence is thin. Low-confidence borders draw dashed and pale, which is a feature, not a failure.
-3. **Show control, not claims.** Draw what a state actually held, not every king who once paid tribute. A tributary or vassal keeps its own shape; record the overlord in its `overlords` list (see [the authoring brief](docs/AUTHORING_BRIEF.md#file-format)).
-4. **Neutral wording.** Notes describe; they don't celebrate or condemn.
-5. **Mark it reviewed only after checking the source.** Flip `"status"` from `"draft"` to `"reviewed"` once a border has been checked against its source.
+1. **Cite it.** Every border names at least one published source, with the page. Cite only what you have read yourself. Blogs, videos, unsourced maps and AI-generated text are not sources. Wikipedia helps to find facts, but look for what it cites.
+2. **Be honest about doubt.** Use `low` confidence when historians disagree or the evidence is thin. The map shows it paler; that is a feature.
+3. **Show control, not claims.** Draw the land a state governed, not every king who once paid it tribute. A vassal keeps its own shape and gets its overlord's colour as a strip.
+4. **Neutral words.** Notes say what happened. No praise, no blame, no present-day claims. See [CONTENT_POLICY.md](CONTENT_POLICY.md).
+5. **Never trace a copyrighted map.** Which places a state held is a fact and free to use; the drawing is not.
 
-## Fixing or adding a border
+## Editing the files yourself
 
-1. Open [geojson.io](https://geojson.io), find the region and draw a polygon. Going over the coastline is fine; the build clips to land.
-2. Copy the `coordinates` from the right-hand panel into the territory's `geometry` in `data/polities/<id>.json`.
-3. To show a change over time, split one snapshot into two with different `from`/`to` years. A polity's snapshots must not overlap in time.
-4. Run `npm run format` (it puts the file in the one layout CI expects), then `npm run validate`, then `npm run build -- --staging`, `npm run build:web` and `npm run serve`, and look at the years you changed.
-5. Open a PR. The **Check data** job must pass.
+Each state is one file, `data/polities/<id>.json`. A border is a list of [historical districts](docs/REGIONS.md), so you edit words, not coordinates:
 
-Coordinates are `[longitude, latitude]`: longitude first. India is roughly longitude 68–97 and latitude 8–37. If the validator warns "outside South Asia", you probably swapped them.
+```json
+{
+  "from": 401,
+  "to": 455,
+  "confidence": "medium",
+  "note": "Peak: the Western Satraps conquered; Gujarat, Malwa and Bengal held.",
+  "sources": ["smith1914", "wikipedia"],
+  "status": "draft",
+  "regions": "malwa kathiawar north-gujarat -idar …"
+}
+```
 
-## Adding a new state
+- It shows from the year `from` until the year before `to`. When land changes hands, end one border and start the next in the same year.
+- `regions` takes districts and whole regions; `-name` leaves a district out. The names are in [`data/regions/regions.txt`](data/regions/regions.txt), or hover over the map in the editor.
+- New sources go in `data/sources.json`; events in `data/events.json`: `{ "year": 528, "text": "…", "polities": ["alchon"] }`, under about 70 characters.
+- Every field is explained in [the drawing standard](docs/AUTHORING_BRIEF.md).
 
-Copy an existing file in `data/polities/`, rename it to the new `id` (lowercase with dashes), and change every field. `short_name` is the map label ("Gupta", not "Gupta Empire"). `wikidata` is the id (Q…) of the state's Wikipedia article; Wikipedia's Tools menu links to it. Pick a colour that differs from its neighbours. Every field is explained in [the authoring brief](docs/AUTHORING_BRIEF.md#file-format).
+Then:
 
-## Adding an event
+```powershell
+npm install
+npm run format       # puts the file in the one layout
+npm run validate     # says exactly what is wrong, if anything
+npm run build
+npm run build:web
+npm run serve        # http://localhost:5173
+```
 
-Add `{ "year": 528, "text": "...", "polities": ["alchon"] }` to `data/events.json`. Events show as slider ticks and captions, so keep them short (under ~70 characters).
+Look at the years you changed, then open a pull request. The checks run by themselves, and the **Checks** page says in words what your change does to the map.
+
+## Working on the site
+
+See [Run it locally](README.md#run-it-locally). Please open an issue before a large change, so nobody works for nothing.

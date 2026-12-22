@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Borders before modern surveys were often zones, not lines, so every shape is a reconstruction from sources.
-        We trace only from public-domain maps (see CONTENT_POLICY.md). From copyrighted maps we take facts (which places a state held), never the drawing.
+        The easiest way: open the map, select the state, choose **Suggest a border change** and click the districts it held. That fills in this form for you.
+        Borders before modern surveys were often zones, not lines, so every border here is a list of historical districts, taken from what sources say a state held. Nothing is traced from a copyrighted map.
         Issues are public, so please don't include personal details.
   - type: input
     id: state_id
@@ -35,18 +35,18 @@ body:
     validations:
       required: true
   - type: textarea
+    id: districts
+    attributes:
+      label: Districts it held
+      description: The whole list for these years, as the editor on the map writes it (docs/REGIONS.md). Leave it empty if you'd rather describe the change in words.
+      placeholder: "malwa nimar -burhanpur dhar"
+  - type: textarea
     id: change
     attributes:
-      label: The border you propose
-      description: Describe it in words, by rivers, hills, coasts and towns. Name the places, rivers or regions it should take in or leave out.
+      label: What changes, in words
+      description: Which places, rivers or regions the border should take in or leave out.
     validations:
       required: true
-  - type: textarea
-    id: places
-    attributes:
-      label: Places that fix the border (optional)
-      description: Towns, forts or inscriptions the state held in these years, one per line, with coordinates if you have them.
-      placeholder: "Place, latitude, longitude, what the source says about it"
   - type: textarea
     id: source
     attributes:
@@ -54,6 +54,11 @@ body:
       description: A published scholarly work with page, plate or inscription number. Blogs, videos, unsourced maps and AI-generated text don't count.
     validations:
       required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What the source says (optional)
+      description: In your own words, or a quote of a sentence or two.
   - type: dropdown
     id: map_status
     attributes:

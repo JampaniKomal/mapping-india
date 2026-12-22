@@ -6,6 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
+        The easiest way: open the map in a year the state existed, choose **Add a missing state** under the list of states, and click the districts it held.
         Please use the standard English scholarly name, as in the naming policy, without diacritics.
         Issues are public, so please don't include personal details.
   - type: input
@@ -49,10 +50,11 @@ body:
       label: Overlord, if it was a vassal (optional)
       description: The state it paid tribute to or served, with years. Vassals are drawn as their own state with a strip of the overlord's colour.
   - type: textarea
-    id: area
+    id: districts
     attributes:
-      label: Where it ruled
-      description: Regions, rivers and main towns, with years where its reach changed.
+      label: Districts it held
+      description: As the editor on the map writes them (docs/REGIONS.md), or in words, by regions, rivers and main towns, with years where its reach changed.
+      placeholder: "malwa nimar -burhanpur dhar"
     validations:
       required: true
   - type: textarea
@@ -62,6 +64,10 @@ body:
       description: At least one published scholarly work. Wikipedia can support a source but can't stand alone. AI-generated text doesn't count.
     validations:
       required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What the sources say (optional)
   - type: dropdown
     id: confidence
     attributes:

@@ -1,0 +1,60 @@
+# Turns an approved proposal into a pull request, so nobody has to edit data files by hand.
+# It runs when someone with triage rights puts the label "approved" on an issue made with the form
+# "Propose a border" or "Add a state". scripts/issue.mjs changes the data and runs every data check;
+# the pull request still needs a person's review. If the issue cannot be used, a comment says why.
+# Repo setting needed: Actions -> General -> "Allow GitHub Actions to create and approve pull requests".
+name: Issue to pull request
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: issue-${{ github.event.issue.number }}
+
+jobs:
+  make:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ github.event.issue.number }}
+      AUTHOR: ${{ github.event.issue.user.login }}
+      AUTHOR_ID: ${{ github.event.issue.user.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # The issue's text is a stranger's: the script reads it from the event file, and it never becomes
+      # part of a command.
+      - name: Change the data
+        id: data
+        run: |
+          if node scripts/issue.mjs "$GITHUB_EVENT_PATH" > /tmp/result.md; then echo "ok=yes" >> "$GITHUB_OUTPUT"; else echo "ok=no" >> "$GITHUB_OUTPUT"; fi
+          cat /tmp/result.md
+      - name: Say why it cannot be used
+        if: steps.data.outputs.ok == 'no'
+        run: gh issue comment "$N" --body-file /tmp/result.md
+      - name: Open the pull request
+        if: steps.data.outputs.ok == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "issue-$N"
+          git add data
+          title=$(head -n 1 /tmp/result.md)
+          git commit -m "$title" -m "Closes #$N" -m "Co-authored-by: $AUTHOR <$AUTHOR_ID+$AUTHOR@users.noreply.github.com>"
+          git push --force origin "issue-$N"
+          { tail -n +3 /tmp/result.md; echo; echo "Closes #$N. Proposed by @$AUTHOR."; } > /tmp/body.md
+          gh pr create --title "$title" --body-file /tmp/body.md --head "issue-$N" || gh pr edit "issue-$N" --title "$title" --body-file /tmp/body.md
+          # a pull request made by a workflow does not start the checks by itself
+          gh workflow run check.yml --ref "issue-$N"
