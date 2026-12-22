@@ -24,6 +24,9 @@
     {
       "from": 580,
       "to": 606,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "succession",
       "confidence": "low",
       "note": "Prabhakaravardhana at Thanesar. (Smith 1914 p.335–352)",
       "method": "drawn from the sources' descriptions",
@@ -32,42 +35,39 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[75.5, 30.8], [77, 31], [77.6, 30.3], [77.4, 29.2], [77, 28.4], [76, 28.6], [75.3, 29.5], [75.5, 30.8]]]
-      }
+      "regions": "sirhind-region -ludhiana -ferozepore -faridkot -bhatinda haryana -sirsa -narnaul saharanpur"
     },
     {
       "from": 606,
-      "to": 625,
+      "to": 630,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Harsha unites Thanesar and Kannauj. (Smith 1914 p.335–352)",
+      "note": "Harsha unites Thanesar and Kannauj and pushes east. (Smith 1914 p.335–352)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[74.8, 31.3], [77, 31.3], [78, 30.4], [79.5, 29.4], [81, 28.6], [83, 27.5], [84.5, 27.2], [86, 26.6], [87.5, 26.3], [87.8, 25.3], [87, 24.2], [85.5, 23.8], [83.5, 24], [82, 24.4], [80, 24.6], [78.5, 25], [77.3, 26], [76, 27.5], [75.3, 29], [74.8, 31.3]]]
-      }
+      "regions": "jullundur sirhind-region -ferozepore -faridkot -bhatinda haryana -sirsa sirmur mewat gwalior bhind sabalgarh bundelkhand -orchha -lalitpur -panna rewa satna upper-doab braj kannauj-region rohilkhand awadh purvanchal pataliputra arrah tirhut -purnea"
     },
     {
-      "from": 625,
+      "from": 630,
       "to": 647,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
       "confidence": "low",
-      "note": "After Shashanka's death; control of Bengal and Odisha is debated. (Smith 1914 p.335–352)",
+      "note": "After Shashanka's death: Magadha, then a campaign to Odisha in 643. How far he controlled Bengal and Odisha is debated. (Smith 1914 p.335–352)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[74.8, 31.3], [77, 31.3], [78, 30.4], [79.5, 29.4], [81, 28.6], [83, 27.5], [84.5, 27.2], [86, 26.6], [88, 26.4], [89.5, 26], [89.8, 24.6], [89.3, 22.3], [88, 21.6], [86.8, 21], [86, 20], [85, 19.7], [84.5, 20.5], [84, 22.5], [82, 24], [80, 24.6], [78.5, 25], [77.3, 26], [76, 27.5], [75.3, 29], [74.8, 31.3]]]
-      }
+      "regions": "jullundur sirhind-region -ferozepore -faridkot -bhatinda haryana -sirsa sirmur mewat gwalior bhind sabalgarh bundelkhand -orchha -lalitpur -panna rewa satna upper-doab braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh utkala mayurbhanj keonjhar dhenkanal varendra -rangpur radha nadia"
     }
   ]
 }

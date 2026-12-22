@@ -1,22 +1,31 @@
 <script lang="ts">
   // The side panel: the states on the map this year (with one state's details on top when one is
-  // selected) and the events list. It folds to its header; on phones it starts folded.
-  import type { AtlasData, Now } from "./map/index.ts";
-  import { overlordAt } from "./map/era.ts";
+  // selected, and the place clicked through time) and the events list. It folds to its header; on
+  // phones it starts folded.
+  import type { Now } from "./map/index.ts";
+  import { overlordAt, type Atlas } from "./map/atlas.ts";
+  import type { Notes } from "./map/types.ts";
   import { REPO, fmtArea, fmtYear, recentEvent } from "./panels.ts";
   import StateInfo from "./StateInfo.svelte";
+  import PlaceInfo from "./PlaceInfo.svelte";
 
   interface Props {
-    data: AtlasData;
+    data: Atlas;
     now: Now;
-    selected: string | null;
+    notes: Notes | null;
+    selected: number | null;
+    place: number | null;
     open: boolean;
     tab: "states" | "events";
-    onselect: (id: string | null) => void;
-    onhover: (id: string | null) => void;
+    onselect: (state: number | null) => void;
+    onhover: (state: number | null) => void;
+    /** close the place's card */
+    onleave: () => void;
+    /** open the border editor on a state, or on a new one (null) */
+    onedit: (state: number | null) => void;
     ongo: (year: number) => void;
   }
-  let { data, now, selected, open = $bindable(), tab = $bindable(), onselect, onhover, ongo }: Props = $props();
+  let { data, now, notes, selected, place, open = $bindable(), tab = $bindable(), onselect, onhover, onleave, onedit, ongo }: Props = $props();
 
   let body = $state<HTMLDivElement>();
   const current = $derived(recentEvent(data.events, now.year));
@@ -24,7 +33,7 @@
 
   // A new selection shows its details from the top.
   $effect(() => {
-    if (selected && body) body.scrollTop = 0;
+    if ((selected !== null || place !== null) && body) body.scrollTop = 0;
   });
   // The events list follows the year: the current event stays in sight.
   $effect(() => {
@@ -49,36 +58,40 @@
   {#if open}
     <div class="body" bind:this={body}>
       {#if tab === "states"}
-        {#if selected}
-          <StateInfo id={selected} {data} {now} onclose={() => onselect(null)} {onselect} {ongo} />
+        {#if selected !== null}
+          <StateInfo state={selected} {data} {now} {notes} onclose={() => onselect(null)} {onselect} {onedit} {ongo} />
         {/if}
-        {#if now.shapes.length}
+        {#if place !== null}
+          <PlaceInfo {place} {data} {now} onclose={onleave} {ongo} />
+        {/if}
+        {#if now.borders.length}
           <ul class="list">
-            {#each now.shapes as s (s.id)}
-              {@const p = data.polities.get(s.polity)}
-              {@const ov = overlordAt(p, now.year)}
-              {@const ovp = ov ? data.polities.get(ov.overlord) : undefined}
+            {#each now.borders as b (b.state)}
+              {@const s = data.states[b.state]!}
+              {@const ov = overlordAt(s, now.year)}
+              {@const lord = ov ? data.states[data.byId.get(ov.overlord) ?? -1] : undefined}
               <li>
                 <button
-                  class:active={s.polity === selected}
-                  style:border-left={ov && ovp ? `3px ${ov.relation === "tributary" ? "dashed" : "solid"} ${ovp.color}` : undefined}
-                  title={ov && ovp ? `${ov.relation === "vassal" ? "Vassal of" : "Tributary to"} ${ovp.name}` : undefined}
-                  onclick={() => onselect(s.polity)}
-                  onmouseenter={() => onhover(s.polity)}
+                  class:active={b.state === selected}
+                  style:border-left={ov && lord ? `3px ${ov.relation === "tributary" ? "dashed" : "solid"} ${lord.color}` : undefined}
+                  title={ov && lord ? `${ov.relation === "vassal" ? "Vassal of" : "Tributary to"} ${lord.name}` : undefined}
+                  onclick={() => onselect(b.state)}
+                  onmouseenter={() => onhover(b.state)}
                   onmouseleave={() => onhover(null)}
-                  onfocus={() => onhover(s.polity)}
+                  onfocus={() => onhover(b.state)}
                   onblur={() => onhover(null)}
                 >
-                  <span class="swatch" style:background={p?.color ?? "#999"}></span>
-                  <span class="name">{s.territory.name || p?.name || s.polity}</span>
-                  <span class="area">{fmtArea(s.area)}</span>
+                  <span class="swatch" style:background={s.color}></span>
+                  <span class="name">{b.name || s.name}</span>
+                  <span class="area">{fmtArea(b.km2)}</span>
                 </button>
               </li>
             {/each}
           </ul>
+          <p class="empty"><button class="link" onclick={() => onedit(null)}>Add a missing state</button></p>
         {:else}
           <p class="empty">
-            {now.era ? "No state is mapped in this year." : "This year's borders are not drawn yet."}
+            No state is mapped in this year yet.
             <a href="https://github.com/{REPO}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Help add them</a>
           </p>
         {/if}
@@ -216,6 +229,15 @@
   }
   .empty a {
     color: var(--accent);
+  }
+  .link {
+    all: unset;
+    cursor: pointer;
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  .link:focus-visible {
+    outline: 2px solid var(--accent);
   }
   @media (max-width: 719px) {
     /* half the screen at most, so the state just tapped stays in sight below */

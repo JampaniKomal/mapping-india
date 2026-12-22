@@ -65,7 +65,7 @@
     ]
   },
   {
-    "year": 405,
+    "year": 401,
     "text": "Chandragupta II ends Western Satrap rule",
     "polities": [
       "gupta",
@@ -76,8 +76,7 @@
     "year": 455,
     "text": "Skandagupta repels the Hunas",
     "polities": [
-      "gupta",
-      "kidarite"
+      "gupta"
     ]
   },
   {
@@ -98,7 +97,8 @@
     "year": 528,
     "text": "Yashodharman defeats Mihirakula",
     "polities": [
-      "alchon"
+      "alchon",
+      "aulikara"
     ]
   },
   {

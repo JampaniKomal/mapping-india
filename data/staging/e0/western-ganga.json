@@ -6,35 +6,62 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Western_Ganga_dynasty",
   "wikidata": "Q2018662",
   "summary": "Rulers of Gangavadi in southern Karnataka.",
-  "capitals": [
+  "overlords": [
     {
-      "name": "Talakad",
-      "coordinates": [77.03, 12.19],
-      "from": 390,
-      "to": 650
-    },
+      "overlord": "chalukya",
+      "relation": "vassal",
+      "from": 610,
+      "to": 642,
+      "note": "Accepted the overlordship of Pulakeshin II.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
     {
       "name": "Kolar",
       "coordinates": [78.13, 13.14],
       "from": 350,
       "to": 390
+    },
+    {
+      "name": "Talakad",
+      "coordinates": [77.03, 12.19],
+      "from": 390,
+      "to": 650
     }
   ],
   "territories": [
     {
       "from": 350,
-      "to": 650,
+      "to": 550,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gangavadi (southern Karnataka). The Gangas accepted Chalukya overlordship, from a year not yet verified.",
+      "note": "Gangavadi (southern Karnataka) and the upper Kongu country.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[75.5, 13.2], [76.2, 13.6], [77.5, 13.8], [78.6, 13.5], [78.5, 12.6], [78, 11.9], [77.2, 11.6], [76.4, 11.8], [75.6, 12.4], [75.5, 13.2]]]
-      }
+      "regions": "tumkur gangavadi dharmapuri krishnagiri"
+    },
+    {
+      "from": 550,
+      "to": 650,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "era-edge",
+      "confidence": "medium",
+      "note": "Durvinita and his successors reach the Western Ghats.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur halebidu coorg gangavadi dharmapuri krishnagiri"
     }
   ]
 }

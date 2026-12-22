@@ -1,0 +1,25 @@
+{
+  "id": "parataraja",
+  "name": "Paratarajas",
+  "short_name": "Parataraja",
+  "color": "#48c9b0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paratarajas",
+  "wikidata": "Q7136085",
+  "summary": "Small dynasty of Baluchistan known almost only from its coins.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 125,
+      "to": 300,
+      "date_precision": "circa",
+      "confidence": "low",
+      "note": "\"Kings of Parata\", known from coins found mostly around Loralai; their limits are a guess.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "quetta-region"
+    }
+  ]
+}

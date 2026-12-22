@@ -1,8 +1,9 @@
-// Validation rules for the atlas data. No dependencies, so CI can run it on any PR fast.
+// Validation rules for the atlas data, fast enough to run on every pull request.
 // Returns { errors: string[], warnings: string[] }. Errors fail the PR; warnings are shown only.
 
 import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
 import { join, basename } from "node:path";
+import { districtAt, expand, readRegions } from "./regions.mjs";
 
 export const CONFIDENCE = ["high", "medium", "low"];
 export const STATUS = ["draft", "reviewed"];
@@ -47,8 +48,8 @@ export function loadData(root, { staging = false } = {}) {
   const polities = readPolityDir(root, join("data", "polities"));
   const sources = JSON.parse(readFileSync(join(root, "data", "sources.json"), "utf8"));
   const events = JSON.parse(readFileSync(join(root, "data", "events.json"), "utf8"));
+  const regions = readRegions(JSON.parse(readFileSync(join(root, "data", "regions", "regions.topo.json"), "utf8")));
   const stageRoot = join(root, "data", "staging");
-  const eraWindows = {};
   if (staging && existsSync(stageRoot)) {
     const erasFile = join(stageRoot, "eras.json");
     const windows = existsSync(erasFile) ? JSON.parse(readFileSync(erasFile, "utf8")) : {};
@@ -57,7 +58,6 @@ export function loadData(root, { staging = false } = {}) {
       const rel = join("data", "staging", era);
       if (!statSync(join(root, rel)).isDirectory()) continue;
       if (Array.isArray(staging) && !staging.includes(era)) continue;
-      if (windows[era]) eraWindows[rel] = windows[era];
       for (const p of readPolityDir(root, rel)) {
         if (windows[era]) p.eraWindow = windows[era];
         const prev = p.data && byId.get(p.data.id);
@@ -84,7 +84,7 @@ export function loadData(root, { staging = false } = {}) {
       if (existsSync(e)) events.push(...JSON.parse(readFileSync(e, "utf8")));
     }
   }
-  return { polities, sources, events };
+  return { polities, sources, events, regions };
 }
 
 function checkEraWindow(p, [lo, hi]) {
@@ -130,53 +130,6 @@ function checkPosition(p, where, errors, warnings) {
   return true;
 }
 
-// Proper segment crossing (shared endpoints of neighbouring segments don't count).
-function segmentsCross(a, b, c, d) {
-  const o = (p, q, r) => Math.sign((q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]));
-  const o1 = o(a, b, c), o2 = o(a, b, d), o3 = o(c, d, a), o4 = o(c, d, b);
-  return o1 !== o2 && o3 !== o4 && o1 !== 0 && o2 !== 0 && o3 !== 0 && o4 !== 0;
-}
-
-export function ringSelfIntersects(ring) {
-  const n = ring.length - 1; // last point repeats the first
-  for (let i = 0; i < n; i++) {
-    for (let j = i + 2; j < n; j++) {
-      if (i === 0 && j === n - 1) continue; // first and last segments share a point
-      if (segmentsCross(ring[i], ring[i + 1], ring[j], ring[j + 1])) return [i, j];
-    }
-  }
-  return null;
-}
-
-function checkRing(ring, where, errors, warnings) {
-  if (!Array.isArray(ring) || ring.length < 4) {
-    errors.push(`${where}: a ring needs at least 4 points (3 corners + the first point repeated at the end)`);
-    return;
-  }
-  if (!ring.every((p, k) => checkPosition(p, `${where}, point ${k}`, errors, warnings))) return;
-  const first = ring[0], last = ring[ring.length - 1];
-  if (first[0] !== last[0] || first[1] !== last[1]) {
-    errors.push(`${where}: ring is not closed; the last point must equal the first`);
-    return;
-  }
-  const hit = ringSelfIntersects(ring);
-  if (hit) errors.push(`${where}: border crosses itself (segments ${hit[0]} and ${hit[1]})`);
-}
-
-function checkGeometry(g, where, errors, warnings) {
-  if (!g || typeof g !== "object") return errors.push(`${where}: missing "geometry"`);
-  if (g.type === "Polygon") {
-    if (!Array.isArray(g.coordinates) || g.coordinates.length === 0) return errors.push(`${where}: Polygon has no rings`);
-    g.coordinates.forEach((r, k) => checkRing(r, `${where}, ring ${k}`, errors, warnings));
-  } else if (g.type === "MultiPolygon") {
-    if (!Array.isArray(g.coordinates) || g.coordinates.length === 0) return errors.push(`${where}: MultiPolygon has no polygons`);
-    g.coordinates.forEach((poly, m) =>
-      (poly || []).forEach((r, k) => checkRing(r, `${where}, polygon ${m} ring ${k}`, errors, warnings)));
-  } else {
-    errors.push(`${where}: geometry type must be "Polygon" or "MultiPolygon" (got ${JSON.stringify(g.type)})`);
-  }
-}
-
 function checkSources(list, sources, w, missing, errors) {
   if (!Array.isArray(list) || list.length === 0) return errors.push(`${w}: ${missing}`);
   list.forEach((s) => { if (!sources[s]) errors.push(`${w}: unknown source "${s}" (add it to data/sources.json)`); });
@@ -191,10 +144,44 @@ function checkPrecision(v, w, errors) {
   if (keys.length === 0 || keys.some((k) => (k !== "from" && k !== "to") || !PRECISION.includes(v[k]))) errors.push(bad);
 }
 
-export function validate({ polities, sources, events }) {
+// Every district belongs to one state at a time. `held`: one list per district of { id, from, to, w }.
+// Reports each clash once per pair of borders, with the districts and the years both claim.
+function checkOverlaps(held, R, errors) {
+  const clashes = new Map();
+  held.forEach((list, d) => {
+    list.sort((a, b) => a.from - b.from);
+    list.forEach((a, i) => {
+      for (let j = i + 1; j < list.length && list[j].from < a.to; j++) {
+        const b = list[j];
+        if (a.id === b.id) continue; // the same state twice in one year: reported as an overlap in time
+        const key = `${a.w} and ${b.w}`;
+        if (!clashes.has(key)) clashes.set(key, { a, b, from: b.from, to: Math.min(a.to, b.to), ds: [] });
+        clashes.get(key).ds.push(R.districts[d].id);
+      }
+    });
+  });
+  for (const { a, b, from, to, ds } of clashes.values()) {
+    errors.push(`${a.id} and ${b.id} both hold ${ds.slice(0, 12).join(", ")}${ds.length > 12 ? ` and ${ds.length - 12} more` : ""} in ${from}..${to} (${a.w}; ${b.w})`);
+  }
+}
+
+// A capital should lie on its own state's land while it is the capital.
+function checkCapitals(p, where, held, R, warnings) {
+  (Array.isArray(p.capitals) ? p.capitals : []).forEach((c, k) => {
+    if (!isInt(c.from) || !isInt(c.to) || !Array.isArray(c.coordinates)) return;
+    const d = districtAt(c.coordinates, R);
+    if (d < 0) return warnings.push(`${where} capital ${k} (${c.name}): not on any district of the map`);
+    let year = c.from; // walk through the years the state does hold the district; any left over is a problem
+    for (const h of held[d].filter((h) => h.id === p.id).sort((a, b) => a.from - b.from)) if (h.from <= year) year = Math.max(year, h.to);
+    if (year < c.to) warnings.push(`${where} capital ${k} (${c.name}): ${p.id} does not hold ${R.districts[d].id} in ${year}`);
+  });
+}
+
+export function validate({ polities, sources, events, regions: R }) {
   const errors = [];
   const warnings = [];
   const ids = new Set();
+  const held = R.districts.map(() => []);
   const spansById = new Map(); // id -> [[from, to], ...] of its territories
   const overlordLinks = []; // checked once every id is known
 
@@ -272,7 +259,15 @@ export function validate({ polities, sources, events }) {
         if (t[key] != null && !CHANGE.includes(t[key])) errors.push(`${w}: "${key}" must be one of ${CHANGE.join(", ")}`);
       }
       checkSources(t.sources, sources, w, "every border needs at least one source", errors);
-      checkGeometry(t.geometry, w, errors, warnings);
+      if (t.geometry) errors.push(`${w}: borders are lists of districts now ("regions"), not "geometry"`);
+      const { set, problems } = expand(t.regions, R);
+      for (const x of problems) errors.push(`${w}: "regions": ${x}`);
+      for (const i of set) {
+        const d = R.districts[i];
+        if (d.empty != null && t.to > d.empty) errors.push(`${w}: ${d.id} stays empty from ${d.empty} on (the frontier rule in docs/research/POLICY.md)`);
+        if (d.not?.[p.id] != null && t.to > d.not[p.id]) errors.push(`${w}: ${d.id} may not be shown as ${p.id} from ${d.not[p.id]} on (the frontier rule in docs/research/POLICY.md)`);
+        held[i].push({ id: p.id, from: t.from, to: t.to, w });
+      }
       if (isInt(t.from) && isInt(t.to)) (spansById.get(p.id) || spansById.set(p.id, []).get(p.id)).push([t.from, t.to]);
     });
     spans.sort((a, b) => a[0] - b[0]);
@@ -282,6 +277,9 @@ export function validate({ polities, sources, events }) {
       }
     }
   }
+
+  checkOverlaps(held, R, errors);
+  for (const { file, data: p, mergedFrom } of polities) if (p) checkCapitals(p, mergedFrom ? `${file} (+ ${mergedFrom.join(", ")})` : file, held, R, warnings);
 
   for (const { w, id, from, to } of overlordLinks) {
     if (!ids.has(id)) { errors.push(`${w}: unknown overlord "${id}"`); continue; }

@@ -30,6 +30,8 @@
     {
       "from": 1,
       "to": 300,
+      "date_precision": "century",
+      "end_change": "conquest",
       "confidence": "low",
       "note": "Kaveri delta. Karikala moved the capital from Uraiyur to Puhar (late 1st or 2nd century; years approximate). (Smith 1914 p.444, 460–462)",
       "method": "drawn from the sources' descriptions",
@@ -38,10 +40,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[78.3, 10.3], [78.2, 11.3], [78.8, 11.8], [79.5, 12], [80.3, 11.8], [80.3, 10.2], [79.3, 10], [78.8, 10.2], [78.3, 10.3]]]
-      }
+      "regions": "nadu-naadu cholamandalam"
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "rai-sindh",
+  "name": "Rai Dynasty of Sindh",
+  "short_name": "Rai",
+  "color": "#2471a3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rai_dynasty",
+  "wikidata": "Q16931424",
+  "summary": "Rulers of Sindh before Chach, known only from the Chachnama.",
+  "capitals": [
+    {
+      "name": "Aror",
+      "coordinates": [68.95, 27.65],
+      "from": 489,
+      "to": 632
+    }
+  ],
+  "territories": [
+    {
+      "from": 489,
+      "to": 632,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "low",
+      "note": "Four provinces: Brahmanabad, Sehwan, Iskalanda and Multan. Everything known comes from the Chachnama, a 13th-century work.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dera-ghazi-khan rajanpur muzaffargarh mailsi multan bahawalpur rahim-yar-khan upper-sind lower-sind"
+    }
+  ]
+}

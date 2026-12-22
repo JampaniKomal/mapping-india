@@ -6,9 +6,11 @@ import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join, relative } from "node:path";
 import { formatData, kindOf } from "./lib/format.mjs";
+import { readRegions } from "./lib/regions.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
+const R = readRegions(JSON.parse(readFileSync(join(root, "data", "regions", "regions.topo.json"), "utf8")));
 const check = argv.includes("--check");
 const eras = argv.includes("--era") ? argv[argv.indexOf("--era") + 1].split(",") : null;
 const named = argv.filter((a, i) => !a.startsWith("--") && argv[i - 1] !== "--era");
@@ -17,7 +19,7 @@ function walk(dir) {
   return readdirSync(dir).sort().flatMap((f) => {
     const p = join(dir, f);
     if (statSync(p).isDirectory()) return walk(p);
-    return f.endsWith(".json") ? [p] : [];
+    return f.endsWith(".json") && !f.endsWith(".topo.json") ? [p] : []; // the map of districts is made by a script
   });
 }
 
@@ -30,7 +32,7 @@ for (const file of files) {
   const text = readFileSync(file, "utf8");
   let want;
   try {
-    want = formatData(JSON.parse(text), kindOf(rel));
+    want = formatData(JSON.parse(text), kindOf(rel), R);
   } catch (e) {
     console.log(`ERROR:   ${rel}: not valid JSON (${e.message})`);
     bad++;

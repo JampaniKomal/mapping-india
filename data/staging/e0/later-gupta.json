@@ -11,25 +11,25 @@
       "name": "Pataliputra",
       "coordinates": [85.14, 25.61],
       "from": 550,
-      "to": 606
+      "to": 605
     }
   ],
   "territories": [
     {
       "from": 550,
-      "to": 606,
+      "to": 605,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Magadha. (Smith 1914 p.312–313)",
+      "note": "Magadha and its neighbours. Some kings of the line are placed in Malwa by the sources. (Smith 1914 p.312–313)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[83, 25.2], [83.5, 26.3], [84.5, 27], [86, 26.6], [87.5, 26.3], [87.8, 25.3], [87, 24.2], [85.5, 23.8], [84, 24.2], [83, 25.2]]]
-      }
+      "regions": "gorakhpur azamgarh ghazipur ballia benares magadha tirhut bhagalpur hazaribagh"
     }
   ]
 }

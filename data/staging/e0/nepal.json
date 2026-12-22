@@ -1,0 +1,48 @@
+{
+  "id": "nepal",
+  "name": "Kingdom of Nepal",
+  "short_name": "Nepal",
+  "color": "#a93226",
+  "wikipedia": "https://en.wikipedia.org/wiki/Licchavis_of_Nepal",
+  "wikidata": "Q3242360",
+  "summary": "Kingdom of the Kathmandu valley, under several dynasties.",
+  "overlords": [
+    {
+      "overlord": "tibetan-empire",
+      "relation": "vassal",
+      "from": 643,
+      "to": 650,
+      "note": "Narendradeva returned to the throne with Tibetan help.",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kathmandu valley",
+      "coordinates": [85.32, 27.7],
+      "from": 400,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 400,
+      "to": 650,
+      "date_precision": "circa",
+      "end_change": "era-edge",
+      "name": "Nepal (Licchavi dynasty)",
+      "confidence": "medium",
+      "note": "The Kathmandu valley and the hills around it. Nepal kept its autonomy under Samudragupta's suzerainty (c. 350) and was subject to Tibet in the 640s. (Smith 1914 p.279, 285, 352)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha chitwan"
+    }
+  ]
+}

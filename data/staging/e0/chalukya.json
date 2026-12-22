@@ -17,73 +17,106 @@
   "territories": [
     {
       "from": 543,
-      "to": 610,
+      "to": 566,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "succession",
       "confidence": "medium",
-      "note": "Pulakeshin I to Mangalesha: north Karnataka, Kadamba lands and Konkan. Smith 1914 dates the founding c. 550; the modern date is 543. (Smith 1914 p.424–427)",
+      "note": "Pulakeshin I fortifies Vatapi. Smith 1914 dates the founding c. 550; the modern date is 543. (Smith 1914 p.424–427)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[73.6, 15.8], [74, 17], [75.5, 17.5], [77, 17.2], [77.8, 16.2], [77.3, 15], [76.8, 14.6], [76.2, 13.6], [75.5, 13.2], [74.6, 13], [73.8, 14], [73.6, 15.8]]]
-      }
+      "regions": "south-maratha -kolhapur -sangli -jath mudgal koppal"
+    },
+    {
+      "from": 566,
+      "to": 610,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kirtivarman I and Mangalesha: the Kadamba lands and the Konkan. (Smith 1914 p.424–427)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "satara pandharpur sholapur south-maratha south-konkan gulbarga-region -bidar raichur-doab adoni bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 610,
       "to": 616,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Pulakeshin II: the Deccan from the Narmada to Karnataka, up to the Vishnukundina lands. (Smith 1914 p.424–427)",
+      "note": "Pulakeshin II wins the throne and turns north. (Smith 1914 p.424–427)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[72.2, 18.8], [73.8, 14], [74.6, 13], [75.5, 13.2], [76.2, 13.6], [76.8, 14.6], [77.5, 15], [78.2, 16.3], [78.24, 16.36], [77.8, 16.8], [78.5, 18], [79.432432, 18.310811], [79.8, 19], [79.5, 20.5], [77.5, 21.6], [75.5, 21.8], [73.8, 21.5], [72.6, 20.5], [72.2, 18.8]]]
-      }
+      "regions": "marathwada -devagiri -jalna desh -nasik -junnar -sangamner south-maratha south-konkan gulbarga-region raichur-doab adoni bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 616,
-      "to": 624,
+      "to": 620,
+      "date_precision": "circa",
       "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Pulakeshin II takes Vengi from the Vishnukundinas (616) and rules it through a viceroy, his brother Vishnuvardhana. Smith 1914 dates the viceroy from 609. (Smith 1914 p.424–427)",
+      "note": "Vengi taken from the Vishnukundinas (616) and ruled by a viceroy, Pulakeshin's brother Vishnuvardhana. Smith 1914 dates the viceroy from 609. (Smith 1914 p.424–427)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [[[[72.2, 18.8], [73.8, 14], [74.6, 13], [75.5, 13.2], [76.2, 13.6], [76.8, 14.6], [77.5, 15], [78.2, 16.3], [78.24, 16.36], [77.8, 16.8], [78.5, 18], [79.432432, 18.310811], [79.8, 19], [79.5, 20.5], [77.5, 21.6], [75.5, 21.8], [73.8, 21.5], [72.6, 20.5], [72.2, 18.8]]], [[[80, 15.5], [80.6, 15.8], [81.5, 15.4], [83, 16.5], [84.5, 18], [84.2, 18.6], [82.5, 18.3], [82.016129, 18.041935], [81, 17.5], [80.5, 16.5], [80, 15.5]]]]
-      }
+      "regions": "berar chanda marathwada -devagiri -jalna desh -nasik -junnar -sangamner south-maratha south-konkan gulbarga-region raichur-doab medak indur panagal vizagapatam golugonda vengi adoni bellary-region chitradurga banavasi-region chikmagalur"
+    },
+    {
+      "from": 620,
+      "to": 624,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The Kalachuri lands taken; Harsha stopped at the Narmada. (Smith 1914 p.424–427)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab medak indur adilabad panagal vizagapatam golugonda vengi adoni bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 624,
       "to": 642,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Vengi becomes the Eastern Chalukya kingdom (624); the Vishnukundina lands inland pass to the Chalukyas. (Smith 1914 p.424–427)",
+      "note": "Vengi becomes the Eastern Chalukya kingdom (624); the inland Vishnukundina lands pass to the Chalukyas. (Smith 1914 p.424–427)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[72.6, 20.5], [73.8, 21.5], [75.5, 21.8], [77.5, 21.6], [79.5, 20.5], [79.8, 19], [79.432432, 18.310811], [79, 17.5], [78.24, 16.36], [78.2, 16.3], [77.5, 15], [76.8, 14.6], [76.2, 13.6], [75.5, 13.2], [74.6, 13], [73.8, 14], [72.8, 17], [72.2, 18.8], [72.6, 20.5]]]
-      }
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool adoni bellary-region chitradurga banavasi-region chikmagalur"
     },
     {
       "from": 642,
       "to": 650,
+      "date_precision": "circa",
       "begin_change": "conquest",
+      "end_change": "era-edge",
       "confidence": "low",
       "note": "The Pallavas take Vatapi (642) and hold it for 13 years; Chalukya power is in abeyance until 655. The shape shows the claim, not firm rule. (Smith 1914 p.424–427)",
       "method": "drawn from the sources' descriptions",
@@ -92,10 +125,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[72.6, 20.5], [73.8, 21.5], [75.5, 21.8], [77.5, 21.6], [79.5, 20.5], [79.8, 19], [79, 17.5], [78.2, 16.3], [77.5, 15], [76.8, 14.6], [76.2, 13.6], [75.5, 13.2], [74.6, 13], [73.8, 14], [72.8, 17], [72.2, 18.8], [72.6, 20.5]]]
-      }
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool adoni bellary-region chitradurga banavasi-region chikmagalur"
     }
   ]
 }

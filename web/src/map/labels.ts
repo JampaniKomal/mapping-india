@@ -3,8 +3,8 @@
 // moves just above or below it; a label that still collides, or is much bigger than its state on
 // screen, hides.
 import * as maplibregl from "maplibre-gl";
-import type { Capital, Shape } from "./era.ts";
-import type { Polity } from "./types.ts";
+import type { Dot } from "./atlas.ts";
+import type { Border, State } from "./types.ts";
 import { place } from "./collide.ts";
 
 interface Label {
@@ -20,34 +20,34 @@ interface Label {
 }
 
 export class Labels {
-  private labels = new Map<string, Label>();
-  private dots: Capital[] = [];
+  private labels = new Map<number, Label>();
+  private dots: Dot[] = [];
 
-  constructor(private map: maplibregl.Map, private polities: Map<string, Polity>, private fadeMs = 300) {
+  constructor(private map: maplibregl.Map, private states: State[], private fadeMs = 300) {
     map.on("moveend", () => this.collide());
   }
 
-  /** Show one label per state shown in this slice, at its shape's label point. */
-  update(shapes: Shape[], capitals: Capital[], animate: boolean): void {
+  /** Show one label per border in force, at its label point. */
+  update(borders: Border[], capitals: Dot[], animate: boolean): void {
     this.dots = capitals;
-    const seen = new Set<string>();
+    const seen = new Set<number>();
     const toMeasure: Label[] = [];
-    for (const s of shapes) {
-      seen.add(s.polity);
-      const size = s.area > 1e6 ? "l" : s.area > 2e5 ? "m" : "s";
-      let L = this.labels.get(s.polity);
+    for (const b of borders) {
+      seen.add(b.state);
+      const size = b.km2 > 1e6 ? "l" : b.km2 > 2e5 ? "m" : "s";
+      let L = this.labels.get(b.state);
       if (!L) {
         // MapLibre writes its own inline opacity on the marker element, so fades go on an inner one
         const wrap = document.createElement("div");
         const el = document.createElement("div");
         wrap.appendChild(el);
-        const p = this.polities.get(s.polity);
+        const state = this.states[b.state]!;
         el.className = `lbl ${size} gone`;
-        el.textContent = p?.short_name ?? s.polity;
-        el.title = p?.name ?? s.polity;
-        const marker = new maplibregl.Marker({ element: wrap, anchor: "center" }).setLngLat(s.label).addTo(this.map);
-        L = { marker, el, size, area: s.area, lngLat: s.label, w: 0, h: 0, hidden: false, dy: 0 };
-        this.labels.set(s.polity, L);
+        el.textContent = state.short_name;
+        el.title = state.name;
+        const marker = new maplibregl.Marker({ element: wrap, anchor: "center" }).setLngLat(b.at).addTo(this.map);
+        L = { marker, el, size, area: b.km2, lngLat: b.at, w: 0, h: 0, hidden: false, dy: 0 };
+        this.labels.set(b.state, L);
         toMeasure.push(L);
         const el2 = el;
         requestAnimationFrame(() => el2.classList.remove("gone"));
@@ -58,10 +58,10 @@ export class Labels {
           L.size = size;
           toMeasure.push(L);
         }
-        if (L.lngLat !== s.label) L.marker.setLngLat(s.label);
+        L.marker.setLngLat(b.at);
       }
-      L.area = s.area;
-      L.lngLat = s.label;
+      L.area = b.km2;
+      L.lngLat = b.at;
     }
     // read every size after all the writes: one layout, not one per label
     for (const L of toMeasure) {
@@ -86,7 +86,7 @@ export class Labels {
       const mpp = (40075016.686 * Math.cos((L.lngLat[1] * Math.PI) / 180)) / (512 * 2 ** z);
       return { x: p.x, y: p.y, w: L.w, h: L.h, areaPx: (L.area * 1e6) / (mpp * mpp) };
     });
-    const dots = this.dots.map((c) => this.map.project(c.coordinates));
+    const dots = this.dots.filter((c) => c.zoom <= z).map((c) => this.map.project(c.coordinates));
     const dys = place(at, dots);
     list.forEach((L, i) => {
       const dy = dys[i];

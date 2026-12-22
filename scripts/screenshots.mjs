@@ -108,7 +108,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;
   const cases = CASES.filter((c) => !only || c.name === only);
   if (!cases.length) throw new Error(`No case named ${only}. Cases: ${CASES.map((c) => c.name).join(", ")}`);
-  if (!existsSync(join(site, "index.html")) || !existsSync(join(site, "data", "eras", "index.json"))) {
+  if (!existsSync(join(site, "index.html")) || !existsSync(join(site, "data", "atlas", "borders.json"))) {
     console.error("Build first: `npm run build -- --staging` and `npm run build:web`.");
     process.exit(1);
   }

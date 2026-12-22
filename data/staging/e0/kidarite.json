@@ -5,31 +5,82 @@
   "color": "#5d6d7e",
   "wikipedia": "https://en.wikipedia.org/wiki/Kidarites",
   "wikidata": "Q26996",
-  "summary": "First wave of 'Huna' rulers, holding Gandhara and Kashmir.",
+  "summary": "First wave of \"Huna\" rulers, holding Bactria, then Gandhara and Kashmir.",
   "capitals": [
+    {
+      "name": "Balkh",
+      "coordinates": [66.9, 36.76],
+      "from": 365,
+      "to": 390
+    },
     {
       "name": "Purushapura (Peshawar)",
       "coordinates": [71.58, 34.01],
       "from": 390,
-      "to": 470
+      "to": 460
     }
   ],
   "territories": [
     {
       "from": 365,
-      "to": 470,
+      "to": 385,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Kidarites in Bactria, Gandhara and Kashmir. Peshawar and Gandhara were probably taken between 390 and 410. (Smith 1914 p.274, 310)",
+      "note": "Kidarites in Bactria. (Smith 1914 p.274, 310)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[65.5, 36], [66.5, 37.3], [69, 37.4], [71.6, 37], [73.5, 36], [75.5, 34.8], [75.6, 33.3], [75, 32.2], [73.5, 31.6], [72, 31.8], [71, 32.8], [69.5, 33], [67.5, 33.8], [66, 35], [65.5, 36]]]
-      }
+      "regions": "bamiyan-region balkh-region tokharistan -khuttal faizabad-badakhshan"
+    },
+    {
+      "from": 385,
+      "to": 390,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Crossing into Gandhara while the Alchon Huns hold Kabul.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nangarhar balkh-region tokharistan -khuttal faizabad-badakhshan gandhara swat dir bajaur"
+    },
+    {
+      "from": 390,
+      "to": 440,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The north-western Punjab and Kashmir replace the last Kushans; Peshawar was probably taken between 390 and 410.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nangarhar balkh-region tokharistan -khuttal faizabad-badakhshan gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu rajauri punch bhimber kashmir-valley"
+    },
+    {
+      "from": 440,
+      "to": 460,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Bactria lost to the Hephthalites; the kingdom goes on in Gandhara until the Alchon Huns take it.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu rajauri punch bhimber kashmir-valley"
     }
   ]
 }

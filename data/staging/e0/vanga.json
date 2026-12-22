@@ -1,0 +1,42 @@
+{
+  "id": "vanga",
+  "name": "Vanga Kingdom",
+  "short_name": "Vanga",
+  "color": "#e59866",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gopachandra",
+  "wikidata": "Q133280471",
+  "summary": "Independent kings of south-east Bengal after the Guptas.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 525,
+      "to": 590,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Gopachandra and his successors, known from copper plates and gold coins in the Bengal delta.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "midnapore tamluk vanga -mymensingh samatata"
+    },
+    {
+      "from": 590,
+      "to": 605,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "West Bengal lost to Shashanka's Gauda.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vanga -mymensingh samatata"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "aulikara",
+  "name": "Aulikaras of Dashapura",
+  "short_name": "Aulikara",
+  "color": "#cb4335",
+  "wikipedia": "https://en.wikipedia.org/wiki/Second_Aulikara_dynasty",
+  "wikidata": "Q104871384",
+  "summary": "Kings of Dashapura (Mandsaur); Yashodharman defeated the Huns.",
+  "capitals": [
+    {
+      "name": "Dashapura (Mandsaur)",
+      "coordinates": [75.07, 24.07],
+      "from": 495,
+      "to": 545
+    }
+  ],
+  "territories": [
+    {
+      "from": 495,
+      "to": 515,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The kingdom of Dashapura in western Malwa as Gupta power fails.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "partabgarh jhalawar malwa -rajgarh -narsinghgarh -jhabua -ali-rajpur"
+    },
+    {
+      "from": 515,
+      "to": 545,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "Yashodharman, victor over Mihirakula. His pillars at Mandsaur claim homage from the Brahmaputra to the western sea; only Malwa and its neighbours are drawn. (Smith 1914 p.320)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ajmer mewar-region vagad hadoti malwa bhopal-region guna chanderi saugor"
+    }
+  ]
+}

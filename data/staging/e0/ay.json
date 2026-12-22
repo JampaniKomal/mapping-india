@@ -1,0 +1,26 @@
+{
+  "id": "ay",
+  "name": "Ay Dynasty",
+  "short_name": "Ay",
+  "color": "#a2d9ce",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ay_dynasty",
+  "wikidata": "Q3446126",
+  "summary": "Rulers of the south-western tip of the peninsula.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1,
+      "to": 650,
+      "date_precision": "century",
+      "end_change": "era-edge",
+      "confidence": "low",
+      "note": "Ptolemy (2nd century) places the \"Aioi\" from the Pamba river to Cape Comorin; usually subject to the Pandyas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "quilon trivandrum nagercoil"
+    }
+  ]
+}

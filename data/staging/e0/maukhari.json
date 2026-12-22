@@ -6,30 +6,57 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Maukharis_of_Kannauj",
   "wikidata": "Q12448145",
   "summary": "Rulers of Kanyakubja (Kannauj) between the Guptas and Harsha.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "vassal",
+      "from": 525,
+      "to": 550,
+      "note": "First kings as Gupta feudatories.",
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
   "capitals": [
     {
       "name": "Kanyakubja (Kannauj)",
       "coordinates": [79.92, 27.05],
-      "from": 550,
+      "from": 525,
       "to": 606
     }
   ],
   "territories": [
     {
-      "from": 550,
-      "to": 606,
+      "from": 525,
+      "to": 550,
+      "date_precision": "decade",
+      "end_change": "independence",
       "confidence": "low",
-      "note": "Western and central Ganga plain. Whether Grahavarman held Kannauj is uncertain (Smith). (Smith 1914 p.312, 337n)",
+      "note": "Feudatories of the Guptas around Kannauj. (Smith 1914 p.312, 337n)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[77.6, 30.2], [78, 30.2], [79.5, 29.4], [81, 28.6], [82.5, 27.6], [83, 26.5], [82.5, 25.2], [81, 24.8], [79.5, 25.2], [78, 26], [77.2, 27.5], [77.4, 29], [77.6, 30.2]]]
-      }
+      "regions": "mainpuri etawah farrukhabad kannauj-region -allahabad sitapur hardoi lucknow unao rae-bareli"
+    },
+    {
+      "from": 550,
+      "to": 606,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Western and central Ganga plain. Whether Grahavarman held Kannauj itself is uncertain (Smith). (Smith 1914 p.312, 337n)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dholpur gwalior bhind kalpi mahoba banda kalinjar muzaffarnagar meerut bulandshahr braj kannauj-region rohilkhand awadh basti jaunpur"
     }
   ]
 }

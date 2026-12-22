@@ -1,19 +1,22 @@
 <script lang="ts">
   // The app shell: the map, the title with the disclaimer, the side panel (states, a state's
-  // details, events), the About dialog, the event caption, and the timeline with Play.
+  // details, a place through time, events), the About dialog, the event caption, and the timeline.
   import { onMount, tick } from "svelte";
   import { createAtlas, type Atlas, type Now } from "./map/index.ts";
   import Tape from "./Tape.svelte";
   import Panel from "./Panel.svelte";
   import About from "./About.svelte";
+  import Editor from "./Editor.svelte";
+  import { draftFrom, paint, type Draft } from "./edit.ts";
   import { keyYear, ticks } from "./timeline.ts";
   import { formatView, parseView, recentEvent } from "./panels.ts";
+  import type { Border, Notes } from "./map/types.ts";
 
   const params = new URLSearchParams(location.search);
-  // The data sits beside the page: site/index.html reads site/data/. `?data=` picks another era
+  // The data sits beside the page: site/index.html reads site/data/atlas/. `?data=` picks another
   // folder in data/, one an author built with `npm run build -- --out <name>` (AUTHORING_BRIEF).
   const dataUrl = new URL("data/", document.baseURI);
-  const eraFolder = /^[\w-]+$/.test(params.get("data") ?? "") ? params.get("data")! : "eras";
+  const folder = /^[\w-]+$/.test(params.get("data") ?? "") ? params.get("data")! : "atlas";
   const NARROW = 720;
   // `npm run build:share` (PLAN 3.8) writes a page per decade, e.g. 400/ for 400–409 CE, so a shared
   // link previews the right map. Those pages carry their year, and the address moves between them.
@@ -28,14 +31,23 @@
   let year = $state(Number(params.get("year")) || pageYear);
   let playing = $state(false);
   let now = $state.raw<Now | null>(null);
-  let selected = $state<string | null>(params.get("state"));
-  let hovered = $state<string | null>(null);
+  let notes = $state.raw<Notes | null>(null); // the borders' notes and sources, loaded a moment later
+  // states and districts go by number inside the site, and by id in the address
+  let selected = $state<number | null>(null);
+  let place = $state<number | null>(null);
+  let hovered = $state<number | null>(null);
   // the view goes into the address only once the reader has moved the map
   let view = $state<string | null>(params.get("view") && formatView(parseView(params.get("view"))!));
   // open from the start where it leaves the map room beside it (not on phones or portrait tablets)
-  let panelOpen = $state(innerWidth >= 1000 || !!params.get("state"));
+  let panelOpen = $state(innerWidth >= 1000 || params.has("state") || params.has("place"));
   let tab = $state<"states" | "events">("states");
   let aboutOpen = $state(false);
+  // the border editor: the draft, the border it started from, its earlier versions, the paint mode
+  let draft = $state<Draft | null>(null);
+  let before = $state.raw<Border | null>(null);
+  let steps = $state.raw<Set<number>[]>([]);
+  let whole = $state(false);
+  let under = $state<number | null>(null); // the district under the pointer
   // how much of the bottom the timeline covers (measured once it is drawn)
   let dockH = $state(130);
   // Until the reader moves the map, it keeps the subcontinent centred in the space the panels leave,
@@ -75,15 +87,25 @@
     // moves into the map's box, under the title and panels, and fades once the map has drawn.
     const poster = document.querySelector<HTMLElement>(".poster");
     if (poster) container.append(poster);
-    createAtlas(container, dataUrl, year, parseView(params.get("view")) ?? undefined, eraFolder)
+    createAtlas(container, dataUrl, year, parseView(params.get("view")) ?? undefined, folder)
       .then((a) => {
         atlas = a;
         year = Math.max(a.data.first, Math.min(a.data.last, year));
-        if (selected && !a.data.polities.has(selected)) selected = null;
+        selected = a.data.byId.get(params.get("state") ?? "") ?? null;
+        place = a.data.regions.index.get(params.get("place") ?? "") ?? null;
         now = a.now();
+        a.notes.then((n) => (notes = n)).catch(fail);
+        a.onHover((d) => (under = d));
         a.onPick((p) => {
-          selected = p;
-          if (p) {
+          if (draft) {
+            if (p.district === null) return;
+            steps = [...steps, draft.set];
+            draft = { ...draft, set: paint(draft.set, p.district, a.data.regions, whole) };
+            return;
+          }
+          selected = p.state;
+          place = p.district;
+          if (p.district !== null) {
             tab = "states";
             panelOpen = true;
           }
@@ -110,12 +132,11 @@
   // Every year change moves the map, then the panels read what it shows.
   $effect(() => {
     if (!atlas) return;
-    const a = atlas;
-    a.setYear(year)
-      .then(() => (now = a.now()))
-      .catch(fail);
+    atlas.setYear(year);
+    now = atlas.now();
   });
-  $effect(() => atlas?.select(selected));
+  $effect(() => atlas?.select(draft ? null : selected, draft ? null : place));
+  $effect(() => atlas?.edit(draft && { set: draft.set, before: before?.districts ?? [], color: draft.state === null ? "#9c3d1c" : atlas.data.states[draft.state]!.color }));
   // the panel opening or closing, or the timeline changing height, re-centres the map
   $effect(() => {
     void panelOpen;
@@ -125,25 +146,37 @@
   $effect(() => atlas?.hover(hovered));
 
   // Picking a state from the list flies to it; picking on the map does not (it is already in view).
-  function choose(id: string | null) {
-    selected = id;
-    if (id && atlas) {
+  function choose(state: number | null) {
+    selected = state;
+    place = null;
+    if (state !== null && atlas) {
       userMoved = true; // the reader asked to look at this state: a resize should not jump back
-      atlas.fit(id, innerWidth >= NARROW ? 340 : 0);
+      atlas.fit(state, innerWidth >= NARROW ? 340 : 0);
     }
+  }
+  /** Open the editor on a state's border this year, or on an empty map for a state that is missing. */
+  function edit(state: number | null) {
+    if (!atlas || !now) return;
+    playing = false;
+    before = state === null ? null : (now.borders.find((b) => b.state === state) ?? null);
+    draft = { ...draftFrom(atlas.data, before, year), state };
+    steps = [];
+    panelOpen = true;
   }
   function go(y: number) {
     playing = false;
     year = y;
   }
 
-  // Keep ?year=&view=&state= in the address so links share what is on screen, at most every
+  // Keep ?year=&view=&state=&place= in the address so links share what is on screen, at most every
   // 400 ms: Play changes the year 25 times a second, and browsers refuse too many address changes.
   let urlTimer: ReturnType<typeof setTimeout> | undefined;
   $effect(() => {
     const y = year,
       v = view,
-      s = selected;
+      s = selected !== null ? data?.states[selected]?.id : null,
+      p = place !== null ? data?.regions.districts[place]?.id : null;
+    if (!data) return; // the state and place in the address have not been read yet
     clearTimeout(urlTimer);
     urlTimer = setTimeout(() => {
       const url = new URL(location.href);
@@ -155,8 +188,10 @@
       }
       url.searchParams.set("year", String(y));
       if (v) url.searchParams.set("view", v);
-      if (s) url.searchParams.set("state", s);
-      else url.searchParams.delete("state");
+      for (const [k, id] of [["state", s], ["place", p]] as const) {
+        if (id) url.searchParams.set(k, id);
+        else url.searchParams.delete(k);
+      }
       url.search = url.search.replaceAll("%2C", ","); // view=72.10,8.00,… reads better than %2C
       history.replaceState(null, "", url);
     }, 400);
@@ -168,10 +203,11 @@
   // it keeps + and − for zoom.
   function onkeydown(e: KeyboardEvent) {
     if (!data || aboutOpen || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === "Escape" && draft) return void (draft = null);
     const t = e.target as HTMLElement;
     if (t.closest("input, textarea, select, [contenteditable]")) return; // typing a year in the year box
-    if (e.key === "Escape" && selected) {
-      selected = null;
+    if (e.key === "Escape" && (selected !== null || place !== null)) {
+      selected = place = null;
       return;
     }
     if (e.code === "Space") {
@@ -211,19 +247,47 @@
         Historical borders are approximate and drawn from cited sources. Not official boundaries. No present-day claim.
       </p>
     </header>
+    {#if draft}
+      <aside class="card editor" aria-label="Border editor">
+        <Editor
+          {data}
+          bind:draft
+          {before}
+          bind:whole
+          canUndo={steps.length > 0}
+          onundo={() => {
+            const last = steps.at(-1);
+            if (draft && last) draft = { ...draft, set: last };
+            steps = steps.slice(0, -1);
+          }}
+          onclose={() => (draft = null)}
+        />
+      </aside>
+    {:else}
     <Panel
       {data}
       {now}
+      {notes}
       {selected}
+      {place}
       bind:open={panelOpen}
       bind:tab
       onselect={choose}
-      onhover={(id) => (hovered = id)}
+      onhover={(state) => (hovered = state)}
+      onleave={() => (place = null)}
+      onedit={edit}
       ongo={go}
     />
+    {/if}
   </div>
 
-  {#if caption}
+  {#if draft && under !== null}
+    {@const d = data.regions.districts[under]!}
+    <p class="caption" style:bottom="calc({dockH + 12}px + env(safe-area-inset-bottom))">
+      <b>{d.name}</b>
+      {data.regions.groups.get(d.group)!.name}
+    </p>
+  {:else if caption && !draft}
     <p class="caption" aria-live="polite" style:bottom="calc({dockH + 12}px + env(safe-area-inset-bottom))">
       <b>{caption.year}</b>
       {caption.text}
@@ -324,6 +388,13 @@
     font: 11.5px/1.35 var(--sans);
     color: var(--muted);
   }
+  .editor {
+    width: 320px;
+    max-height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
   .caption {
     position: absolute;
     left: 50%;
@@ -351,6 +422,11 @@
       align-items: stretch;
       gap: 8px;
       padding: 10px;
+    }
+    .editor {
+      width: auto;
+      min-height: 0;
+      max-height: min(100%, 52dvh);
     }
     .title {
       max-width: none;

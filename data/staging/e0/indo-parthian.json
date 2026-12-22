@@ -10,42 +10,73 @@
     {
       "name": "Taxila",
       "coordinates": [72.83, 33.75],
-      "from": 1,
+      "from": 20,
       "to": 60
     }
   ],
   "territories": [
     {
-      "from": 1,
-      "to": 60,
+      "from": 20,
+      "to": 45,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gondophares and successors: Gandhara, Kabul valley, Arachosia, Sindh. (Smith 1914 p.252, 277)",
+      "note": "Gondophares: Sakastan, Arachosia, the Kabul valley, Gandhara and Taxila, Sindh. (Smith 1914 p.252, 277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[65, 31], [66.5, 33], [68.5, 34.8], [70.5, 35.2], [72.5, 35.5], [73.4, 34.4], [73.5, 33.2], [72.3, 32.4], [71.2, 31], [70.3, 29], [69.5, 27.5], [69.8, 26], [69, 24.3], [67.2, 23.8], [66.3, 25.3], [66.8, 27.5], [66.6, 29.5], [65, 30.2], [65, 31]]]
-      }
+      "regions": "kabulistan nangarhar -kafiristan zabulistan kandahar-region sistan kalat-region quetta-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar -bhakkar -muzaffargarh chaj upper-sind lower-sind -umarkot -thar"
+    },
+    {
+      "from": 45,
+      "to": 60,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kabul lost to the Kushans under Kujula Kadphises; Gandhara and Taxila still held. (Smith 1914 p.252, 277)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nangarhar -kafiristan zabulistan kandahar-region sistan kalat-region quetta-region gandhara yaghistan -kohistan -chitral bannu-region derajat sind-sagar -bhakkar -muzaffargarh chaj upper-sind lower-sind -umarkot -thar"
     },
     {
       "from": 60,
-      "to": 110,
+      "to": 125,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
       "confidence": "low",
-      "note": "Gandhara lost to the Kushans; remnants in Arachosia and Sindh. (Smith 1914 p.252, 277)",
+      "note": "Gandhara lost to the Kushans; Parthian chiefs still rule the Indus delta (Periplus) and Arachosia. (Smith 1914 p.252, 277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[64.5, 30], [66.5, 31.8], [67.8, 30.8], [68.6, 29], [69.5, 27.5], [69.8, 26], [69, 24.3], [67.2, 23.8], [66.3, 25.3], [66, 27.5], [64.5, 28.5], [64.5, 30]]]
-      }
+      "regions": "kandahar-region sistan kalat-region quetta-region upper-sind lower-sind -umarkot -thar"
+    },
+    {
+      "from": 125,
+      "to": 230,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Later rulers in Sakastan, Arachosia and Turan, known mostly from coins, until they submit to the first Sasanian king.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region sistan kalat-region"
     }
   ]
 }

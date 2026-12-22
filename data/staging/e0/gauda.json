@@ -17,19 +17,35 @@
   "territories": [
     {
       "from": 590,
-      "to": 625,
+      "to": 605,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Bengal and northern Odisha. (Smith 1914 p.337n, 339)",
+      "note": "North and west Bengal. (Smith 1914 p.337n, 339)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[87.5, 26.3], [88.5, 26.4], [89.5, 26], [89.8, 24.6], [89.3, 22.3], [88, 21.6], [86.8, 21], [86, 20], [85, 19.7], [84.5, 20.5], [85.5, 21.8], [86.5, 23], [87.2, 24.3], [87.8, 25.3], [87.5, 26.3]]]
-      }
+      "regions": "varendra -rangpur radha"
+    },
+    {
+      "from": 605,
+      "to": 625,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Magadha's south and northern Odisha added; the ruler of Kongoda (Ganjam) names him overlord in 619. (Smith 1914 p.337n, 339)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gaya rohtas monghyr anga utkala mayurbhanj keonjhar dhenkanal varendra -rangpur radha nadia twenty-four-parganas jessore khulna"
     }
   ]
 }

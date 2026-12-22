@@ -2,7 +2,8 @@
 //   1. the app before the map engine: everything the page loads except MapLibre (HTML, our JS and
 //      CSS, fonts.css, the two Latin font files and, after `npm run build:share`, the biggest poster
 //      any page shows) ≤ 250 KB;
-//   2. each era file in site/data/eras/ ≤ 150 KB.
+//   2. the map data it starts with (districts, land, and the whole timeline) ≤ 300 KB;
+//   3. the notes and sources, which load after the map has drawn, ≤ 300 KB.
 // Sizes are what a browser downloads: text files gzipped (as GitHub Pages sends them), fonts and
 // images as they are (already compressed). Other first-load files are listed for information.
 // Run it after `npm run build -- --staging` and `npm run build:web`. Exits 1 if a budget is broken.
@@ -47,9 +48,10 @@ export function checkBudgets(siteDir) {
   const { app } = startFiles(siteDir);
   const sum = (files) => files.reduce((s, f) => s + wireSize(f), 0) / KB;
   const results = [{ name: "app before the map engine", kb: sum(app), limit: 250, files: app }];
-  const eras = join(siteDir, "data", "eras");
-  const eraFiles = existsSync(eras) ? readdirSync(eras).filter((f) => /^e\d+\.topo\.json$/.test(f)) : [];
-  for (const f of eraFiles) results.push({ name: `era ${f.split(".")[0]}`, kb: sum([join(eras, f)]), limit: 150, files: [join(eras, f)] });
+  const data = (names) => names.map((f) => join(siteDir, "data", "atlas", f)).filter(existsSync);
+  const start = data(["regions.topo.json", "land.topo.json", "borders.json"]), notes = data(["notes.json"]);
+  if (start.length) results.push({ name: "map data at the start", kb: sum(start), limit: 300, files: start });
+  if (notes.length) results.push({ name: "notes and sources", kb: sum(notes), limit: 300, files: notes });
   return results.map((r) => ({ ...r, ok: r.kb <= r.limit }));
 }
 
@@ -60,7 +62,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   }
   const results = checkBudgets(site);
   if (results.length < 2) {
-    console.error("No era files in site/data/eras/: run `npm run build -- --staging` first.");
+    console.error("No data in site/data/atlas/: run `npm run build -- --staging` first.");
     process.exit(1);
   }
   const fmt = (kb) => `${kb.toFixed(1)} KB`;
@@ -77,12 +79,6 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   console.log("\nAlso loaded on a first visit (no budget here):");
   info("  the map engine (MapLibre JS + CSS)", engine.filter((f) => !/worker/.test(f)));
   info("  its worker", engine.filter((f) => /worker/.test(f)));
-  info(
-    "  start data (index, polities, …)",
-    ["index.json", "polities.json", "events.json", "sources.json", "land.topo.json"]
-      .map((f) => join(site, "data", "eras", f))
-      .filter(existsSync),
-  );
   info("  rivers and lakes", ["rivers.json", "lakes.json"].map((f) => join(site, "basemap", f)));
   console.log("  relief tiles: about 250 KB on a phone, 360 KB on a desktop (spike 3)");
 

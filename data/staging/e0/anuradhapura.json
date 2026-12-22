@@ -18,18 +18,17 @@
     {
       "from": 1,
       "to": 650,
+      "date_precision": "exact",
+      "end_change": "era-edge",
       "confidence": "medium",
-      "note": "Sri Lanka. (Smith 1914 p.287, 452)",
+      "note": "Sri Lanka. Ruhuna in the south often had princes of its own. (Smith 1914 p.287, 452)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[79.5, 10], [80.5, 10], [82.2, 7.5], [82, 5.7], [80, 5.7], [79.5, 7.5], [79.5, 10]]]
-      }
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
     }
   ]
 }

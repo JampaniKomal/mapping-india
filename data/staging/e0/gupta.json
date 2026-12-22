@@ -16,14 +16,17 @@
     {
       "name": "Ujjayini (Ujjain)",
       "coordinates": [75.78, 23.18],
-      "from": 405,
-      "to": 467
+      "from": 401,
+      "to": 495
     }
   ],
   "territories": [
     {
       "from": 320,
       "to": 335,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "medium",
       "note": "Chandragupta I: Magadha, Prayaga, Saketa. (Smith 1914 p.279–313)",
       "method": "drawn from the sources' descriptions",
@@ -32,90 +35,135 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[81.3, 25], [81.5, 26.5], [82.5, 27.3], [84, 27.3], [85.5, 26.7], [87.3, 26.4], [87.8, 25.3], [87, 24.3], [85.5, 24], [84, 24.3], [82.5, 24.6], [81.3, 25]]]
-      }
+      "regions": "allahabad fyzabad sultanpur partabgarh-oudh purvanchal -sonbhadra magadha tirhut -purnea bhagalpur"
     },
     {
       "from": 335,
-      "to": 375,
+      "to": 350,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Samudragupta: direct rule over the Ganga plain; tributaries beyond. (Smith 1914 p.279–313)",
+      "note": "Samudragupta's first years: Kausambi and the middle Ganga. (Smith 1914 p.279–313)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[77.2, 30], [78, 30.2], [79.5, 29.4], [81, 28.6], [83, 27.5], [84.5, 27.2], [86, 26.7], [88, 26.4], [89.3, 26], [89.5, 24.5], [88.6, 23], [87.3, 22.6], [86, 23.5], [84.5, 23.8], [82.5, 24.2], [80.5, 24], [78.8, 24], [77.5, 25.8], [76.5, 27], [76.2, 28.5], [77.2, 30]]]
-      }
+      "regions": "banda kannauj-region -kannauj awadh -kheri -sitapur -hardoi purvanchal magadha tirhut anga palamau hazaribagh"
+    },
+    {
+      "from": 350,
+      "to": 375,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "Samudragupta: direct rule over the Ganga plain; tribes and frontier kings around it pay tribute. His march to Kanchi in the south left no lasting rule there. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dholpur karauli gwalior bhind sabalgarh narwar bundelkhand rewa satna sidhi upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum varendra -pabna -rangpur radha"
     },
     {
       "from": 375,
-      "to": 405,
+      "to": 401,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chandragupta II takes eastern Malwa. (Smith 1914 p.279–313)",
+      "note": "Chandragupta II takes eastern Malwa (Vidisha). (Smith 1914 p.279–313)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[77.2, 30], [78, 30.2], [79.5, 29.4], [81, 28.6], [83, 27.5], [84.5, 27.2], [86, 26.7], [88, 26.4], [89.3, 26], [89.5, 24.5], [88.6, 23], [87.3, 22.6], [86, 23.5], [84.5, 23.8], [82.5, 24.2], [80.5, 23.8], [79, 23], [77.5, 22.8], [76.5, 23.5], [76.5, 25], [76, 27], [76.2, 28.5], [77.2, 30]]]
-      }
+      "regions": "haryana dhundhar mewat bhopal-region gird bundelkhand rewa satna sidhi saugor damoh upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh manbhum varendra radha"
     },
     {
-      "from": 405,
-      "to": 467,
+      "from": 401,
+      "to": 455,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
       "confidence": "medium",
-      "note": "Peak: Western Satraps conquered; Gujarat, Malwa and Bengal held. Smith 1914 dates the western conquest 388–401. (Smith 1914 p.279–313)",
+      "note": "Peak: the Western Satraps conquered; Gujarat, Malwa and Bengal held. Smith 1914 dates the western conquest 388–401. (Smith 1914 p.279–313)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[68, 23], [68.5, 21.6], [70.5, 20.3], [72.6, 20], [73.6, 21], [75, 22.2], [77.5, 22.6], [79.5, 22.8], [82, 22.8], [84, 23], [86, 22.5], [87.5, 21.5], [89.5, 22], [90.5, 24], [90.5, 25.3], [89.8, 25.6], [89.681697, 26.073211], [89.5, 26.2], [88, 26.4], [86, 26.7], [84.5, 27.2], [83, 27.5], [81, 28.6], [78, 30.2], [77.3, 30.8], [75.5, 30.5], [74, 28.5], [73.5, 27], [72.3, 25.5], [70.5, 24.6], [68.6, 24.3], [68, 23]]]
-      }
+      "regions": "sirhind patiala ambala haryana dhundhar mewat ajmer-region mewar-region vagad hadoti kathiawar north-gujarat central-gujarat rewa-kantha broach malwa bhopal-region gird bundelkhand baghelkhand saugor damoh jubbulpore katni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga jharkhand -dhalbhum -singhbhum varendra radha vanga"
     },
     {
-      "from": 467,
-      "to": 500,
+      "from": 455,
+      "to": 475,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Skandagupta drives back the Hunas and still governs Saurashtra (Junagadh inscription). Smith 1914 has him die c. 480, not c. 467. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "haryana dhundhar mewat ajmer-region mewar-region vagad hadoti kathiawar north-gujarat central-gujarat rewa-kantha broach malwa bhopal-region gird bundelkhand baghelkhand saugor damoh jubbulpore katni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga jharkhand -dhalbhum -singhbhum varendra radha vanga"
+    },
+    {
+      "from": 475,
+      "to": 495,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "After Skandagupta: Gujarat and the north-west slip away. Smith 1914 has Skandagupta die c. 480, not c. 467. (Smith 1914 p.279–313)",
+      "note": "Budhagupta: Gujarat has slipped away under the Maitrakas; Malwa (Eran) and Bengal still acknowledge him. (Smith 1914 p.279–313)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[76, 23.5], [77.5, 22.8], [82, 22.8], [84, 23], [86, 22.5], [87.5, 21.5], [89.5, 22], [90.5, 24], [90.5, 25.3], [89.8, 25.6], [89.681697, 26.073211], [89.5, 26.2], [88, 26.4], [86, 26.7], [84.5, 27.2], [83, 27.5], [81, 28.6], [78, 30.2], [77.3, 30.2], [76.5, 28], [76.5, 25.5], [76, 23.5]]]
-      }
+      "regions": "gurgaon delhi mewat hadoti malwa bhopal-region gird bundelkhand baghelkhand saugor damoh jubbulpore katni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal magadha tirhut anga jharkhand -dhalbhum -singhbhum varendra radha vanga"
     },
     {
-      "from": 500,
+      "from": 495,
+      "to": 525,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "low",
+      "note": "Malwa lost to Toramana; the empire shrinks to the Ganga plain and Bengal. (Smith 1914 p.279–313)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalpi mahoba banda kalinjar baghelkhand mainpuri etawah farrukhabad kannauj-region rohilkhand awadh purvanchal magadha tirhut anga palamau hazaribagh ranchi varendra radha vanga"
+    },
+    {
+      "from": 525,
       "to": 550,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "collapse",
       "confidence": "low",
-      "note": "Reduced to Magadha, eastern UP and parts of Bengal. Budhagupta and Bhanugupta held Malwa to c. 510 (Smith). (Smith 1914 p.279–313)",
+      "note": "The last Guptas in Magadha and north Bengal (Damodarpur plate, c. 543). (Smith 1914 p.279–313)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[80, 25.3], [80.5, 27.3], [82.5, 27.4], [84.5, 27.2], [86, 26.7], [88, 26.4], [89.5, 26.2], [90, 25], [89.5, 22.5], [88, 21.7], [86.5, 22.5], [85, 23.5], [83, 24], [81.5, 24.6], [80, 25.3]]]
-      }
+      "regions": "allahabad fyzabad sultanpur partabgarh-oudh purvanchal magadha tirhut anga palamau hazaribagh varendra radha -midnapore -tamluk"
     }
   ]
 }

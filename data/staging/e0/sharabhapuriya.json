@@ -1,0 +1,27 @@
+{
+  "id": "sharabhapuriya",
+  "name": "Sharabhapuriya Dynasty",
+  "short_name": "Sharabhapuriya",
+  "color": "#f1948a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sharabhapuriya_dynasty",
+  "wikidata": "Q28320003",
+  "summary": "Kings of South Kosala (Chhattisgarh).",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 475,
+      "to": 590,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Known from copper plates around Raipur and Sirpur; perhaps Gupta vassals at first.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raipur ratanpur durg raigarh sirpur sarangarh dhamtari khariar"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mathara",
+  "name": "Mathara Dynasty of Kalinga",
+  "short_name": "Mathara",
+  "color": "#dc7f63",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mathara_dynasty",
+  "wikidata": "Q28171871",
+  "summary": "Kings of Kalinga in the 4th and 5th centuries.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 350,
+      "to": 440,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Between south Odisha and the Godavari, after Samudragupta's campaign; they shared Kalinga with rival families (Vasishtha, Pitribhakta).",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga"
+    },
+    {
+      "from": 440,
+      "to": 498,
+      "date_precision": "century",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The south lost to the Vishnukundinas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga -vizagapatam -golugonda"
+    }
+  ]
+}

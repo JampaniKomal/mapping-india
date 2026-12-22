@@ -18,6 +18,9 @@
     {
       "from": 275,
       "to": 325,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "low",
       "note": "Tondaimandalam around Kanchi, beside the Ikshvakus of the lower Krishna. (Smith 1914 p.462, 471–474)",
       "method": "drawn from the sources' descriptions",
@@ -26,14 +29,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[78.5, 12.6], [78.8, 11.9], [79.6, 12.1], [80.3, 11.9], [80.6, 13.5], [81.2, 15.2], [81.017391, 15.382609], [80.3, 15], [79.715436, 15.179866], [79.2, 14.6], [78.6, 13.5], [78.5, 12.6]]]
-      }
+      "regions": "nellore venkatagiri chandragiri chittoor tondaimandalam"
     },
     {
       "from": 325,
       "to": 350,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
       "confidence": "low",
       "note": "After the Ikshvakus: to the Krishna, including Amaravati. (Smith 1914 p.462, 471–474)",
       "method": "drawn from the sources' descriptions",
@@ -42,30 +45,46 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[78.8, 11.9], [78.5, 12.6], [78.6, 13.5], [79.2, 14.6], [80, 15.5], [80.6, 15.8], [81.2, 15.2], [80.6, 13.5], [80.3, 11.9], [79.6, 12.1], [78.8, 11.9]]]
-      }
+      "regions": "guntur-region nellore-region cumbum chandragiri chittoor tondaimandalam"
     },
     {
       "from": 350,
-      "to": 575,
+      "to": 440,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "The northern limit is not known: Simhavarman II recovered land to the mouth of the Krishna (c. 436–460), and in the Kalabhra period (c. 500–575) Pallava rule may have shrunk to around Kanchi. Smith 1914 warns there was no Pallava country with fixed limits. (Smith 1914 p.462, 471–474)",
+      "note": "The northern limit is not known in these years. Smith 1914 warns there was no Pallava country with fixed limits. (Smith 1914 p.462, 471–474)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[78.8, 11.9], [78.5, 12.6], [78.6, 13.5], [79.2, 14.6], [80, 15.5], [80.6, 15.8], [81.2, 15.2], [80.6, 13.5], [80.3, 11.9], [79.6, 12.1], [78.8, 11.9]]]
-      }
+      "regions": "guntur ongole nellore-region chandragiri chittoor tondaimandalam"
+    },
+    {
+      "from": 440,
+      "to": 575,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Simhavarman II recovers land towards the Krishna mouth for a time; in the Kalabhra years Pallava rule may have shrunk to around Kanchi. (Smith 1914 p.462, 471–474)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region chandragiri chittoor tondaimandalam"
     },
     {
       "from": 575,
       "to": 616,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "medium",
       "note": "Simhavishnu takes the Kaveri delta; Mahendravarman I. (Smith 1914 p.462, 471–474)",
       "method": "drawn from the sources' descriptions",
@@ -74,15 +93,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[78.2, 11.3], [78.5, 12.6], [78.6, 13.5], [79.2, 14.6], [80, 15.5], [80.6, 15.8], [81.2, 15.2], [80.6, 13.5], [80.3, 11.9], [80.3, 10.2], [79.3, 10], [78.8, 10.2], [78.3, 10.5], [78.2, 11.3]]]
-      }
+      "regions": "nellore-region chandragiri chittoor tondaimandalam nadu-naadu cholamandalam"
     },
     {
       "from": 616,
       "to": 650,
+      "date_precision": "circa",
       "begin_change": "conquest",
+      "end_change": "era-edge",
       "confidence": "medium",
       "note": "North of the Pennar lost to the Chalukyas; Narasimhavarman I takes Vatapi in 642. (Smith 1914 p.462, 471–474)",
       "method": "drawn from the sources' descriptions",
@@ -91,10 +109,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[78.2, 11.3], [78.3, 10.5], [78.8, 10.2], [79.3, 10], [80.3, 10.2], [80.3, 11.9], [80.6, 13.5], [80.975882, 14.565], [80.149, 14.565], [80.101, 14.53], [80.067, 14.524], [80.016, 14.478], [79.975, 14.469], [79.944, 14.483], [79.917, 14.476], [79.848, 14.493], [79.84, 14.515], [79.82, 14.531], [79.779, 14.551], [79.735, 14.588], [79.714, 14.593], [79.67, 14.589], [79.582, 14.55], [79.57, 14.565], [79.539, 14.579], [79.45, 14.568], [79.426, 14.561], [79.416, 14.548], [79.307, 14.492], [79.263, 14.463], [79.244, 14.466], [79.234, 14.48], [79.224, 14.483], [79.206, 14.476], [79.189, 14.442], [79.15, 14.426], [79.132, 14.435], [79.122594, 14.458088], [78.6, 13.5], [78.5, 12.6], [78.2, 11.3]]]
-      }
+      "regions": "nellore venkatagiri chandragiri chittoor tondaimandalam nadu-naadu cholamandalam"
     }
   ]
 }

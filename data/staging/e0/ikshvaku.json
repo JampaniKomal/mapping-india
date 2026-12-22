@@ -17,7 +17,10 @@
   "territories": [
     {
       "from": 225,
-      "to": 325,
+      "to": 300,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "independence",
       "confidence": "low",
       "note": "Krishna valley and coastal Andhra.",
       "method": "drawn from the sources' descriptions",
@@ -25,10 +28,22 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[78.5, 17], [80, 17.5], [81.5, 17.6], [82.5, 17], [81.8, 15.8], [81.017391, 15.382609], [80.3, 15], [79.715436, 15.179866], [79, 15.4], [78.3, 16.2], [78.5, 17]]]
-      }
+      "regions": "khammam nalgonda nagarkurnool vengi guntur-region kurnool cumbum"
+    },
+    {
+      "from": 300,
+      "to": 325,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The delta passes to the Salankayanas of Vengi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khammam nalgonda nagarkurnool guntur-region cumbum"
     }
   ]
 }

@@ -1,0 +1,991 @@
+# The shared map of historical districts (docs/REGIONS.md).
+#
+# Every border on the map is a list of these districts, so neighbours always share an edge.
+#   == group-id | Group name          starts a group (a historical region; its id can be used in a border too)
+#   Name lat lon [lat lon ...]        a district and the place or places it is grown from
+#   Name = id lat lon                 gives the id when it is not just the name in lowercase-with-dashes
+#   ... r=6                           an enclave: at most 6 km around its place (ports, trading posts)
+#   ... a=5100                        its area in km2 where a gazetteer gives one; the edge is moved to match
+#   ... empty=1800                    no state may be shown here from that year on (the frontier rule, POLICY.md)
+#   ... not-tibet=1800                that state may not be shown here from that year on (the same rule)
+# Places are historical centres, not present-day units. After an edit run: python scripts/regions/make.py
+
+== kabulistan | Kabul and Kapisa
+Kabul 34.53 69.17
+Kapisa 34.97 69.30
+Gardez 33.60 69.23
+Khost 33.34 69.92
+== nangarhar | Nangarhar and Laghman
+Jalalabad 34.43 70.45
+Laghman 34.67 70.20
+Kunar 34.87 71.15
+Kafiristan 35.42 70.92
+== bamiyan-region | Bamiyan and Hazarajat
+Bamiyan 34.82 67.82
+Hazarajat 33.72 66.13
+== zabulistan | Zabulistan
+Ghazni 33.55 68.42
+Kalat-i-Ghilzai 32.11 66.91
+Urgun 32.93 69.15
+== kandahar-region | Kandahar (Arachosia)
+Kandahar 31.61 65.71
+Bost 31.55 64.36
+Zamindawar 32.36 64.76
+Uruzgan 32.63 65.87
+Registan 30.40 65.20
+== sistan | Sistan
+Zaranj 30.96 61.86
+Farah 32.37 62.11
+Rudbar 30.15 62.60
+== herat-region | Herat and Ghor
+Herat 34.35 62.20
+Badghis 34.98 63.13
+Shindand 33.30 62.14
+Ghor 34.52 65.25
+Firuzkoh 34.40 64.52
+== khurasan | Khurasan
+Mashhad 36.30 59.60
+Nishapur 36.21 58.80
+Merv 37.66 62.19
+Sarakhs 36.54 61.16
+Quhistan 32.87 59.22
+== balkh-region | Balkh (Bactria)
+Balkh 36.76 66.90
+Maimana 35.92 64.78
+Juzjan 36.67 65.75
+Samangan 36.27 68.02
+Termez 37.40 67.28
+== tokharistan | Tokharistan
+Kunduz 36.73 68.86
+Baghlan 35.94 68.71
+Taluqan 36.73 69.54
+Khuttal 37.91 69.78
+== badakhshan | Badakhshan
+Faizabad = faizabad-badakhshan 37.12 70.58
+Wakhan 36.95 72.60 37.10 74.00
+Shughnan 37.49 71.55
+== transoxiana | Transoxiana
+Samarkand 39.65 66.96
+Bukhara 39.77 64.42
+Kesh 38.90 66.60
+Hissar = hisor 38.53 68.77
+Khujand 40.28 69.62
+Fergana 40.39 71.78
+== persia-east | Eastern Persia
+Kerman 30.28 57.08
+Bampur 27.19 60.46
+Tiz 25.50 60.62
+Sarhad 29.00 60.90
+Jask 25.90 57.77
+== tarim | Tarim basin
+Kashgar 39.47 75.99
+Yarkand 38.42 77.25 37.60 77.30
+Khotan 37.11 79.92 36.60 79.30
+Tashkurgan 37.77 75.23
+Keriya 36.85 81.67
+Aksu 41.17 80.26
+
+== makran | Makran
+Kech 26.00 63.05
+Panjgur 26.97 64.10
+Gwadar 25.18 62.33
+Ormara 25.30 64.64
+Kolwa 26.45 65.23
+== kharan-region | Kharan and Chagai
+Kharan 28.30 65.20
+Nushki 29.55 66.02
+Chagai 28.95 63.60
+== kalat-region | Kalat
+Kalat 29.03 66.59
+Khuzdar 27.80 66.62
+Las Bela 26.10 66.40 a=16680
+Kachhi 28.70 67.60
+== quetta-region | Quetta and the Bolan
+Quetta 30.18 67.00
+Pishin 30.80 66.95
+Sibi 29.60 68.00
+Marri-Bugti 29.40 69.10
+Loralai 30.37 68.60
+Zhob 31.34 69.45
+
+== gandhara | Gandhara and Peshawar
+Peshawar 34.01 71.58
+Mardan 34.20 72.05
+Attock 33.77 72.36
+Kohat 33.45 71.40
+Tirah 33.85 70.95
+Kurram 33.85 70.20
+== yaghistan | Swat, Dir and the northern hills
+Swat 34.85 72.40
+Dir 35.20 71.88
+Bajaur 34.75 71.45
+Hazara 34.20 73.20
+Kohistan 35.29 73.10
+Chitral 35.95 71.90 36.50 72.60
+== bannu-region | Bannu and Waziristan
+Bannu 32.99 70.60
+Waziristan 32.55 69.80
+== derajat | Derajat
+Dera Ismail Khan 31.83 70.75
+Dera Ghazi Khan 30.06 70.50
+Rajanpur 29.10 70.25
+
+== sind-sagar | Sind Sagar Doab
+Rawalpindi 33.65 73.00
+Salt Range 32.85 72.70
+Jhelum 32.98 73.55
+Mianwali 32.55 71.60
+Bhakkar 31.62 71.25
+Muzaffargarh 30.20 71.12
+== chaj | Chaj Doab
+Gujrat 32.60 74.00
+Shahpur 32.25 72.75
+== rechna | Rechna Doab
+Sialkot 32.49 74.53
+Gujranwala 32.16 74.10
+Jhang 31.27 72.40
+Lyallpur 31.42 73.08
+Sheikhupura 31.71 73.90
+== bari | Bari Doab
+Lahore 31.52 74.34
+Amritsar 31.63 74.87
+Gurdaspur 32.04 75.35
+Montgomery 30.67 73.45
+Mailsi 30.00 72.40
+Multan 30.20 71.55
+== jullundur-region | Jullundur Doab
+Jullundur 31.28 75.58
+Hoshiarpur 31.55 75.95
+Kapurthala 31.38 75.35 a=1690
+== sirhind-region | Sirhind (Cis-Sutlej)
+Ludhiana 30.85 75.80
+Sirhind 30.64 76.45
+Patiala 30.28 76.35 a=4200
+Ferozepore 30.90 74.65
+Faridkot 30.67 74.76 a=1660
+Bhatinda 30.15 75.00 a=7000
+Nabha 30.38 76.15 a=2400
+Jind 29.32 76.32 a=3260
+Ambala 30.30 76.85
+Malerkotla 30.53 75.88 a=430
+== bahawalpur-region | Bahawalpur
+Bahawalpur 29.35 71.70 a=9000
+Rahim Yar Khan 28.42 70.35 a=10500
+Bahawalnagar 29.85 73.20 a=9000
+Derawar 28.50 71.50 a=10400
+== haryana | Haryana and Delhi
+Thanesar 29.97 76.80
+Karnal 29.55 76.93
+Hissar 29.10 75.72
+Sirsa 29.50 75.02
+Rohtak 28.90 76.55
+Gurgaon 28.15 76.95
+Delhi 28.63 77.18
+Narnaul 28.04 76.11 a=3000
+== kangra-hills | Kangra and the western hills
+Kangra 32.10 76.27
+Chamba 32.60 76.20 a=8330
+Nurpur 32.27 75.85
+Kullu 31.90 77.15
+Mandi 31.65 76.93
+Lahaul 32.60 77.05
+Spiti 32.20 78.07
+== simla-hills | Simla hills
+Bilaspur = kahlur 31.33 76.72 a=1160
+Simla 31.05 77.10
+Bashahr 31.45 77.70 a=4200
+Kinnaur 31.55 78.35 a=5700
+Sirmur 30.62 77.40 a=3100
+Nalagarh 31.05 76.72
+== jammu-region | Jammu hills
+Jammu 32.73 74.86
+Jasrota 32.50 75.50
+Kishtwar 33.31 75.77
+Bhadarwah 32.98 75.71
+Rajauri 33.38 74.35
+Punch 33.77 74.09
+Bhimber 33.05 73.90
+Reasi 33.08 74.95
+== kashmir-valley | Kashmir valley
+Srinagar 34.09 74.80
+Anantnag 33.73 75.15
+Baramulla 34.25 74.34
+Muzaffarabad 34.37 73.55
+Gurez 34.63 74.83
+== ladakh | Ladakh
+Leh 34.16 77.58
+Purig 34.55 76.13
+Zanskar 33.47 76.88
+Nubra 34.70 77.55
+Rupshu 32.95 78.60
+Pangong 33.90 78.35
+Aksai Chin 35.10 79.60 35.60 79.30 a=38000 empty=1800
+Shaksgam 36.05 76.75 35.85 77.30 a=8000 empty=1800
+== baltistan | Baltistan
+Skardu 35.30 75.63
+Khaplu 35.16 76.33
+== gilgit-region | Gilgit and Hunza
+Gilgit 35.92 74.31
+Hunza 36.40 74.75
+Astor 35.37 74.86
+Chilas 35.45 74.05
+Yasin 36.37 73.40
+
+== upper-sind | Upper Sind
+Aror 27.70 68.95
+Shikarpur 27.96 68.55
+Jacobabad 28.28 68.44
+Khairpur 27.00 69.00 27.53 68.76 a=15670
+Larkana 27.50 68.05
+Ghotki 28.05 69.35
+== lower-sind | Lower Sind
+Sehwan 26.42 67.70
+Mansura 25.88 68.85
+Nawabshah 26.24 68.41
+Hyderabad = nerun 25.35 68.40
+Thatta 24.70 67.95
+Debal 24.95 67.10
+Badin 24.65 68.84
+Umarkot 25.36 69.80
+Thar 24.74 70.00
+
+== jaisalmer-region | Jaisalmer
+Jaisalmer 26.91 70.80 27.40 71.30
+Pokaran 26.92 71.92
+== bikaner-region | Bikaner
+Bikaner 28.02 73.31
+Bhatner 29.45 74.10
+Churu 28.40 74.80
+Pugal 28.51 72.70
+== marwar-region | Marwar
+Jodhpur 26.29 73.02
+Phalodi 27.10 72.45
+Nagaur 27.20 73.73
+Merta 26.65 74.03
+Didwana 27.30 74.60
+Pali 25.80 73.40
+Jalor 25.35 72.62
+Bhinmal 24.95 72.10
+Mallani 25.75 71.39
+Godwar 25.30 73.35
+Sirohi 24.75 72.80 a=5090
+== dhundhar | Dhundhar and Shekhawati
+Jaipur 26.92 75.80
+Jhunjhunu 28.13 75.45
+Sikar 27.55 75.18
+Tonk 26.10 75.82 a=4000
+Ranthambore 26.10 76.45
+Bairat 27.55 76.10
+Dausa 26.80 76.40
+== mewat | Mewat and Matsya
+Alwar 27.55 76.60 a=8130
+Bharatpur 27.15 77.40 a=5130
+Dholpur 26.65 77.75 a=3000
+Karauli 26.45 76.98 a=3220
+== ajmer-region | Ajmer
+Ajmer 26.35 74.60 25.95 74.25
+Kishangarh 26.62 74.95 a=2220
+Sambhar 26.98 75.10
+== mewar-region | Mewar
+Udaipur 24.58 73.68 a=9500
+Chittor 24.88 74.60 a=9300
+Bhilwara 25.35 74.55 a=9000
+Kumbhalgarh 25.10 73.75 a=4300
+Shahpura 25.63 74.93 a=1050
+== vagad | Vagad
+Dungarpur 23.84 73.72 a=3750
+Banswara 23.50 74.40 a=5040
+Partabgarh 24.03 74.75 a=2300
+== hadoti | Hadoti
+Bundi 25.50 75.60 a=5750
+Kota 25.05 76.00
+Jhalawar 24.45 76.20 a=2100
+Baran 25.05 76.70
+
+== kutch | Kutch
+Bhuj 23.20 69.67
+Lakhpat 23.60 68.80
+Wagad 23.50 70.64
+Rann 24.05 70.00
+== kathiawar | Kathiawar (Saurashtra)
+Okhamandal 22.30 69.05 a=700
+Nawanagar 22.35 70.00 22.05 69.85 a=9820
+Porbandar 21.64 69.65 a=1660
+Junagadh 21.45 70.40
+Somnath 20.98 70.45
+Amreli 21.50 71.20 a=5000
+Bhavnagar 21.60 72.00 21.90 71.95
+Palitana 21.52 71.83 a=750
+Wadhwan 22.60 71.65
+Dhrangadhra 23.05 71.40
+Morvi 22.85 70.80
+Rajkot 22.35 70.85
+Gondal 21.92 70.75 a=2650
+Diu 20.71 70.96 r=6
+== north-gujarat | North Gujarat
+Patan 23.85 72.10
+Palanpur 24.20 72.30 a=8230
+Radhanpur 23.83 71.55
+Idar 23.80 73.10
+Mehsana 23.55 72.45
+== central-gujarat | Central Gujarat
+Ahmedabad 22.98 72.55
+Viramgam 22.75 72.10 23.10 72.05
+Kaira 22.80 72.85
+Cambay 22.35 72.62 a=910
+Baroda 22.25 73.25
+Champaner 22.75 73.55
+Dohad 22.95 74.15
+== rewa-kantha | Rewa Kantha
+Chhota Udaipur 22.30 74.00
+Rajpipla 21.80 73.55
+Bariya 22.65 73.95
+Lunawada 23.15 73.75
+== lata | Lata (South Gujarat)
+Broach 21.75 72.95
+Surat 21.22 72.90
+Navsari 20.95 73.05
+Songadh 21.15 73.55
+Dangs 20.78 73.70
+Dharampur 20.52 73.20
+Daman 20.41 72.88 r=9
+Nagar Haveli 20.20 73.08 r=11
+
+== malwa | Malwa
+Ujjain 23.20 75.75
+Indore 22.70 75.85 a=7500
+Dewas 22.97 76.10
+Dhar 22.55 75.30
+Ratlam 23.35 75.05
+Jaora 23.70 75.05 a=1470
+Mandsaur 24.05 75.10
+Neemuch 24.47 74.95
+Bhanpura 24.50 75.65
+Shajapur 23.42 76.35
+Agar 23.75 75.95
+Rajgarh 24.05 76.65
+Narsinghgarh 23.75 77.05
+Jhabua 22.85 74.65
+Ali Rajpur 22.30 74.45
+== bhopal-region | Bhopal and Vidisha
+Bhopal 23.25 77.45 a=5600
+Sehore 22.95 77.00 a=6400
+Raisen 23.20 78.00 a=5700
+Bhilsa 23.60 77.80
+Sironj 24.10 77.65 a=2600
+== nimar | Nimar
+Khargone 21.90 75.65 a=11500
+Barwani 21.95 74.90
+Khandwa 21.95 76.45
+Burhanpur 21.35 76.25
+== gird | Gwalior country
+Gwalior 26.20 78.15
+Bhind 26.45 78.75
+Sabalgarh 26.25 77.45
+Narwar 25.45 77.75
+Sheopur 25.70 76.85
+Guna 24.70 77.20
+Chanderi 24.60 77.95
+== bundelkhand | Bundelkhand
+Datia 25.70 78.50 a=2360
+Jhansi 25.40 78.75
+Orchha 24.85 78.85
+Lalitpur 24.65 78.45
+Kalpi 26.05 79.45
+Mahoba 25.55 79.75
+Banda 25.45 80.45
+Kalinjar 25.05 80.60
+Khajuraho 24.85 79.70 a=2890
+Panna 24.60 80.10 a=6450
+== baghelkhand | Baghelkhand
+Rewa 24.55 81.35
+Satna 24.45 80.80
+Sidhi 24.35 81.95
+Singrauli 24.05 82.55 a=4500
+Sohagpur 23.35 81.45 a=9500
+Bandhogarh 23.70 81.00
+== dahala | Dahala (Jubbulpore and Mandla)
+Saugor 23.90 78.70
+Damoh 23.83 79.44
+Jubbulpore 23.20 79.95
+Katni 23.80 80.30
+Narsinghpur 22.95 79.15
+Mandla 22.60 80.45
+Seoni 22.15 79.60
+Balaghat 21.90 80.35
+Chhindwara 22.00 78.85
+Hoshangabad 22.70 77.95
+Harda 22.25 77.15
+Betul 21.90 77.85
+== chhattisgarh | Chhattisgarh (Dakshina Kosala)
+Raipur 21.25 81.70
+Ratanpur 22.15 82.10
+Durg 21.10 81.30
+Nandgaon 21.10 80.85
+Kawardha 22.05 81.20
+Raigarh 21.95 83.35
+Sirpur 21.25 82.30
+Sarangarh 21.60 83.05
+Surguja 23.12 83.15 a=15680
+Jashpur 22.88 84.00
+Korea 23.35 82.45
+Dharamjaigarh 22.45 83.20
+Korba 22.45 82.65
+Dhamtari 20.70 81.70
+== bastar | Bastar
+Kanker 20.25 81.40
+Jagdalpur 19.10 81.95
+Barsur 18.90 81.35
+Konta 18.10 81.20
+Narayanpur 19.65 81.30
+
+== khandesh | Khandesh
+Dhulia 21.00 74.80
+Nandurbar 21.40 74.25
+Jalgaon 21.00 75.60
+Baglan 20.65 74.20
+Chalisgaon 20.50 75.00
+== berar | Berar
+Ellichpur 21.20 77.50
+Amraoti 20.90 77.85
+Akola 20.75 77.00
+Buldana 20.45 76.25
+Basim 20.10 77.10
+Yeotmal 20.20 78.20
+Melghat 21.55 77.15
+== nagpur-region | Nagpur and Chanda
+Nagpur 21.20 79.05
+Wardha 20.75 78.60
+Bhandara 21.15 79.80
+Chanda 20.00 79.30
+Gadchiroli 20.35 80.20
+Aheri 19.35 80.25
+Sironcha 18.90 80.00
+== marathwada | Marathwada
+Devagiri 20.00 75.30
+Paithan 19.50 75.45
+Jalna 19.90 76.00
+Bir 18.95 75.80
+Parbhani 19.30 76.75
+Nander 19.10 77.40
+Hingoli 19.75 77.35
+Osmanabad 18.20 76.05
+Udgir 18.45 76.95
+== desh | Desh (western Deccan)
+Nasik 20.05 73.85
+Junnar 19.15 73.90
+Ahmadnagar 19.15 74.80
+Sangamner 19.60 74.30
+Poona 18.50 73.95
+Satara 17.70 74.05
+Phaltan 17.90 74.60
+Pandharpur 17.65 75.25
+Sholapur 17.70 75.90
+Karmala 18.35 75.10
+== south-maratha | Kuntala (southern Maratha country)
+Kolhapur 16.65 74.15 a=7390
+Sangli 16.95 74.60 a=5000
+Jath 17.05 75.25
+Belgaum 15.85 74.55
+Dharwar 15.45 74.95
+Savanur 14.90 75.40
+Gadag 15.40 75.65
+Badami 15.95 75.75
+Mudhol 16.35 75.25
+Bijapur 16.80 75.75
+== north-konkan | North Konkan
+Bassein 19.60 72.85
+Thana 19.25 73.20
+Jawhar 19.95 73.20
+Bombay 19.02 72.86 r=11
+Kolaba 18.65 73.05
+Janjira 18.30 73.02 a=840
+== south-konkan | South Konkan
+Mahad 18.10 73.42
+Dabhol 17.60 73.30
+Ratnagiri 16.95 73.45
+Rajapur 16.45 73.55
+Savantvadi 16.00 73.85 a=2400
+Goa 15.45 73.88 r=17
+Goa New Conquests 15.30 74.15 15.62 74.05
+== gulbarga-region | Gulbarga and Bidar
+Gulbarga 17.25 76.60
+Kalyani 17.85 76.90
+Malkhed 17.15 77.25
+Bidar 17.95 77.60
+== raichur-doab | Raichur Doab
+Raichur 16.20 77.25
+Mudgal 15.95 76.40
+Shorapur 16.60 76.70
+Koppal 15.50 76.15
+== telangana | Telangana
+Golconda 17.38 78.45
+Medak 18.00 78.30
+Indur 18.65 78.05
+Adilabad 19.55 78.50
+Asifabad 19.25 79.35
+Elgandal 18.45 79.05
+Ramgir 18.65 79.65
+Warangal 17.95 79.60
+Khammam 17.25 80.20
+Bhadrachalam 17.75 80.80
+Nalgonda 17.05 79.20
+Panagal 16.65 77.95
+Nagarkurnool 16.35 78.50
+
+== kalinga | Kalinga
+Ganjam 19.35 84.85
+Kalingapatam 18.45 84.05
+Parlakimidi 18.85 84.15
+Vizianagaram 18.15 83.40
+Vizagapatam 17.70 83.10
+Golugonda 17.95 82.55
+== vengi | Vengi (Krishna-Godavari delta)
+Rajahmundry 17.10 81.85
+Pithapuram 17.15 82.25
+Ellore 16.80 81.25
+Masulipatam 16.30 81.05
+Bezwada 16.65 80.60
+Yanam 16.73 82.21 r=5
+== guntur-region | Guntur and Palnad
+Guntur 16.25 80.40
+Palnad 16.45 79.55
+Ongole 15.60 79.95
+== nellore-region | Nellore
+Nellore 14.40 79.95
+Udayagiri 14.95 79.40
+Venkatagiri 13.95 79.70
+== rayalaseema | Rayalaseema
+Kurnool 15.75 78.05
+Cumbum 15.55 78.95
+Adoni 15.65 77.25
+Gooty 15.10 77.65
+Penukonda 14.25 77.65
+Cuddapah 14.65 78.65
+Siddhavatam 14.20 79.05
+Madanapalle 13.65 78.45
+Chandragiri 13.60 79.30
+Chittoor 13.22 79.05
+
+== bellary-region | Bellary
+Bellary 15.10 77.00
+Vijayanagara 15.25 76.45
+Harpanahalli 14.80 76.00
+== nolambavadi | Nolambavadi
+Chitradurga 14.25 76.50
+Sira 13.80 76.90
+Tumkur 13.30 77.05
+== banavasi-region | Banavasi and the Malnad
+Banavasi 14.60 74.95
+Shimoga 13.95 75.55
+Bednur 13.85 75.05
+Karwar 14.85 74.30
+Honavar 14.25 74.50
+== hoysala-nad | Hoysala country
+Halebidu 13.05 76.05
+Chikmagalur 13.45 75.85
+Coorg 12.40 75.75 a=4100
+== gangavadi | Gangavadi
+Mysore 12.35 76.60
+Talakad 12.10 77.05
+Bangalore 13.00 77.60
+Kolar 13.20 78.15
+Channapatna 12.65 77.25
+Terakanambi 11.85 76.60
+== tuluva | Tuluva (South Kanara)
+Mangalore 12.90 74.95
+Barkur 13.45 74.80
+Bekal 12.45 75.10
+
+== tondaimandalam | Tondaimandalam
+Kanchipuram 12.80 79.80
+Madras 13.08 80.25 r=11
+Vellore 12.85 79.10
+Tiruvannamalai 12.30 78.95
+Gingee 12.20 79.45
+Pulicat 13.45 80.05
+Pondicherry 11.93 79.79 r=9
+== nadu-naadu | South Arcot
+Cuddalore 11.70 79.65
+Vriddhachalam 11.60 79.15
+== kongu | Kongu
+Salem 11.60 78.20
+Dharmapuri 12.10 78.15
+Krishnagiri 12.50 78.25
+Erode 11.40 77.60
+Coimbatore 11.00 77.00
+Dharapuram 10.75 77.50
+Karur 10.90 78.10
+Nilgiri 11.40 76.70 a=2480
+== cholamandalam | Cholamandalam
+Uraiyur 10.90 78.65
+Ariyalur 11.20 79.15
+Thanjavur 10.75 79.20
+Puhar 11.10 79.70
+Tranquebar 11.03 79.84 r=5
+Karaikal 10.92 79.82 r=5
+Nagapattinam 10.75 79.80
+Pattukkottai 10.40 79.40
+Pudukkottai 10.40 78.80 a=2850
+== pandya-nadu | Pandya Nadu
+Madurai 9.90 78.05
+Dindigul 10.40 77.90
+Theni 9.95 77.45
+Sivaganga 9.90 78.60
+Ramnad 9.40 78.75
+Sattur 9.45 77.80
+Tinnevelly 8.70 77.65
+Korkai 8.75 78.05
+Tenkasi 9.00 77.40
+== malabar | Malabar
+Cannanore 11.95 75.45
+Wynad 11.70 76.10
+Mahe 11.70 75.54 r=3
+Calicut 11.30 75.90
+Malappuram 11.05 76.25
+Ponnani 10.80 76.00
+Palghat 10.75 76.60
+== cochin-region | Cochin
+Cochin 10.00 76.32 a=2000
+Trichur 10.50 76.30 a=1530
+== travancore-region | Travancore
+Kottayam 9.60 76.60 a=4400
+Alleppey 9.40 76.42
+High Range 9.95 77.05 a=3900
+Quilon 8.95 76.75 a=4600
+Trivandrum 8.55 76.98
+Nagercoil 8.20 77.40
+
+== jaffna-region | Jaffna and the Vanni
+Jaffna 9.67 80.05
+Mannar 8.95 80.00
+Vanni 9.10 80.60
+== rajarata | Rajarata
+Anuradhapura 8.35 80.40
+Trincomalee 8.55 81.10
+Polonnaruwa 7.95 81.00
+Puttalam 8.05 79.90
+== maya-rata | Maya Rata (south-west Ceylon)
+Kurunegala 7.50 80.30
+Negombo 7.25 79.90
+Kotte 6.90 79.95
+Ratnapura 6.70 80.42
+Galle 6.12 80.25
+== kandy-region | Kandyan highlands
+Kandy 7.25 80.68
+Badulla 6.95 81.05
+== ruhuna | Ruhuna
+Matara 6.05 80.60
+Magama 6.32 81.20
+Digamadulla 7.00 81.65
+Batticaloa 7.70 81.60
+
+== upper-doab | Upper Doab
+Dehra Dun 30.32 78.00
+Saharanpur 29.95 77.60
+Muzaffarnagar 29.45 77.65
+Meerut 28.98 77.70
+Bulandshahr 28.40 77.90
+== braj | Braj and the middle Doab
+Aligarh 27.90 78.10
+Mathura 27.55 77.65
+Agra 27.10 78.00
+Etah 27.65 78.70
+Mainpuri 27.20 79.00
+Etawah 26.80 79.15
+Farrukhabad 27.35 79.50
+== kannauj-region | Kannauj and the lower Doab
+Kannauj 26.95 79.80
+Cawnpore 26.40 80.20
+Fatehpur 25.95 80.85
+Allahabad 25.45 81.80
+== rohilkhand | Rohilkhand
+Bijnor 29.40 78.35
+Moradabad 28.75 78.65
+Rampur 28.85 79.08 a=2310
+Bareilly 28.40 79.40
+Budaun 28.05 79.05
+Shahjahanpur 27.90 79.85
+Pilibhit 28.60 79.90
+== awadh | Awadh
+Kheri 28.05 80.70
+Sitapur 27.55 80.80
+Hardoi 27.35 80.15
+Lucknow 26.85 80.95
+Unao 26.55 80.55
+Rae Bareli 26.20 81.20
+Bara Banki 26.95 81.30
+Bahraich 27.70 81.60
+Gonda 27.20 82.00
+Fyzabad 26.65 82.20
+Sultanpur 26.25 82.00
+Partabgarh = partabgarh-oudh 25.90 81.85
+== purvanchal | Benares and Gorakhpur
+Basti 26.90 82.75
+Gorakhpur 26.75 83.45
+Azamgarh 26.10 83.20
+Jaunpur 25.75 82.65
+Ghazipur 25.60 83.55
+Ballia 25.85 84.10
+Benares 25.35 83.00
+Mirzapur 24.95 82.60
+Sonbhadra 24.45 83.10
+== kumaon | Kumaon
+Almora 29.65 79.65
+Naini Tal 29.20 79.45
+Pithoragarh 29.65 80.20
+Darma 30.20 80.50 not-nepal=1800
+== garhwal | Garhwal
+Srinagar = srinagar-garhwal 30.05 78.80
+Tehri 30.55 78.50
+Uttarkashi 30.95 78.65
+Chamoli 30.45 79.45
+
+== magadha | Magadha
+Pataliputra 25.45 85.20
+Gaya 24.80 85.00
+Rohtas 24.95 83.95
+Arrah 25.50 84.50
+Monghyr 25.10 86.10
+== tirhut | Tirhut (Mithila)
+Saran 26.00 84.60
+Champaran 26.80 84.65
+Vaishali 26.10 85.35
+Mithila 26.20 86.00
+Saharsa 25.90 86.65
+Purnea 25.85 87.50
+== anga | Anga and Rajmahal
+Bhagalpur 25.05 86.95
+Rajmahal 24.90 87.60
+Dumka 24.25 87.10
+== jharkhand | Jharkhand (Chota Nagpur)
+Palamau 23.95 84.10
+Hazaribagh 24.05 85.50
+Ranchi 23.30 85.35
+Lohardaga 23.10 84.60
+Manbhum 23.45 86.40
+Dhalbhum 22.65 86.55
+Singhbhum 22.50 85.70
+
+== utkala | Utkala (coastal Orissa)
+Balasore 21.40 86.85
+Jajpur 20.90 86.35
+Cuttack 20.40 86.05
+Khurda 20.15 85.65
+Puri 19.90 85.90
+== orissa-hills | Orissa hills
+Mayurbhanj 21.90 86.50 a=10980
+Keonjhar 21.55 85.60 a=8020
+Dhenkanal 20.75 85.50 a=3790
+Angul 20.90 85.00
+Baudh 20.75 84.35
+Khondmals 20.35 84.20
+Nayagarh 20.15 85.10
+Bamra 21.45 84.65
+Bonai 21.80 85.00
+Gangpur 22.20 84.20 a=6520
+== west-orissa | Western Orissa
+Sambalpur 21.45 83.80
+Patna = patna-state 20.65 83.35 a=6210
+Sonpur 20.95 83.90 a=2350
+Kalahandi 19.90 83.20 a=9700
+Khariar 20.40 82.65
+Jeypore 18.75 82.65
+Umarkot = umerkote 19.60 82.30
+Rayagada 19.20 83.45
+Ghumsur 19.95 84.55
+
+== varendra | Varendra (north Bengal)
+Gaur 25.00 88.10
+Dinajpur 25.60 88.60
+Mahasthan 24.95 89.35
+Rajshahi 24.45 88.70
+Pabna 24.10 89.40
+Rangpur 25.80 89.20
+== radha | Radha (west Bengal)
+Murshidabad 24.10 88.20
+Birbhum 23.95 87.60
+Burdwan 23.30 87.90
+Bishnupur 23.15 87.20
+Midnapore 22.40 87.20
+Tamluk 22.10 87.75
+Hooghly 22.85 88.15
+Chandernagore 22.87 88.37 r=3
+Calcutta 22.57 88.36 r=6
+== vanga | Vanga (east and south Bengal)
+Nadia 23.55 88.60
+Twenty-four Parganas 22.30 88.60
+Jessore 23.25 89.20
+Khulna 22.50 89.50
+Faridpur 23.45 89.80
+Bakarganj 22.55 90.30
+Dacca 23.75 90.40
+Mymensingh 24.70 90.40
+== samatata | Samatata
+Comilla 23.50 91.00
+Noakhali 22.85 91.05
+== sylhet-region | Sylhet
+Sylhet 24.85 91.85
+Habiganj 24.45 91.35
+== chittagong-region | Chittagong
+Chittagong 22.45 91.85
+Ramu 21.45 92.10
+Chittagong Hill Tracts 22.55 92.25
+== tripura-region | Tripura
+Agartala 23.83 91.28 23.60 91.65 a=5300
+Kailashahar 24.15 92.00 a=5280
+== kamata | Kamata (Cooch Behar and the Duars)
+Cooch Behar 26.25 89.45 a=3380
+Jalpaiguri 26.50 88.70
+Goalpara 26.10 90.45
+Western Duars 26.75 89.20
+Eastern Duars 26.70 90.45
+== lower-assam | Lower Assam (Kamrup)
+Gauhati 26.20 91.55
+Darrang 26.60 92.00
+Tezpur 26.75 92.80
+Nowgong 26.25 92.70
+== upper-assam | Upper Assam
+Garhgaon 26.90 94.70
+Jorhat 26.65 94.10
+Lakhimpur 27.20 94.10
+Dibrugarh 27.40 95.00
+Sadiya 27.80 95.70
+== cachar | Cachar and the Kachari hills
+Dimapur 25.95 93.75
+Maibang 25.30 93.00
+Khaspur 24.80 92.80
+Mikir Hills 25.95 93.20
+== khasi-garo | Khasi, Jaintia and Garo hills
+Khasi Hills 25.55 91.60 a=10100
+Jaintia 25.40 92.30
+Garo Hills 25.52 90.40
+== naga-hills | Naga hills
+Kohima 25.67 94.15
+Mokokchung 26.35 94.50
+Tuensang 26.25 94.95
+Tirap 27.00 95.60
+== manipur-region | Manipur
+Imphal 24.75 93.95
+== lushai-hills | Lushai hills
+Aijal 23.75 92.80
+Lunglei 22.85 92.80
+== north-east-frontier | North-East Frontier tracts
+Tawang 27.65 91.95 not-tibet=1800
+Kameng 27.30 92.60 not-tibet=1800
+Subansiri 27.75 93.70 not-tibet=1800
+Siang 28.30 94.85 not-tibet=1800
+Dibang 28.80 95.85 not-tibet=1800
+Lohit 28.05 96.55 not-tibet=1800
+== nepal-valley | Nepal valley
+Kathmandu 27.71 85.32
+Nuwakot 28.00 85.15
+Dolakha 27.70 86.00
+Makwanpur 27.42 85.10
+== gandaki | Gandaki hills
+Gorkha 28.10 84.65
+Kaski 28.30 84.00
+Palpa 27.90 83.60
+Parbat 28.35 83.45
+Mustang 29.05 83.90
+== karnali | Karnali hills
+Pyuthan 28.20 82.85
+Salyan 28.40 82.20
+Dailekh 28.85 81.70
+Jumla 29.28 82.18
+Dolpo 29.05 82.95
+Doti 29.30 80.95
+Humla 30.00 81.85
+== kirat | Kirat (east Nepal)
+Khumbu 27.60 86.65
+Majh Kirat 27.15 87.05
+Limbuwan 27.25 87.75
+Morang 26.70 87.45
+== nepal-tarai | Nepal Tarai
+Naya Muluk 28.45 81.20
+Dang 28.00 82.40
+Lumbini 27.60 83.20
+Chitwan 27.60 84.40
+Simraungadh 27.05 85.15
+Janakpur 26.85 85.95
+Saptari 26.65 86.70
+== sikkim-region | Sikkim
+Sikkim 27.50 88.45 27.33 88.61
+Darjeeling 27.00 88.25
+Kalimpong 27.07 88.50
+Chumbi 27.55 88.95
+== bhutan-region | Bhutan
+Paro 27.50 89.40
+Punakha 27.60 89.90
+Trongsa 27.50 90.60
+Tashigang 27.30 91.50
+== tibet | Tibet
+Lhasa 29.65 91.12
+Shigatse 29.27 88.88
+Gyantse 28.70 89.60
+Tingri 28.60 87.00
+Kyirong 28.70 85.40
+Saga 29.60 84.60
+Purang 30.45 81.30
+Guge 31.48 79.80
+Rudok 33.38 79.73
+Ngari 32.40 80.80
+Gerze 32.30 84.06
+Nagqu 31.48 92.05
+Lhodrak 28.45 90.90
+Tsona 28.25 92.10
+Yarlung 29.05 92.00
+Kongpo 29.64 94.36
+Pemako 29.35 95.40
+Zayul 28.75 97.30
+Chamdo 31.14 97.17
+
+== arakan | Arakan
+Mrauk-U 20.70 93.10
+Ramree 19.35 93.95
+Sandoway 18.30 94.45
+Arakan Hills 21.40 92.95
+== upper-burma | Upper Burma
+Ava 21.90 96.00
+Pagan 21.10 94.95
+Shwebo 22.70 95.60
+Kale 23.20 94.20
+Chin Hills 22.70 93.60
+Upper Chindwin 24.90 95.10
+Hukawng 26.40 96.40
+Myitkyina 25.45 97.40
+Bhamo 24.25 97.10
+Magwe 20.15 95.00
+Yamethin 20.40 96.10
+Toungoo 18.95 96.40
+== shan | Shan states
+Taunggyi 20.78 97.20
+Hsipaw 22.55 97.30
+Hsenwi 23.40 98.10
+Kengtung 21.30 99.60
+Karenni 19.30 97.40
+== lower-burma | Lower Burma
+Pegu 17.50 96.50
+Rangoon 16.80 96.10
+Prome 18.70 95.20
+Irrawaddy Delta 16.80 95.00
+Martaban 16.70 97.70
+Salween 18.00 97.40
+Tavoy 14.20 98.25
+Mergui 12.00 98.90
+== siam-yunnan | Siam and Yunnan
+Chiang Mai 18.79 98.98
+Kanchanaburi 14.30 99.20
+Phetchaburi 12.50 99.70
+Chumphon 10.50 99.00
+Phuket 8.00 98.60
+Kedah 6.10 100.40
+Tengyueh 25.02 98.49
+Dali 25.60 100.20
+Sipsongpanna 22.00 100.80
+Salween Gorge 27.60 98.70
+
+# (the Laccadives and Maldives are too small for this map's coastline)
+== islands | Andaman and Nicobar islands
+Andamans 11.67 92.74 13.20 92.95 12.40 92.80 10.70 92.45
+Nicobars 7.98 93.40 7.00 93.80 9.17 92.80 8.10 93.10

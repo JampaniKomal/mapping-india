@@ -11,6 +11,9 @@
     {
       "from": 300,
       "to": 575,
+      "date_precision": "century",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "low",
       "note": "Tamil country (very uncertain). The start is unverified; the Kalabhra period may begin only c. 500.",
       "method": "drawn from the sources' descriptions",
@@ -18,25 +21,22 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[76.9, 10.9], [77.2, 11.6], [78.2, 11.8], [78.8, 11.9], [79.6, 12.1], [80.3, 11.9], [80.3, 10.2], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9], [77.1, 9.6], [77.1, 10.2], [76.9, 10.9]]]
-      }
+      "regions": "nadu-naadu kongu -dharmapuri -krishnagiri cholamandalam pandya-nadu"
     },
     {
       "from": 575,
       "to": 590,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Pandya country only, after the Pallavas take the Kaveri delta.",
+      "note": "Pandya country and Kongu, after the Pallavas take the Kaveri delta.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[77.1, 9.6], [77.5, 10.3], [78.3, 10.3], [78.8, 10.2], [79.3, 10], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9], [77.1, 9.6]]]
-      }
+      "regions": "kongu -dharmapuri -krishnagiri pandya-nadu"
     }
   ]
 }

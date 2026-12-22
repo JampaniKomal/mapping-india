@@ -1,0 +1,79 @@
+{
+  "id": "kalachuri-mahishmati",
+  "name": "Kalachuris of Mahishmati",
+  "short_name": "Kalachuri",
+  "color": "#633974",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalachuris_of_Mahishmati",
+  "wikidata": "Q28062492",
+  "summary": "Early Kalachuris, between the Vakatakas and the Chalukyas.",
+  "capitals": [
+    {
+      "name": "Mahishmati (Maheshwar)",
+      "coordinates": [75.58, 22.18],
+      "from": 550,
+      "to": 620
+    }
+  ],
+  "territories": [
+    {
+      "from": 550,
+      "to": 575,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Krishnaraja, on Vakataka and Traikutaka ground. The site of Mahishmati is debated; Maheshwar is one candidate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach nimar khandesh nasik junnar sangamner north-konkan"
+    },
+    {
+      "from": 575,
+      "to": 600,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Shankaragana holds Ujjain by 597.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach ujjain indore dewas dhar ratlam jhabua ali-rajpur nimar khandesh devagiri jalna nasik junnar sangamner north-konkan"
+    },
+    {
+      "from": 600,
+      "to": 612,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Buddharaja issues a grant from Vidisha in 608.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach ujjain indore dewas dhar ratlam shajapur jhabua ali-rajpur bhopal-region nimar khandesh devagiri jalna nasik junnar sangamner north-konkan"
+    },
+    {
+      "from": 612,
+      "to": 620,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Pressed by the Chalukyas and Maitrakas; gone before 630.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "lata -broach ujjain indore dewas shajapur nimar khandesh devagiri jalna nasik junnar sangamner north-konkan"
+    }
+  ]
+}

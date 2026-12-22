@@ -10,32 +10,35 @@
     {
       "name": "Bagram (Kapisa)",
       "coordinates": [69.28, 35],
-      "from": 60,
+      "from": 45,
       "to": 110
     },
     {
       "name": "Purushapura (Peshawar)",
       "coordinates": [71.58, 34.01],
       "from": 110,
-      "to": 230
+      "to": 270
     },
     {
       "name": "Mathura",
       "coordinates": [77.67, 27.49],
       "from": 110,
-      "to": 230
+      "to": 270
     },
     {
       "name": "Taxila",
       "coordinates": [72.83, 33.75],
-      "from": 230,
+      "from": 270,
       "to": 350
     }
   ],
   "territories": [
     {
       "from": 1,
-      "to": 60,
+      "to": 45,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "name": "Yuezhi princes of Bactria",
       "confidence": "low",
       "note": "Kujula Kadphises unites the Yuezhi in Bactria. (Smith 1914 p.252–278)",
       "method": "drawn from the sources' descriptions",
@@ -44,58 +47,119 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[65.5, 36], [66, 37.4], [67.3, 37.6], [69, 37.4], [70.8, 38], [71.6, 37], [70.8, 36], [69.5, 35.3], [67.8, 35.2], [65.5, 36]]]
-      }
+      "regions": "balkh-region -maimana tokharistan faizabad-badakhshan"
+    },
+    {
+      "from": 45,
+      "to": 60,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kujula Kadphises crosses the Hindu Kush and takes the Kabul valley. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan bamiyan balkh-region -maimana tokharistan faizabad-badakhshan"
     },
     {
       "from": 60,
-      "to": 110,
+      "to": 90,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kujula and Vima Kadphises take Kabul, Gandhara, Punjab and Mathura. Bagram (Kapisa) is shown as a capital once the Kushans hold the Kabul valley. (Smith 1914 p.252–278)",
+      "note": "Gandhara and Taxila taken from the Indo-Parthians. (Smith 1914 p.252–278)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[65.5, 36], [66, 37.4], [67.3, 37.6], [69, 37.4], [70.8, 38], [71.6, 37], [73.5, 36], [75.5, 34.8], [76.5, 33], [77.3, 30.8], [78.5, 28.3], [78.6, 26.8], [77.5, 26.6], [76, 27.8], [74, 29.5], [72.5, 30.3], [71.3, 31], [70.2, 32.5], [69, 33], [67.5, 33.5], [66.5, 34.5], [65.8, 35.2], [65.5, 36]]]
-      }
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region sind-sagar chaj sialkot gujranwala jhang"
     },
     {
-      "from": 110,
-      "to": 230,
+      "from": 90,
+      "to": 127,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kanishka and Huvishka: peak extent to Varanasi; inscriptions at Mathura, Sarnath, Sui Vihar. Smith 1914 dates Kanishka from c. 78 to c. 123; the modern dates are used here. (Smith 1914 p.252–278)",
+      "note": "Vima Takto and Vima Kadphises: the Punjab and Mathura. (Smith 1914 p.252–278)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[65.5, 36], [66, 37.4], [67.3, 37.6], [69, 37.4], [70.8, 38], [71.6, 37], [73.5, 36], [75.5, 34.8], [76.5, 33], [77.5, 31], [79.5, 29.6], [81, 28.6], [83, 27.5], [83.8, 26], [83, 25], [81.5, 25], [80, 25.5], [78.5, 25.3], [77, 25.5], [75.8, 26.3], [74.5, 27.5], [73, 28.5], [71, 27.8], [69.6, 27], [68.9, 27.9], [68.5, 29.5], [67.5, 31], [67.3, 33], [66.5, 34.5], [65.8, 35.2], [65.5, 36]]]
-      }
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region haryana kangra nurpur jammu-region -kishtwar -bhadarwah kashmir-valley mewat upper-doab -dehra-dun braj"
+    },
+    {
+      "from": 127,
+      "to": 200,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Kanishka and Huvishka: widest extent, to Varanasi (inscriptions at Mathura, Sarnath, Sui Vihar). The Rabatak inscription also claims Pataliputra and Champa, not drawn. Smith 1914 dates Kanishka c. 78–123; the modern date c. 127 is used. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region tokharistan faizabad-badakhshan gandhara yaghistan bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region bahawalpur-region haryana kangra chamba nurpur jammu-region kashmir-valley mewat gwalior bhind kalpi mahoba banda upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur -ballia -sonbhadra"
+    },
+    {
+      "from": 200,
+      "to": 230,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Vasudeva I: the lands east of Mathura and the Yaudheya country slip away. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region tokharistan faizabad-badakhshan gandhara yaghistan bannu-region derajat sind-sagar chaj rechna bari jullundur-region jammu-region kashmir-valley mewat braj"
     },
     {
       "from": 230,
-      "to": 350,
+      "to": 270,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
       "confidence": "low",
-      "note": "Later Kushans, reduced to Punjab after Sasanian conquest of Bactria. (Smith 1914 p.252–278)",
+      "note": "Later Kushans: Bactria and Kabul lost to the Sasanians; Gandhara, the Punjab and Mathura still held. (Smith 1914 p.252–278)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[71.8, 34.3], [73.5, 34.6], [75, 33.5], [76.5, 32.2], [77.3, 30.5], [76.5, 29.3], [74.5, 29.6], [72.5, 30], [71.3, 31], [71, 32.8], [71.8, 34.3]]]
-      }
+      "regions": "gandhara yaghistan -chitral sind-sagar chaj rechna bari jullundur-region jammu-region -kishtwar -bhadarwah kashmir-valley aligarh mathura agra"
+    },
+    {
+      "from": 270,
+      "to": 350,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "The last Kushans (Vasudeva II, Shaka, Kipunada), reduced to the Punjab around Taxila. (Smith 1914 p.252–278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hazara rawalpindi salt-range jhelum chaj rechna lahore amritsar gurdaspur jammu rajauri punch bhimber"
     }
   ]
 }

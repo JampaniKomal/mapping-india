@@ -37,7 +37,7 @@ test("share: the description names the three biggest states and counts the rest"
 });
 
 test("share: a decade page keeps charset first, puts <base> before every link, and carries its own preview", () => {
-  const html = page(TEMPLATE, { d: 400, first: 1, description: 'Who held "which" land & more', home: HOME, poster: "e0-17" });
+  const html = page(TEMPLATE, { d: 400, first: 1, description: 'Who held "which" land & more', home: HOME, poster: "m17" });
   const head = html.slice(html.indexOf("<head>"), html.indexOf("</head>"));
   assert.ok(head.indexOf('<meta charset="utf-8">') < head.indexOf("<base"), "charset stays first");
   assert.ok(head.indexOf('<base href="../">') < head.indexOf('href="./fonts'), "base before the first link");
@@ -47,27 +47,27 @@ test("share: a decade page keeps charset first, puts <base> before every link, a
   assert.match(html, /<meta property="og:url" content="https:\/\/example\.github\.io\/mapping-india\/400\/">/);
   assert.match(html, /<meta name="share-year" content="400">/);
   assert.match(html, /<meta name="twitter:card" content="summary_large_image">/);
-  // the poster is the slice's, shared with other decades that show the same map; the <head> script
+  // the poster is the map's, shared with other decades that show the same map; the <head> script
   // starts loading it before the stylesheets, unless the link is for another decade or a shared view
-  assert.match(html, /posterSrc="share\/e0-17-"\+\(innerWidth\/innerHeight<0\.8\?"tall":"wide"\)\+"\.webp"/);
+  assert.match(html, /posterSrc="share\/m17-"\+\(innerWidth\/innerHeight<0\.8\?"tall":"wide"\)\+"\.webp"/);
   assert.match(html, /Math\.floor\(y\/10\)\*10!==400\)\)return;/);
   assert.ok(head.indexOf("posterSrc") < head.indexOf("stylesheet"), "the poster starts loading before the stylesheets");
   assert.match(html.slice(html.indexOf("<body>")), /if\(window\.posterSrc\)\{.*document\.body\.prepend\(p\)\}/);
 });
 
 test("share: the first decade is the site's own page (no <base>), and writing a page again replaces the block", () => {
-  const once = page(TEMPLATE, { d: 0, first: 1, description: "x", home: HOME, poster: "e0-0" });
+  const once = page(TEMPLATE, { d: 0, first: 1, description: "x", home: HOME, poster: "m0" });
   assert.doesNotMatch(once, /<base/);
   assert.match(once, /<title>Mapping India<\/title>/);
   assert.match(once, /<meta property="og:url" content="https:\/\/example\.github\.io\/mapping-india\/">/);
   assert.match(once, /<meta name="share-year" content="1">/);
-  const twice = page(once, { d: 0, first: 1, description: "x", home: HOME, poster: "e0-0" });
+  const twice = page(once, { d: 0, first: 1, description: "x", home: HOME, poster: "m0" });
   assert.equal(twice, once);
   assert.equal(twice.match(/share: written by/g).length, 2); // one block in <head>, one in <body>
 });
 
 test("share: without a homepage the preview image link stays relative and og:url is left out", () => {
-  const html = page(TEMPLATE, { d: 10, first: 1, description: "x", home: null, poster: "e0-1" });
+  const html = page(TEMPLATE, { d: 10, first: 1, description: "x", home: null, poster: "m1" });
   assert.match(html, /<meta property="og:image" content="share\/10\.jpg">/);
   assert.doesNotMatch(html, /og:url/);
 });

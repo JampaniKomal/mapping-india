@@ -1,0 +1,82 @@
+{
+  "id": "yaudheya",
+  "name": "Yaudheya Republic",
+  "short_name": "Yaudheya",
+  "color": "#af601a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yaudheya",
+  "wikidata": "Q8050331",
+  "summary": "Warrior republic of Haryana and the eastern Punjab, known from its coins.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 375,
+      "note": "Named among the frontier tribes that paid tribute to Samudragupta.",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rohtak",
+      "coordinates": [76.57, 28.9],
+      "from": 1,
+      "to": 90
+    },
+    {
+      "name": "Rohtak",
+      "coordinates": [76.57, 28.9],
+      "from": 200,
+      "to": 375
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 90,
+      "date_precision": "century",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Haryana and the edge of the Punjab, before the Kushans.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jind haryana -gurgaon -narnaul bhatner"
+    },
+    {
+      "from": 200,
+      "to": 350,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Independent again as Kushan power fades; coins are found from Bahawalpur to Ludhiana, Delhi and Saharanpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region -ferozepore bahawalnagar haryana -narnaul bhatner saharanpur muzaffarnagar"
+    },
+    {
+      "from": 350,
+      "to": 375,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "Under Samudragupta's overlordship. (Smith 1914 p.285–286)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region -ferozepore bahawalnagar haryana -narnaul bhatner"
+    }
+  ]
+}

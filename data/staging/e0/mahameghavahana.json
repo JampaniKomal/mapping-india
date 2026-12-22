@@ -1,0 +1,41 @@
+{
+  "id": "mahameghavahana",
+  "name": "Mahameghavahanas of Kalinga",
+  "short_name": "Mahameghavahana",
+  "color": "#d35400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mahameghavahana_dynasty",
+  "wikidata": "Q6733051",
+  "summary": "Dynasty of Kharavela in Kalinga (coastal Odisha).",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1,
+      "to": 125,
+      "date_precision": "century",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Successors of Kharavela in Kalinga and South Kosala; Smith 1914 (p.207n) dates Kharavela to 223 BCE, the modern view to the 1st century BCE.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "raipur sirpur sarangarh kalinga -vizagapatam -golugonda utkala baudh khondmals nayagarh sambalpur patna-state sonpur khariar"
+    },
+    {
+      "from": 125,
+      "to": 300,
+      "date_precision": "century",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Kalinga only; South Kosala is lost for a time to the Satavahanas. Little is known of these kings.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalinga -vizagapatam -golugonda utkala"
+    }
+  ]
+}

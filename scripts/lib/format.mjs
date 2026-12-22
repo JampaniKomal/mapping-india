@@ -1,18 +1,19 @@
 // One layout for every data file, so that an edit (by hand or by the editor) changes only the lines
 // it touches, and two people's edits to one file merge cleanly.
 //   - 2-space JSON, LF line endings, one newline at the end;
-//   - every "coordinates" value, and any array of plain numbers, on one line: [[[73.6, 15.8], [74, 17]]];
+//   - any array of plain numbers on one line: [73.6, 15.8];
+//   - a border's districts in the map's order, whole regions by name: "malwa nimar -mandu";
 //   - keys in a fixed order for each kind of object (KEY_ORDER); keys we don't know keep their own
 //     order, after the known ones;
-//   - values are never changed: numbers print as JavaScript prints them (74, not 74.0).
+//   - other values are never changed: numbers print as JavaScript prints them (74, not 74.0).
 // No Node imports, so the editor in the site can use it too.
+import { compress, expand } from "./regions.mjs";
 
 export const KEY_ORDER = {
   polity: ["id", "name", "short_name", "color", "wikipedia", "wikidata", "summary", "overlords", "capitals", "territories"],
   capital: ["name", "coordinates", "from", "to"],
   overlord: ["overlord", "relation", "from", "to", "note", "sources"],
-  territory: ["from", "to", "date_precision", "begin_change", "end_change", "name", "confidence", "note", "method", "sources", "status", "geometry"],
-  geometry: ["type", "coordinates"],
+  territory: ["from", "to", "date_precision", "begin_change", "end_change", "name", "confidence", "note", "method", "sources", "status", "regions"],
   event: ["year", "text", "polities"],
   source: ["citation", "url"],
 };
@@ -29,8 +30,16 @@ function ordered(obj, order) {
 
 const each = (list, fn) => (Array.isArray(list) ? list.map(fn) : list);
 
+// A border's districts in one fixed order and in the fewest words. Left alone if something is wrong with
+// them, for the data check to report.
+function tidyRegions(words, R) {
+  const { set, problems } = expand(words, R);
+  return problems.some((p) => !p.endsWith("is there twice")) ? words : compress(set, R);
+}
+
 // Put the keys of a known kind of file in order. kind: "polity" | "events" | "sources" | "other".
-export function orderKeys(value, kind) {
+// R: the map of districts (readRegions), to put each border's districts in order too.
+export function orderKeys(value, kind, R) {
   if (kind === "events") return each(value, (e) => ordered(e, KEY_ORDER.event));
   if (kind === "sources") {
     if (!isObj(value)) return value;
@@ -43,19 +52,17 @@ export function orderKeys(value, kind) {
   if ("territories" in p) {
     p.territories = each(p.territories, (t) => {
       const o = ordered(t, KEY_ORDER.territory);
-      if (isObj(o) && "geometry" in o) o.geometry = ordered(o.geometry, KEY_ORDER.geometry);
+      if (R && isObj(o) && typeof o.regions === "string") o.regions = tidyRegions(o.regions, R);
       return o;
     });
   }
   return p;
 }
 
-const inline = (v) => (Array.isArray(v) ? `[${v.map(inline).join(", ")}]` : JSON.stringify(v));
-
-function print(v, indent, key) {
+function print(v, indent) {
   if (Array.isArray(v)) {
     if (v.length === 0) return "[]";
-    if (key === "coordinates" || v.every((x) => typeof x === "number")) return inline(v);
+    if (v.every((x) => typeof x === "number")) return `[${v.join(", ")}]`;
     const pad = indent + "  ";
     return `[\n${v.map((x) => pad + print(x, pad)).join(",\n")}\n${indent}]`;
   }
@@ -63,14 +70,14 @@ function print(v, indent, key) {
     const keys = Object.keys(v).filter((k) => v[k] !== undefined);
     if (keys.length === 0) return "{}";
     const pad = indent + "  ";
-    return `{\n${keys.map((k) => `${pad}${JSON.stringify(k)}: ${print(v[k], pad, k)}`).join(",\n")}\n${indent}}`;
+    return `{\n${keys.map((k) => `${pad}${JSON.stringify(k)}: ${print(v[k], pad)}`).join(",\n")}\n${indent}}`;
   }
   return JSON.stringify(v);
 }
 
 // The text a data file should contain.
-export function formatData(value, kind = "other") {
-  return print(orderKeys(value, kind), "") + "\n";
+export function formatData(value, kind = "other", R = null) {
+  return print(orderKeys(value, kind, R), "") + "\n";
 }
 
 // Which kind of file a repo path is (forward or back slashes).

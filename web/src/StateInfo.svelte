@@ -1,104 +1,105 @@
 <script lang="ts">
-  // One state's details: what it was, its shape in this year with confidence and sources, and the
-  // links to Wikipedia, to report a mistake and to edit the border's file on GitHub.
-  import type { AtlasData, Now } from "./map/index.ts";
-  import { overlordAt } from "./map/era.ts";
+  // One state's details: what it was, its land in this year with confidence and sources, and the
+  // links to Wikipedia, to report a mistake and to edit the state's file on GitHub. The text comes
+  // from notes.json, which loads just after the map; until then only the dates show.
+  import type { Now } from "./map/index.ts";
+  import { overlordAt, type Atlas } from "./map/atlas.ts";
+  import type { Notes } from "./map/types.ts";
   import { changeText, editUrl, fmtSpan, fmtYear, issueUrl } from "./panels.ts";
 
   interface Props {
-    id: string;
-    data: AtlasData;
+    state: number;
+    data: Atlas;
     now: Now;
+    notes: Notes | null;
     onclose: () => void;
     /** jump to a state (overlord or vassal/tributary) */
-    onselect: (id: string) => void;
+    onselect: (state: number) => void;
+    /** open the border editor on this state */
+    onedit: (state: number) => void;
     /** jump to a year the state is on the map */
     ongo: (year: number) => void;
   }
-  let { id, data, now, onclose, onselect, ongo }: Props = $props();
+  let { state, data, now, notes, onclose, onselect, onedit, ongo }: Props = $props();
 
-  const p = $derived(data.polities.get(id));
-  const shape = $derived(now.shapes.find((s) => s.polity === id));
-  const t = $derived(shape?.territory);
-  const ov = $derived(overlordAt(p, now.year));
-  const ovp = $derived(ov ? data.polities.get(ov.overlord) : undefined);
+  const s = $derived(data.states[state]!);
+  const about = $derived(notes?.states[state]);
+  const border = $derived(now.borders.find((b) => b.state === state));
+  const text = $derived(border ? notes?.borders[data.borders.indexOf(border)] : undefined);
+  const ov = $derived(overlordAt(s, now.year));
+  const lord = $derived(ov ? data.byId.get(ov.overlord) : undefined);
+  const ovText = $derived(ov ? about?.overlords?.[s.overlords!.indexOf(ov)] : undefined);
   const subjects = $derived(
-    now.shapes.flatMap((s) => {
-      const sp = data.polities.get(s.polity);
-      const so = overlordAt(sp, now.year);
-      return sp && so?.overlord === id ? [{ polity: sp, relation: so.relation }] : [];
+    now.borders.flatMap((b) => {
+      const o = overlordAt(data.states[b.state], now.year);
+      return o?.overlord === s.id ? [{ state: b.state, relation: o.relation }] : [];
     }),
   );
-  const sources = $derived(
-    [...new Set([...(t?.sources ?? []), ...(ov?.sources ?? [])])].map((k) => ({ key: k, ...data.sources[k] })),
-  );
-  const change = $derived(t ? changeText(t) : null);
+  const sources = $derived([...new Set([...(text?.sources ?? []), ...(ovText?.sources ?? [])])].map((key) => ({ key, ...notes?.sources[key] })));
+  const change = $derived(text ? changeText(text) : null);
 </script>
 
-{#if p}
-  <section class="info" aria-labelledby="info-{id}">
-    <button class="close" onclick={onclose} aria-label="Close details">×</button>
-    <h2 id="info-{id}"><span class="swatch" style:background={p.color}></span>{p.name}</h2>
-    {#if p.from != null && p.to != null}
-      <p class="span">On this map {fmtYear(p.from)} – {fmtYear(p.to - 1)}</p>
-    {/if}
-    {#if p.summary}<p>{p.summary}</p>{/if}
+<section class="info" aria-labelledby="info-{s.id}">
+  <button class="close" onclick={onclose} aria-label="Close details">×</button>
+  <h2 id="info-{s.id}"><span class="swatch" style:background={s.color}></span>{s.name}</h2>
+  <p class="span">On this map {fmtYear(s.from)} – {fmtYear(s.to - 1)}</p>
+  {#if about?.summary}<p>{about.summary}</p>{/if}
 
-    {#if t}
-      <div class="snapshot">
-        <p class="when"><b>{t.name ? `${t.name} · ` : ""}{fmtSpan(t)}</b></p>
-        {#if t.note}<p>{t.note}</p>{/if}
-        {#if ov}
-          <p class="rel">
-            <span class="swatch rel-sw" style:background={ovp?.color ?? "#888"}></span>
-            {ov.relation === "vassal" ? "Vassal of" : "Tributary to"}
-            {#if ovp}<button class="link" onclick={() => onselect(ovp.id)}>{ovp.name}</button>{:else}{ov.overlord}{/if}
-            ({fmtSpan(ov)}){#if ov.note} · {ov.note}{/if}
-          </p>
-        {/if}
-        {#if change}<p class="muted">{change}</p>{/if}
-        <p class="badges">
-          <span class="badge {t.confidence}">{t.confidence} confidence</span>
-          {#if t.status === "draft"}<span class="badge draft">draft border</span>{/if}
+  {#if border}
+    <div class="snapshot">
+      <p class="when"><b>{border.name ? `${border.name} · ` : ""}{fmtSpan(border, text?.date_precision)}</b></p>
+      {#if text?.note}<p>{text.note}</p>{/if}
+      {#if ov}
+        <p class="rel">
+          <span class="swatch rel-sw" style:background={lord !== undefined ? data.states[lord]!.color : "#888"}></span>
+          {ov.relation === "vassal" ? "Vassal of" : "Tributary to"}
+          {#if lord !== undefined}<button class="link" onclick={() => onselect(lord)}>{data.states[lord]!.name}</button>{:else}{ov.overlord}{/if}
+          ({fmtSpan(ov)}){#if ovText?.note} · {ovText.note}{/if}
         </p>
-        {#if t.method}<p class="muted">How it was drawn: {t.method}.</p>{/if}
-      </div>
-      {#if sources.length}
-        <h3>Sources</h3>
-        <ul class="sources">
-          {#each sources as s (s.key)}
-            <li>
-              {#if s.url}<a href={s.url} target="_blank" rel="noopener">{s.citation ?? s.key}</a>{:else}{s.citation ?? s.key}{/if}
-            </li>
-          {/each}
-        </ul>
       {/if}
-    {:else}
-      <div class="snapshot">
-        <p>Not on the map in {fmtYear(now.year)}.</p>
-        {#if p.from != null}<button class="link" onclick={() => ongo(p.from!)}>Go to {fmtYear(p.from)}</button>{/if}
-      </div>
-    {/if}
-
-    {#if subjects.length}
-      <h3>Vassals and tributaries</h3>
-      <p class="subjects">
-        {#each subjects as sub (sub.polity.id)}
-          <button class="chip" onclick={() => onselect(sub.polity.id)}>
-            <span class="swatch" style:background={sub.polity.color}></span>
-            {sub.polity.short_name} · {sub.relation}
-          </button>
-        {/each}
+      {#if change}<p class="muted">{change}</p>{/if}
+      <p class="badges">
+        <span class="badge {border.confidence}">{border.confidence} confidence</span>
+        {#if text?.status === "draft"}<span class="badge draft">draft border</span>{/if}
       </p>
+      {#if text?.method}<p class="muted">How it was drawn: {text.method}.</p>{/if}
+    </div>
+    {#if sources.length}
+      <h3>Sources</h3>
+      <ul class="sources">
+        {#each sources as x (x.key)}
+          <li>
+            {#if x.url}<a href={x.url} target="_blank" rel="noopener">{x.citation ?? x.key}</a>{:else}{x.citation ?? x.key}{/if}
+          </li>
+        {/each}
+      </ul>
     {/if}
+  {:else}
+    <div class="snapshot">
+      <p>Not on the map in {fmtYear(now.year)}.</p>
+      <button class="link" onclick={() => ongo(s.from)}>Go to {fmtYear(s.from)}</button>
+    </div>
+  {/if}
 
-    <p class="actions">
-      {#if p.wikipedia}<a href={p.wikipedia} target="_blank" rel="noopener">Wikipedia</a>{/if}
-      <a href={issueUrl(p, t, now.year, location.href)} target="_blank" rel="noopener">Report a mistake</a>
-      <a href={editUrl(p, now.era)} target="_blank" rel="noopener">Edit this border</a>
+  {#if subjects.length}
+    <h3>Vassals and tributaries</h3>
+    <p class="subjects">
+      {#each subjects as sub (sub.state)}
+        <button class="chip" onclick={() => onselect(sub.state)}>
+          <span class="swatch" style:background={data.states[sub.state]!.color}></span>
+          {data.states[sub.state]!.short_name} · {sub.relation}
+        </button>
+      {/each}
     </p>
-  </section>
-{/if}
+  {/if}
+
+  <p class="actions">
+    {#if about?.wikipedia}<a href={about.wikipedia} target="_blank" rel="noopener">Wikipedia</a>{/if}
+    <a href={issueUrl(s, border, now.year, location.href)} target="_blank" rel="noopener">Report a mistake</a>
+    {#if border}<button onclick={() => onedit(state)}>Suggest a border change</button>{/if}
+    {#if about}<a href={editUrl(about.file)} target="_blank" rel="noopener">Data file</a>{/if}
+  </p>
+</section>
 
 <style>
   .info {
@@ -217,14 +218,24 @@
     gap: 8px;
     margin: 12px 0 0;
   }
-  .actions a {
+  .actions button {
+    all: unset;
+    cursor: pointer;
+    color: var(--accent);
+  }
+  .actions button:focus-visible {
+    outline: 2px solid var(--accent);
+  }
+  .actions a,
+  .actions button {
     border: 1px solid var(--line);
     border-radius: 8px;
     padding: 5px 10px;
     text-decoration: none;
     background: var(--paper);
   }
-  .actions a:hover {
+  .actions a:hover,
+  .actions button:hover {
     background: var(--paper-2);
   }
   .close {

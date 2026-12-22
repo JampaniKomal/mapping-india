@@ -7,9 +7,9 @@ import { basename, join } from "node:path";
 import { randomBytes } from "node:crypto";
 import { checkBudgets, startFiles, wireSize } from "../scripts/budgets.mjs";
 
-function fakeSite({ eraKB = 10, appKB = 10 } = {}) {
+function fakeSite({ dataKB = 10, notesKB = 10, appKB = 10 } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "budgets-"));
-  for (const d of ["assets", "fonts", "data/eras"]) mkdirSync(join(dir, d), { recursive: true });
+  for (const d of ["assets", "fonts", "data/atlas"]) mkdirSync(join(dir, d), { recursive: true });
   // random bytes do not compress, so a file's wire size is about its length
   const blob = (kb) => randomBytes(kb * 1024).toString("latin1");
   writeFileSync(
@@ -30,8 +30,9 @@ function fakeSite({ eraKB = 10, appKB = 10 } = {}) {
   );
   writeFileSync(join(dir, "fonts/a-latin.woff2"), randomBytes(40 * 1024));
   writeFileSync(join(dir, "fonts/a-latin-ext.woff2"), randomBytes(40 * 1024));
-  writeFileSync(join(dir, "data/eras/e0.topo.json"), blob(eraKB));
-  writeFileSync(join(dir, "data/eras/index.json"), "{}");
+  writeFileSync(join(dir, "data/atlas/regions.topo.json"), blob(dataKB));
+  writeFileSync(join(dir, "data/atlas/borders.json"), "{}");
+  writeFileSync(join(dir, "data/atlas/notes.json"), blob(notesKB));
   return dir;
 }
 
@@ -53,27 +54,28 @@ test("budgets: the biggest poster counts, once, since a page shows one", () => {
   const dir = fakeSite();
   try {
     mkdirSync(join(dir, "share"));
-    writeFileSync(join(dir, "share/e0-0-wide.webp"), randomBytes(30 * 1024));
-    writeFileSync(join(dir, "share/e0-0-tall.webp"), randomBytes(20 * 1024));
-    writeFileSync(join(dir, "share/e0-5-wide.webp"), randomBytes(50 * 1024));
+    writeFileSync(join(dir, "share/m0-wide.webp"), randomBytes(30 * 1024));
+    writeFileSync(join(dir, "share/m0-tall.webp"), randomBytes(20 * 1024));
+    writeFileSync(join(dir, "share/m5-wide.webp"), randomBytes(50 * 1024));
     writeFileSync(join(dir, "share/400.jpg"), randomBytes(90 * 1024)); // the preview image: not loaded by the page
     const { app } = startFiles(dir);
-    assert.deepEqual(app.map((f) => basename(f)).filter((f) => /webp|jpg/.test(f)), ["e0-5-wide.webp"]);
+    assert.deepEqual(app.map((f) => basename(f)).filter((f) => /webp|jpg/.test(f)), ["m5-wide.webp"]);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
 });
 
-test("budgets: an era file over 150 KB or an app over 250 KB breaks its budget; other data files are not eras", () => {
+test("budgets: too much map data, too many notes or too big an app each break their own budget", () => {
   for (const [opts, broken] of [
     [{}, []],
-    [{ eraKB: 160 }, ["era e0"]],
+    [{ dataKB: 310 }, ["map data at the start"]],
+    [{ notesKB: 310 }, ["notes and sources"]],
     [{ appKB: 220 }, ["app before the map engine"]],
   ]) {
     const dir = fakeSite(opts);
     try {
       const results = checkBudgets(dir);
-      assert.deepEqual(results.map((r) => r.name), ["app before the map engine", "era e0"]);
+      assert.deepEqual(results.map((r) => r.name), ["app before the map engine", "map data at the start", "notes and sources"]);
       assert.deepEqual(results.filter((r) => !r.ok).map((r) => r.name), broken, JSON.stringify(opts));
     } finally {
       rmSync(dir, { recursive: true, force: true });

@@ -36,6 +36,8 @@
     {
       "from": 1,
       "to": 300,
+      "date_precision": "century",
+      "end_change": "conquest",
       "confidence": "low",
       "note": "Sangam-age Pandyas. (Smith 1914 p.446, 450–455)",
       "method": "drawn from the sources' descriptions",
@@ -44,26 +46,23 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[77.1, 9.6], [77.5, 10.3], [78.3, 10.3], [78.8, 10.2], [79.3, 10], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9], [77.1, 9.6]]]
-      }
+      "regions": "pandya-nadu"
     },
     {
       "from": 590,
       "to": 650,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "era-edge",
       "confidence": "medium",
-      "note": "Revival under Kadungon after the Kalabhras. Probably a tributary of the Pallavas c. 640 (Smith). (Smith 1914 p.446, 450–455)",
+      "note": "Revival under Kadungon after the Kalabhras. (Smith 1914 p.446, 450–455)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[77.1, 9.6], [77.5, 10.3], [78.3, 10.3], [78.8, 10.2], [79.3, 10], [79.6, 9.3], [78.6, 8.3], [77.5, 7.9], [77.3, 8.3], [77.2, 9], [77.1, 9.6]]]
-      }
+      "regions": "pandya-nadu"
     }
   ]
 }

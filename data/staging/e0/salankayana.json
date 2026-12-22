@@ -1,0 +1,34 @@
+{
+  "id": "salankayana",
+  "name": "Salankayana Dynasty",
+  "short_name": "Salankayana",
+  "color": "#45b39d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salankayana_dynasty",
+  "wikidata": "Q7403631",
+  "summary": "Kings of Vengi between the Krishna and the Godavari.",
+  "capitals": [
+    {
+      "name": "Vengi (Pedavegi)",
+      "coordinates": [81.12, 16.8],
+      "from": 300,
+      "to": 440
+    }
+  ],
+  "territories": [
+    {
+      "from": 300,
+      "to": 440,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Between the Godavari and the Krishna, judging by where their inscriptions were issued.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vengi"
+    }
+  ]
+}

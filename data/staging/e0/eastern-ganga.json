@@ -1,0 +1,55 @@
+{
+  "id": "eastern-ganga",
+  "name": "Eastern Ganga Dynasty",
+  "short_name": "Eastern Ganga",
+  "color": "#d68910",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty",
+  "wikidata": "Q250515",
+  "summary": "Rulers of Kalinga, later of all Odisha.",
+  "capitals": [
+    {
+      "name": "Dantapura",
+      "coordinates": [83.9, 18.4],
+      "from": 498,
+      "to": 560
+    },
+    {
+      "name": "Kalinganagara (Mukhalingam)",
+      "coordinates": [83.96, 18.6],
+      "from": 560,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 498,
+      "to": 624,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Ganga era begins c. 498; small kingdom of central Kalinga.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalingapatam parlakimidi vizianagaram"
+    },
+    {
+      "from": 624,
+      "to": 650,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "era-edge",
+      "confidence": "low",
+      "note": "The south lost to the Eastern Chalukyas of Vengi.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalingapatam parlakimidi"
+    }
+  ]
+}

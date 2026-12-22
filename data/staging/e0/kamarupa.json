@@ -1,10 +1,10 @@
 {
   "id": "kamarupa",
-  "name": "Kamarupa (Varman dynasty)",
+  "name": "Kamarupa",
   "short_name": "Kamarupa",
   "color": "#1f618d",
-  "wikipedia": "https://en.wikipedia.org/wiki/Varman_dynasty",
-  "wikidata": "Q1109008",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kamarupa",
+  "wikidata": "Q1194765",
   "summary": "Kingdom of the Brahmaputra valley.",
   "overlords": [
     {
@@ -30,7 +30,7 @@
   ],
   "capitals": [
     {
-      "name": "Pragjyotishapura",
+      "name": "Pragjyotishapura (Guwahati)",
       "coordinates": [91.75, 26.15],
       "from": 350,
       "to": 650
@@ -39,19 +39,87 @@
   "territories": [
     {
       "from": 350,
-      "to": 650,
+      "to": 430,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "name": "Kamarupa (Varman dynasty)",
       "confidence": "low",
-      "note": "Brahmaputra valley. (Smith 1914 p.285, 356)",
+      "note": "Kamarupa around Guwahati; Davaka in the Kapili valley (Nowgong) is still a separate frontier kingdom in Samudragupta's list. (Smith 1914 p.285, 356)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[89.6, 26.4], [91, 26.9], [92.5, 27], [94, 27.6], [95.8, 28], [96, 27.2], [95, 26.5], [93.8, 25.8], [92.8, 25.2], [91.8, 25], [90.5, 25.3], [89.8, 25.6], [89.681697, 26.073211], [89.6, 26.4]]]
-      }
+      "regions": "goalpara gauhati darrang"
+    },
+    {
+      "from": 430,
+      "to": 520,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "Davaka absorbed; the kingdom fills the middle Brahmaputra valley. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "goalpara lower-assam garhgaon jorhat mikir-hills"
+    },
+    {
+      "from": 520,
+      "to": 550,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "Bhutivarman extends the kingdom west to the Tista and south to Sylhet. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 550,
+      "to": 647,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "Bhutivarman's successors, west to the Karatoya river and south to Sylhet. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur mymensingh sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
+    },
+    {
+      "from": 647,
+      "to": 650,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "era-edge",
+      "name": "Kamarupa (Varman dynasty)",
+      "confidence": "low",
+      "note": "After Harsha's death Bhaskaravarman holds Karnasuvarna in Bengal, where he issued a grant; its exact year is not known. (Smith 1914 p.285, 356)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "varendra -pabna murshidabad nadia mymensingh sylhet kamata lower-assam garhgaon jorhat mikir-hills khasi-garo"
     }
   ]
 }

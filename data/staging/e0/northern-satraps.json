@@ -18,17 +18,16 @@
     {
       "from": 1,
       "to": 60,
+      "date_precision": "circa",
+      "end_change": "annexation",
       "confidence": "low",
-      "note": "Rajuvula and Sodasa at Mathura. Single source; the satraps may have ended c. 30 as Kushan vassals.",
+      "note": "Rajuvula and Sodasa at Mathura. The satraps may have ended about 30 CE as Kushan vassals.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[76.8, 28.5], [78.5, 28.3], [78.6, 26.8], [77.5, 26.6], [76.8, 27.3], [76.8, 28.5]]]
-      }
+      "regions": "gurgaon mewat -karauli aligarh mathura agra"
     }
   ]
 }

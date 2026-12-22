@@ -4,34 +4,44 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join, relative } from "node:path";
 import { formatData, kindOf } from "../scripts/lib/format.mjs";
+import { readRegions } from "../scripts/lib/regions.mjs";
+import { miniRegions } from "./helpers.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const walk = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f);
-  return statSync(p).isDirectory() ? walk(p) : f.endsWith(".json") ? [p] : [];
+  return statSync(p).isDirectory() ? walk(p) : f.endsWith(".json") && !f.endsWith(".topo.json") ? [p] : [];
 });
+const R = readRegions(JSON.parse(readFileSync(join(root, "data", "regions", "regions.topo.json"), "utf8")));
 
 test("every data file in the repo is formatted (run npm run format)", () => {
   const files = walk(join(root, "data"));
   assert.ok(files.length > 0);
   const bad = files.filter((f) => {
     const text = readFileSync(f, "utf8");
-    return text !== formatData(JSON.parse(text), kindOf(relative(root, f)));
+    return text !== formatData(JSON.parse(text), kindOf(relative(root, f)), R);
   });
   assert.deepEqual(bad.map((f) => relative(root, f)), []);
 });
 
 test("coordinates on one line, numbers as JavaScript prints them, newline at the end", () => {
-  const text = formatData({ id: "x", territories: [{ from: 1, to: 2, geometry: { type: "Polygon", coordinates: [[[74.0, 17.5], [75, 18], [74.0, 17.5]]] } }] }, "polity");
-  assert.match(text, /"coordinates": \[\[\[74, 17\.5\], \[75, 18\], \[74, 17\.5\]\]\]\n/);
+  const text = formatData({ id: "x", capitals: [{ name: "c", coordinates: [74.0, 17.5] }] }, "polity");
+  assert.match(text, /"coordinates": \[74, 17\.5\]\n/);
   assert.ok(text.endsWith("}\n"));
   assert.ok(!text.includes("\r"));
 });
 
+test("a border's districts come out in the map's order and the fewest words; a wrong list is left alone", () => {
+  const tidy = (regions) => JSON.parse(formatData({ territories: [{ regions }] }, "polity", miniRegions())).territories[0].regions;
+  assert.equal(tidy("s1  n4 n3 n2 n1"), "north s1");
+  assert.equal(tidy("m1 m1 m3 m4"), "middle -m2");
+  assert.equal(tidy("n1 nowhere"), "n1 nowhere");
+});
+
 test("known keys go in a fixed order; unknown keys keep theirs, after them", () => {
-  const text = formatData({ territories: [{ geometry: { coordinates: [], type: "Polygon" }, status: "draft", from: 1, zz: 1, to: 2, aa: 2 }], name: "X", id: "x" }, "polity");
+  const text = formatData({ territories: [{ regions: "n1", status: "draft", from: 1, zz: 1, to: 2, aa: 2 }], name: "X", id: "x" }, "polity");
   const order = [...text.matchAll(/"(\w+)":/g)].map((m) => m[1]);
-  assert.deepEqual(order, ["id", "name", "territories", "from", "to", "status", "geometry", "type", "coordinates", "zz", "aa"]);
+  assert.deepEqual(order, ["id", "name", "territories", "from", "to", "status", "regions", "zz", "aa"]);
 });
 
 test("other lists stay one item per line; arrays of numbers stay on one line", () => {

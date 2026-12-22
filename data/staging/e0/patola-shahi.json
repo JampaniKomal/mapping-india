@@ -1,0 +1,33 @@
+{
+  "id": "patola-shahi",
+  "name": "Patola Shahis of Gilgit",
+  "short_name": "Patola Shahi",
+  "color": "#bb8fce",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patola_Shahis",
+  "wikidata": "Q31821294",
+  "summary": "Buddhist kings of Gilgit and Baltistan (\"Bolor\").",
+  "capitals": [
+    {
+      "name": "Gilgit",
+      "coordinates": [74.31, 35.92],
+      "from": 590,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 590,
+      "to": 650,
+      "date_precision": "decade",
+      "end_change": "era-edge",
+      "confidence": "low",
+      "note": "Kings of Greater and Lesser Bolor, known from inscriptions, manuscripts and Chinese records.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baltistan gilgit-region"
+    }
+  ]
+}

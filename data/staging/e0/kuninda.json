@@ -1,0 +1,26 @@
+{
+  "id": "kuninda",
+  "name": "Kuninda Kingdom",
+  "short_name": "Kuninda",
+  "color": "#7d6608",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kuninda_kingdom",
+  "wikidata": "Q2568325",
+  "summary": "Kingdom of the Himalayan foothills between the Beas and the Ganga.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1,
+      "to": 250,
+      "date_precision": "century",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The hills of the upper Sutlej and Yamuna, known from coins. It disappears around the 3rd century.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kullu mandi simla-hills dehra-dun garhwal -chamoli"
+    }
+  ]
+}

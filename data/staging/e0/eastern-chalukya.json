@@ -9,7 +9,7 @@
   "capitals": [
     {
       "name": "Vengi",
-      "coordinates": [81.1, 16.7],
+      "coordinates": [81.12, 16.8],
       "from": 624,
       "to": 650
     }
@@ -18,18 +18,18 @@
     {
       "from": 624,
       "to": 650,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "era-edge",
       "confidence": "medium",
-      "note": "Coastal Andhra between the Krishna and Godavari. Smith 1914 has a viceroy at Vengi from 609 and independence c. 615. (Smith 1914 p.425)",
+      "note": "Coastal Andhra on both sides of the Krishna and Godavari. Smith 1914 has a viceroy at Vengi from 609 and independence c. 615. (Smith 1914 p.425)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[80, 15.5], [80.5, 16.5], [81, 17.5], [82.016129, 18.041935], [82.5, 18.3], [84.2, 18.6], [84.5, 18], [83, 16.5], [81.5, 15.4], [80.6, 15.8], [80, 15.5]]]
-      }
+      "regions": "khammam bhadrachalam vizianagaram vizagapatam golugonda vengi guntur palnad"
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "chutu",
+  "name": "Chutu Dynasty",
+  "short_name": "Chutu",
+  "color": "#a04060",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chutu_dynasty",
+  "wikidata": "Q5118391",
+  "summary": "Rulers of Banavasi after the Satavahanas.",
+  "capitals": [
+    {
+      "name": "Banavasi",
+      "coordinates": [75.02, 14.53],
+      "from": 203,
+      "to": 345
+    }
+  ],
+  "territories": [
+    {
+      "from": 203,
+      "to": 345,
+      "date_precision": "century",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Former Satavahana feudatories in north-west Karnataka, until the Kadambas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur harpanahalli chitradurga banavasi-region"
+    }
+  ]
+}

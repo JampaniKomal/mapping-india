@@ -1,45 +1,40 @@
-// The map, without any UI framework (ported from spike 1, PLAN 3.1). The Svelte app calls
-// createAtlas() once, then setYear() as the year changes and select()/hover() as the reader points
-// at states.
+// The map, without any UI framework. The Svelte app calls createAtlas() once, then setYear() as the
+// year changes and select()/hover() as the reader points at states.
 //
-// One GeoJSON source holds the whole current era (shapes, border arcs, capitals); changing the
-// year inside an era only fades feature-state values. Moving into another era loads that era's
-// file once (cached) and swaps the source's data.
+// The map of districts goes to the graphics card once. Changing the year only fades feature-state
+// values (atlas.ts), so any year is one step away from any other and nothing loads on the way.
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // MapLibre 6 runs its worker from a file of its own, which it looks for next to its main file. The
 // bundler renames and moves both, so ship the worker as a plain asset and say where it is.
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
-import { collection } from "./topo.ts";
-import { decodeEra, eraFor, overlordAt, sliceAt, targets, type Era, type Shape } from "./era.ts";
+import { feature } from "topojson-client";
+import type { RegionsTopology } from "../../../scripts/lib/regions.mjs";
+import { boxOfBorder, decode, edgesOf, frameAt, stage, targets, type Atlas as Data, type Frame, type StateValues } from "./atlas.ts";
 import { Fader } from "./fade.ts";
 import { Labels } from "./labels.ts";
-import type { EraFile, EraIndex, HistEvent, Polity, Source, Topology } from "./types.ts";
+import type { AtlasFile, Border, Notes } from "./types.ts";
 
 maplibregl.setWorkerUrl(workerUrl);
 
 export const FADE_MS = 300;
 
-export interface AtlasData {
-  index: EraIndex;
-  polities: Map<string, Polity>;
-  events: HistEvent[];
-  sources: Record<string, Source>;
-  /** first and last year that have an era file */
-  first: number;
-  last: number;
-}
-
-/** Where the map looks: [west, south, east, north], as in `?view=` (the old site's form too). */
+/** Where the map looks: [west, south, east, north], as in `?view=`. */
 export type View = [number, number, number, number];
 
 /** What the map shows in the current year. */
 export interface Now {
   year: number;
-  /** the era on screen, or null for years no era file covers yet */
-  era: string | null;
-  /** the states shown, biggest first */
-  shapes: Shape[];
+  /** the borders in force, biggest first */
+  borders: Border[];
+  /** the state (by number) that holds each district, or null */
+  holder: (Border | null)[];
+}
+
+/** What the reader clicked: a district, and the state that holds it this year. Both null at sea. */
+export interface Pick {
+  district: number | null;
+  state: number | null;
 }
 
 /** Room in px the panels cover, from each side of the map's box. */
@@ -52,25 +47,30 @@ export interface Padding {
 
 export interface Atlas {
   map: maplibregl.Map;
-  data: AtlasData;
-  setYear(year: number, animate?: boolean): Promise<void>;
+  data: Data;
+  /** the text about borders and their sources; it loads after the map has drawn */
+  notes: Promise<Notes>;
+  setYear(year: number, animate?: boolean): void;
   now(): Now;
-  /** Outline a state (the selected one), or none. */
-  select(polity: string | null): void;
+  /** Outline a state (the selected one) and a district (the place clicked), or none. */
+  select(state: number | null, district?: number | null): void;
   /** A lighter outline for the state under the pointer, or none. */
-  hover(polity: string | null): void;
-  /** Bring a state's shape in the current year into view (room left for a panel on the right). */
-  fit(polity: string, padRight?: number): void;
+  hover(state: number | null): void;
+  /** Edit mode: show every district's edge, this draft land, and as empty the land it gave up (`before`
+   * is the border the draft started from); null leaves it. */
+  edit(draft: { set: Set<number>; before: number[]; color: string } | null): void;
+  /** The district under the pointer, for the editor's hint. */
+  onHover(fn: (district: number | null) => void): void;
+  /** Bring a state's land in the current year into view (room left for a panel on the right). */
+  fit(state: number, padRight?: number): void;
   /** The start view: the subcontinent fitted into the map's box less this padding (the panels). */
   home(padding: Padding, animate?: boolean): void;
   view(): View;
-  /** Called with the state clicked on the map, or null for a click on no state. */
-  onPick(fn: (polity: string | null) => void): void;
-  /** For checks and the tests' browser runs. */
-  debug(): { era: string | null; slice: number; labels: number; features: number; selected: string | null };
+  onPick(fn: (pick: Pick) => void): void;
+  /** For checks and the share pages: which map is on screen, and how much is on it. */
+  debug(): { stage: number; labels: number; states: number };
 }
 
-const EMPTY: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
 const HOVER = 0.55;
 
 async function getJson<T>(url: URL): Promise<T> {
@@ -89,60 +89,50 @@ export function startBounds(width: number, height: number): [[number, number], [
   return width / height < 0.8 ? [[67, 6], [93, 35.5]] : [[61, 5], [97, 36.5]];
 }
 
-/** `eraFolder` names the folder in data/ the era files come from: `eras` (what `npm run build` writes),
- * or another one an author built with `--out` and opens with `?data=`. */
-export async function createAtlas(container: HTMLElement, dataUrl: URL, year: number, view?: View, eraFolder = "eras"): Promise<Atlas> {
-  const eras = new URL(`${eraFolder}/`, dataUrl);
-  const [index, polityList, events, sources, landTopo] = await Promise.all([
-    getJson<EraIndex>(new URL("index.json", eras)),
-    getJson<Polity[]>(new URL("polities.json", eras)),
-    getJson<HistEvent[]>(new URL("events.json", eras)),
-    getJson<Record<string, Source>>(new URL("sources.json", eras)),
-    getJson<Topology>(new URL("land.topo.json", eras)),
+/** `folder` names the folder in data/ to read: `atlas` (what `npm run build` writes), or another one an
+ * author built with `--out` and opens with `?data=`. */
+export async function createAtlas(container: HTMLElement, dataUrl: URL, year: number, view?: View, folder = "atlas"): Promise<Atlas> {
+  const from = new URL(`${folder}/`, dataUrl);
+  const [topo, file, landTopo] = await Promise.all([
+    getJson<RegionsTopology>(new URL("regions.topo.json", from)),
+    getJson<AtlasFile>(new URL("borders.json", from)),
+    getJson<{ objects: { land: object } }>(new URL("land.topo.json", from)),
   ]);
-  if (!index.eras.length) throw new Error("No era has borders yet: run `npm run build -- --staging`.");
-  const polities = new Map(polityList.map((p) => [p.id, p]));
-  const data: AtlasData = {
-    index,
-    polities,
-    events,
-    sources,
-    first: index.eras[0]!.from,
-    last: index.eras[index.eras.length - 1]!.to - 1,
-  };
-  const land = collection(landTopo, landTopo.objects.land!);
+  if (!file.borders.length) throw new Error("No borders yet: run `npm run build -- --staging`.");
+  const data = decode(topo, file);
+  const D = data.regions.districts.length;
+  const land = feature(landTopo, landTopo.objects.land) as GeoJSON.FeatureCollection;
   // The basemap folder sits beside the data folder (site/basemap/README.md). MapLibre needs the
   // tile template's braces as they are, not escaped by URL.
   const basemap = new URL("../basemap/", dataUrl);
   const reliefTiles = new URL("relief/{z}/{x}/{y}.webp", basemap).href.replace(/%7B/g, "{").replace(/%7D/g, "}");
 
-  const line = (color: string, w3: number, w7: number, state: string): maplibregl.LayerSpecification => ({
-    id: `era-${state}`,
+  type Value = maplibregl.ExpressionSpecification;
+  const value = (name: string): Value => ["coalesce", ["feature-state", name], 0];
+  const edge = (id: string, width: Value, paint: maplibregl.LineLayerSpecification["paint"]): maplibregl.LineLayerSpecification => ({
+    id,
     type: "line",
-    source: "era",
-    filter: ["==", ["get", "kind"], "arc"],
-    layout: { "line-join": "round" },
-    paint: {
-      "line-color": color,
-      "line-width": ["interpolate", ["linear"], ["zoom"], 3, w3, 7, w7],
-      "line-opacity": ["coalesce", ["feature-state", state], 0],
-    },
+    source: "atlas",
+    filter: ["==", ["get", "kind"], "edge"],
+    layout: { "line-join": "round", "line-cap": "round" },
+    paint: { "line-width": width, ...paint },
   });
-  const overlordStrip = (state: "ov" | "ot", dash?: number[]): maplibregl.LayerSpecification => ({
-    id: state === "ov" ? "era-overlord-vassal" : "era-overlord-tributary",
-    type: "line",
-    source: "era",
-    filter: ["==", ["get", "kind"], "area"],
-    layout: { "line-join": "round" },
-    paint: {
-      "line-color": ["coalesce", ["feature-state", "ovc"], "#000000"],
-      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 2.8, 7, 5.2],
-      // For polygon sources MapLibre defines positive line-offset as an inset (inside the border).
-      "line-offset": ["interpolate", ["linear"], ["zoom"], 3, 1.4, 7, 2.6],
-      "line-opacity": ["*", 0.9, ["coalesce", ["feature-state", state], 0], ["coalesce", ["feature-state", "o"], 0]],
-      ...(dash ? { "line-dasharray": dash } : {}),
-    },
-  });
+  // a capital's dot below the zoom it shows from (atlas.ts) has no size
+  const shownFrom = (zoom: number, size: number): Value => ["case", ["<=", ["get", "zoom"], zoom], size, 0];
+  const byZoom = (z3: number, z7: number): Value => ["interpolate", ["linear"], ["zoom"], 3, z3, 7, z7];
+  // A vassal's or tributary's own colour, with a strip of its overlord's colour just inside its border.
+  // An edge has a strip on its left, on its right, or on both sides; tributaries' strips are dashed.
+  const strip = (side: "l" | "r", kind: "v" | "t") => {
+    const s = side === "l" ? -1 : 1;
+    // thin when zoomed out, or it would cover a small state's own colour
+    const width = (k: number): Value => ["interpolate", ["linear"], ["zoom"], 3, 1.3 * k, 4.5, 2.2 * k, 7, 5.2 * k];
+    return edge(`strip-${side}${kind}`, width(1), {
+      "line-color": ["to-color", ["coalesce", ["feature-state", `${side}c`], "#000000"]],
+      "line-offset": width(s / 2),
+      "line-opacity": ["*", 0.9, value(`${side}${kind}`)],
+      ...(kind === "t" ? { "line-dasharray": [2.2, 1.6] } : {}),
+    });
+  };
   const map = new maplibregl.Map({
     container,
     ...(view
@@ -169,7 +159,8 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       version: 8,
       sources: {
         land: { type: "geojson", data: land },
-        era: { type: "geojson", data: EMPTY },
+        // tolerance 0: neighbours keep exactly the same points on their shared edge at every zoom
+        atlas: { type: "geojson", data: data.source, tolerance: 0 },
         // transparent shading tiles, z3-6 (MapLibre stretches z6 when you zoom in further)
         relief: { type: "raster", tiles: [reliefTiles], tileSize: 256, minzoom: 3, maxzoom: 6, bounds: [...MAP_BOX[0], ...MAP_BOX[1]] },
         lakes: { type: "geojson", data: new URL("lakes.json", basemap).href },
@@ -182,11 +173,13 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
         { id: "sea", type: "background", paint: { "background-color": "#c9d8de" } },
         { id: "land", type: "fill", source: "land", paint: { "fill-color": "#efe8d8" } },
         {
-          id: "era-fill",
+          id: "districts",
           type: "fill",
-          source: "era",
-          filter: ["==", ["get", "kind"], "area"],
-          paint: { "fill-color": ["get", "fill"], "fill-opacity": ["coalesce", ["feature-state", "o"], 0] },
+          source: "atlas",
+          filter: ["==", ["get", "kind"], "district"],
+          // no antialiasing: it would draw a faint line between two districts of one state. The
+          // border lines cover the jagged edges between states.
+          paint: { "fill-color": ["to-color", ["coalesce", ["feature-state", "c"], "rgba(0,0,0,0)"]], "fill-antialias": false },
         },
         { id: "relief", type: "raster", source: "relief", paint: { "raster-fade-duration": 0 } },
         { id: "lakes", type: "fill", source: "lakes", paint: { "fill-color": "#b9ccd3", "fill-outline-color": "#93a9b1" } },
@@ -210,36 +203,54 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
             ],
           },
         },
-        overlordStrip("ov"),
-        overlordStrip("ot", [2.2, 1.6]),
-        line("#6b5644", 0.6, 1.4, "outer"),
-        line("#3b2c20", 0.9, 2.2, "inner"),
+        strip("l", "v"),
+        strip("r", "v"),
+        strip("l", "t"),
+        strip("r", "t"),
+        edge("outer", byZoom(0.6, 1.4), { "line-color": "#6b5644", "line-opacity": value("outer") }),
+        edge("inner", byZoom(0.9, 2.2), { "line-color": "#3b2c20", "line-opacity": value("inner") }),
         { id: "coast", type: "line", source: "land", paint: { "line-color": "#93a9b1", "line-width": 0.7 } },
+        // the border editor: the land in the draft, and every district's edge
         {
-          // the selected state's outline (hl = 1), and a lighter one under the pointer
-          id: "era-highlight",
-          type: "line",
-          source: "era",
-          filter: ["==", ["get", "kind"], "area"],
-          layout: { "line-join": "round" },
-          paint: {
-            "line-color": "#2b2118",
-            "line-width": ["interpolate", ["linear"], ["zoom"], 3, 2.2, 7, 3.4],
-            "line-opacity": ["*", ["coalesce", ["feature-state", "hl"], 0], ["coalesce", ["feature-state", "o"], 0]],
-          },
+          id: "draft",
+          type: "fill",
+          source: "atlas",
+          filter: ["==", ["get", "kind"], "district"],
+          layout: { visibility: "none" },
+          paint: { "fill-color": "#9c3d1c", "fill-opacity": ["*", 0.55, value("in")], "fill-antialias": false },
         },
         {
-          id: "era-capitals",
+          id: "given-up",
+          type: "fill",
+          source: "atlas",
+          filter: ["==", ["get", "kind"], "district"],
+          layout: { visibility: "none" },
+          paint: { "fill-color": "#efe8d8", "fill-opacity": ["*", 0.85, value("out")], "fill-antialias": false },
+        },
+        {
+          id: "mesh",
+          type: "line",
+          source: "atlas",
+          filter: ["==", ["get", "kind"], "edge"],
+          layout: { visibility: "none", "line-join": "round" },
+          paint: { "line-color": "#5b4a3a", "line-width": byZoom(0.5, 1), "line-opacity": 0.55 },
+        },
+        // the district the reader clicked (dashed), and the selected state's outline (1) or a lighter
+        // one for the state under the pointer
+        edge("place", byZoom(1, 1.6), { "line-color": "#2b2118", "line-opacity": ["*", 0.75, value("here")], "line-dasharray": [2, 2] }),
+        edge("highlight", byZoom(2.2, 3.4), { "line-color": "#2b2118", "line-opacity": value("hl") }),
+        {
+          id: "capitals",
           type: "circle",
-          source: "era",
+          source: "atlas",
           filter: ["==", ["get", "kind"], "capital"],
           paint: {
-            "circle-radius": 3.2,
+            "circle-radius": ["step", ["zoom"], shownFrom(0, 3.2), 4.6, shownFrom(4.6, 3.2), 5.4, 3.2],
             "circle-color": "#2b2118",
             "circle-stroke-color": "#fffaf0",
-            "circle-stroke-width": 1.4,
-            "circle-opacity": ["coalesce", ["feature-state", "o"], 0],
-            "circle-stroke-opacity": ["coalesce", ["feature-state", "o"], 0],
+            "circle-stroke-width": ["step", ["zoom"], shownFrom(0, 1.4), 4.6, shownFrom(4.6, 1.4), 5.4, 1.4],
+            "circle-opacity": value("o"),
+            "circle-stroke-opacity": value("o"),
           },
         },
       ],
@@ -251,147 +262,119 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     map.once("error", (e) => reject((e as unknown as { error: Error }).error));
   });
 
-  const source = () => map.getSource("era") as maplibregl.GeoJSONSource;
-  const fader = new Fader((id, values) => map.setFeatureState({ source: "era", id }, values), FADE_MS);
-  const labels = new Labels(map, polities, FADE_MS);
-  const cache = new Map<string, Promise<Era>>();
-  const loadEra = (id: string, file: string) => {
-    let p = cache.get(id);
-    if (!p) {
-      p = getJson<EraFile>(new URL(file, eras)).then((f) => decodeEra(f, polities));
-      p.catch(() => cache.delete(id)); // let a later year try again
-      cache.set(id, p);
-    }
-    return p;
-  };
+  const setState = (id: number, values: object) => map.setFeatureState({ source: "atlas", id }, values);
+  const byte = (n: number) => Math.round(n);
+  const fader = new Fader((id, v: StateValues) => {
+    setState(id, id < D ? { c: `rgba(${byte(v.r!)},${byte(v.g!)},${byte(v.b!)},${v.a!.toFixed(3)})` } : v);
+  }, FADE_MS);
+  const labels = new Labels(map, data.states, FADE_MS);
 
-  let current: Era | null = null;
-  let wanted = year;
+  let frame: Frame = frameAt(data, year);
   let shownYear = year;
-  let slice = -1;
-  let features = 0;
-  let selected: string | null = null;
-  let hovered: string | null = null;
-  // the highlight and overlord-colour values set on the map, so only changes are sent
+  let shownStage = -1;
+  let selected: number | null = null;
+  let place: number | null = null;
+  let hovered: number | null = null;
+  let hoveredDistrict: number | null = null;
+  // the outline values set on the edges, so only changes are sent
   let lit = new Map<number, number>();
-  let ovColors = new Map<number, string>();
-
-  const shown = (): Shape[] => (current && slice >= 0 ? (current.shapes[slice] ?? []) : []);
+  let around = new Set<number>();
 
   function paintHighlight() {
     const want = new Map<number, number>();
-    for (const s of shown()) {
-      if (s.polity === selected) want.set(s.id, 1);
-      else if (s.polity === hovered) want.set(s.id, HOVER);
-    }
-    for (const [id, v] of lit) if (!want.has(id) && v) map.setFeatureState({ source: "era", id }, { hl: 0 });
-    for (const [id, v] of want) if (lit.get(id) !== v) map.setFeatureState({ source: "era", id }, { hl: v });
+    if (hovered !== null) for (const id of edgesOf(data, frame, hovered)) want.set(id, HOVER);
+    if (selected !== null) for (const id of edgesOf(data, frame, selected)) want.set(id, 1);
+    for (const id of lit.keys()) if (!want.has(id)) setState(id, { hl: 0 });
+    for (const [id, v] of want) if (lit.get(id) !== v) setState(id, { hl: v });
     lit = want;
   }
-
-  function paintOverlords(y: number) {
-    for (const s of shown()) {
-      const o = overlordAt(polities.get(s.polity), y);
-      const color = o ? polities.get(o.overlord)?.color : undefined;
-      if (color && ovColors.get(s.id) !== color) {
-        map.setFeatureState({ source: "era", id: s.id }, { ovc: color });
-        ovColors.set(s.id, color);
-      }
-    }
+  function paintPlace() {
+    const want = new Set<number>();
+    if (place !== null) data.left.forEach((l, k) => (l === place) !== (data.right[k] === place) && want.add(D + k));
+    for (const id of around) if (!want.has(id)) setState(id, { here: 0 });
+    for (const id of want) if (!around.has(id)) setState(id, { here: 1 });
+    around = want;
   }
 
-  function clearEra() {
-    map.removeFeatureState({ source: "era" });
-    fader.reset();
-    lit = new Map();
-    ovColors = new Map();
+  let drafted = new Map<number, 1 | 2>(); // 1 in the draft, 2 given up
+  function edit(draft: { set: Set<number>; before: number[]; color: string } | null): void {
+    for (const id of ["draft", "given-up", "mesh"]) map.setLayoutProperty(id, "visibility", draft ? "visible" : "none");
+    if (draft) map.setPaintProperty("draft", "fill-color", draft.color);
+    const want = new Map<number, 1 | 2>();
+    for (const id of draft?.before ?? []) want.set(id, 2);
+    for (const id of draft?.set ?? []) want.set(id, 1);
+    for (const id of drafted.keys()) if (!want.has(id)) setState(id, { in: 0, out: 0 });
+    for (const [id, v] of want) if (drafted.get(id) !== v) setState(id, { in: v === 1 ? 1 : 0, out: v === 2 ? 1 : 0 });
+    drafted = want;
   }
 
-  async function setYear(y: number, animate = true): Promise<void> {
-    wanted = y;
-    const entry = eraFor(index.eras, y);
-    if (!entry) {
-      if (current) {
-        current = null;
-        source().setData(EMPTY);
-        clearEra();
-        labels.update([], [], animate);
-        features = 0;
-      }
-      slice = -1;
-      shownYear = y;
-      return;
-    }
-    if (current?.id !== entry.id) {
-      const era = await loadEra(entry.id, entry.file);
-      if (wanted !== y) return; // the year moved on while the file loaded
-      if (current?.id !== era.id) {
-        current = era;
-        source().setData(era.source);
-        clearEra();
-        animate = false;
-        features = era.source.features.length;
-      }
-    }
-    const era = current!;
-    slice = sliceAt(era, y);
+  function setYear(y: number, animate = true): void {
     shownYear = y;
-    paintOverlords(y);
-    fader.to(targets(era, y), animate);
-    labels.update(shown(), era.capitals.filter((c) => c.from <= y && y < c.to), animate);
+    const at = stage(data, y);
+    if (at === shownStage) return; // nothing changed between the two years
+    shownStage = at;
+    frame = frameAt(data, y);
+    const { values, strips } = targets(data, frame, y);
+    for (const [id, colors] of strips) setState(id, colors);
+    fader.to(values, animate);
+    labels.update(frame.borders, data.dots.filter((c) => values.get(c.id)!.o), animate);
     paintHighlight();
   }
 
-  // The state under a point, among those shown this year (faded-out shapes are still in the source).
-  function polityAt(point: maplibregl.PointLike): string | null {
-    const ids = new Map(shown().map((s) => [s.id, s.polity]));
-    for (const f of map.queryRenderedFeatures(point, { layers: ["era-fill"] })) {
-      const p = ids.get(Number(f.id));
-      if (p) return p;
-    }
-    return null;
-  }
+  const districtAt = (point: maplibregl.PointLike): number | null => {
+    const f = map.queryRenderedFeatures(point, { layers: ["districts"] })[0];
+    return f ? Number(f.id) : null;
+  };
+  const stateIn = (district: number | null): number | null => (district === null ? null : (frame.holder[district]?.state ?? null));
 
-  const pickers: ((polity: string | null) => void)[] = [];
+  const pickers: ((pick: Pick) => void)[] = [];
+  const hoverers: ((district: number | null) => void)[] = [];
   map.on("click", (e) => {
-    const p = polityAt(e.point);
-    for (const fn of pickers) fn(p);
+    const district = districtAt(e.point);
+    for (const fn of pickers) fn({ district, state: stateIn(district) });
   });
   map.on("mousemove", (e) => {
-    const p = polityAt(e.point);
-    map.getCanvas().style.cursor = p ? "pointer" : "";
-    if (p !== hovered) {
-      hovered = p;
+    const d = districtAt(e.point);
+    if (d === hoveredDistrict) return;
+    hoveredDistrict = d;
+    for (const fn of hoverers) fn(d);
+    map.getCanvas().style.cursor = d === null ? "" : "pointer";
+    const s = stateIn(d);
+    if (s !== hovered) {
+      hovered = s;
       paintHighlight();
     }
   });
   map.on("mouseout", () => {
-    hovered = null;
+    hovered = hoveredDistrict = null;
+    for (const fn of hoverers) fn(null);
     paintHighlight();
   });
 
-  await setYear(year, false);
+  setYear(year, false);
   return {
     map,
     data,
+    // after the first picture, so the text does not hold the map up
+    notes: new Promise((resolve) => map.once("idle", resolve)).then(() => getJson<Notes>(new URL("notes.json", from))),
     setYear,
-    now: () => ({
-      year: shownYear,
-      era: current?.id ?? null,
-      shapes: [...shown()].sort((a, b) => b.area - a.area),
-    }),
-    select(polity) {
-      selected = polity;
+    now: () => ({ year: shownYear, borders: frame.borders, holder: frame.holder }),
+    select(state, district = null) {
+      selected = state;
+      place = district;
+      paintHighlight();
+      paintPlace();
+    },
+    hover(state) {
+      hovered = state;
       paintHighlight();
     },
-    hover(polity) {
-      hovered = polity;
-      paintHighlight();
-    },
-    fit(polity, padRight = 0) {
-      const s = shown().find((x) => x.polity === polity);
-      if (!s) return;
-      const [w, so, e, n] = s.bbox;
+    edit,
+    onHover: (fn) => void hoverers.push(fn),
+    fit(state, padRight = 0) {
+      const border = frame.borders.find((b) => b.state === state);
+      if (!border) return;
+      const [w, so, e, n] = boxOfBorder(data, border);
       const pad = { top: 70, left: 30, right: 30 + padRight, bottom: 120 };
       // Already in view: leave the map alone.
       const { width, height } = map.getCanvas().getBoundingClientRect();
@@ -420,6 +403,6 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       return [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
     },
     onPick: (fn) => void pickers.push(fn),
-    debug: () => ({ era: current?.id ?? null, slice, labels: labels.shown(), features, selected }),
+    debug: () => ({ stage: shownStage, labels: labels.shown(), states: frame.borders.length }),
   };
 }

@@ -5,7 +5,7 @@
   "color": "#95a5a6",
   "wikipedia": "https://en.wikipedia.org/wiki/Kushano-Sasanian_Kingdom",
   "wikidata": "Q1661685",
-  "summary": "Sasanian governors ('Kushanshahs') ruling former Kushan lands in Bactria and Kabul.",
+  "summary": "Sasanian governors (\"Kushanshahs\") ruling former Kushan lands in Bactria and Kabul.",
   "capitals": [
     {
       "name": "Balkh",
@@ -17,18 +17,48 @@
   "territories": [
     {
       "from": 230,
-      "to": 365,
+      "to": 270,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Bactria, Kabul and western Gandhara under Sasanian princes. Rests on the modern view only: Smith 1914 (p.273) found no record of a Sasanian invasion of India in the 3rd century.",
+      "note": "Bactria and the Kabul valley under Sasanian princes. Smith 1914 (p.273) found no record of a Sasanian invasion in the 3rd century; this is the modern view from coins.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[62.5, 35.5], [65.5, 37], [67.3, 37.6], [69, 37.4], [70.8, 38], [71.6, 37], [72, 35.5], [71.8, 34.3], [71, 32.8], [69.5, 32.2], [68, 32.5], [66, 33.5], [63.5, 34], [62.5, 35.5]]]
-      }
+      "regions": "kabulistan nangarhar bamiyan-region ghazni urgun badghis ghor firuzkoh balkh-region tokharistan -khuttal faizabad-badakhshan"
+    },
+    {
+      "from": 270,
+      "to": 365,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Gandhara added; the Kushans keep the Punjab.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar bamiyan-region ghazni urgun badghis ghor firuzkoh balkh-region tokharistan -khuttal faizabad-badakhshan gandhara swat dir bajaur bannu-region"
+    },
+    {
+      "from": 365,
+      "to": 385,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Bactria lost to the Kidarites; Sasanian coins are still struck at Kabul until the Alchon Huns take over its mint about 385.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kabulistan nangarhar ghazni urgun gandhara swat dir bajaur bannu-region"
     }
   ]
 }

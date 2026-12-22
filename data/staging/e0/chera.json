@@ -24,6 +24,8 @@
     {
       "from": 1,
       "to": 300,
+      "date_precision": "century",
+      "end_change": "unknown",
       "confidence": "low",
       "note": "Sangam-age Cheras: Kerala coast and Kongu. Smith 1914 puts the capital Vanji on the upper Periyar, not at Karur; Kongu was probably distinct from Kerala. (Smith 1914 p.447, 456–458)",
       "method": "drawn from the sources' descriptions",
@@ -32,14 +34,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[74.8, 12.6], [75.6, 12.4], [76.4, 11.8], [77.2, 11.6], [78.2, 11.3], [78.3, 10.3], [77.5, 10.3], [77.1, 9.6], [77.2, 9], [77.3, 8.3], [76.5, 8], [75.5, 10], [74.6, 12], [74.8, 12.6]]]
-      }
+      "regions": "kongu -dharmapuri -krishnagiri malabar cochin-region kottayam alleppey"
     },
     {
       "from": 300,
       "to": 650,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "end_change": "era-edge",
       "confidence": "low",
       "note": "Poorly documented period; coastal Kerala. (Smith 1914 p.447, 456–458)",
       "method": "drawn from the sources' descriptions",
@@ -48,10 +50,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[74.8, 12.6], [75.6, 12.4], [76.2, 11.6], [76.9, 10.9], [77.1, 10.2], [77.1, 9.6], [77.2, 9], [77.3, 8.3], [76.5, 8], [75.5, 10], [74.6, 12], [74.8, 12.6]]]
-      }
+      "regions": "malabar -wynad cochin-region kottayam alleppey"
     }
   ]
 }

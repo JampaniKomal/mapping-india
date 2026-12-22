@@ -1,9 +1,9 @@
 // npm run build:share — run after `npm run build` and `npm run build:web`. For every decade on the
 // map it writes (PLAN 3.7 and 3.8):
 //   site/share/<d>.jpg        the preview image (1200×630) that a shared link shows on WhatsApp, X, …
-//   site/share/<slice>-wide.webp  the poster that paints first on a wide screen, before the map has
+//   site/share/<map>-wide.webp  the poster that paints first on a wide screen, before the map has
 //                             loaded; one per map, so decades that show the same borders share it
-//   site/share/<slice>-tall.webp  the same for a phone held upright
+//   site/share/<map>-tall.webp  the same for a phone held upright
 //   site/<d>/index.html       the decade's page: the site itself, with its own title, description,
 //                             preview image and poster, so a link to /400/?year=405 previews 400 CE
 // and gives site/index.html (the years 1–9 and the default page) the same, plus site/sitemap.xml.
@@ -151,21 +151,21 @@ export async function setYear(p, year) {
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const indexFile = join(site, "data", "eras", "index.json");
-  if (!existsSync(join(site, "index.html")) || !existsSync(indexFile)) {
+  const atlasFile = join(site, "data", "atlas", "borders.json");
+  if (!existsSync(join(site, "index.html")) || !existsSync(atlasFile)) {
     console.error("Build first: `npm run build -- --staging` and `npm run build:web`.");
     process.exit(1);
   }
-  const index = JSON.parse(readFileSync(indexFile, "utf8"));
-  if (!index.eras.length) {
-    console.log("No era has borders yet: no share pages to write.");
+  const { borders } = JSON.parse(readFileSync(atlasFile, "utf8"));
+  if (!borders.length) {
+    console.log("No borders yet: no share pages to write.");
     process.exit(0);
   }
   const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
   const home = pkg.homepage ? new URL(pkg.homepage).href : null;
   if (!home) console.warn("warning: no `homepage` in package.json, so preview images use relative links, which most apps ignore");
-  const first = index.eras[0].from;
-  const last = index.eras.at(-1).to - 1;
+  const first = Math.min(...borders.map((b) => b.from));
+  const last = Math.max(...borders.map((b) => b.to)) - 1;
   const list = decades(first, last);
   const template = readFileSync(join(site, "index.html"), "utf8");
 
@@ -186,8 +186,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
       await Promise.all([setYear(wide, year), setYear(tall, year)]);
       const { names, poster } = await wide.evaluate(() => {
         const { now, data, debug } = window.atlas;
-        const { era, slice } = debug();
-        return { names: now().shapes.map((s) => data.polities.get(s.polity)?.name ?? s.polity), poster: `${era}-${slice}` };
+        return { names: now().borders.map((b) => data.states[b.state].name), poster: `m${debug().stage}` };
       });
       const description = describe(d, first, names);
       const files = { [`${d}.jpg`]: await picture(wide, { year: `${year} CE`, line: "Who held which land in South Asia" }) };

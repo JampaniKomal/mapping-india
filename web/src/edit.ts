@@ -1,0 +1,112 @@
+// The border editor's logic, kept out of the Svelte file so the tests can run it in Node: which
+// districts a proposal holds, what it changes, and the GitHub issue it becomes. The issue forms are
+// .github/ISSUE_TEMPLATE/2-propose-a-border.yml and 3-add-a-state.yml; scripts/issue.mjs reads them.
+import { compress, km2Of, type Regions } from "../../scripts/lib/regions.mjs";
+import type { Atlas } from "./map/atlas.ts";
+import type { Border } from "./map/types.ts";
+import { REPO } from "./panels.ts";
+
+export interface Draft {
+  /** the state's number, or null for a state the map does not have yet */
+  state: number | null;
+  /** its name, when it is new */
+  name: string;
+  from: number;
+  /** the last year it holds this land, as a reader writes it (the data's `to` is one more) */
+  last: number;
+  /** the districts it holds */
+  set: Set<number>;
+  source: string;
+  why: string;
+}
+
+/** Start from the state's border in this year, or with nothing. */
+export function draftFrom(atlas: Atlas, border: Border | null, year: number): Draft {
+  return {
+    state: border?.state ?? null,
+    name: "",
+    from: border?.from ?? year,
+    last: border ? border.to - 1 : year,
+    set: new Set(border?.districts ?? []),
+    source: "",
+    why: "",
+  };
+}
+
+/** Add or remove a district, or its whole region: a region goes in unless all of it is in already. */
+export function paint(set: Set<number>, district: number, R: Regions, whole: boolean): Set<number> {
+  const out = new Set(set);
+  const members = whole ? R.groups.get(R.districts[district]!.group)!.members : [district];
+  const all = members.every((i) => out.has(i));
+  for (const i of members) if (all) out.delete(i);
+    else out.add(i);
+  return out;
+}
+
+export interface Changes {
+  added: number[];
+  removed: number[];
+  /** other states that hold some of the added land in these years: they would lose it */
+  taken: { state: number; districts: number[]; from: number; to: number }[];
+  km2: number;
+}
+
+/** What the draft changes against the border it started from, and against the neighbours. */
+export function changes(atlas: Atlas, draft: Draft, before: Border | null): Changes {
+  const was = new Set(before?.districts ?? []);
+  const added = [...draft.set].filter((i) => !was.has(i)).sort((a, b) => a - b);
+  const removed = [...was].filter((i) => !draft.set.has(i)).sort((a, b) => a - b);
+  const taken: Changes["taken"] = [];
+  for (const b of atlas.borders) {
+    if (b.state === draft.state || b.to <= draft.from || b.from > draft.last) continue;
+    const lost = b.districts.filter((i) => draft.set.has(i));
+    if (!lost.length) continue;
+    const from = Math.max(b.from, draft.from), to = Math.min(b.to - 1, draft.last);
+    // one line for a state that holds the same land over several of its borders in a row
+    const last = taken.findLast((t) => t.state === b.state);
+    if (last && last.to === from - 1 && last.districts.join() === lost.join()) last.to = to;
+    else taken.push({ state: b.state, districts: lost, from, to });
+  }
+  return { added, removed, taken, km2: km2Of([...draft.set], atlas.regions) };
+}
+
+/** What still keeps a draft from being sent, in words, or null when it is ready. */
+export function missing(draft: Draft, c: Changes): string | null {
+  if (draft.state === null && !draft.name.trim()) return "Give the state a name.";
+  if (!Number.isInteger(draft.from) || !Number.isInteger(draft.last) || draft.from < 1 || draft.last > 1947) return "Years run from 1 to 1947.";
+  if (draft.from > draft.last) return "The first year must come before the last.";
+  if (!draft.set.size) return "Click the districts the state held.";
+  if (draft.state !== null && !c.added.length && !c.removed.length) return "Click a district to add it or take it away.";
+  if (draft.source.trim().length < 8) return "Name a published source, with the page.";
+  return null;
+}
+
+const list = (ids: number[], R: Regions, max = 40) =>
+  ids.slice(0, max).map((i) => R.districts[i]!.name).join(", ") + (ids.length > max ? ` and ${ids.length - max} more` : "");
+
+/** The GitHub issue for a draft: the form, filled in. A long list of districts still fits: GitHub
+ * takes addresses up to about 8,000 characters, and the longest border needs under 2,000. */
+export function draftIssue(atlas: Atlas, draft: Draft, c: Changes): string {
+  const R = atlas.regions;
+  const words = compress(draft.set, R);
+  const years = { year_from: String(draft.from), year_to: String(draft.last) };
+  const text = { source: draft.source.trim(), why: draft.why.trim() };
+  let q: Record<string, string>;
+  if (draft.state === null) {
+    q = { template: "3-add-a-state.yml", title: `New state: ${draft.name.trim()} (${draft.from}-${draft.last})`, name: draft.name.trim(), ...years, districts: words, ...text };
+  } else {
+    const s = atlas.states[draft.state]!;
+    const what = [c.added.length ? `Adds: ${list(c.added, R)}.` : "", c.removed.length ? `Takes away: ${list(c.removed, R)}.` : ""].filter(Boolean).join(" ");
+    q = {
+      template: "2-propose-a-border.yml",
+      title: `Border: ${s.name} (${draft.from}-${draft.last})`,
+      state_id: s.id,
+      state_name: s.name,
+      ...years,
+      districts: words,
+      change: what,
+      ...text,
+    };
+  }
+  return `https://github.com/${REPO}/issues/new?${new URLSearchParams(q)}`;
+}

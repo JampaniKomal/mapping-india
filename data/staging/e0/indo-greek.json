@@ -1,0 +1,33 @@
+{
+  "id": "indo-greek",
+  "name": "Indo-Greek Kingdom",
+  "short_name": "Indo-Greek",
+  "color": "#5499c7",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+  "wikidata": "Q215643",
+  "summary": "The last Greek kings in the Punjab, ending about 10 CE.",
+  "capitals": [
+    {
+      "name": "Sagala (Sialkot)",
+      "coordinates": [74.53, 32.49],
+      "from": 1,
+      "to": 10
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 10,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Strato II and Strato III, the last known Indo-Greek kings, in the eastern Punjab until about 10 CE.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sialkot gujranwala lahore amritsar gurdaspur"
+    }
+  ]
+}

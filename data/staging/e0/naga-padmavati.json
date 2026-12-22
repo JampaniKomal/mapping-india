@@ -1,0 +1,49 @@
+{
+  "id": "naga-padmavati",
+  "name": "Nagas of Padmavati",
+  "short_name": "Naga",
+  "color": "#196f3d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nagas_of_Padmavati",
+  "wikidata": "Q16931811",
+  "summary": "Kings of the Gwalior country after the Kushans.",
+  "capitals": [
+    {
+      "name": "Padmavati (Pawaya)",
+      "coordinates": [78.22, 25.77],
+      "from": 210,
+      "to": 350
+    }
+  ],
+  "territories": [
+    {
+      "from": 210,
+      "to": 270,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "From Morena and Jhansi south to Vidisha, judging by where their coins are found.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhilsa sironj gird -sheopur -chanderi datia jhansi"
+    },
+    {
+      "from": 270,
+      "to": 350,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Mathura added. The last king, Ganapati-naga, was defeated by Samudragupta.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dholpur bhilsa sironj gird -sheopur -chanderi datia jhansi braj -farrukhabad"
+    }
+  ]
+}

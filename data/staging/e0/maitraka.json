@@ -8,6 +8,16 @@
   "summary": "Rulers of Valabhi, first as Gupta feudatories, later independent.",
   "overlords": [
     {
+      "overlord": "gupta",
+      "relation": "vassal",
+      "from": 475,
+      "to": 500,
+      "note": "Bhatarka and his sons styled themselves generals of the Guptas.",
+      "sources": [
+        "smith1914"
+      ]
+    },
+    {
       "overlord": "pushyabhuti",
       "relation": "vassal",
       "from": 633,
@@ -29,19 +39,51 @@
   "territories": [
     {
       "from": 475,
-      "to": 650,
+      "to": 550,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Saurashtra and much of Gujarat. South Gujarat (Lata) is left to the Chalukyas and their vassals. (Smith 1914 p.314, 325, 340)",
+      "note": "Bhatarka, a Gupta general, founds a line at Valabhi in Saurashtra. (Smith 1914 p.314, 325, 340)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[68, 23], [68.5, 21.6], [70.5, 20.3], [72.6, 20.5], [73.8, 21.5], [74, 22.5], [73.6, 23.8], [72.3, 24.5], [70.5, 24.3], [68.6, 24], [68, 23]]]
-      }
+      "regions": "kathiawar -okhamandal kaira cambay"
+    },
+    {
+      "from": 550,
+      "to": 612,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Saurashtra and much of mainland Gujarat. (Smith 1914 p.314, 325, 340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat lunawada"
+    },
+    {
+      "from": 612,
+      "to": 650,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "era-edge",
+      "confidence": "medium",
+      "note": "Western Malwa added, as Xuanzang found it c. 640. South Gujarat is left to the Gurjaras and Chalukyas. (Smith 1914 p.314, 325, 340)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kutch kathiawar north-gujarat -palanpur central-gujarat rewa-kantha -rajpipla dhar ratlam jaora jhabua ali-rajpur"
     }
   ]
 }

@@ -10,7 +10,7 @@
     {
       "name": "Nandivardhana",
       "coordinates": [79.33, 21.4],
-      "from": 250,
+      "from": 275,
       "to": 500
     },
     {
@@ -23,35 +23,83 @@
   "territories": [
     {
       "from": 250,
-      "to": 400,
+      "to": 275,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Vidarbha and Marathwada. (Smith 1914 ch. XI)",
+      "note": "Vindhyashakti, founder of the line, in Vidarbha. (Smith 1914 ch. XI)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[74.8, 20], [75.5, 21.5], [77, 22.3], [79, 22.8], [80.8, 22.2], [81, 20.5], [80.3, 19], [79, 18.6], [77.5, 18.5], [76, 18.8], [75, 19.2], [74.8, 20]]]
-      }
+      "regions": "berar nagpur wardha bhandara chanda"
     },
     {
-      "from": 400,
-      "to": 500,
+      "from": 275,
+      "to": 335,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "succession",
       "confidence": "low",
-      "note": "Both branches at their height (Harishena, c. 475). The end may be c. 510 (Harishena); the sources disagree. (Smith 1914 ch. XI)",
+      "note": "Pravarasena I, the only Vakataka emperor, from the Narmada to the Godavari; after him the family splits into two branches. (Smith 1914 ch. XI)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[73.4, 19], [74, 20.5], [75.5, 21.6], [77, 22.3], [79, 22.8], [80.8, 22.2], [81.5, 20.5], [80.3, 18.8], [79, 18.3], [77.5, 18], [76, 17.8], [74.5, 17.8], [73.6, 18.2], [73.4, 19]]]
-      }
+      "regions": "khandwa burhanpur dahala -saugor -damoh -katni -mandla nandgaon jalgaon chalisgaon berar nagpur-region -aheri -sironcha marathwada indur adilabad"
+    },
+    {
+      "from": 335,
+      "to": 475,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Two branches side by side, at Nandivardhana and Vatsagulma. (Smith 1914 ch. XI)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur dahala -saugor -damoh -jubbulpore -katni -mandla nandgaon jalgaon chalisgaon berar nagpur-region -aheri -sironcha marathwada indur adilabad"
+    },
+    {
+      "from": 475,
+      "to": 495,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Harishena, patron of Ajanta; its inscription claims victories from Malwa to Andhra. (Smith 1914 ch. XI)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur dahala -saugor -damoh -jubbulpore -katni -mandla nandgaon khandesh berar nagpur-region marathwada ahmadnagar sangamner karmala indur adilabad"
+    },
+    {
+      "from": 495,
+      "to": 510,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Harishena's last years with the Traikutaka lands; collapse soon after. The sources give the end as c. 500 or c. 510. (Smith 1914 ch. XI)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khandwa burhanpur seoni balaghat chhindwara hoshangabad harda betul nandgaon khandesh berar nagpur-region marathwada nasik junnar ahmadnagar sangamner karmala north-konkan indur adilabad"
     }
   ]
 }

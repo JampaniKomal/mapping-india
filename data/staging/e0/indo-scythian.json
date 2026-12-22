@@ -1,0 +1,33 @@
+{
+  "id": "indo-scythian",
+  "name": "Indo-Scythian Kingdom",
+  "short_name": "Indo-Scythian",
+  "color": "#b7950b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indo-Scythian_Kingdom",
+  "wikidata": "Q240123",
+  "summary": "Saka rulers and satraps of Gandhara and Taxila before Gondophares.",
+  "capitals": [
+    {
+      "name": "Taxila",
+      "coordinates": [72.83, 33.75],
+      "from": 1,
+      "to": 20
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 20,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Successors of Azes and local satraps in Gandhara and Taxila, until Gondophares takes the region about 20 CE.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jalalabad laghman gandhara yaghistan -kohistan -chitral sind-sagar -bhakkar -muzaffargarh chaj"
+    }
+  ]
+}

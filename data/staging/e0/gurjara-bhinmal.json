@@ -1,0 +1,35 @@
+{
+  "id": "gurjara-bhinmal",
+  "name": "Gurjaras of Bhinmal",
+  "short_name": "Gurjara (Bhinmal)",
+  "color": "#ca6f1e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pratihara_dynasty",
+  "wikidata": "Q5324",
+  "summary": "Gurjara kingdom of southern Marwar visited by Xuanzang.",
+  "capitals": [
+    {
+      "name": "Bhinmal",
+      "coordinates": [72.27, 25],
+      "from": 580,
+      "to": 650
+    }
+  ],
+  "territories": [
+    {
+      "from": 580,
+      "to": 650,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "era-edge",
+      "confidence": "low",
+      "note": "Bhinmal, where Brahmagupta wrote under King Vyaghramukha in 628. (Smith 1914 p.321)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -phalodi palanpur"
+    }
+  ]
+}

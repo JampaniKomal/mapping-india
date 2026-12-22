@@ -1,0 +1,34 @@
+{
+  "id": "nala",
+  "name": "Nala Dynasty",
+  "short_name": "Nala",
+  "color": "#7d3c98",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nala_dynasty",
+  "wikidata": "Q28171929",
+  "summary": "Kings of Bastar and Koraput.",
+  "capitals": [
+    {
+      "name": "Pushkari",
+      "coordinates": [81.6, 19.8],
+      "from": 450,
+      "to": 600
+    }
+  ],
+  "territories": [
+    {
+      "from": 450,
+      "to": 600,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Bastar and Nabarangpur country; the site of Pushkari is debated. Defeated by the Chalukya king Kirtivarman I.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bastar -konta jeypore umerkote"
+    }
+  ]
+}

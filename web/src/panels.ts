@@ -1,5 +1,5 @@
 // What the panels show, as plain functions (tested in tests/web.test.mjs).
-import type { HistEvent, Polity, Territory } from "./map/types.ts";
+import type { Border, BorderNotes, HistEvent, State } from "./map/types.ts";
 import type { View } from "./map/index.ts";
 
 /** The GitHub repository that "Report a mistake" and "Edit this border" open. */
@@ -15,7 +15,7 @@ export function fmtArea(km2: number): string {
 }
 
 /** `date_precision` is one word or { from, to }. */
-function precision(p: Territory["date_precision"], end: "from" | "to"): string | undefined {
+function precision(p: BorderNotes["date_precision"], end: "from" | "to"): string | undefined {
   return typeof p === "string" ? p : p?.[end];
 }
 
@@ -24,13 +24,14 @@ function approx(y: number, p: string | undefined): string {
   return p && p !== "exact" ? `c. ${y}` : String(y);
 }
 
-/** A territory's dates as a reader reads them: `to` is the first year it no longer holds, so show `to - 1`. */
-export function fmtSpan(t: Pick<Territory, "from" | "to" | "date_precision">): string {
-  const p = t.date_precision;
-  return `${approx(t.from, precision(p, "from"))} – ${approx(t.to - 1, precision(p, "to"))} CE`;
+/** Years as a reader reads them: `to` is the first year it no longer holds, so show `to - 1`. */
+export function fmtSpan(t: { from: number; to: number }, p?: BorderNotes["date_precision"]): string {
+  const a = approx(t.from, precision(p, "from")),
+    b = approx(t.to - 1, precision(p, "to"));
+  return a === b ? `${a} CE` : `${a} – ${b} CE`;
 }
 
-/** Why a snapshot begins or ends, in words; `era-edge` (a cut at the era folder's end) and unknown say nothing. */
+/** Why a border begins or ends, in words; unknown says nothing. */
 const CHANGE: Record<string, string> = {
   founding: "the state's founding",
   conquest: "conquest",
@@ -40,7 +41,7 @@ const CHANGE: Record<string, string> = {
   independence: "independence from an overlord",
   collapse: "the state's collapse",
 };
-export function changeText(t: Pick<Territory, "begin_change" | "end_change">): string | null {
+export function changeText(t: Pick<BorderNotes, "begin_change" | "end_change">): string | null {
   const parts: string[] = [];
   const b = t.begin_change && CHANGE[t.begin_change];
   const e = t.end_change && CHANGE[t.end_change];
@@ -49,24 +50,17 @@ export function changeText(t: Pick<Territory, "begin_change" | "end_change">): s
   return parts.length ? `${parts.join("; ")}.` : null;
 }
 
-/** The data file to edit for a state in a year: the one in that year's era folder, while e0–e6 are staged. */
-export function fileFor(p: Polity, era: string | null): string {
-  const files = p.files?.length ? p.files : [`data/polities/${p.id}.json`];
-  return (era && files.find((f) => f.split("/").includes(era))) || files[0]!;
-}
-
-export function editUrl(p: Polity, era: string | null): string {
-  return `https://github.com/${REPO}/edit/${BRANCH}/${fileFor(p, era)}`;
-}
+/** A data file, opened for editing on GitHub. */
+export const editUrl = (file: string): string => `https://github.com/${REPO}/edit/${BRANCH}/${file}`;
 
 /** A new GitHub issue using the "Report a mistake" form, filled in; `link` is the page as the reader sees it. */
-export function issueUrl(p: Polity, t: Territory | undefined, year: number, link: string): string {
-  const years = t ? `${t.from}-${t.to - 1}` : String(year);
+export function issueUrl(state: State, border: Pick<Border, "from" | "to"> | undefined, year: number, link: string): string {
+  const years = border ? `${border.from}-${border.to - 1}` : String(year);
   const q = new URLSearchParams({
     template: "1-report-a-mistake.yml",
-    title: `Mistake: ${p.name} (${years})`,
-    state_id: p.id,
-    state_name: p.name,
+    title: `Mistake: ${state.name} (${years})`,
+    state_id: state.id,
+    state_name: state.name,
     years,
     whats_wrong: `Viewed year ${year}: ${link}\n\n`,
   });

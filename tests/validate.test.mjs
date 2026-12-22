@@ -2,22 +2,13 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { loadData, validate, ringSelfIntersects } from "../scripts/lib/validate.mjs";
+import { loadData, validate } from "../scripts/lib/validate.mjs";
+import { miniRegions, polity } from "./helpers.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const sources = { s1: { citation: "Some atlas" } };
-const square = [[70, 20], [72, 20], [72, 22], [70, 22], [70, 20]];
-
-const polity = (over = {}, terr = {}) => ({
-  file: `data/polities/${over.id ?? "test"}.json`,
-  data: {
-    id: "test", name: "Test", short_name: "Test", wikidata: "Q1", color: "#123456", capitals: [],
-    territories: [{ from: 100, to: 200, confidence: "low", status: "draft", note: "n", sources: ["s1"],
-      geometry: { type: "Polygon", coordinates: [square] }, ...terr }],
-    ...over,
-  },
-});
-const run = (polities, events = []) => validate({ polities, sources, events });
+const regions = miniRegions();
+const run = (polities, events = []) => validate({ polities, sources, events, regions });
 
 test("the repo's own data passes, drafts included", () => {
   const data = loadData(root, { staging: true });
@@ -33,18 +24,44 @@ test("from must be before to", () => {
   assert.match(run([polity({}, { from: 300, to: 200 })]).errors.join(), /must be before/);
 });
 
-test("ring must be closed", () => {
-  const open = square.slice(0, 4);
-  assert.match(run([polity({}, { geometry: { type: "Polygon", coordinates: [open] } })]).errors.join(), /at least 4|not closed/);
-  const open5 = [[70, 20], [72, 20], [72, 22], [70, 22], [70, 21]];
-  assert.match(run([polity({}, { geometry: { type: "Polygon", coordinates: [open5] } })]).errors.join(), /not closed/);
+test("the list of districts must make sense", () => {
+  const errs = (regions) => run([polity({}, { regions })]).errors.join();
+  assert.equal(errs("north -n2 s1"), "");
+  assert.match(errs(undefined), /"regions": no districts/);
+  assert.match(errs("nowhere"), /there is no district or region "nowhere"/);
+  assert.match(errs("n1 -n2"), /takes away a district that is not in the list/);
+  assert.match(run([polity({}, { geometry: { type: "Polygon", coordinates: [] } })]).errors.join(), /lists of districts now/);
 });
 
-test("bow-tie border is rejected", () => {
-  const bowtie = [[70, 20], [72, 22], [72, 20], [70, 22], [70, 20]];
-  assert.ok(ringSelfIntersects(bowtie));
-  assert.ok(!ringSelfIntersects(square));
-  assert.match(run([polity({}, { geometry: { type: "Polygon", coordinates: [bowtie] } })]).errors.join(), /crosses itself/);
+test("two states cannot hold one district in the same year", () => {
+  const other = (terr) => polity({ id: "other", name: "Other" }, terr);
+  assert.deepEqual(run([polity(), other({ regions: "n3" })]).errors, []);
+  assert.deepEqual(run([polity(), other({ regions: "n2", from: 200, to: 300 })]).errors, [], "one after the other is fine");
+  const { errors } = run([polity(), other({ regions: "north", from: 150, to: 300 })]);
+  assert.equal(errors.length, 1, "one line for the pair, not one per district");
+  assert.match(errors[0], /test and other both hold n1, n2 in 150\.\.200/);
+});
+
+test("the frontier rule: some land stays empty, or may not be shown as one state, from a year on", () => {
+  const errs = (id, regions, from, to) => run([polity({ id, name: id }, { regions, from, to })]).errors.join();
+  assert.equal(errs("x", "s4", 1700, 1800), "");
+  assert.match(errs("x", "s4", 1700, 1801), /s4 stays empty from 1800 on \(the frontier rule/);
+  assert.equal(errs("x", "s3", 1700, 1900), "");
+  assert.equal(errs("tibet", "s3", 1700, 1800), "");
+  assert.match(errs("tibet", "s3", 1700, 1900), /s3 may not be shown as tibet from 1800 on/);
+});
+
+test("a capital outside its own state's land gives a warning", () => {
+  const cap = (coordinates, from = 100, to = 200) => [{ name: "C", coordinates, from, to }];
+  const warns = (capitals, terr) => run([polity({ capitals }, terr)]).warnings.join();
+  assert.equal(warns(cap([80.5, 24.5])), "");
+  assert.match(warns(cap([80.5, 22.5])), /capital 0 \(C\): test does not hold s1 in 100/);
+  assert.match(warns(cap([80.5, 24.5], 100, 220)), /test does not hold n1 in 200/);
+  assert.match(warns(cap([95, 24.5])), /not on any district/);
+  // held by two borders in a row, with no year missing
+  const p = polity({ capitals: cap([80.5, 24.5], 100, 300) });
+  p.data.territories.push({ ...p.data.territories[0], from: 200, to: 300, regions: "north" });
+  assert.equal(run([p]).warnings.join(), "");
 });
 
 test("unknown source and missing source are rejected", () => {
@@ -64,13 +81,12 @@ test("file name must match id, ids unique", () => {
 });
 
 test("swapped lat/lon gives a warning", () => {
-  const swapped = square.map(([a, b]) => [b, a]);
-  const { warnings } = run([polity({}, { geometry: { type: "Polygon", coordinates: [swapped] } })]);
+  const { warnings } = run([polity({ capitals: [{ name: "C", coordinates: [24.5, 80.5], from: 100, to: 200 }] })]);
   assert.match(warnings.join(), /swapped/);
 });
 
 test("source url must be https or null", () => {
-  const errs = (url) => validate({ polities: [polity()], sources: { s1: { citation: "Some atlas", url } }, events: [] }).errors.join();
+  const errs = (url) => validate({ polities: [polity()], sources: { s1: { citation: "Some atlas", url } }, events: [], regions }).errors.join();
   assert.match(errs("javascript:alert(1)"), /https URL/);
   assert.match(errs("http://example.org/atlas"), /https URL/);
   assert.equal(errs("https://example.org/atlas"), "");
@@ -114,7 +130,7 @@ test("date_precision, begin_change, end_change and method", () => {
   bad({ method: 3 }, /"method" must be text/);
 });
 
-const boss = () => polity({ id: "boss", name: "Boss", short_name: "Boss" });
+const boss = () => polity({ id: "boss", name: "Boss", short_name: "Boss" }, { regions: "south -s4" });
 const under = (overlords) => polity({ overlords });
 const period = (over = {}) => ({ overlord: "boss", relation: "vassal", from: 120, to: 150, sources: ["s1"], ...over });
 

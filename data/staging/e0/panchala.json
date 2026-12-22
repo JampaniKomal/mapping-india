@@ -1,0 +1,54 @@
+{
+  "id": "panchala",
+  "name": "Panchala",
+  "short_name": "Panchala",
+  "color": "#7fb3d5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Panchala",
+  "wikidata": "Q558603",
+  "summary": "Kings of Ahichchhatra in the upper Ganga plain, known from coins.",
+  "capitals": [
+    {
+      "name": "Ahichchhatra",
+      "coordinates": [79.13, 28.37],
+      "from": 1,
+      "to": 90
+    },
+    {
+      "name": "Ahichchhatra",
+      "coordinates": [79.13, 28.37],
+      "from": 230,
+      "to": 350
+    }
+  ],
+  "territories": [
+    {
+      "from": 1,
+      "to": 90,
+      "date_precision": "century",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The \"Mitra\" kings of Ahichchhatra, known from their coins; exact years unknown.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "etah farrukhabad kannauj rohilkhand -bijnor -pilibhit"
+    },
+    {
+      "from": 230,
+      "to": 350,
+      "date_precision": "century",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Independent again after the Kushans; the last king, Achyuta, was defeated by Samudragupta.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "farrukhabad kannauj rohilkhand -bijnor -pilibhit"
+    }
+  ]
+}
