@@ -1,20 +1,40 @@
 {
   "id": "chowta",
-  "name": "Chowtas and other chiefs of Tulu Nadu",
-  "short_name": "Chowta (Ullal)",
+  "name": "Chowtas of Ullal and Mudbidri",
+  "short_name": "Chowta",
   "color": "#633974",
   "wikipedia": "https://en.wikipedia.org/wiki/Chowta_dynasty_(Tulu_Nadu)",
   "wikidata": "Q104877034",
-  "summary": "Small chiefs of the coast around Mangalore, such as the Chowtas of Ullal and Puttige.",
+  "summary": "Jain chiefs with two seats, Ullal on the coast and Mudbidri inland; some of their rulers were queens.",
   "overlords": [
     {
       "overlord": "vijayanagara",
       "relation": "vassal",
-      "from": 1565,
-      "to": 1606,
-      "note": "Local chiefs under Vijayanagara.",
+      "from": 1454,
+      "to": 1565,
+      "note": "(Sturrock 1894 p.55)",
       "sources": [
-        "wikipedia"
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "keladi",
+      "relation": "vassal",
+      "from": 1606,
+      "to": 1763,
+      "note": "(Sturrock 1894 p.73)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1763,
+      "to": 1784,
+      "note": "Kept some power until Tipu Sultan's time. (Sturrock 1894 p.78, 189)",
+      "sources": [
+        "sturrock1894"
       ]
     }
   ],
@@ -22,11 +42,32 @@
     {
       "name": "Ullal",
       "coordinates": [74.84, 12.81],
-      "from": 1565,
+      "from": 1454,
       "to": 1606
+    },
+    {
+      "name": "Mudbidri",
+      "coordinates": [75, 13.07],
+      "from": 1606,
+      "to": 1784
     }
   ],
   "territories": [
+    {
+      "from": 1454,
+      "to": 1565,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Jain chiefs under Vijayanagara, ruling at Ullal and, inland, at Puttige and Mudbidri. Their land passed through the women of the family. (Sturrock 1894 p.55)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ullal mudbidri"
+    },
     {
       "from": 1565,
       "to": 1606,
@@ -37,14 +78,30 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Queen Abbakka of Ullal fought the Portuguese, who held a fort at Mangalore from 1568. The chiefs came under Keladi after about 1606. (Sturrock 1894 p.69)",
+      "note": "Free after the fall of Vijayanagara. The queens of Ullal, best known under the name Abbakka, fought the Portuguese at Mangalore. The Portuguese burnt their towns about 1581; another rising followed in 1596. (Sturrock 1894 p.69; Danvers 1894 vol. 2 p.41, 95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sturrock1894",
+        "danvers1894",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mangalore"
+      "regions": "ullal mudbidri"
+    },
+    {
+      "from": 1606,
+      "to": 1784,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Keladi leaves the chiefs their land as vassals. The queen of Ullal called it in against the Bangar, her divorced husband. Tipu Sultan took what power the chiefs still had. (Sturrock 1894 p.72-73, 77-78, 189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894",
+        "danvers1894"
+      ],
+      "status": "draft",
+      "regions": "ullal mudbidri"
     }
   ]
 }

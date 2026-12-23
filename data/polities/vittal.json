@@ -1,0 +1,63 @@
+{
+  "id": "vittal",
+  "name": "Heggades of Vittal",
+  "short_name": "Vittal",
+  "color": "#9e9d24",
+  "summary": "Small chiefs of the hill country south-east of Mangalore.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1454,
+      "to": 1565,
+      "note": "(Sturrock 1894 p.55)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "keladi",
+      "relation": "vassal",
+      "from": 1606,
+      "to": 1763,
+      "note": "(Sturrock 1894 p.73)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1763,
+      "to": 1784,
+      "note": "Kept some power until Tipu Sultan's time. (Sturrock 1894 p.78, 189)",
+      "sources": [
+        "sturrock1894"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vittal",
+      "coordinates": [75.1, 12.77],
+      "from": 1454,
+      "to": 1784
+    }
+  ],
+  "territories": [
+    {
+      "from": 1454,
+      "to": 1784,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Known by name from Keladi times. The last fled to Tellicherry from Tipu Sultan, came back in 1799 and plundered the country. (Sturrock 1894 p.73, 78, 80)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894"
+      ],
+      "status": "draft",
+      "regions": "vittal"
+    }
+  ]
+}

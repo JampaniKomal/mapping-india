@@ -30,7 +30,7 @@
   <h3>Borders are approximate</h3>
   <p>
     Before modern surveys, most frontiers were zones, not lines, and much of what we know comes from inscriptions, coins
-    and chronicles. Every shape is a reconstruction. It is made of whole historical districts, 892 in all, so no line here
+    and chronicles. Every shape is a reconstruction. It is made of whole historical districts, 902 in all, so no line here
     is finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians.
     Empty land means no state is known to have held it, or that the frontier was not defined at the time.
   </p>

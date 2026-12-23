@@ -79,7 +79,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region sind-sagar chaj sialkot gujranwala jhang"
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral -mastuj bannu-region sind-sagar chaj sialkot gujranwala jhang"
     },
     {
       "from": 90,
@@ -95,7 +95,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region haryana -loharu kangra nurpur guler jaswan jammu-region -kishtwar -bhadarwah kashmir-valley mewat upper-doab -dehra-dun braj"
+      "regions": "kabulistan nangarhar bamiyan zabulistan balkh-region -maimana tokharistan faizabad-badakhshan gandhara yaghistan -chitral -mastuj bannu-region derajat sind-sagar chaj rechna bari jullundur-region sirhind-region haryana -loharu kangra nurpur guler jaswan jammu-region -kishtwar -bhadarwah kashmir-valley mewat upper-doab -dehra-dun braj"
     },
     {
       "from": 127,
@@ -143,7 +143,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara yaghistan -chitral sind-sagar chaj rechna bari jullundur-region jammu-region -kishtwar -bhadarwah kashmir-valley aligarh mathura agra"
+      "regions": "gandhara yaghistan -chitral -mastuj sind-sagar chaj rechna bari jullundur-region jammu-region -kishtwar -bhadarwah kashmir-valley aligarh mathura agra"
     },
     {
       "from": 270,

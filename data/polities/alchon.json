@@ -51,7 +51,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu-region -kishtwar -bhadarwah kashmir-valley"
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral -mastuj bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu-region -kishtwar -bhadarwah kashmir-valley"
     },
     {
       "from": 495,
@@ -67,7 +67,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region sirhind-region haryana jammu-region -kishtwar -bhadarwah kashmir-valley bikaner-region dhundhar mewat bhilsa sironj gird lalitpur saugor aligarh mathura agra"
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral -mastuj bannu-region sind-sagar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region sirhind-region haryana jammu-region -kishtwar -bhadarwah kashmir-valley bikaner-region dhundhar mewat bhilsa sironj gird lalitpur saugor aligarh mathura agra"
     },
     {
       "from": 515,
@@ -83,7 +83,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region sirhind-region haryana jammu-region -kishtwar -bhadarwah kashmir-valley bikaner-region dhundhar mewat gwalior bhind sabalgarh narwar aligarh mathura agra"
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral -mastuj bannu-region sind-sagar -muzaffargarh chaj rechna bari -mailsi -multan jullundur-region sirhind-region haryana jammu-region -kishtwar -bhadarwah kashmir-valley bikaner-region dhundhar mewat gwalior bhind sabalgarh narwar aligarh mathura agra"
     },
     {
       "from": 532,
@@ -99,7 +99,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kabulistan nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot jammu-region -kishtwar -bhadarwah kashmir-valley"
+      "regions": "kabulistan nangarhar gandhara yaghistan -chitral -mastuj bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot jammu-region -kishtwar -bhadarwah kashmir-valley"
     }
   ]
 }

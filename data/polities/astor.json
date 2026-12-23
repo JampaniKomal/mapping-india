@@ -1,0 +1,32 @@
+{
+  "id": "astor",
+  "name": "Astor",
+  "short_name": "Astor",
+  "color": "#ff8a65",
+  "summary": "Mountain valley south of the Indus, under a branch of the Makpons of Skardu.",
+  "capitals": [
+    {
+      "name": "Astor",
+      "coordinates": [74.86, 35.37],
+      "from": 1637,
+      "to": 1842
+    }
+  ],
+  "territories": [
+    {
+      "from": 1637,
+      "to": 1842,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "A branch of the Makpons of Skardu. It suffered from the raids of Chilas and lost its freedom with the Dogra conquest. (Cunningham 1854 p.38; Imperial Gazetteer vol. 12 p.239)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "astor"
+    }
+  ]
+}

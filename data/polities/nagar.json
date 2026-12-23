@@ -1,0 +1,65 @@
+{
+  "id": "nagar",
+  "name": "Nagar",
+  "short_name": "Nagar",
+  "color": "#58d68d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nagar_(princely_state)",
+  "wikidata": "Q372426",
+  "summary": "Small mountain state facing Hunza across the river.",
+  "overlords": [
+    {
+      "overlord": "jammu-and-kashmir",
+      "relation": "tributary",
+      "from": 1891,
+      "to": 1948,
+      "note": "Pays the Maharaja a tribute of small value. (Imperial Gazetteer vol. 13 p.226)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nagar",
+      "coordinates": [74.73, 36.27],
+      "from": 1400,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1400,
+      "to": 1842,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Hunza and Nagar face each other across the river. Their people are of one stock, but the two were seldom friends. When they parted is not known. (Imperial Gazetteer vol. 13 p.225; Cunningham 1854 p.38)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagar"
+    },
+    {
+      "from": 1842,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "confidence": "medium",
+      "note": "A chief of Nagar held Gilgit for a short time before the Sikhs came. In 1891 a British force occupies Nagar; its chief submits and is put back. (Imperial Gazetteer vol. 12 p.239; vol. 13 p.225-226)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nagar"
+    }
+  ]
+}

@@ -6,7 +6,31 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
-## 23 Dec 2026, last part: the small kingdoms of Nepal and Kerala (Claude's calls, delegated)
+## 23 Dec 2026, last part: Tulu Nadu, Baltistan and the valleys round Gilgit (Claude's calls, delegated)
+
+Komal: "Keep going". Now **539 states, 2,031 borders and 208 events on 902 pieces of land.**
+
+### What was added
+
+- **Tulu Nadu, the coast round Mangalore: 4 states.** The Bangar, the Ajila, Vittal and Kumbla stand beside the Chowtas, who now last from 1454 to 1784. The main source is Sturrock's South Canara (1894), with Danvers (1894) for the wars with the Portuguese.
+- **Baltistan: 4 states.** Khaplu, Shigar, Kharmang and Astor stand beside Skardu. The main source is Cunningham's Ladak (1854), which gives every chief's family roll and land.
+- **Round Gilgit: 2 states.** Nagar is no longer drawn with Hunza, and Yasin (with Mastuj) has its own land between Chitral and Gilgit. Hunza now starts about 1400. The main source is the Imperial Gazetteer.
+
+### Calls made on the way
+
+- **The Tulu chiefs hold their own land, under an overlord:** Vijayanagara, then Keladi, then Mysore. The map had shown most of it as the overlord's own. Sturrock says these kings left the chiefs some power until Tipu Sultan's time (p.55, 73, 189).
+- **One chief over all of Baltistan only from about 1590 to 1637.** Before and after that, each valley has its own. The years are estimates from Cunningham's rolls.
+- **Chilas is blank from 1400 to 1893.** The map had given it to Gilgit, but the Gazetteer calls it a group of small republics (vol. 22 p.290).
+- **Yasin goes to Chitral about 1880** (Imperial Gazetteer vol. 10 p.301) **and to Kashmir in 1895.** The second year is an estimate: the Gazetteer only shows that it was so by about 1900.
+- **The Mughal conquest of Skardu in 1637 still rests on Wikipedia alone.** None of the old books we have tells of it.
+
+### Checks
+
+- 96 tests, the format check, the data check and the type check pass. The built site was checked at all 760 different maps, on a desktop and a phone: no errors, no names on top of each other, and no big state without a name.
+
+---
+
+## 23 Dec 2026, fourth part: the small kingdoms of Nepal and Kerala (Claude's calls, delegated)
 
 Komal: "Keep going". Now **529 states, 2,004 borders and 208 events on 892 pieces of land.**
 

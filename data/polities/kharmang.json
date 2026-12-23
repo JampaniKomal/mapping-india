@@ -1,0 +1,32 @@
+{
+  "id": "kharmang",
+  "name": "Parkuta and Kharmang",
+  "short_name": "Kharmang",
+  "color": "#e9b44c",
+  "summary": "Small state on the Indus above Skardu, under a branch of the Makpon family.",
+  "capitals": [
+    {
+      "name": "Parkuta",
+      "coordinates": [75.98, 35.11],
+      "from": 1637,
+      "to": 1840
+    }
+  ],
+  "territories": [
+    {
+      "from": 1637,
+      "to": 1840,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Ahmed Khan's sons divide the country, and one line rules Parkuta, Tolti and Kharmang until the Dogras come in 1840. (Cunningham 1854 p.31-32, 35-36; Imperial Gazetteer vol. 12 p.239)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kharmang"
+    }
+  ]
+}

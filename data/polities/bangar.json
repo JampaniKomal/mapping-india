@@ -1,0 +1,85 @@
+{
+  "id": "bangar",
+  "name": "Bangar of Mangalore",
+  "short_name": "Bangar",
+  "color": "#f48fb1",
+  "summary": "Jain chiefs of Mangalore, friends of the Portuguese; later of Nandavar, a few miles inland.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1454,
+      "to": 1565,
+      "note": "(Sturrock 1894 p.55, 65)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "keladi",
+      "relation": "vassal",
+      "from": 1618,
+      "to": 1763,
+      "note": "(Sturrock 1894 p.73)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1763,
+      "to": 1784,
+      "note": "Kept some power until Tipu Sultan's time. (Sturrock 1894 p.78, 189)",
+      "sources": [
+        "sturrock1894"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Mangalore",
+      "coordinates": [74.84, 12.87],
+      "from": 1454,
+      "to": 1618
+    },
+    {
+      "name": "Nandavar",
+      "coordinates": [75.05, 12.87],
+      "from": 1618,
+      "to": 1784
+    }
+  ],
+  "territories": [
+    {
+      "from": 1454,
+      "to": 1618,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Under Vijayanagara most of this coast was ruled by Jain chiefs; the Bangar sat at Mangalore. They were friends of the Portuguese, who had a fort there from 1568. (Sturrock 1894 p.55, 65, 70-72; Danvers 1894 vol. 2 p.117)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894",
+        "danvers1894"
+      ],
+      "status": "draft",
+      "regions": "mangalore bantval"
+    },
+    {
+      "from": 1618,
+      "to": 1784,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Keladi beats the raja and the Portuguese about 1618 and destroys his palace at Mangalore. The family lives on at Nandavar under Keladi and Mysore; the last raja was hanged in 1799. (Danvers 1894 vol. 2 p.199; Sturrock 1894 p.71-73, 78-79)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894",
+        "danvers1894"
+      ],
+      "status": "draft",
+      "regions": "bantval"
+    }
+  ]
+}

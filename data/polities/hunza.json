@@ -1,11 +1,11 @@
 {
   "id": "hunza",
-  "name": "Hunza and Nagar",
+  "name": "Hunza",
   "short_name": "Hunza",
   "color": "#ac8632",
   "wikipedia": "https://en.wikipedia.org/wiki/Hunza_(princely_state)",
   "wikidata": "Q14957246",
-  "summary": "Two small mountain states on the upper Hunza river.",
+  "summary": "Small mountain state on the upper Hunza river, on one of the roads to China.",
   "overlords": [
     {
       "overlord": "jammu-and-kashmir",
@@ -22,18 +22,34 @@
     {
       "name": "Baltit",
       "coordinates": [74.67, 36.32],
-      "from": 1842,
+      "from": 1400,
       "to": 1948
     }
   ],
   "territories": [
+    {
+      "from": 1400,
+      "to": 1842,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Hunza and Nagar face each other across the river. Their people are of one stock, but the two were seldom friends. When they parted is not known. (Imperial Gazetteer vol. 13 p.225; Cunningham 1854 p.38)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hunza"
+    },
     {
       "from": 1842,
       "to": 1948,
       "date_precision": "circa",
       "begin_change": "independence",
       "confidence": "medium",
-      "note": "Hunza and Nagar stay independent when Sikh, then Dogra, troops hold Gilgit. Hunza sent gifts to China. Self-governing valleys; from 1891 within the Gilgit Agency. (Imperial Gazetteer vol. 13 p.225)",
+      "note": "Stays free when Sikh and then Dogra troops hold Gilgit, and destroys one of their armies. It sent gifts to China. In 1891 a British force occupies it, and its chief flees; from then on it is in the Gilgit Agency. (Imperial Gazetteer vol. 13 p.225-226; vol. 15 p.95-96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

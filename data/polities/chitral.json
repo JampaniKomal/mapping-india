@@ -29,12 +29,10 @@
   "territories": [
     {
       "from": 1531,
-      "to": 1948,
-      "date_precision": {
-        "from": "century",
-        "to": "circa"
-      },
+      "to": 1650,
+      "date_precision": "century",
       "begin_change": "unknown",
+      "end_change": "succession",
       "confidence": "low",
       "note": "Ruled by the Rais family and then by the Kators, whose heads are called Mehtars. The local chronicles date the change to 1595-1660; other evidence puts it in the 18th century. (Imperial Gazetteer vol. 2 p.525)",
       "method": "drawn from the sources' descriptions",
@@ -43,7 +41,54 @@
         "igi1909"
       ],
       "status": "draft",
+      "regions": "chitral mastuj"
+    },
+    {
+      "from": 1650,
+      "to": 1880,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Mastuj goes to a branch of the family, which also rules Yasin. (Imperial Gazetteer vol. 17 p.214)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
       "regions": "chitral"
+    },
+    {
+      "from": 1880,
+      "to": 1895,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Aman-ul-mulk is master of Chitral, Mastuj, Yasin and Ghizr from about 1880. (Imperial Gazetteer vol. 10 p.301)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chitral mastuj yasin"
+    },
+    {
+      "from": 1895,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Yasin and Ghizr are counted to Kashmir by about 1900; they are drawn there from the end of the fighting of 1895, and the year is an estimate. Mastuj had a governor of its own under the British agent, but is drawn with Chitral. (Imperial Gazetteer vol. 10 p.302-303; vol. 15 p.73; vol. 17 p.214)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chitral mastuj"
     }
   ]
 }

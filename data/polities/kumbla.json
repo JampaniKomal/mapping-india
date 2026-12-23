@@ -1,0 +1,63 @@
+{
+  "id": "kumbla",
+  "name": "Rajas of Kumbla",
+  "short_name": "Kumbla",
+  "color": "#ec7063",
+  "summary": "Small kingdom on the coast between the Malayalam and the Tulu country.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1454,
+      "to": 1565,
+      "note": "(Sturrock 1894 p.68)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "keladi",
+      "relation": "vassal",
+      "from": 1654,
+      "to": 1763,
+      "note": "(Sturrock 1894 p.56, 73)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1763,
+      "to": 1784,
+      "note": "Kept some power until Tipu Sultan's time. (Sturrock 1894 p.78, 189)",
+      "sources": [
+        "sturrock1894"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kumbla",
+      "coordinates": [74.94, 12.6],
+      "from": 1454,
+      "to": 1784
+    }
+  ],
+  "territories": [
+    {
+      "from": 1454,
+      "to": 1784,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Its land began north of the Chandragiri river, the old border of Malabar. In 1514 it was under Vijayanagara. In 1623 its raja was free and sheltered the Bangar. Tipu Sultan drove the family out. (Sturrock 1894 p.68, 71, 73, 78)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894"
+      ],
+      "status": "draft",
+      "regions": "kumbla"
+    }
+  ]
+}

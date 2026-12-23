@@ -1,0 +1,64 @@
+{
+  "id": "ajila",
+  "name": "Ajila and Mula chiefs of Venur",
+  "short_name": "Ajila",
+  "color": "#a6b2f8",
+  "summary": "Jain chiefs of the hill country east of Mudbidri.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1454,
+      "to": 1565,
+      "note": "(Sturrock 1894 p.55)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "keladi",
+      "relation": "vassal",
+      "from": 1606,
+      "to": 1763,
+      "note": "(Sturrock 1894 p.73)",
+      "sources": [
+        "sturrock1894"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1763,
+      "to": 1784,
+      "note": "Kept some power until Tipu Sultan's time. (Sturrock 1894 p.78, 189)",
+      "sources": [
+        "sturrock1894"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Venur",
+      "coordinates": [75.15, 13.01],
+      "from": 1454,
+      "to": 1784
+    }
+  ],
+  "territories": [
+    {
+      "from": 1454,
+      "to": 1784,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "The Ajila of Aldangadi and the Mula of Bailangadi, drawn as one. The great Jain statue at Venur is of 1603. (Sturrock 1894 p.55, 73; Imperial Gazetteer vol. 24 p.422)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "venur"
+    }
+  ]
+}

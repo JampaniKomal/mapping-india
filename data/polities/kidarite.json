@@ -67,7 +67,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nangarhar balkh-region tokharistan -khuttal faizabad-badakhshan gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu rajauri punch bhimber kashmir-valley"
+      "regions": "nangarhar balkh-region tokharistan -khuttal faizabad-badakhshan gandhara yaghistan -chitral -mastuj bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu rajauri punch bhimber kashmir-valley"
     },
     {
       "from": 440,
@@ -83,7 +83,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nangarhar gandhara yaghistan -chitral bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu rajauri punch bhimber kashmir-valley"
+      "regions": "nangarhar gandhara yaghistan -chitral -mastuj bannu-region sind-sagar -bhakkar -muzaffargarh chaj sialkot gujranwala jammu rajauri punch bhimber kashmir-valley"
     }
   ]
 }

@@ -1,0 +1,63 @@
+{
+  "id": "shigar",
+  "name": "Shigar",
+  "short_name": "Shigar",
+  "color": "#e08a3c",
+  "summary": "Valley state north of the Indus, under chiefs who bore the title Tham, like those of Hunza and Nagar.",
+  "overlords": [
+    {
+      "overlord": "baltistan",
+      "relation": "vassal",
+      "from": 1637,
+      "to": 1840,
+      "note": "Generally subject to the chiefs of Skardu. (Cunningham 1854 p.32-33)",
+      "sources": [
+        "cunningham1854"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Shigar",
+      "coordinates": [75.74, 35.42],
+      "from": 1410,
+      "to": 1590
+    },
+    {
+      "name": "Shigar",
+      "coordinates": [75.74, 35.42],
+      "from": 1637,
+      "to": 1840
+    }
+  ],
+  "territories": [
+    {
+      "from": 1410,
+      "to": 1590,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "One valley with its glaciers. The first chief on its family roll may have come to power about 1410. (Cunningham 1854 p.32-34)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854"
+      ],
+      "status": "draft",
+      "regions": "shigar"
+    },
+    {
+      "from": 1637,
+      "to": 1840,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "It had a chief of its own, but he was generally subject to Skardu. (Cunningham 1854 p.32-33)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854"
+      ],
+      "status": "draft",
+      "regions": "shigar"
+    }
+  ]
+}

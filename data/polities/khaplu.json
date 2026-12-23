@@ -1,0 +1,51 @@
+{
+  "id": "khaplu",
+  "name": "Khaplu",
+  "short_name": "Khaplu",
+  "color": "#58d68d",
+  "summary": "Valley state on the Shyok, the oldest ruling family of Baltistan.",
+  "capitals": [
+    {
+      "name": "Khaplu",
+      "coordinates": [76.33, 35.16],
+      "from": 1410,
+      "to": 1590
+    },
+    {
+      "name": "Khaplu",
+      "coordinates": [76.33, 35.16],
+      "from": 1637,
+      "to": 1840
+    }
+  ],
+  "territories": [
+    {
+      "from": 1410,
+      "to": 1590,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Its family roll has sixty-seven names; from about 1410 it is perhaps right. Small Keris, held by a branch, is drawn with it. (Cunningham 1854 p.28-31)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854"
+      ],
+      "status": "draft",
+      "regions": "khaplu"
+    },
+    {
+      "from": 1637,
+      "to": 1840,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "After Ahmed Khan's death the old family drives out the Makpon prince who was set over it. The Dogras of Jammu conquer Baltistan in 1840. (Cunningham 1854 p.32, 35-36)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854"
+      ],
+      "status": "draft",
+      "regions": "khaplu"
+    }
+  ]
+}

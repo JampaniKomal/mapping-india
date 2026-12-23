@@ -121,7 +121,8 @@ Dir 35.20 71.88
 Bajaur 34.75 71.45
 Hazara 34.20 73.20
 Kohistan 35.29 73.10
-Chitral 35.95 71.90 36.50 72.60
+Chitral 35.95 71.90 36.33 72.10
+Mastuj 36.28 72.52 36.60 72.85
 == bannu-region | Bannu and Waziristan
 Bannu 32.99 70.60
 Waziristan 32.55 69.80
@@ -227,11 +228,14 @@ Pangong 33.90 78.35
 Aksai Chin 35.10 79.60 35.60 79.30 a=38000 empty=1800
 Shaksgam 36.05 76.75 35.85 77.30 a=8000 empty=1800
 == baltistan | Baltistan
-Skardu 35.30 75.63
-Khaplu 35.16 76.33
+Skardu 35.30 75.63 35.55 75.15
+Khaplu 35.16 76.33 35.23 76.02
+Shigar 35.42 75.74 35.75 75.50
+Kharmang 35.10 75.97 34.93 76.22
 == gilgit-region | Gilgit and Hunza
 Gilgit 35.92 74.31
 Hunza 36.40 74.75
+Nagar 36.20 74.75 36.14 75.05
 Astor 35.37 74.86
 Chilas 35.45 74.05
 Yasin 36.37 73.40
@@ -648,9 +652,15 @@ Piriyapatna 12.34 76.10 12.47 76.39 a=2320
 Magadi 12.96 77.22 a=930
 Chik-Ballapur 13.43 77.73 13.25 77.71 a=1256
 == tuluva | Tuluva (South Kanara)
-Mangalore 12.90 74.95
+Mangalore 12.91 74.86
+Bantval 12.89 75.06
+Ullal 12.79 74.88
+Mudbidri 13.07 75.00
+Venur 13.00 75.15 13.00 75.30
+Vittal 12.76 75.13
+Kumbla 12.61 74.96
 Barkur 13.45 74.80
-Bekal 12.45 75.10
+Bekal 12.41 75.05
 Nileshwar 12.23 75.20
 Karkala 13.21 74.99
 

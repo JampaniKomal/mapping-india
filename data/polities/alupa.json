@@ -137,11 +137,12 @@
       "note": "The coast south of the Chandragiri river goes to the Mushika kings. Tuluva, the coast around Mangalore and Barakur. The last king known by name left an inscription at Mudabidri in 1444. (Rice 1909 p.137)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sturrock1894",
         "rice1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mangalore barkur karkala"
+      "regions": "tuluva -bekal -nileshwar"
     },
     {
       "from": 1432,
@@ -157,7 +158,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "mangalore barkur"
+      "regions": "tuluva -bekal -nileshwar -karkala"
     }
   ]
 }

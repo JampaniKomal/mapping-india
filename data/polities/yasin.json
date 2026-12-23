@@ -1,0 +1,66 @@
+{
+  "id": "yasin",
+  "name": "Yasin and Mastuj",
+  "short_name": "Yasin",
+  "color": "#76c7e0",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khushwaqt_dynasty",
+  "wikidata": "Q142564106",
+  "summary": "Mountain state between Chitral and Gilgit, under a branch of the Chitral family.",
+  "capitals": [
+    {
+      "name": "Yasin",
+      "coordinates": [73.33, 36.37],
+      "from": 1650,
+      "to": 1880
+    }
+  ],
+  "territories": [
+    {
+      "from": 1650,
+      "to": 1852,
+      "date_precision": "century",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Khushwaqts, a branch of the family that rules Chitral. The two halves often fought; Mastuj changed hands many times. (Imperial Gazetteer vol. 10 p.301; vol. 17 p.214)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mastuj yasin"
+    },
+    {
+      "from": 1852,
+      "to": 1860,
+      "date_precision": "century",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Gaur Rahman of Yasin destroys the Dogra garrison and holds Gilgit until his death in 1860. (Imperial Gazetteer vol. 15 p.96)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mastuj gilgit yasin"
+    },
+    {
+      "from": 1860,
+      "to": 1880,
+      "date_precision": "century",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Gaur Rahman dies, and the Dogras take Gilgit back. Yasin stays free until Aman-ul-mulk of Chitral wins it about 1880. (Imperial Gazetteer vol. 15 p.96; vol. 10 p.301)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mastuj yasin"
+    }
+  ]
+}

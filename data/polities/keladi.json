@@ -78,7 +78,7 @@
     },
     {
       "from": 1606,
-      "to": 1646,
+      "to": 1618,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
@@ -88,6 +88,24 @@
       "sources": [
         "igi1909",
         "sturrock1894",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar -honnali kalasa barkur karkala"
+    },
+    {
+      "from": 1618,
+      "to": 1646,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Venkatappa Nayaka beats the Bangar of Mangalore and his Portuguese friends. The other chiefs south of Udipi stay as vassals. (Danvers 1894 vol. 2 p.199; Sturrock 1894 p.72-73)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "danvers1894",
+        "sturrock1894",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -123,7 +141,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere tuluva -nileshwar"
+      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere mangalore barkur bekal karkala"
     },
     {
       "from": 1690,
@@ -139,7 +157,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar -honnali chikmagalur kalasa tuluva -nileshwar"
+      "regions": "banavasi-region -karwar -honnali chikmagalur kalasa mangalore barkur bekal karkala"
     },
     {
       "from": 1724,
@@ -155,7 +173,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar chikmagalur kalasa tuluva -nileshwar"
+      "regions": "banavasi-region -karwar chikmagalur kalasa mangalore barkur bekal karkala"
     },
     {
       "from": 1737,
@@ -172,7 +190,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar chikmagalur kalasa tuluva"
+      "regions": "banavasi-region -karwar chikmagalur kalasa mangalore barkur bekal nileshwar karkala"
     }
   ]
 }

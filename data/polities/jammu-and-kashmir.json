@@ -93,10 +93,10 @@
     },
     {
       "from": 1893,
-      "to": 1935,
+      "to": 1895,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "treaty",
+      "end_change": "conquest",
       "confidence": "high",
       "note": "Chilas and Yasin come under the Gilgit Agency. Area in 1909: 80,900 square miles, much of it high desert. (Imperial Gazetteer vol. 4 p.92)",
       "method": "drawn from the sources' descriptions",
@@ -105,7 +105,23 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jammu-region kashmir-valley ladakh -aksai-chin -shaksgam baltistan gilgit-region -hunza"
+      "regions": "jammu-region kashmir-valley ladakh -aksai-chin -shaksgam baltistan gilgit astor chilas"
+    },
+    {
+      "from": 1895,
+      "to": 1935,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "Yasin and Ghizr, under chiefs of their own, are counted to Kashmir by about 1900. They are drawn from the end of the fighting in Chitral in 1895; the year is an estimate. (Imperial Gazetteer vol. 10 p.302-303; vol. 15 p.73)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jammu-region kashmir-valley ladakh -aksai-chin -shaksgam baltistan gilgit-region -hunza -nagar"
     },
     {
       "from": 1935,
@@ -136,7 +152,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jammu-region kashmir-valley ladakh -aksai-chin -shaksgam baltistan gilgit-region -hunza"
+      "regions": "jammu-region kashmir-valley ladakh -aksai-chin -shaksgam baltistan gilgit-region -hunza -nagar"
     }
   ]
 }

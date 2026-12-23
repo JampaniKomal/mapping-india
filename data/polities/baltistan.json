@@ -1,11 +1,11 @@
 {
   "id": "baltistan",
-  "name": "Baltistan (the Maqpons of Skardu)",
+  "name": "Baltistan (the Makpons of Skardu)",
   "short_name": "Baltistan",
   "color": "#8fb8de",
   "wikipedia": "https://en.wikipedia.org/wiki/Baltistan",
   "wikidata": "Q805804",
-  "summary": "Upper Indus valley around Skardu, under the Maqpon rulers and their neighbours.",
+  "summary": "Upper Indus valley around Skardu under the Makpon family, for some decades masters of all Baltistan.",
   "overlords": [
     {
       "overlord": "kashmir",
@@ -39,22 +39,69 @@
   "territories": [
     {
       "from": 1150,
-      "to": 1840,
-      "date_precision": {
-        "from": "century",
-        "to": "circa"
-      },
+      "to": 1500,
+      "date_precision": "century",
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "By tradition the Maqpon family began to rule at Skardu in the 12th century. Shigar and Khaplu had rulers of their own; Ali Sher Khan Anchan of Skardu led them all about 1600. The Dogras of Jammu conquered them in 1840. Cunningham dates the first Makpon to about 1500. (Cunningham 1854 p.28)",
+      "note": "By tradition the Makpon family began to rule at Skardu in the 12th century; Cunningham puts the first of them at about 1500. Rondu always belonged to them. (Cunningham 1854 p.28, 34-37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "cunningham1854",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baltistan"
+      "regions": "skardu"
+    },
+    {
+      "from": 1500,
+      "to": 1590,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The family that later ruled Parkuta counts its line from the first Makpon, so its valley is drawn with Skardu from about 1500. (Cunningham 1854 p.31-32)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "skardu kharmang"
+    },
+    {
+      "from": 1590,
+      "to": 1637,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Ali Sher Khan takes Khaplu and plunders Ladakh; he and his son Ahmed Khan are the only Makpons who rule all of Baltistan. The years are estimates. (Cunningham 1854 p.32, 35-36; Imperial Gazetteer vol. 6 p.262)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cunningham1854",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baltistan astor"
+    },
+    {
+      "from": 1637,
+      "to": 1840,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Ahmed Khan's sons divide the country, drawn from the Mughal conquest of 1637. Skardu keeps its own valley and Rondu. The Dogras take its last raja, Ahmad Shah, in 1840. (Cunningham 1854 p.32, 35-37; Imperial Gazetteer vol. 6 p.262)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "cunningham1854",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "skardu"
     }
   ]
 }
