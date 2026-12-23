@@ -71,7 +71,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "simla sirmur"
+      "regions": "simla-hills -kahlur -bashahr -kinnaur -nalagarh"
     },
     {
       "from": 1621,
@@ -90,7 +90,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirmur"
+      "regions": "tharoch sirmur"
     },
     {
       "from": 1815,

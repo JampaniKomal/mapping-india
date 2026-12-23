@@ -1,0 +1,129 @@
+{
+  "id": "baghat",
+  "name": "Baghat State",
+  "short_name": "Baghat",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baghat",
+  "wikidata": "Q520403",
+  "summary": "Small Rajput state of the Simla hills, around Solan.",
+  "overlords": [
+    {
+      "overlord": "nepal",
+      "relation": "tributary",
+      "from": 1804,
+      "to": 1815,
+      "note": "The Gurkhas let its chief keep his land. (Imperial Gazetteer vol. 6 p.184)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1839,
+      "note": "Under British protection after the Gurkha war. (Imperial Gazetteer vol. 6 p.184)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1842,
+      "to": 1849,
+      "note": "Given back by the British in 1842. (Imperial Gazetteer vol. 6 p.184)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1860,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Solan",
+      "coordinates": [77.1, 30.91],
+      "from": 1815,
+      "to": 1839
+    },
+    {
+      "name": "Solan",
+      "coordinates": [77.1, 30.91],
+      "from": 1842,
+      "to": 1849
+    },
+    {
+      "name": "Solan",
+      "coordinates": [77.1, 30.91],
+      "from": 1860,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1621,
+      "to": 1815,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "It was larger than this. The Gurkhas let its chief keep his land in 1805, as a friend of Bilaspur. (Imperial Gazetteer vol. 6 p.184)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baghat"
+    },
+    {
+      "from": 1815,
+      "to": 1839,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British give five-eighths of its land to Patiala in 1815. The chief keeps the rest. (Imperial Gazetteer vol. 6 p.184)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baghat"
+    },
+    {
+      "from": 1842,
+      "to": 1849,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "high",
+      "note": "Given back to a brother of the last chief. It had passed to the British in 1839, when there was no heir. (Imperial Gazetteer vol. 6 p.184)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baghat"
+    },
+    {
+      "from": 1860,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "high",
+      "note": "Given back once more. The British had held it since 1849. Area in 1909: 36 square miles. (Imperial Gazetteer vol. 6 p.184)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baghat"
+    }
+  ]
+}

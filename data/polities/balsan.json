@@ -1,0 +1,70 @@
+{
+  "id": "balsan",
+  "name": "Balsan State",
+  "short_name": "Balsan",
+  "color": "#d6a878",
+  "summary": "Small Rajput state of the Simla hills, east of the river Giri.",
+  "overlords": [
+    {
+      "overlord": "sirmur",
+      "relation": "tributary",
+      "from": 1621,
+      "to": 1804,
+      "note": "Paid tribute to Sirmur until the Gurkhas came. (Imperial Gazetteer vol. 6 p.261)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "The British drove out the Gurkhas in 1815 and gave the chief his land back. (Imperial Gazetteer vol. 2 p.494; vol. 6 p.261)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1621,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Its chiefs come from the house of Sirmur, to which it paid tribute. (Imperial Gazetteer vol. 6 p.261)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "balsan"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British drive out the Gurkhas and give the land back to its chief. Area in 1909: 51 square miles. (Imperial Gazetteer vol. 6 p.261)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "balsan"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "sayla",
+  "name": "Sayla State",
+  "short_name": "Sayla",
+  "color": "#d6a878",
+  "summary": "Jhala Rajput state of north Kathiawar.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Sayla",
+      "coordinates": [71.48, 22.55],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1751,
+      "to": 1807,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Sheshabhai, a son of the chief of Halvad, takes Sayla in 1751. The Kathis had held it before. (Imperial Gazetteer vol. 22 p.158)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sayla"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Area in 1909: 222 square miles. (Imperial Gazetteer vol. 22 p.158; vol. 15 p.176)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sayla"
+    }
+  ]
+}

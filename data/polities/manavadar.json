@@ -1,0 +1,79 @@
+{
+  "id": "manavadar",
+  "name": "Manavadar and Bantva",
+  "short_name": "Manavadar",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bantva_Manavadar",
+  "wikidata": "Q918500",
+  "summary": "State of a younger line of the Babi nawabs of Junagadh.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Manavadar",
+      "coordinates": [70.14, 21.5],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1740,
+      "to": 1807,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "The land of Bantva goes to a younger son of the Nawab of Junagadh in 1740. (Imperial Gazetteer vol. 17 p.110)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "manavadar"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Three branches of the family shared the land. Area in 1903: 90 square miles for Manavadar and 132 for Bantva. (Imperial Gazetteer vol. 17 p.109-110; vol. 15 p.169)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "manavadar"
+    }
+  ]
+}

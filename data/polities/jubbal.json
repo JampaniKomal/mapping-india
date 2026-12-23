@@ -1,0 +1,100 @@
+{
+  "id": "jubbal",
+  "name": "Jubbal State",
+  "short_name": "Jubbal",
+  "color": "#e6c06a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jubbal_State",
+  "wikidata": "Q3187887",
+  "summary": "Rathor Rajput state of the Simla hills.",
+  "overlords": [
+    {
+      "overlord": "sirmur",
+      "relation": "tributary",
+      "from": 1621,
+      "to": 1804,
+      "note": "Paid tribute to Sirmur in early times; the years are not known. (Imperial Gazetteer vol. 14 p.204)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "The British drove out the Gurkhas in 1815 and gave the chief his land back. (Imperial Gazetteer vol. 2 p.494; vol. 14 p.204)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jubbal",
+      "coordinates": [77.66, 31.1],
+      "from": 1815,
+      "to": 1832
+    },
+    {
+      "name": "Jubbal",
+      "coordinates": [77.66, 31.1],
+      "from": 1840,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1621,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "It once paid tribute to Sirmur. When it was founded is not known. (Imperial Gazetteer vol. 14 p.204)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jubbal"
+    },
+    {
+      "from": 1815,
+      "to": 1832,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "The British drive out the Gurkhas and give the land back to its chief. Area in 1909: 288 square miles. (Imperial Gazetteer vol. 14 p.204)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jubbal"
+    },
+    {
+      "from": 1840,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "high",
+      "note": "The state is given back to its chief, who had handed it to the British in 1832. Area in 1909: 288 square miles. (Imperial Gazetteer vol. 14 p.204)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jubbal"
+    }
+  ]
+}

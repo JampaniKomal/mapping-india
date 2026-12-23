@@ -1,0 +1,79 @@
+{
+  "id": "dhami",
+  "name": "Dhami State",
+  "short_name": "Dhami",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dhami_State",
+  "wikidata": "Q3025690",
+  "summary": "Small Rajput state of the Simla hills, west of Simla.",
+  "overlords": [
+    {
+      "overlord": "kahlur",
+      "relation": "tributary",
+      "from": 1621,
+      "to": 1804,
+      "note": "Paid tribute to Bilaspur until the Gurkhas came. (Imperial Gazetteer vol. 11 p.282)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "The British drove out the Gurkhas in 1815 and gave the chief his land back. (Imperial Gazetteer vol. 2 p.494; vol. 11 p.282)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dhami",
+      "coordinates": [77.1, 31.17],
+      "from": 1815,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1621,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Said to have been founded by a chief who fled from the plains when Muhammad of Ghor came. It paid tribute to Bilaspur. (Imperial Gazetteer vol. 11 p.282)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dhami"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British drive out the Gurkhas and give the land back to its chief. Area in 1909: 26 square miles. (Imperial Gazetteer vol. 11 p.282)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dhami"
+    }
+  ]
+}

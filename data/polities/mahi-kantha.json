@@ -52,19 +52,16 @@
     {
       "from": 1731,
       "to": 1948,
-      "date_precision": {
-        "from": "decade",
-        "to": "exact"
-      },
+      "date_precision": "decade",
       "begin_change": "independence",
       "confidence": "low",
-      "note": "Malpur, Mansa, Mohanpur, Pethapur, Katosan and many more, each on its own. (Imperial Gazetteer vol. 17 p.13)",
+      "note": "Mansa, Ranasan, Pethapur, Katosan and many more, each on its own. (Imperial Gazetteer vol. 17 p.13)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
       ],
       "status": "draft",
-      "regions": "malpur"
+      "regions": "ambliara"
     }
   ]
 }

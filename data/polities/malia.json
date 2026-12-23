@@ -1,0 +1,79 @@
+{
+  "id": "malia",
+  "name": "Malia State",
+  "short_name": "Malia",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maliya,_Morbi",
+  "wikidata": "Q2768661",
+  "summary": "Small Jadeja Rajput state by the Little Rann.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Malia",
+      "coordinates": [70.8, 23.09],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1807,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Its chiefs come from an elder branch of the ruling house of Kutch. When Malia split off is not known; the year is a round one. (Imperial Gazetteer vol. 17 p.87)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "malia"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Area in 1909: 103 square miles. (Imperial Gazetteer vol. 17 p.86-87)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "malia"
+    }
+  ]
+}

@@ -75,15 +75,12 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "danta idar malpur"
+      "regions": "danta idar pol malpur mohanpur ambliara"
     },
     {
       "from": 1731,
       "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "date_precision": "circa",
       "begin_change": "conquest",
       "confidence": "medium",
       "note": "Two brothers of the ruler of Jodhpur take Idar between 1729 and 1731. Area in 1909: 1,669 square miles. (Imperial Gazetteer vol. 13 p.325)",

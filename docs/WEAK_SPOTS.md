@@ -2,15 +2,15 @@
 
 This is a list of what we are least sure of, so nobody has to guess, and so anyone who knows better can see where help counts most. If you have a good source for one of these, open the map, go to the year, select the state, and choose **Suggest a border change** or **Report a mistake**. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how.
 
-As of 23 December 2026: 556 states, 2,058 borders. **All of them are drafts**: no person has yet checked them against their sources.
+As of 23 December 2026: 587 states, 2,132 borders. **All of them are drafts**: no person has yet checked them against their sources.
 
 ## True of the whole map
 
-- **The books are old.** 2,051 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
+- **The books are old.** 2,125 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
 - **7 borders rest on English Wikipedia alone:** the kings of Parata, the Kongu Cheras, the first Kalachuris of Tripuri, the Devas of Samatata and the last Khasa kings. No old book we searched knows them. They stay `low` until someone adds a better source; the data check insists on it.
 - **A book named for a border often supports only a part of it:** one town, one year. The note says which place it was read for.
 - **Page numbers** were read from scans and checked against the page heads by a program. A few may be one page off.
-- **Confidence is a judgement.** 506 borders are `low`, 1,211 `medium` and 341 `high`. Paler land on the map means `low`.
+- **Confidence is a judgement.** 539 borders are `low`, 1,223 `medium` and 370 `high`. Paler land on the map means `low`.
 - **A border is made of whole districts** ([REGIONS.md](REGIONS.md)), so a state smaller than a district cannot be drawn, and a line can be off by half a district.
 - **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason.
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
@@ -147,7 +147,7 @@ As of 23 December 2026: 556 states, 2,058 borders. **All of them are drafts**: n
 
 ## 1858 to 1947
 
-1. **The tiniest princely states are not drawn one by one.** There were about 690 states in 1909, most of them a few villages. 166 are on the map. Six of those stand for a group: the small states of Kathiawar, Mahi Kantha, Palanpur, the Simla hills and the Khasi hills, and the two states of Dewas. The land of the rest is with the nearest drawn state or British district. The worst fits in size are Kutch, Sangli and Sikkim.
+1. **The tiniest princely states are not drawn one by one.** There were about 690 states in 1909, most of them a few villages. 197 are on the map. Five of those stand for a group: what is left of the small states of Kathiawar, Mahi Kantha and the Simla hills, all of the Khasi hills, and the two states of Dewas. The smallest ones on the map are round spots: the books give their size, not their outline. The land of the rest is with the nearest drawn state or British district. The worst fits in size are Kutch, Sangli and Varahi.
 2. **British provinces are not shown**, because they were not states. The partition of Bengal (1905-1912) is an event.
 3. **The tribal lands of the north-west frontier** are drawn as British from 1895, and the North-East Frontier Tracts from 1914. Both were claimed far more than they were administered; the notes say so.
 4. **Kharan** left Kalat in 1931, 1940 or 1941, depending on the source. The map uses 1940.

@@ -102,7 +102,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kutch kathiawar danta idar malpur mehsana central-gujarat rewa-kantha -rajpipla"
+      "regions": "kutch kathiawar danta idar pol malpur mohanpur ambliara mehsana central-gujarat rewa-kantha -rajpipla"
     },
     {
       "from": 735,
@@ -119,7 +119,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal -nawanagar -porbandar -morvi -rajkot -dhrol ahmedabad viramgam kaira cambay"
+      "regions": "kathiawar -okhamandal -nawanagar -porbandar -morvi -rajkot -dhrol -malia ahmedabad viramgam kaira cambay"
     },
     {
       "from": 765,
@@ -136,7 +136,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal -nawanagar -porbandar -dhandhuka -dhrangadhra -morvi -wankaner -rajkot -dhrol"
+      "regions": "kathiawar -okhamandal -nawanagar -porbandar -dhandhuka -dhrangadhra -morvi -wankaner -rajkot -dhrol -malia"
     }
   ]
 }

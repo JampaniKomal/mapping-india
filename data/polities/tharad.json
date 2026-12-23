@@ -1,0 +1,79 @@
+{
+  "id": "tharad",
+  "name": "Tharad State",
+  "short_name": "Tharad",
+  "color": "#c98f3c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tharad",
+  "wikidata": "Q2557742",
+  "summary": "Vaghela Rajput state north-east of the Rann of Kutch.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1766,
+      "to": 1820,
+      "note": "These lands were under the Marathas until the British came. (Imperial Gazetteer vol. 19 p.347)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "British officers were sent to the small states of the Palanpur Agency from 1820. (Imperial Gazetteer vol. 19 p.348)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Tharad",
+      "coordinates": [71.63, 24.39],
+      "from": 1820,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1759,
+      "to": 1820,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "The Babis of Radhanpur give Tharad back to Kanji, the Vaghela chief of Morvada, in 1759. (Imperial Gazetteer vol. 19 p.348)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tharad"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1820. Area in 1909: 940 square miles. (Imperial Gazetteer vol. 19 p.346, 348)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tharad"
+    }
+  ]
+}

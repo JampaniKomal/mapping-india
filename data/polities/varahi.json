@@ -1,0 +1,79 @@
+{
+  "id": "varahi",
+  "name": "Varahi",
+  "short_name": "Varahi",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Varahi,_Gujarat",
+  "wikidata": "Q2772858",
+  "summary": "Land of the Jats, a Muslim people from Sind, east of the Rann of Kutch.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1766,
+      "to": 1820,
+      "note": "These lands were under the Marathas until the British came. (Imperial Gazetteer vol. 19 p.347)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "British officers were sent to the small states of the Palanpur Agency from 1820. (Imperial Gazetteer vol. 19 p.348)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Varahi",
+      "coordinates": [71.44, 23.79],
+      "from": 1820,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1753,
+      "to": 1820,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The Jat leader Malik Isaji took Varahi in the time of the sultans of Gujarat; the land around it was called Great Jatvar. It is drawn from the end of Mughal rule. (Imperial Gazetteer vol. 6 p.220)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "varahi"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "British protection from 1820. Several Jat chiefs shared the land. Area in 1909: 300 square miles. (Imperial Gazetteer vol. 19 p.346, 348)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "varahi"
+    }
+  ]
+}

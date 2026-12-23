@@ -58,12 +58,10 @@
   "territories": [
     {
       "from": 1636,
-      "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1762,
+      "date_precision": "circa",
       "begin_change": "independence",
+      "end_change": "treaty",
       "confidence": "high",
       "note": "The Siddis had held the island for Ahmadnagar since 1489 or later, and are drawn on their own from its end in 1636. Shivaji and Sambhaji failed to take it. They served as admirals for the Mughals and lost part of the mainland to the Marathas and the Angres in 1733.",
       "method": "drawn from the sources' descriptions",
@@ -73,6 +71,21 @@
       ],
       "status": "draft",
       "regions": "janjira"
+    },
+    {
+      "from": 1762,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The port of Jafarabad in Kathiawar comes to Janjira in 1762. Siddi Hilal, a man of the same family, had bought it from its commanders. (Imperial Gazetteer vol. 13 p.374-375)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jafarabad janjira"
     }
   ]
 }

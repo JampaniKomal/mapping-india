@@ -6,6 +6,43 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 23 Dec 2026, eighth part: the small states of Kathiawar, Palanpur, Mahi Kantha and the Simla hills (Claude's calls, delegated)
+
+Komal: "continue". Now **587 states, 2,132 borders and 208 events on 947 pieces of land.**
+
+### What was added
+
+Each of these corners was one block before, called "Small states of Kathiawar" and so on. **32 states** inside them are now drawn on their own, each with its years, its town, its overlords and its page in the Imperial Gazetteer.
+
+- **Kathiawar: 13.** Jasdan, Jetpur, Vala, Lathi, Lakhtar, Sayla, Bajana, Muli, Chuda, Malia, Manavadar, Kotda Sangani and Virpur. The port of Jafarabad goes to the Siddis of Janjira in 1762.
+- **Palanpur: 6.** Tharad, Vav, Varahi, Santalpur, Diodar and Kankrej. The old block is gone.
+- **Mahi Kantha: 3.** Pol, Malpur and Mohanpur.
+- **The Simla hills: 10.** Keonthal, Jubbal, Baghal, Baghat, Kumharsain, Bhajji, Mailog, Balsan, Dhami and Tharoch.
+
+### Calls made on the way
+
+- **What stays together,** because a line would be made up:
+  - The rest of Kathiawar, Mahi Kantha and the Simla hills. Most of these states were a few villages; the Gazetteer counts 193 separate ones in Kathiawar alone (vol. 15 p.164).
+  - The Khasi hills. The books give the number of people of each state, but no size and no limits.
+  - Dewas. Its two branches held shares of the same land (vol. 11 p.277).
+- **When they begin.** Most founding stories have no year. Such a state starts when Mughal rule ends in its corner of the map: 1730 in Kathiawar, 1731 in Mahi Kantha, 1753 in Palanpur. Jetpur, Vala and Malia start in 1761, when the land around them changes hands. All of these are marked low, and the note tells the story. Where the Gazetteer has a year it is used: Pol 1656, Manavadar 1740, Kotda Sangani 1750, Sayla 1751, Tharad 1759.
+- **Two hill states come and go.** The British held Jubbal from 1832 to 1840, and Baghat from 1839 to 1842 and again from 1849 to 1860. All of it is on the map.
+- **Before the Gurkhas, five hill states pay tribute to a bigger neighbour:** Jubbal and Balsan to Sirmur, Kumharsain to Bashahr, Dhami and Mailog to Bilaspur. The books do not give the years, so it is drawn for the whole time from 1621 to 1804.
+
+### The pieces of land
+
+- **Sizes.** The new states are drawn in the size the Gazetteer gives. Of the 144 princely states with a known area, 117 are now within 5% of it and 130 within 12%. Before, it was 94 and 104 of 114. The worst of the new ones are Varahi (40% too big) and Bhajji (36%): bigger neighbours push at their towns.
+- **Eleven small ones are round spots** at their town: Vala, Lathi, Virpur, Kotda Sangani, Manavadar, Jafarabad, Malpur, Mohanpur, Dhami, Baghat and Tharoch. The books give their size, not their outline.
+- **The script that draws the pieces** is better at sizes now. It takes 20 smaller turns instead of 10 and keeps the best one; before, a few small states could jump to twice their size in the last turn. It no longer counts a round spot as land of the state around it, and it gives a scrap cut off by a round spot to the neighbour. And a town always lies on its own land.
+
+### Checks
+
+- 99 tests, the format check, the data check and the type check pass. Every new note was checked against the page it names.
+- The built site was checked at all 761 different maps, on a desktop and a phone: no errors and no names on top of each other. On a phone one big state, Bijapur in 1674-75, has no name at the first zoom.
+- The seven test pictures were compared with the old ones: the new states, and small shifts of the edges.
+
+---
+
 ## 23 Dec 2026, seventh part: the site on a slow phone (Claude's calls, delegated)
 
 Komal: "continue". No history changed in this part. It is about how the site runs on a cheap phone.

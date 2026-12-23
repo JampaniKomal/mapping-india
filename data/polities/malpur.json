@@ -1,0 +1,89 @@
+{
+  "id": "malpur",
+  "name": "Malpur State",
+  "short_name": "Malpur",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Malpur_State",
+  "wikidata": "Q17618911",
+  "summary": "Small Rathor Rajput state between Idar and the Mahi.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1753,
+      "to": 1761,
+      "note": "Every two or three years a Maratha army came to collect tribute. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1820,
+      "note": "Every two or three years a Maratha army came to collect tribute. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "The British took over the management of Mahi Kantha in 1820. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Malpur",
+      "coordinates": [73.47, 23.36],
+      "from": 1820,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1731,
+      "to": 1820,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Its Rathor chiefs come from the same family as the old rulers of Idar. Drawn from the end of Mughal rule. (Imperial Gazetteer vol. 17 p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "malpur"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "British protection from 1820. Area in 1909: 97 square miles. (Imperial Gazetteer vol. 17 p.13)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "malpur"
+    }
+  ]
+}

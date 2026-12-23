@@ -1,0 +1,79 @@
+{
+  "id": "lathi",
+  "name": "Lathi State",
+  "short_name": "Lathi",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lathi,_Gujarat",
+  "wikidata": "Q2240989",
+  "summary": "Small Gohel Rajput state of east Kathiawar.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Lathi",
+      "coordinates": [71.39, 21.72],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1730,
+      "to": 1807,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Its chiefs come from the same ancestor as those of Bhavnagar and Palitana. It is drawn from the end of Mughal rule. One of them gave land to Damaji Gaikwar with his daughter. (Imperial Gazetteer vol. 16 p.154)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "lathi"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Area in 1909: 42 square miles. (Imperial Gazetteer vol. 16 p.154; vol. 15 p.165)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "lathi"
+    }
+  ]
+}

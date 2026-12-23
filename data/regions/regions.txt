@@ -197,7 +197,17 @@ Lahaul 32.60 77.05
 Spiti 32.20 78.07
 == simla-hills | Simla hills
 Bilaspur = kahlur 31.33 76.72 a=1160
-Simla 31.05 77.10
+Simla 31.10 77.17 30.96 77.03 30.97 77.21 a=1250
+Keonthal 31.05 77.23 a=300
+Jubbal 31.05 77.65 a=746
+Baghal 31.17 76.97 a=321
+Baghat 30.91 77.11 r=6.3
+Kumharsain 31.29 77.46 a=233
+Bhajji 31.21 77.17 a=249
+Mailog 30.97 76.91 a=111
+Balsan 31.04 77.49 a=132
+Dhami 31.17 77.10 r=5.4
+Tharoch 30.98 77.76 r=8
 Bashahr 31.45 77.70 a=4200
 Kinnaur 31.55 78.35 a=5700
 Sirmur 30.62 77.40 a=3100
@@ -256,7 +266,7 @@ Thatta 24.70 67.95
 Debal 24.95 67.10
 Badin 24.65 68.84
 Umarkot 25.36 69.80
-Thar 24.74 70.00
+Thar 24.74 70.00 24.36 70.76
 
 == jaisalmer-region | Jaisalmer
 Jaisalmer 26.91 70.80 27.40 71.30
@@ -274,7 +284,7 @@ Merta 26.65 74.03
 Didwana 27.30 74.60
 Pali 25.80 73.40
 Jalor 25.35 72.62
-Bhinmal 24.95 72.10
+Bhinmal 24.95 72.10 24.75 71.77 24.72 71.20
 Mallani 25.75 71.39
 Godwar 25.30 73.35
 Bali 25.09 73.24
@@ -328,9 +338,16 @@ Amreli 21.60 71.22 21.05 71.10 a=2530
 Bhavnagar 21.60 72.00 21.90 72.10 21.15 71.75 a=7410
 Dhandhuka 22.35 72.00 a=3360
 Palitana 21.52 71.83 a=750
-Vala 21.89 71.87 21.73 71.40 a=900
+Vala 21.93 71.93 r=10.2
+Lathi 21.72 71.42 r=6.8
 Wadhwan 22.72 71.68 a=611
-Lakhtar 22.86 71.80 22.55 71.45 23.03 71.74
+Lakhtar 22.90 71.86 a=642
+Bajana 23.07 71.80 a=474
+Muli 22.66 71.50 a=344
+Sayla 22.55 71.43 a=575
+Chuda 22.45 71.73 a=202
+Dasada 23.32 71.80 23.20 71.88 23.35 71.55
+Chotila 22.42 71.19 22.23 71.56
 Dhrangadhra 23.02 71.47 23.02 71.18 a=2990
 Limbdi 22.55 71.82 a=632
 Morvi 22.85 70.80 a=2130
@@ -338,16 +355,32 @@ Wankaner 22.60 70.97 a=1075
 Rajkot 22.27 70.80 a=730
 Dhrol 22.57 70.42 a=733
 Gondal 21.93 70.78 a=2650
-Jetpur 21.77 70.66 22.03 71.20 22.42 71.18
+Jetpur 21.75 70.63 21.70 70.86 a=1875
+Jasdan 22.08 71.32 a=733
+Kotda Sangani 21.99 70.98 r=8.6
+Virpur 21.85 70.70 r=8.2
+Lodhika 22.13 70.63 a=1600
+Babra 21.85 71.31 21.48 70.96 a=2430
+Malia 23.09 70.88 a=267
+Manavadar 21.51 70.17 r=13.9
+Jafarabad 20.92 71.40 r=6.5
 Diu 20.71 70.96 r=6
 == north-gujarat | North Gujarat
-Patan 23.85 72.10
+Patan 23.85 72.10 a=3700
 Palanpur 24.18 72.45 a=4570
 Danta 24.20 72.78 a=900
-Tharad 24.35 71.62 24.05 71.70 23.78 71.18 a=9000
+Tharad 24.45 71.78 a=2435
+Vav 24.36 71.49 24.13 71.35 a=1960
+Diodar 24.11 71.77 a=950
+Kankrej 23.97 71.88 a=2100
+Varahi 23.79 71.47 a=777
+Santalpur 23.76 71.15 a=785
 Radhanpur 23.80 71.62 23.47 71.80 a=2980
-Idar 23.85 73.02 a=4920
-Malpur 23.36 73.45 23.22 73.15 a=2270
+Idar 23.85 73.02 a=4570
+Pol 24.00 73.36 a=350
+Malpur 23.36 73.47 r=9.7
+Mohanpur 23.46 73.09 r=9.1
+Ambliara 23.20 73.10 23.10 73.25 a=2040
 Mehsana 23.55 72.45
 == central-gujarat | Central Gujarat
 Ahmedabad 22.98 72.55

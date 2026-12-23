@@ -47,12 +47,28 @@
   "territories": [
     {
       "from": 1753,
-      "to": 1766,
+      "to": 1759,
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
       "note": "Jawan Mard Khan Babi gives up Ahmedabad to the Marathas and keeps the north as his own. (Imperial Gazetteer vol. 21 p.23)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "patan tharad radhanpur mehsana"
+    },
+    {
+      "from": 1759,
+      "to": 1766,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Tharad goes back to a Vaghela chief. (Imperial Gazetteer vol. 19 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -1,0 +1,77 @@
+{
+  "id": "kotda-sangani",
+  "name": "Kotda Sangani State",
+  "short_name": "Kotda Sangani",
+  "color": "#d0a04b",
+  "summary": "Small Jadeja Rajput state, a branch of Gondal.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kotda Sangani",
+      "coordinates": [70.98, 22],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1750,
+      "to": 1807,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Two brothers from a branch of the house of Gondal take Kotda from the Kathis in 1750. (Imperial Gazetteer vol. 16 p.1)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kotda-sangani"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Area in 1909: 74 square miles. (Imperial Gazetteer vol. 16 p.1; vol. 15 p.166)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kotda-sangani"
+    }
+  ]
+}

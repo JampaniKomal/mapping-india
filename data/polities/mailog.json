@@ -1,0 +1,77 @@
+{
+  "id": "mailog",
+  "name": "Mailog State",
+  "short_name": "Mailog",
+  "color": "#d0a04b",
+  "summary": "Small Rajput state at the foot of the Simla hills.",
+  "overlords": [
+    {
+      "overlord": "kahlur",
+      "relation": "tributary",
+      "from": 1621,
+      "to": 1804,
+      "note": "Paid its tribute through Bilaspur; the years are not known. (Imperial Gazetteer vol. 17 p.31)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "The British drove out the Gurkhas in 1815 and gave the chief his land back. (Imperial Gazetteer vol. 2 p.494; vol. 17 p.31)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Patta",
+      "coordinates": [76.91, 30.97],
+      "from": 1815,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1621,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "It paid tribute to the Mughal emperors through Bilaspur. (Imperial Gazetteer vol. 17 p.31)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "mailog"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British drive out the Gurkhas and give the land back to its chief. Area in 1909: 43 square miles. (Imperial Gazetteer vol. 17 p.31)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "mailog"
+    }
+  ]
+}

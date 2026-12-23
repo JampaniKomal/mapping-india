@@ -1,0 +1,69 @@
+{
+  "id": "keonthal",
+  "name": "Keonthal State",
+  "short_name": "Keonthal",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Keonthal",
+  "wikidata": "Q3195357",
+  "summary": "Rajput state of the Simla hills, next to Simla itself.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "The British drove out the Gurkhas in 1815 and gave the chief his land back. (Imperial Gazetteer vol. 2 p.494; vol. 15 p.203)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Junga",
+      "coordinates": [77.19, 31.03],
+      "from": 1815,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1621,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "It was larger than this, but how much is not known: part of its land was sold to Patiala after the Gurkha war. (Imperial Gazetteer vol. 15 p.203)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "keonthal"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British drive out the Gurkhas and give the land back to its chief. The chiefs of Theog, Koti, Ghund and Madhan stay under it. Area in 1909: 116 square miles. (Imperial Gazetteer vol. 15 p.203)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "keonthal"
+    }
+  ]
+}

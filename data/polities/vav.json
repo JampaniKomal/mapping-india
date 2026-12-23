@@ -1,0 +1,79 @@
+{
+  "id": "vav",
+  "name": "Vav State",
+  "short_name": "Vav",
+  "color": "#7f6236",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vav,_Gujarat",
+  "wikidata": "Q2772926",
+  "summary": "Chauhan Rajput state on the edge of the Rann of Kutch.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1766,
+      "to": 1820,
+      "note": "These lands were under the Marathas until the British came. (Imperial Gazetteer vol. 19 p.347)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "British officers were sent to the small states of the Palanpur Agency from 1820. (Imperial Gazetteer vol. 19 p.348)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vav",
+      "coordinates": [71.5, 24.36],
+      "from": 1820,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1753,
+      "to": 1820,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The Chauhans ruled Tharad until the Muslims drove them to Vav about 1200. It is drawn from the end of Mughal rule. (Imperial Gazetteer vol. 19 p.348)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "vav"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "British protection from 1820. Vav had 380 square miles; Suigam and other small estates beside it, drawn with it, had 377. (Imperial Gazetteer vol. 19 p.346, 348)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "vav"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "jetpur",
+  "name": "Jetpur State",
+  "short_name": "Jetpur",
+  "color": "#a08a55",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jetpur,_Navagadh",
+  "wikidata": "Q968713",
+  "summary": "Kathi state of south Kathiawar, shared by many chiefs of one family.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jetpur",
+      "coordinates": [70.62, 21.75],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1807,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "One account says that the first Nawab of Junagadh gave Jetpur to a Kathi chief, another that it was a gift for help in a feud. The year is not known. (Imperial Gazetteer vol. 14 p.101)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jetpur"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Twenty chiefs of one family shared the land, each with his own part. Area in 1909: 724 square miles. (Imperial Gazetteer vol. 14 p.100-101; vol. 15 p.169, 176)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jetpur"
+    }
+  ]
+}

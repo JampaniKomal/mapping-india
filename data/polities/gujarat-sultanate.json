@@ -66,7 +66,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
+      "regions": "bhinmal somnath dhandhuka wadhwan lakhtar bajana muli sayla chuda dasada chotila dhrangadhra limbdi wankaner north-gujarat -danta -idar -pol -malpur -mohanpur -ambliara central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1407,
@@ -82,7 +82,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal somnath dhandhuka wadhwan lakhtar dhrangadhra limbdi wankaner diu north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
+      "regions": "bhinmal somnath dhandhuka wadhwan lakhtar bajana muli sayla chuda dasada chotila dhrangadhra limbdi wankaner diu north-gujarat -danta -idar -pol -malpur -mohanpur -ambliara central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1414,
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal kathiawar -okhamandal -nawanagar -porbandar -junagadh -amreli -rajkot -dhrol -gondal -jetpur north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
+      "regions": "bhinmal kathiawar -okhamandal -nawanagar -porbandar -junagadh -amreli -lathi -rajkot -dhrol -gondal -jetpur -jasdan -kotda-sangani -virpur -lodhika -babra -manavadar -jafarabad north-gujarat -danta -idar -pol -malpur -mohanpur -ambliara central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1472,
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal kathiawar north-gujarat -danta -idar -malpur central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
+      "regions": "bhinmal kathiawar north-gujarat -danta -idar -pol -malpur -mohanpur -ambliara central-gujarat -champaner -dohad lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1484,
@@ -130,7 +130,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bhinmal kathiawar north-gujarat -danta -idar -malpur central-gujarat rewa-kantha -sunth lata -dharampur -bansda bassein thana salsette bombay"
+      "regions": "bhinmal kathiawar north-gujarat -danta -idar -pol -malpur -mohanpur -ambliara central-gujarat rewa-kantha -sunth lata -dharampur -bansda bassein thana salsette bombay"
     },
     {
       "from": 1520,
@@ -277,7 +277,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "porbandar junagadh somnath amreli bhavnagar palitana vala rajkot gondal jetpur"
+      "regions": "porbandar junagadh somnath amreli bhavnagar palitana vala lathi rajkot gondal jetpur jasdan kotda-sangani virpur lodhika babra manavadar jafarabad"
     }
   ]
 }

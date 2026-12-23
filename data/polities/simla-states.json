@@ -1,11 +1,11 @@
 {
   "id": "simla-states",
-  "name": "Simla Hill States",
+  "name": "Small states of the Simla hills",
   "short_name": "Simla Hills",
-  "color": "#bf9a62",
+  "color": "#e8cc8c",
   "wikipedia": "https://en.wikipedia.org/wiki/Hill_States_of_India",
   "wikidata": "Q1130797",
-  "summary": "About twenty small Rajput states of the Simla hills.",
+  "summary": "Tiny Rajput states around Simla, such as Kuthar, Kunihar and Mangal.",
   "overlords": [
     {
       "overlord": "east-india-company",
@@ -40,7 +40,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Keonthal, Jubbal, Baghal and others, each a few valleys wide, drawn together. Some of them paid tribute to Sirmur, Bashahr or Kahlur.",
+      "note": "Kuthar, Kunihar, Mangal and other tiny states, drawn together. (Imperial Gazetteer vol. 16 p.26, 57; vol. 17 p.175)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
@@ -51,17 +51,13 @@
     {
       "from": 1815,
       "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "date_precision": "circa",
       "begin_change": "treaty",
       "confidence": "medium",
-      "note": "Given back to their chiefs after the Nepal war; the British keep a few places, such as Simla. (Imperial Gazetteer vol. 2 p.494) One of the smaller states; its land is approximate. About twenty small states around Simla, such as Keonthal, Jubbal and Baghal, drawn together.",
+      "note": "The tiny states get their land back from the British after the Gurkha war. The British keep Simla, Sabathu and Kotgarh, and Patiala gets villages nearby; all of it is drawn as one here. (Imperial Gazetteer vol. 22 p.378; vol. 15 p.203)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
-        "wikipedia"
+        "igi1909"
       ],
       "status": "draft",
       "regions": "simla"

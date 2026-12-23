@@ -41,34 +41,62 @@
   "territories": [
     {
       "from": 1730,
-      "to": 1761,
+      "to": 1750,
       "date_precision": "decade",
       "begin_change": "independence",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Lakhtar, Sayla, Chuda, Muli, Bajana and others: small chiefs of the north-east, each on its own.",
+      "note": "Dasada, Patdi, Chotila, Paliyad, Babra, Lodhika and many more: small chiefs between the larger states, each on its own. (Imperial Gazetteer vol. 15 p.165-169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
       ],
       "status": "draft",
-      "regions": "lakhtar"
+      "regions": "sayla dasada chotila kotda-sangani lodhika babra jafarabad"
     },
     {
-      "from": 1761,
-      "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
-      "begin_change": "independence",
-      "confidence": "medium",
-      "note": "The Kathi chiefs around Jetpur and Jasdan and the Gohel house of Vala are drawn with them from here. In 1909 the Kathiawar Agency counted 193 separate states, most of them tiny. (Imperial Gazetteer vol. 15 p.164)",
+      "from": 1750,
+      "to": 1751,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Two brothers of the house of Gondal take Kotda Sangani from the Kathis. (Imperial Gazetteer vol. 16 p.1)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
       ],
       "status": "draft",
-      "regions": "vala lakhtar jetpur"
+      "regions": "sayla dasada chotila lodhika babra jafarabad"
+    },
+    {
+      "from": 1751,
+      "to": 1762,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "A son of the chief of Halvad takes Sayla from the Kathis. (Imperial Gazetteer vol. 22 p.158)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dasada chotila lodhika babra jafarabad"
+    },
+    {
+      "from": 1762,
+      "to": 1948,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Jafarabad goes to the Siddis of Janjira. In 1909 the Kathiawar Agency counted 193 separate states, most of them tiny; the larger ones are drawn on their own. (Imperial Gazetteer vol. 13 p.374; vol. 15 p.164)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dasada chotila lodhika babra"
     }
   ]
 }

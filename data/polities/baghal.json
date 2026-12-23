@@ -1,0 +1,69 @@
+{
+  "id": "baghal",
+  "name": "Baghal State",
+  "short_name": "Baghal",
+  "color": "#c4a383",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baghal_State",
+  "wikidata": "Q2879034",
+  "summary": "Rajput state of the Simla hills, with its seat at Arki.",
+  "overlords": [
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1815,
+      "to": 1858,
+      "note": "The British drove out the Gurkhas in 1815 and gave the chief his land back. (Imperial Gazetteer vol. 2 p.494; vol. 6 p.184)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Arki",
+      "coordinates": [76.97, 31.15],
+      "from": 1815,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1621,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Little is known of its early history. (Imperial Gazetteer vol. 6 p.184)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baghal"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "The British drive out the Gurkhas and give the land back to its chief. Area in 1909: 124 square miles. (Imperial Gazetteer vol. 6 p.184)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baghal"
+    }
+  ]
+}

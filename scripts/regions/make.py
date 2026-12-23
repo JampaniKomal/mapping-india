@@ -195,44 +195,63 @@ class Grid:
         return lab
 
 
+def enclaves(regions):
+    """The cells of the districts with "r=", and -1 everywhere else."""
+    inside = np.full((H, W), -1, np.int32)
+    yy, xx = np.mgrid[0:H, 0:W]
+    for i, r in enumerate(regions):
+        if "r" in r:
+            for lon, lat in r["places"]:
+                x, y = px(lon, lat)
+                inside[np.hypot((yy + 0.5 - y) * KM, (xx + 0.5 - x) * KM * math.cos(math.radians(lat))) <= r["r"]] = i
+    return inside
+
+
 def fit_areas(grid, regions, land, rounds):
     """Move the edges of districts with a known area (a=) until they have about that area. A small one
     never shrinks so far that a neighbour takes its own town: `floor` holds the least head start it needs.
     Each district finds its own step: in the hills an edge moves little for the same push, so `push` grows
-    while the edge is slow to follow and halves when it goes too far. The last steps are half as big, so that
-    neighbours moving at the same time come to rest."""
+    while the edge is slow to follow and halves when it goes too far. The last steps are half as big for those
+    that are nearly right, so that neighbours moving at the same time come to rest. The round that fits best is kept.
+    The land of an enclave does not count for the district around it."""
+    land = land & (enclaves(regions) < 0)
     want = [i for i, r in enumerate(regions) if "a" in r]
     floor = {i: -BASE * 0.9 for i in want}
     push, last = dict.fromkeys(want, 1.3), {}
+    best = (math.inf, None)
     for k in range(rounds):
         lab = grid.grow(regions)
         area = np.bincount(lab[land & (lab >= 0)], grid.area[land & (lab >= 0)], len(regions))
         off = [abs(area[i] / regions[i]["a"] - 1) for i in want]
         lost = [i for i in want if any(lab[cell(*p)] != i for p in regions[i]["places"])]
         print(f"  areas, round {k + 1}: typical miss {100 * np.median(off):.0f}%, worst {100 * max(off):.0f}%")
+        score = sum(math.log(max(area[i], 1) / regions[i]["a"]) ** 2 for i in want)
+        if not lost and score < best[0]:
+            best = (score, lab)
         if k == rounds - 1 and not lost or k > rounds + 5:
             break
         for i in want:
             r = regions[i]
             lead = r.get("lead", 0.0)
             if i in lost:
-                floor[i] = lead + 12
+                floor[i] = lead + 2
                 r["lead"] = floor[i]
             elif k < rounds - 1:
                 miss = math.sqrt(r["a"] / math.pi) - math.sqrt(max(area[i], 1) / math.pi)
                 if i in last and miss * last[i] < 0:
                     push[i] = max(0.5, push[i] / 2)
                 elif i in last and abs(miss) > 0.6 * abs(last[i]):
-                    push[i] = min(9.0, push[i] * 1.6)
+                    push[i] = min(4.0, push[i] * 1.6)
                 last[i] = miss
-                step = push[i] * miss * (0.5 if k >= rounds - 5 else 1)
+                near = abs(area[i] / r["a"] - 1) < 0.2
+                step = push[i] * miss * (0.5 if near and k >= rounds - 5 else 1)
                 r["lead"] = float(np.clip(lead + step, floor[i], BASE * 0.9))
-    return lab
+    return lab if best[1] is None else best[1]
 
 
 def tidy(lab, regions):
-    """Smooth single-cell noise away and drop stray specks, then stamp the enclaves."""
-    n = len(regions)
+    """Smooth single-cell noise away, stamp the towns and the enclaves, then drop stray specks."""
+    n, raw = len(regions), lab
     for _ in range(2):
         best, votes = lab.copy(), np.zeros(lab.shape, np.int8)
         nb = [np.roll(np.roll(lab, dy, 0), dx, 1) for dy in (-1, 0, 1) for dx in (-1, 0, 1)]
@@ -241,10 +260,20 @@ def tidy(lab, regions):
             up = c > votes
             best[up], votes[up] = a[up], c[up]
         lab = np.where((lab >= 0) & (best >= 0), best, lab)
-    # specks: any piece of a district that is small and not its largest goes to its neighbours
+    # a town never lies outside its own land: it keeps the cells right around it
+    for i, r in enumerate(regions):
+        for lon, lat in r["places"]:
+            y, x = cell(lon, lat)
+            spot = lab[y - 1 : y + 2, x - 1 : x + 2]
+            if raw[y, x] == i:
+                spot[spot >= 0] = i
+    inside = enclaves(regions)
+    lab = np.where((inside >= 0) & (lab >= 0), inside, lab)
+    # specks: any piece of a district that is small and not its largest goes to its neighbours. An enclave can
+    # cut such a scrap off the district around it. The enclaves themselves stay as they are.
     lost = np.zeros(lab.shape, bool)
     for i, box in enumerate(ndimage.find_objects(lab + 1, n)):
-        if box is None:
+        if box is None or "r" in regions[i]:
             continue
         part, k = ndimage.label(lab[box] == i)
         if k > 1:
@@ -253,15 +282,8 @@ def tidy(lab, regions):
                 if s < size.max() and s * KM * KM < 260:
                     lost[box] |= part == j
     if lost.any():
-        idx = ndimage.distance_transform_edt(lost | (lab < 0), return_distances=False, return_indices=True)
+        idx = ndimage.distance_transform_edt(lost | (lab < 0) | (inside >= 0), return_distances=False, return_indices=True)
         lab = np.where(lost, lab[idx[0], idx[1]], lab)
-    yy, xx = np.mgrid[0:H, 0:W]
-    for i, r in enumerate(regions):
-        if "r" in r:
-            for lon, lat in r["places"]:
-                x, y = px(lon, lat)
-                d = np.hypot((yy + 0.5 - y) * KM, (xx + 0.5 - x) * KM * math.cos(math.radians(lat)))
-                lab[(d <= r["r"]) & (lab >= 0)] = i
     return lab
 
 
@@ -473,7 +495,7 @@ def main():
     slow = slowness(land)
     grid = Grid(land, slow, river)
     print(f"  terrain ready, {grid.n:,} cells, {time.time() - t0:.0f} s")
-    lab = fit_areas(grid, regions, land, 4 if PREVIEW else 10)
+    lab = fit_areas(grid, regions, land, 4 if PREVIEW else 20)
     lab = tidy(lab, regions)
     print(f"  districts grown, {time.time() - t0:.0f} s")
     (ROOT / "out").mkdir(exist_ok=True)

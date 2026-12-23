@@ -1,0 +1,79 @@
+{
+  "id": "jasdan",
+  "name": "Jasdan State",
+  "short_name": "Jasdan",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jasdan_State",
+  "wikidata": "Q1683756",
+  "summary": "Kathi state in the middle of Kathiawar.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jasdan",
+      "coordinates": [71.24, 22.05],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1730,
+      "to": 1807,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Vika Khachar, a Kathi chief, took Jasdan about 1665; it is drawn from the end of Mughal rule. Bhavnagar and then Nawanagar held it for a time. (Imperial Gazetteer vol. 14 p.66)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jasdan"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Area in 1909: 283 square miles. (Imperial Gazetteer vol. 14 p.66; vol. 15 p.165)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jasdan"
+    }
+  ]
+}

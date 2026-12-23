@@ -1,0 +1,79 @@
+{
+  "id": "vala",
+  "name": "Vala State",
+  "short_name": "Vala",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vala_State",
+  "wikidata": "Q1534153",
+  "summary": "Gohel Rajput state on the site of ancient Valabhi.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1807,
+      "note": "The army of the Gaikwar came every year to collect tribute. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1807,
+      "to": 1858,
+      "note": "In 1807 the chiefs promised to pay a fixed tribute and to keep the peace. (Imperial Gazetteer vol. 15 p.176)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vala",
+      "coordinates": [71.88, 21.89],
+      "from": 1807,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1761,
+      "to": 1807,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Bhavsinh, the founder of Bhavnagar, gave Vala to Visoji, who died in 1774; the year of the gift is approximate. Visoji won more land from the Kathis. (Imperial Gazetteer vol. 24 p.296)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "vala"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1807. Area in 1909: 109 square miles. (Imperial Gazetteer vol. 24 p.295; vol. 15 p.176)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "vala"
+    }
+  ]
+}

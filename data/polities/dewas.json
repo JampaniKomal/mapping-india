@@ -56,11 +56,10 @@
       },
       "begin_change": "succession",
       "confidence": "medium",
-      "note": "Granted to two brothers in 1728; drawn on its own from the battle of Panipat. One of the smaller states; its land is approximate. Two branches of one family ruled side by side.",
+      "note": "The Peshwa gave it to two brothers about 1728; it is drawn on its own from the battle of Panipat. Their two branches ruled side by side from the same town, each with a share of the same land, so they are drawn as one. Area in 1909: 886 square miles. (Imperial Gazetteer vol. 11 p.277-278)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
-        "wikipedia"
+        "igi1909"
       ],
       "status": "draft",
       "regions": "dewas"

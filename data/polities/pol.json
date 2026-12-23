@@ -1,0 +1,89 @@
+{
+  "id": "pol",
+  "name": "Pol State (Vijaynagar)",
+  "short_name": "Pol",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vijaynagar_State",
+  "wikidata": "Q17267634",
+  "summary": "Hill state of the old rulers of Idar.",
+  "overlords": [
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1753,
+      "to": 1761,
+      "note": "Every two or three years a Maratha army came to collect tribute. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1820,
+      "note": "Every two or three years a Maratha army came to collect tribute. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "The British took over the management of Mahi Kantha in 1820. (Imperial Gazetteer vol. 17 p.16)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Pol",
+      "coordinates": [73.36, 24],
+      "from": 1820,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1656,
+      "to": 1820,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "The Mughals drive Jagannath, the last Rao of the old line, out of Idar in 1656. The family goes to the hills and rules on from Pol. (Imperial Gazetteer vol. 17 p.16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pol"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "British protection from 1820. Area in 1909: 135 square miles. (Imperial Gazetteer vol. 17 p.13, 16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pol"
+    }
+  ]
+}

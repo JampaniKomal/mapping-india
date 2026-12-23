@@ -1,0 +1,80 @@
+{
+  "id": "diodar",
+  "name": "Diodar and Bhabhar",
+  "short_name": "Diodar",
+  "color": "#b3854a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Diyodar",
+  "wikidata": "Q20850173",
+  "summary": "Vaghela Rajput and Koli chiefs of north Gujarat.",
+  "overlords": [
+    {
+      "overlord": "baroda",
+      "relation": "tributary",
+      "from": 1766,
+      "to": 1820,
+      "note": "These lands were under the Marathas until the British came. (Imperial Gazetteer vol. 19 p.347)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1820,
+      "to": 1858,
+      "note": "British officers were sent to the small states of the Palanpur Agency from 1820. (Imperial Gazetteer vol. 19 p.348)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Diodar",
+      "coordinates": [71.77, 24.11],
+      "from": 1820,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1753,
+      "to": 1820,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Vaghela chiefs at Diodar, Koli chiefs at Bhabhar and Muslim chiefs at Tervada, drawn as one from the end of Mughal rule. (Aitchison 1909 vol. 6 p.239)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909"
+      ],
+      "status": "draft",
+      "regions": "diodar"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "British protection from 1820. The chiefs of Diodar, Bhabhar and Tervada kept their estates under a British officer. (Aitchison 1909 vol. 6 p.233, 239; Imperial Gazetteer vol. 19 p.346, 348)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "diodar"
+    }
+  ]
+}

@@ -63,7 +63,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "junagadh gondal"
+      "regions": "junagadh gondal manavadar jafarabad"
     },
     {
       "from": 925,
@@ -79,7 +79,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -okhamandal -dhandhuka -wadhwan -lakhtar -dhrangadhra -limbdi -morvi -wankaner -diu"
+      "regions": "kathiawar -okhamandal -dhandhuka -wadhwan -lakhtar -bajana -muli -sayla -chuda -dasada -chotila -dhrangadhra -limbdi -morvi -wankaner -malia -diu"
     },
     {
       "from": 1294,
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -somnath -dhandhuka -wadhwan -lakhtar -dhrangadhra -limbdi -wankaner -diu"
+      "regions": "kathiawar -somnath -dhandhuka -wadhwan -lakhtar -bajana -muli -sayla -chuda -dasada -chotila -dhrangadhra -limbdi -wankaner -diu"
     },
     {
       "from": 1414,
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "okhamandal nawanagar porbandar junagadh amreli rajkot dhrol gondal jetpur"
+      "regions": "okhamandal nawanagar porbandar junagadh amreli lathi rajkot dhrol gondal jetpur jasdan kotda-sangani virpur lodhika babra manavadar jafarabad"
     }
   ]
 }
