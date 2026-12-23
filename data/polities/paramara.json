@@ -77,10 +77,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "independence",
-      "confidence": "low",
-      "note": "Siyaka II takes over Malwa. His first plates, of 949, were found in Gujarat and show him as a Rashtrakuta vassal.",
+      "confidence": "medium",
+      "note": "Siyaka II takes over Malwa. His first plates, of 949, were found in Gujarat and show him as a Rashtrakuta vassal. (Ray vol. 2 p.841)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -156,10 +157,11 @@
       "date_precision": "circa",
       "begin_change": "annexation",
       "end_change": "independence",
-      "confidence": "low",
-      "note": "Jayasimha Siddharaja of Gujarat annexes Malwa; Paramara princes keep the east and the Narmada valley.",
+      "confidence": "medium",
+      "note": "Jayasimha Siddharaja of Gujarat annexes Malwa; Paramara princes keep the east and the Narmada valley. (Ray vol. 2 p.923)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -172,9 +174,10 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "low",
-      "note": "Jayavarman regains Dhara when Siddharaja dies, but a rival, Ballala, soon takes Malwa.",
+      "note": "Jayavarman regains Dhara when Siddharaja dies, but a rival, Ballala, soon takes Malwa. (Ray vol. 2 p.886)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -187,10 +190,11 @@
       "begin_change": "annexation",
       "end_change": "conquest",
       "name": "Paramaras of the Narmada valley",
-      "confidence": "low",
-      "note": "Malwa is a province of Gujarat under Kumarapala. Princes of the family rule along the Narmada near Bhopal.",
+      "confidence": "medium",
+      "note": "Malwa is a province of Gujarat under Kumarapala. Princes of the family rule along the Narmada near Bhopal. (Ray vol. 2 p.888)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -238,9 +242,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A Paramara was still recognised at Udaipur near Bhilsa in 1310.",
+      "note": "A Paramara was still recognised at Udaipur near Bhilsa in 1310. (Ray vol. 2 p.906)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

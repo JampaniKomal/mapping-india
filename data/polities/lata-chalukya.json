@@ -46,10 +46,11 @@
       "date_precision": "circa",
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Barappa holds Lata for Tailapa II. The Chaulukyas of Gujarat say they killed him; his son Gogi and his heirs ruled around Broach and Surat. Karna of Gujarat takes Navsari about 1074; Trivikramapala wins the land back by 1077. Nothing is known of the family later.",
+      "confidence": "medium",
+      "note": "Barappa holds Lata for Tailapa II. The Chaulukyas of Gujarat say they killed him; his son Gogi and his heirs ruled around Broach and Surat. Karna of Gujarat takes Navsari about 1074; Trivikramapala wins the land back by 1077. Nothing is known of the family later. (Ray vol. 2 p.851)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

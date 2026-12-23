@@ -33,10 +33,11 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "treaty",
-      "confidence": "low",
-      "note": "Narsingh Rai fought both the Bahmanis and Malwa. A treaty of the late 1460s gives the fort to Malwa.",
+      "confidence": "medium",
+      "note": "Narsingh Rai fought both the Bahmanis and Malwa. A treaty of the late 1460s gives the fort to Malwa. (Cambridge History vol. 3 p.387, 414)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

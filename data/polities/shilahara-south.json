@@ -44,9 +44,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Their history comes from one record, the Kharepatan plates of 1008.",
+      "note": "Their history comes from one record, the Kharepatan plates of 1008. (Bombay Gazetteer vol. 1.2 p.537)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",
@@ -58,10 +59,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Goa lost to the Kadambas. Rattaraja is the last known king of this branch.",
+      "confidence": "medium",
+      "note": "Goa lost to the Kadambas. Rattaraja is the last known king of this branch. (Bombay Gazetteer vol. 1.2 p.537)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

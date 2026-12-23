@@ -58,9 +58,11 @@
       "end_change": "conquest",
       "name": "Kangleipak (Manipur)",
       "confidence": "low",
-      "note": "From King Loiyumba (1074-1121), whose written law of 1110 is the first firm date; the royal chronicle starts much earlier. The Meitei kings held the Imphal valley, and the hills around it only loosely. Under Pamheiba, until about 1750, their cavalry raided far into Burma.",
+      "note": "From King Loiyumba (1074-1121), whose written law of 1110 is the first firm date; the royal chronicle starts much earlier. The Meitei kings held the Imphal valley, and the hills around it only loosely. Under Pamheiba, until about 1750, their cavalry raided far into Burma. (Imperial Gazetteer vol. 17 p.186; Hodson 1908 p.58)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "hodson1908",
         "wikipedia"
       ],
       "status": "draft",

@@ -18,6 +18,7 @@ interface Label {
   w: number;
   h: number;
   hidden: boolean;
+  dx: number;
   dy: number;
 }
 
@@ -56,7 +57,7 @@ export class Labels {
         el.textContent = text;
         el.title = state.name;
         const marker = new maplibregl.Marker({ element: wrap, anchor: "center" }).setLngLat(b.at).addTo(this.map);
-        L = { marker, el, size, area: b.km2, spots: [b.at], at: b.at, w: 0, h: 0, hidden: false, dy: 0 };
+        L = { marker, el, size, area: b.km2, spots: [b.at], at: b.at, w: 0, h: 0, hidden: false, dx: 0, dy: 0 };
         this.labels.set(b.state, L);
         toMeasure.push(L);
         const el2 = el;
@@ -110,9 +111,10 @@ export class Labels {
         L.at = spot;
         L.marker.setLngLat(spot);
       }
-      if (p.dy !== L.dy) {
+      if (p.dx !== L.dx || p.dy !== L.dy) {
+        L.dx = p.dx;
         L.dy = p.dy;
-        L.marker.setOffset([0, p.dy]);
+        L.marker.setOffset([p.dx, p.dy]);
       }
     });
   }

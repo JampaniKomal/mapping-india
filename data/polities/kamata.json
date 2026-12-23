@@ -22,9 +22,10 @@
       "begin_change": "succession",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "Sandhya and his successors, called lords of Kamata. Kings known mostly from later chronicles. How early the capital moved to Kamatapur is disputed.",
+      "note": "Sandhya and his successors, called lords of Kamata. Kings known mostly from later chronicles. How early the capital moved to Kamatapur is disputed. (Gait 1906 p.38)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",
@@ -38,9 +39,10 @@
       "end_change": "succession",
       "name": "Kamata (Bhuyan chiefs)",
       "confidence": "low",
-      "note": "After an invasion by Sikandar Shah of Bengal, landowning chiefs called Bhuyans hold power.",
+      "note": "After an invasion by Sikandar Shah of Bengal, landowning chiefs called Bhuyans hold power. (Gait 1906 p.42)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",
@@ -53,10 +55,11 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "name": "Kamata (Khen dynasty)",
-      "confidence": "low",
-      "note": "The Khen line takes the throne about 1440.",
+      "confidence": "medium",
+      "note": "The Khen line takes the throne about 1440. (Gait 1906 p.41)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",
@@ -72,10 +75,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Kamata (Khen dynasty)",
-      "confidence": "low",
-      "note": "Nilambar, the last Khen king, reaches beyond Guwahati before Husain Shah of Bengal takes Kamatapur.",
+      "confidence": "medium",
+      "note": "Nilambar, the last Khen king, reaches beyond Guwahati before Husain Shah of Bengal takes Kamatapur. (Gait 1906 p.42)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

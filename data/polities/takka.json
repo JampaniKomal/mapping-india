@@ -95,9 +95,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Arab writers of the 9th century still name the kingdom. Its limits are not known.",
+      "note": "Arab writers of the 9th century still name the kingdom. Its limits are not known. (Ray vol. 1 p.119)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -110,9 +111,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Alakhana, its ruler, gives up land in the north to Shankaravarman of Kashmir.",
+      "note": "Alakhana, its ruler, gives up land in the north to Shankaravarman of Kashmir. (Ray vol. 1 p.119)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -125,9 +127,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The land west of the Chenab goes to the Hindu Shahis. Al-Masudi heard of the kingdom in 915.",
+      "note": "The land west of the Chenab goes to the Hindu Shahis. Al-Masudi heard of the kingdom in 915. (Ray vol. 1 p.119)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -140,9 +143,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The south is taken to have gone to the amirs of Multan.",
+      "note": "The south is taken to have gone to the amirs of Multan. (Ray vol. 1 p.119)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -159,9 +163,10 @@
       "end_change": "annexation",
       "name": "Takka and Lahore",
       "confidence": "low",
-      "note": "A Persian geography of 982 still names the Takka country. Its link with Bharat, raja of Lahore about 990, is a guess.",
+      "note": "A Persian geography of 982 still names the Takka country. Its link with Bharat, raja of Lahore about 990, is a guess. (Ray vol. 1 p.119)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

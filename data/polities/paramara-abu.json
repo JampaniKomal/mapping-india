@@ -36,10 +36,11 @@
       },
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The Paramaras of Abu, with a related line at Bhinmal.",
+      "confidence": "medium",
+      "note": "The Paramaras of Abu, with a related line at Bhinmal. (Ray vol. 2 p.908)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -54,10 +55,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Bhinmal lost to Udayasimha of Jalor. The line lasted at Chandravati until about 1311. The last years of the line, after its overlords in Gujarat had fallen to Delhi.",
+      "confidence": "medium",
+      "note": "Bhinmal lost to Udayasimha of Jalor. The line lasted at Chandravati until about 1311. The last years of the line, after its overlords in Gujarat had fallen to Delhi. (Ray vol. 2 p.919)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

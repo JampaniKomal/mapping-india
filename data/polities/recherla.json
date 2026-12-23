@@ -37,10 +37,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "They take over Telangana after killing Kapaya Nayaka. The fort of Pangal was fought over with the Bahmanis and Vijayanagara in 1419.",
+      "confidence": "medium",
+      "note": "They take over Telangana after killing Kapaya Nayaka. The fort of Pangal was fought over with the Bahmanis and Vijayanagara in 1419. (Somasekhara Sarma p.22)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",
@@ -52,10 +53,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The Bahmanis take Warangal, then Rachakonda by 1435.",
+      "confidence": "medium",
+      "note": "The Bahmanis take Warangal, then Rachakonda by 1435. (Cambridge History vol. 3 p.399)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

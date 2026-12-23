@@ -22,9 +22,11 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The kingdom of Dashapura in western Malwa as Gupta power fails.",
+      "note": "The kingdom of Dashapura in western Malwa as Gupta power fails. (Fleet 1888 p.79; Duff 1899 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "fleet1888",
+        "duff1899",
         "wikipedia"
       ],
       "status": "draft",

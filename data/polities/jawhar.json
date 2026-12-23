@@ -68,9 +68,10 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "By the family's own account Jayaba Mukne took the hill fort in 1306. Ahmadnagar later held these hills.",
+      "note": "By the family's own account Jayaba Mukne took the hill fort in 1306. Ahmadnagar later held these hills. The Gazetteer dates the title of raja to 1343. (Imperial Gazetteer vol. 14 p.88)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

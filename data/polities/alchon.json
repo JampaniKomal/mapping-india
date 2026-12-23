@@ -28,9 +28,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Alchon take over Kabul and its mint from the Sasanians.",
+      "note": "The Alchon take over Kabul and its mint from the Sasanians. Smith puts the fall of the Kushans of Kabul in the fifth century. (Smith 1914 p.274)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

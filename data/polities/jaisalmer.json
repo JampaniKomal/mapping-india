@@ -67,9 +67,10 @@
       "end_change": "succession",
       "name": "Bhatis of Lodurva",
       "confidence": "low",
-      "note": "Bhati chiefs at Tanot and then Lodurva, known only from chronicles written many centuries later.",
+      "note": "Bhati chiefs at Tanot and then Lodurva, known only from chronicles written many centuries later. (Imperial Gazetteer vol. 14 p.2)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -82,9 +83,10 @@
       "begin_change": "succession",
       "end_change": "independence",
       "confidence": "low",
-      "note": "Rawal Jaisal founds Jaisalmer, by tradition in 1156. An army of Ala ud-Din Khalji besieged it about 1299. Armies of Delhi are said to have taken the fort in these years, and it stood empty for a time; the dates are disputed.",
+      "note": "Rawal Jaisal founds Jaisalmer, by tradition in 1156. An army of Ala ud-Din Khalji besieged it about 1299. Armies of Delhi are said to have taken the fort in these years, and it stood empty for a time; the dates are disputed. (Imperial Gazetteer vol. 14 p.3)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -97,9 +99,10 @@
       "begin_change": "independence",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Bhati chiefs at Derawar, on the dry bed of the Hakra, after Delhi's hold ends. The Bhati lands around Jaisalmer, with Pokaran, and Derawar to the north-west.",
+      "note": "Bhati chiefs at Derawar, on the dry bed of the Hakra, after Delhi's hold ends. The Bhati lands around Jaisalmer, with Pokaran, and Derawar to the north-west. (Imperial Gazetteer vol. 14 p.3)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -115,9 +118,10 @@
       "begin_change": "unknown",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Maldeo of Marwar besieged Jaisalmer in 1537. Pokaran is drawn with Marwar from then on.",
+      "note": "Maldeo of Marwar besieged Jaisalmer in 1537. Pokaran is drawn with Marwar from then on. (Imperial Gazetteer vol. 14 p.3)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -37,9 +37,11 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "A family from Sindh. They beat off an Arab fleet in the 8th century, and their grants run to 915.",
+      "note": "A family from Sindh. They beat off an Arab fleet in the 8th century, and their grants run to 915. (Ray vol. 2 p.935; Bombay Gazetteer vol. 1.1 p.136)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

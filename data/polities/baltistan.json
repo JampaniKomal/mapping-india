@@ -47,9 +47,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "By tradition the Maqpon family began to rule at Skardu in the 12th century. Shigar and Khaplu had rulers of their own; Ali Sher Khan Anchan of Skardu led them all about 1600. The Dogras of Jammu conquered them in 1840.",
+      "note": "By tradition the Maqpon family began to rule at Skardu in the 12th century. Shigar and Khaplu had rulers of their own; Ali Sher Khan Anchan of Skardu led them all about 1600. The Dogras of Jammu conquered them in 1840. Cunningham dates the first Makpon to about 1500. (Cunningham 1854 p.28)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "cunningham1854",
         "wikipedia"
       ],
       "status": "draft",

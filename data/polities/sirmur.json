@@ -64,9 +64,10 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Dated by its family roll to 1095. The small lordships of the Simla hills are drawn with it.",
+      "note": "Dated by its family roll to 1095. The small lordships of the Simla hills are drawn with it. (Imperial Gazetteer vol. 23 p.23)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

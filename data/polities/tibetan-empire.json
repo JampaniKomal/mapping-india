@@ -38,10 +38,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Zhangzhung (western Tibet) conquered. The plateau with western Tibet. Tibet was also overlord of Nepal in these years.",
+      "confidence": "medium",
+      "note": "Zhangzhung (western Tibet) conquered. The plateau with western Tibet. Tibet was also overlord of Nepal in these years. (Stein 1907 p.5)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "stein1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -54,9 +55,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Tibetan armies move west and fight Tang China for Bolor. Ladakh may have been under Tibet earlier.",
+      "note": "Tibetan armies move west and fight Tang China for Bolor. Ladakh may have been under Tibet earlier. (Stein 1907 p.6, 7)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "stein1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -68,10 +70,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "collapse",
-      "confidence": "low",
-      "note": "Tang garrisons leave after 755 and Gilgit falls to Tibet. The empire breaks up after the death of Langdarma in 842.",
+      "confidence": "medium",
+      "note": "Tang garrisons leave after 755 and Gilgit falls to Tibet. The empire breaks up after the death of Langdarma in 842. (Stein 1907 p.6)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "stein1907",
         "wikipedia"
       ],
       "status": "draft",

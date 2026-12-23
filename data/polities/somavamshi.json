@@ -27,10 +27,11 @@
       "date_precision": "circa",
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Janamejaya I is called lord of Kosala and rules western Odisha. His hold on the Raipur side is assumed.",
+      "confidence": "medium",
+      "note": "Janamejaya I is called lord of Kosala and rules western Odisha. His hold on the Raipur side is assumed. (Ray vol. 1 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -42,10 +43,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Yayati I moves down the Mahanadi as the Bhauma-Karas weaken.",
+      "confidence": "medium",
+      "note": "Yayati I moves down the Mahanadi as the Bhauma-Karas weaken. (Ray vol. 1 p.404)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -73,10 +75,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The west is lost to the Kalachuris of Ratnapura. The upper and lower Mahanadi, from Sambalpur to the coast. A Chola army passed through in 1021-22.",
+      "confidence": "medium",
+      "note": "The west is lost to the Kalachuris of Ratnapura. The upper and lower Mahanadi, from Sambalpur to the coast. A Chola army passed through in 1021-22. (Ray vol. 1 p.410)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -89,9 +92,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Kosala country lost to the Nagas of Bastar and their Telugu Choda commanders. The last kings hold only the coast and the hills behind it.",
+      "note": "The Kosala country lost to the Nagas of Bastar and their Telugu Choda commanders. The last kings hold only the coast and the hills behind it. (Ray vol. 1 p.409)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

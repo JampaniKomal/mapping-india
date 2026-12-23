@@ -206,10 +206,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Anandapala and his son Trilochanapala hold the Salt Range and the Punjab, with their seat at Nandana.",
+      "confidence": "medium",
+      "note": "Anandapala and his son Trilochanapala hold the Salt Range and the Punjab, with their seat at Nandana. (Ray vol. 1 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -221,10 +222,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "annexation",
-      "confidence": "low",
-      "note": "Trilochanapala rules the eastern Punjab after the fall of Nandana.",
+      "confidence": "medium",
+      "note": "Trilochanapala rules the eastern Punjab after the fall of Nandana. (Ray vol. 1 p.98)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

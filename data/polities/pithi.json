@@ -34,9 +34,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Pithipatis, first under the Palas, rule for themselves in south Bihar. How far north they reached is a guess.",
+      "note": "The Pithipatis, first under the Palas, rule for themselves in south Bihar. How far north they reached is a guess. (Ray vol. 1 p.339)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -48,10 +49,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "After Bakhtiyar Khalji's campaigns the kings keep the country around Bodh Gaya.",
+      "confidence": "medium",
+      "note": "After Bakhtiyar Khalji's campaigns the kings keep the country around Bodh Gaya. (Ray vol. 1 p.383)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

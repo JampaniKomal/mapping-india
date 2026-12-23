@@ -45,9 +45,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Nahapana's lands lost to the Satavahanas; Chashtana, founder of the next line, is recorded in Kutch by 130.",
+      "note": "Nahapana's lands lost to the Satavahanas; Chashtana, founder of the next line, is recorded in Kutch by 130. (Raychaudhuri 1923 p.259)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "raychaudhuri1923",
         "wikipedia"
       ],
       "status": "draft",

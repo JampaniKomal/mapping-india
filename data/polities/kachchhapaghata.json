@@ -44,9 +44,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Lakshmana is the first known chief. The family had an early seat at Sihonia, north of Gwalior.",
+      "note": "Lakshmana is the first known chief. The family had an early seat at Sihonia, north of Gwalior. (Ray vol. 2 p.823)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

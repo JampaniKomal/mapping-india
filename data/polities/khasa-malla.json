@@ -37,9 +37,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Founded by Nagaraja at Sinja, in the 12th century.",
+      "note": "Founded by Nagaraja at Sinja, in the 12th century. (Atkinson 1884 p.453, 503)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "atkinson1884",
         "wikipedia"
       ],
       "status": "draft",
@@ -51,10 +52,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Krachalla and his line rule the Karnali hills and Purang, and raid Kumaon.",
+      "confidence": "medium",
+      "note": "Krachalla and his line rule the Karnali hills and Purang, and raid Kumaon. (Atkinson 1884 p.503, 516)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "atkinson1884",
         "wikipedia"
       ],
       "status": "draft",
@@ -69,10 +71,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The kingdom grows to the east. Jitari Malla and Ripu Malla raid the Kathmandu valley between 1287 and 1328. Ripu Malla visited Lumbini in 1312, and Prithvi Malla's pillar at Dullu is dated 1357.",
+      "confidence": "medium",
+      "note": "The kingdom grows to the east. Jitari Malla and Ripu Malla raid the Kathmandu valley between 1287 and 1328. Ripu Malla visited Lumbini in 1312, and Prithvi Malla's pillar at Dullu is dated 1357. (Ray vol. 1 p.215)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

@@ -85,10 +85,11 @@
       },
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Kokalla I is the first strong king. His daughter marries Krishna II of the Rashtrakutas and he marries a Chandela princess.",
+      "confidence": "medium",
+      "note": "Kokalla I is the first strong king. His daughter marries Krishna II of the Rashtrakutas and he marries a Chandela princess. (Ray vol. 2 p.753)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -103,10 +104,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The kings of Tripuri spread over Baghelkhand and fight the Pratiharas and Chandelas.",
+      "confidence": "medium",
+      "note": "The kings of Tripuri spread over Baghelkhand and fight the Pratiharas and Chandelas. (Ray vol. 2 p.762)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -183,10 +185,11 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Yashahkarna loses the west, but still holds the Benares country.",
+      "confidence": "medium",
+      "note": "Yashahkarna loses the west, but still holds the Benares country. (Ray vol. 2 p.786)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -198,10 +201,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Benares and Allahabad lost to the Gahadavalas.",
+      "confidence": "medium",
+      "note": "Benares and Allahabad lost to the Gahadavalas. (Ray vol. 2 p.788)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -213,10 +217,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Land lost to Madanavarman the Chandela.",
+      "confidence": "medium",
+      "note": "Land lost to Madanavarman the Chandela. (Ray vol. 2 p.793, 705)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

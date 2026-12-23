@@ -60,9 +60,10 @@
       "end_change": "conquest",
       "name": "Jadejas of Kutch",
       "confidence": "low",
-      "note": "Samma chiefs from Sindh, later called Jadeja, settle in western Kutch, by tradition from 1147. Eastern Kutch stayed with Gujarat.",
+      "note": "Samma chiefs from Sindh, later called Jadeja, settle in western Kutch, by tradition from 1147. Eastern Kutch stayed with Gujarat. The Gazetteer puts their rule only about 1320. (Imperial Gazetteer vol. 11 p.78)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -78,10 +79,11 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "name": "Jadejas of Kutch",
-      "confidence": "low",
-      "note": "Eastern Kutch passes to local chiefs when the Vaghela kingdom falls. Three or more branches of one clan, related to the Sammas of Sind, divide the country.",
+      "confidence": "medium",
+      "note": "Eastern Kutch passes to local chiefs when the Vaghela kingdom falls. Three or more branches of one clan, related to the Sammas of Sind, divide the country. (Imperial Gazetteer vol. 11 p.78)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

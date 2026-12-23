@@ -37,9 +37,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Lists of the Gingee nayaks begin in 1509. They are drawn apart from about the time that Thanjavur was. Bijapur took Gingee at the end of 1648.",
+      "note": "Lists of the Gingee nayaks begin in 1509. They are drawn apart from about the time that Thanjavur was. Bijapur took Gingee at the end of 1648. (Francis 1906 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francis1906",
         "wikipedia"
       ],
       "status": "draft",

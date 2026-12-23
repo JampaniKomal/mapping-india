@@ -25,9 +25,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Achal Das Khichi died defending the fort against Hoshang Shah of Malwa in 1423. How much land went with it is not known.",
+      "note": "Achal Das Khichi died defending the fort against Hoshang Shah of Malwa in 1423. How much land went with it is not known. The Gazetteer dates the loss about 1428. (Imperial Gazetteer vol. 12 p.122)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

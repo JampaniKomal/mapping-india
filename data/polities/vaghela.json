@@ -46,10 +46,11 @@
       },
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The Chudasamas act as independent kings in Saurashtra. Delhi takes Gujarat in 1299 and Karna, the last king, flees.",
+      "confidence": "medium",
+      "note": "The Chudasamas act as independent kings in Saurashtra. Delhi takes Gujarat in 1299 and Karna, the last king, flees. (Bombay Gazetteer vol. 1.1 p.205)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

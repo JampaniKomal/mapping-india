@@ -31,9 +31,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A king list of the Trakhan family exists for these centuries, but no record of the time. Related houses ruled in Hunza, Nagar and Yasin. Little is known of their limits, so they are drawn as one. The Trakhans lost Gilgit to the rulers of Yasin about 1810.",
+      "note": "A king list of the Trakhan family exists for these centuries, but no record of the time. Related houses ruled in Hunza, Nagar and Yasin. Little is known of their limits, so they are drawn as one. The Trakhans lost Gilgit to the rulers of Yasin about 1810. (Imperial Gazetteer vol. 12 p.239)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

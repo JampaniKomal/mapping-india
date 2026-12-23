@@ -21,10 +21,11 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Between the Godavari and the Krishna, judging by where their inscriptions were issued.",
+      "confidence": "medium",
+      "note": "Between the Godavari and the Krishna, judging by where their inscriptions were issued. (Jouveau-Dubreuil 1920 p.89)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",

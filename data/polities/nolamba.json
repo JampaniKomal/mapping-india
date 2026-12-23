@@ -62,10 +62,11 @@
       },
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Simhapota and his son hold a small province around Hemavati. Their inscriptions are the main source.",
+      "confidence": "medium",
+      "note": "Simhapota and his son hold a small province around Hemavati. Their inscriptions are the main source. (Rice 1909 p.55)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -77,10 +78,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Many vassals gain ground after the death of Govinda III.",
+      "confidence": "medium",
+      "note": "Many vassals gain ground after the death of Govinda III. (Rice 1909 p.55)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -108,10 +110,11 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The family returns after the Ganga conquest and falls to Rajaraja I about 998.",
+      "confidence": "medium",
+      "note": "The family returns after the Ganga conquest and falls to Rajaraja I about 998. (Duff 1899 p.94)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "duff1899",
         "wikipedia"
       ],
       "status": "draft",

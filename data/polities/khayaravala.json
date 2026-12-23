@@ -32,10 +32,11 @@
       "to": 1226,
       "date_precision": "circa",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Pratapadhavala (1158, 1169) and his successors left inscriptions around Rohtas, the last in 1223.",
+      "confidence": "medium",
+      "note": "Pratapadhavala (1158, 1169) and his successors left inscriptions around Rohtas, the last in 1223. (Ray vol. 1 p.534)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

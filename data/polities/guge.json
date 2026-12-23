@@ -47,9 +47,10 @@
       "end_change": "succession",
       "name": "Ngari (Kyide Nyimagon)",
       "confidence": "low",
-      "note": "Kyide Nyimagon, a great-grandson of Langdarma, builds a kingdom said to reach from the Mayum La to the Zoji La.",
+      "note": "Kyide Nyimagon, a great-grandson of Langdarma, builds a kingdom said to reach from the Mayum La to the Zoji La. Francke puts this about 975-1000. (Francke 1907 p.62)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -82,9 +83,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Guge and Purang divide after King Tsede; Guge keeps Spiti and Kinnaur. Under the shadow of the Sakya rulers of Tibet until about 1363, then independent again.",
+      "note": "Guge and Purang divide after King Tsede; Guge keeps Spiti and Kinnaur. Under the shadow of the Sakya rulers of Tibet until about 1363, then independent again. (Francke 1907 p.63)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -100,9 +102,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Purang taken in 1378 from the line of the Khasa kings.",
+      "note": "Purang taken in 1378 from the line of the Khasa kings. (Francke 1907 p.63)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -118,9 +121,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Purang and Kinnaur are lost in the 15th century, when is not recorded. From 1499 Guge acknowledged the Rinpungpa rulers of Tsang. The kings of Guge ruled from Tsaparang, with Rudok and Spiti. Ladakh conquered them in 1630.",
+      "note": "Purang and Kinnaur are lost in the 15th century, when is not recorded. From 1499 Guge acknowledged the Rinpungpa rulers of Tsang. The kings of Guge ruled from Tsaparang, with Rudok and Spiti. Ladakh conquered them in 1630. (Francke 1907 p.81, 101)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",

@@ -63,9 +63,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "By its own account founded about 1100 by a son of the raja of Kahlur. Raja Alam Chand is said to have met Timur in 1399 and to have been left in peace.",
+      "note": "By its own account founded about 1100 by a son of the raja of Kahlur. Raja Alam Chand is said to have met Timur in 1399 and to have been left in peace. (Hutchison and Vogel vol. 2 p.579)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hutchison1933",
         "wikipedia"
       ],
       "status": "draft",

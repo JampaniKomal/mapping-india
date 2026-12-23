@@ -78,9 +78,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "The same family rules on after the Khokhar years. The rajas and their kin held the outer hills between the Ravi and the Chenab, with Bhimber; the limits are uncertain.",
+      "note": "The same family rules on after the Khokhar years. The rajas and their kin held the outer hills between the Ravi and the Chenab, with Bhimber; the limits are uncertain. (Hutchison and Vogel vol. 2 p.533, 534)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hutchison1933",
         "wikipedia"
       ],
       "status": "draft",

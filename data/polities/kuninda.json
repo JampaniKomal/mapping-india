@@ -14,9 +14,10 @@
       "date_precision": "century",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "The hills of the upper Sutlej and Yamuna, known from coins. It disappears around the 3rd century.",
+      "note": "The hills of the upper Sutlej and Yamuna, known from coins. It disappears around the 3rd century. (Cambridge History vol. 1 p.529)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",

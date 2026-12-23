@@ -32,10 +32,11 @@
       "to": 1948,
       "date_precision": "circa",
       "begin_change": "founding",
-      "confidence": "low",
-      "note": "Founded by Miangul Abdul Wadud; earlier the valley's clans governed themselves.",
+      "confidence": "medium",
+      "note": "Founded by Miangul Abdul Wadud; earlier the valley's clans governed themselves. (Indian Year Book 1935-36 p.193)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "iyb1936",
         "wikipedia"
       ],
       "status": "draft",

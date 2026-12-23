@@ -62,10 +62,11 @@
       },
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Palgyigon, eldest son of Kyide Nyimagon, receives Maryul about 930; Zanskar, which went to a third son, is drawn with it. Bhagan removes the last king of the old line about 1460 and founds the Namgyal dynasty. The high plateau in the north-east was hardly settled.",
+      "confidence": "medium",
+      "note": "Palgyigon, eldest son of Kyide Nyimagon, receives Maryul about 930; Zanskar, which went to a third son, is drawn with it. Bhagan removes the last king of the old line about 1460 and founds the Namgyal dynasty. The high plateau in the north-east was hardly settled. Francke puts this about 1000. (Francke 1907 p.62)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "francke1907",
         "wikipedia"
       ],
       "status": "draft",

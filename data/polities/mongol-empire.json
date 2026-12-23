@@ -13,10 +13,11 @@
       "to": 1236,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "confidence": "low",
-      "note": "Afghan lands taken from the Khwarazm shahs in 1221. Mongol garrisons moved through them; local chiefs held many places.",
+      "confidence": "medium",
+      "note": "Afghan lands taken from the Khwarazm shahs in 1221. Mongol garrisons moved through them; local chiefs held many places. (Raverty 1881 p.1020)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "raverty1881",
         "wikipedia"
       ],
       "status": "draft",
@@ -26,10 +27,11 @@
       "from": 1236,
       "to": 1245,
       "date_precision": "circa",
-      "confidence": "low",
-      "note": "Kurram and Bannu are held by the Qarlughids.",
+      "confidence": "medium",
+      "note": "Kurram and Bannu are held by the Qarlughids. (Cambridge History vol. 3 p.62)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -40,10 +42,11 @@
       "to": 1262,
       "date_precision": "circa",
       "end_change": "succession",
-      "confidence": "low",
-      "note": "Herat goes to the Kartids as vassals. Mongol troops also hold the passes east of Peshawar.",
+      "confidence": "medium",
+      "note": "Herat goes to the Kartids as vassals. Mongol troops also hold the passes east of Peshawar. (Sykes 1915 vol. 2 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",

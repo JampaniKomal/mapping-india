@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The family rises on the coast of south-east Bengal. Its first kings are little known.",
+      "note": "The family rises on the coast of south-east Bengal. Its first kings are little known. (Bhattasali 1929 p.11)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bhattasali1929",
         "wikipedia"
       ],
       "status": "draft",
@@ -36,10 +37,12 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Srichandra rules from Vikrampur; his Paschimbhag plate gives land in Sylhet. Ladahachandra and Govindachandra. The Chola army of about 1023 and Karna of Tripuri both attacked them.",
+      "confidence": "medium",
+      "note": "Srichandra rules from Vikrampur; his Paschimbhag plate gives land in Sylhet. Ladahachandra and Govindachandra. The Chola army of about 1023 and Karna of Tripuri both attacked them. (Bhattasali 1929 p.11; Ray vol. 1 p.322)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bhattasali1929",
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

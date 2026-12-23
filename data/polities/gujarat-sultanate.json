@@ -269,10 +269,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Sorath (Ghori nobles of Junagadh)",
-      "confidence": "low",
-      "note": "The mainland was Mughal from 1573. Amin Khan Ghori and his son kept Sorath until 1591-92, and sheltered the last sultan, Muzaffar Shah.",
+      "confidence": "medium",
+      "note": "The mainland was Mughal from 1573. Amin Khan Ghori and his son kept Sorath until 1591-92, and sheltered the last sultan, Muzaffar Shah. (Wilberforce-Bell 1916 p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "wilberforce1916",
         "wikipedia"
       ],
       "status": "draft",

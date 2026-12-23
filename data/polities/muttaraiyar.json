@@ -46,10 +46,11 @@
       },
       "begin_change": "unknown",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "An inscription at Sendalai names Suvaran Maran as lord of Thanjavur. Vijayalaya of the Cholas took the town about 848.",
+      "confidence": "medium",
+      "note": "An inscription at Sendalai names Suvaran Maran as lord of Thanjavur. Vijayalaya of the Cholas took the town about 848. (Sewell 1932 p.27)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

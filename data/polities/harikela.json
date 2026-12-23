@@ -15,9 +15,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Named by Chinese travellers and by Arab traders. Where it lay was not always the same in the sources.",
+      "note": "Named by Chinese travellers and by Arab traders. Where it lay was not always the same in the sources. Bhattasali takes Harikela for another name of Vanga. (Bhattasali 1929 p.11)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bhattasali1929",
         "wikipedia"
       ],
       "status": "draft",

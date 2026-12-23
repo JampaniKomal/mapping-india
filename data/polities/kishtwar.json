@@ -34,9 +34,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "First named when its ruler Uttamaraja came to the court of Kalasha of Kashmir (1063-1089) with other hill chiefs. Known mostly from local tradition after that; Bhadarwah is drawn with it. Gulab Singh of Jammu took it about 1821.",
+      "note": "First named when its ruler Uttamaraja came to the court of Kalasha of Kashmir (1063-1089) with other hill chiefs. Known mostly from local tradition after that; Bhadarwah is drawn with it. Gulab Singh of Jammu took it about 1821. (Hutchison and Vogel vol. 2 p.639)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hutchison1933",
         "wikipedia"
       ],
       "status": "draft",

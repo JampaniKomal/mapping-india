@@ -63,9 +63,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kuluta of the old texts, and Xuanzang's Kiu-lu-to. The names of its kings come only from family chronicles written much later. It held the upper Beas valley.",
+      "note": "Kuluta of the old texts, and Xuanzang's Kiu-lu-to. The names of its kings come only from family chronicles written much later. It held the upper Beas valley. (Hutchison and Vogel vol. 2 p.417, 418)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hutchison1933",
         "wikipedia"
       ],
       "status": "draft",

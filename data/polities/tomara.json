@@ -44,9 +44,10 @@
       "begin_change": "unknown",
       "end_change": "independence",
       "confidence": "low",
-      "note": "Tradition has Delhi founded in 736. The first certain trace of the family is the Pehowa inscription of about 890.",
+      "note": "Tradition has Delhi founded in 736. The first certain trace of the family is the Pehowa inscription of about 890. (Ray vol. 2 p.1147)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -79,10 +80,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Delhi under Chahamana overlordship. After the second battle of Tarain the last chief submitted to the Ghurids, and he was removed in 1193.",
+      "confidence": "medium",
+      "note": "Delhi under Chahamana overlordship. After the second battle of Tarain the last chief submitted to the Ghurids, and he was removed in 1193. (Ray vol. 2 p.1145)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

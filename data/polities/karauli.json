@@ -82,10 +82,11 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "name": "Yadavas of Bayana",
-      "confidence": "low",
-      "note": "Bijayapala and his successors at the forts of Bayana and Tahangarh, until the Ghurids took them in 1196.",
+      "confidence": "medium",
+      "note": "Bijayapala and his successors at the forts of Bayana and Tahangarh, until the Ghurids took them in 1196. (Imperial Gazetteer vol. 15 p.26)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

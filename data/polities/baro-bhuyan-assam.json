@@ -27,9 +27,10 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Chiefs around Guwahati and on the north bank, each with an estate of his own, who acted together in war.",
+      "note": "Chiefs around Guwahati and on the north bank, each with an estate of his own, who acted together in war. (Gait 1906 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",
@@ -45,9 +46,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The western chiefs fall under Nilambar of Kamata.",
+      "note": "The western chiefs fall under Nilambar of Kamata. (Gait 1906 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",
@@ -60,9 +62,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Bhuyans push Bengal's garrison out of Kamata and share the country until Biswa Singha overcomes them.",
+      "note": "The Bhuyans push Bengal's garrison out of Kamata and share the country until Biswa Singha overcomes them. (Gait 1906 p.36, 47)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",
@@ -75,9 +78,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Only the eastern chiefs remain. The last of the chiefs, on the north bank, between the Koch and the Ahoms.",
+      "note": "Only the eastern chiefs remain. The last of the chiefs, on the north bank, between the Koch and the Ahoms. (Gait 1906 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

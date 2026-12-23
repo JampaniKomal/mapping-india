@@ -53,9 +53,10 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Early Chand chiefs around Champawat. Tradition starts the family much earlier. The Chands at Champawat, while other lines of the old Katyuri house held parts of the west. Gyan Chand (from 1374) sought recognition from the sultan of Delhi.",
+      "note": "Early Chand chiefs around Champawat. Tradition starts the family much earlier. The Chands at Champawat, while other lines of the old Katyuri house held parts of the west. Gyan Chand (from 1374) sought recognition from the sultan of Delhi. (Atkinson 1884 p.503)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "atkinson1884",
         "wikipedia"
       ],
       "status": "draft",
@@ -70,10 +71,11 @@
       },
       "begin_change": "conquest",
       "end_change": "unknown",
-      "confidence": "low",
-      "note": "Ratna Chand is said to have united Kumaon after 1450. The Chand kings ruled from Champawat and moved to Almora in 1563.",
+      "confidence": "medium",
+      "note": "Ratna Chand is said to have united Kumaon after 1450. The Chand kings ruled from Champawat and moved to Almora in 1563. (Atkinson 1884 p.455)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "atkinson1884",
         "wikipedia"
       ],
       "status": "draft",

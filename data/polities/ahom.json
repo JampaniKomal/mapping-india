@@ -76,10 +76,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Sukapha builds his seat at Charaideo, south of the Brahmaputra, in 1253. The kingdom stays small for a century.",
+      "confidence": "medium",
+      "note": "Sukapha builds his seat at Charaideo, south of the Brahmaputra, in 1253. The kingdom stays small for a century. (Gait 1906 p.358)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

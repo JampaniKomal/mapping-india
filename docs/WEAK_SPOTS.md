@@ -2,15 +2,15 @@
 
 This is a list of what we are least sure of, so nobody has to guess, and so anyone who knows better can see where help counts most. If you have a good source for one of these, open the map, go to the year, select the state, and choose **Suggest a border change** or **Report a mistake**. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how.
 
-As of 22 December 2026: 462 states, 1,830 borders. **All of them are drafts**: no person has yet checked them against their sources.
+As of 23 December 2026: 462 states, 1,831 borders. **All of them are drafts**: no person has yet checked them against their sources.
 
 ## True of the whole map
 
-- **The books are old.** 1,535 borders cite a book, mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923), because those are free for all to read. Newer research has overtaken parts of them. Page or plate references to modern works would help everywhere.
-- **295 borders rest on English Wikipedia alone,** 271 of them before 1526. They stay `low` until someone adds a better source; the data check insists on it.
+- **The books are old.** 1,824 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
+- **7 borders rest on English Wikipedia alone:** the kings of Parata, the Kongu Cheras, the first Kalachuris of Tripuri, the Devas of Samatata and the last Khasa kings. No old book we searched knows them. They stay `low` until someone adds a better source; the data check insists on it.
 - **A book named for a border often supports only a part of it:** one town, one year. The note says which place it was read for.
 - **Page numbers** were read from scans and checked against the page heads by a program. A few may be one page off.
-- **Confidence is a judgement.** 528 borders are `low`, 980 `medium` and 322 `high`. Paler land on the map means `low`.
+- **Confidence is a judgement.** 397 borders are `low`, 1,112 `medium` and 322 `high`. Paler land on the map means `low`.
 - **A border is made of whole districts** ([REGIONS.md](REGIONS.md)), so a state smaller than a district cannot be drawn, and a line can be off by half a district.
 - **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason.
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
@@ -18,7 +18,7 @@ As of 22 December 2026: 462 states, 1,830 borders. **All of them are drafts**: n
 
 ## 1 to 650
 
-- Outside the big empires, most limits come from where coins and inscriptions were found. 114 of the 162 borders are `low`.
+- Outside the big empires, most limits come from where coins and inscriptions were found. 99 of the 162 borders are `low`.
 - Large parts are empty: the middle Ganga plain before the Guptas, most of Rajasthan, the forests of central India, the south between the Krishna and the Kaveri before 300.
 - The dates of Kanishka (used here: from 127), Nahapana and the later Kushans are debated.
 

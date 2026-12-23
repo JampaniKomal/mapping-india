@@ -36,9 +36,10 @@
       },
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kings of Great and Little Bolor, known from inscriptions, manuscripts and Chinese records.",
+      "note": "Kings of Great and Little Bolor, known from inscriptions, manuscripts and Chinese records. (Stein 1907 p.5)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "stein1907",
         "wikipedia"
       ],
       "status": "draft",
@@ -50,10 +51,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Baltistan passes to Tibet about 721. A Tang army under Gao Xianzhi took Gilgit from the Tibetan side in 747.",
+      "confidence": "medium",
+      "note": "Baltistan passes to Tibet about 721. A Tang army under Gao Xianzhi took Gilgit from the Tibetan side in 747. (Stein 1907 p.6)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "stein1907",
         "wikipedia"
       ],
       "status": "draft",

@@ -25,9 +25,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "An inscription of 713 at Chittor names four kings, the last of them Mana.",
+      "note": "An inscription of 713 at Chittor names four kings, the last of them Mana. (Ray vol. 2 p.1154)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -43,9 +44,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "A Maurya king, Dhavala, is named in an inscription of 738 at Kansua near Kota.",
+      "note": "A Maurya king, Dhavala, is named in an inscription of 738 at Kansua near Kota. (Ray vol. 2 p.1156)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

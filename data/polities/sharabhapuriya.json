@@ -15,9 +15,11 @@
       "begin_change": "founding",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "Known from copper plates around Raipur and Sirpur; perhaps Gupta vassals at first.",
+      "note": "Known from copper plates around Raipur and Sirpur; perhaps Gupta vassals at first. (Fleet 1888 p.192; Hira Lal 1916 p.120)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "fleet1888",
+        "hiralal1916",
         "wikipedia"
       ],
       "status": "draft",

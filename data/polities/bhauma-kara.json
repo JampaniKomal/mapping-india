@@ -35,9 +35,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kshemankara founds the line. Their era is usually counted from 736; one scholar put it at 831.",
+      "note": "Kshemankara founds the line. Their era is usually counted from 736; one scholar put it at 831. (Banerji 1930 p.146)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",
@@ -50,9 +51,10 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "Shivakara I conquers Kongoda. The land runs from Ganjam to the Midnapore coast.",
+      "note": "Shivakara I conquers Kongoda. The land runs from Ganjam to the Midnapore coast. (Banerji 1930 p.147, 70)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",
@@ -65,9 +67,10 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A daughter of the Somavamshi king takes the throne about 894. Several queens follow while the hill states press in.",
+      "note": "A daughter of the Somavamshi king takes the throne about 894. Several queens follow while the hill states press in. (Banerji 1930 p.150)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",

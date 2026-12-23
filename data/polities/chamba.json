@@ -79,10 +79,11 @@
       "date_precision": "century",
       "begin_change": "founding",
       "end_change": "unknown",
-      "confidence": "low",
-      "note": "First ruled from Bharmour; Sahila Varman founds the town of Chamba about 920. A long line of kings is known from copper plates and inscriptions.",
+      "confidence": "medium",
+      "note": "First ruled from Bharmour; Sahila Varman founds the town of Chamba about 920. A long line of kings is known from copper plates and inscriptions. (Hutchison and Vogel vol. 1 p.20)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hutchison1933",
         "wikipedia"
       ],
       "status": "draft",

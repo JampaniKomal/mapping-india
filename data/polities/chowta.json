@@ -36,10 +36,11 @@
       },
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Queen Abbakka of Ullal fought the Portuguese, who held a fort at Mangalore from 1568. The chiefs came under Keladi after about 1606.",
+      "confidence": "medium",
+      "note": "Queen Abbakka of Ullal fought the Portuguese, who held a fort at Mangalore from 1568. The chiefs came under Keladi after about 1606. (Sturrock 1894 p.69)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sturrock1894",
         "wikipedia"
       ],
       "status": "draft",

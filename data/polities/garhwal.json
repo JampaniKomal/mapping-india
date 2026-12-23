@@ -65,9 +65,10 @@
       "end_change": "conquest",
       "name": "Small states of Garhwal",
       "confidence": "low",
-      "note": "By tradition many small chiefs, each with a fort, and not yet one kingdom; the word Garhwal means \"land of forts\".",
+      "note": "By tradition many small chiefs, each with a fort, and not yet one kingdom; the word Garhwal means \"land of forts\". (Atkinson 1884 p.527)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "atkinson1884",
         "wikipedia"
       ],
       "status": "draft",
@@ -83,9 +84,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Ajay Pal is said to have united the chiefs in 1358; the date comes from the family roll. The Panwar kings had joined the 52 small hill forts of Garhwal into one kingdom.",
+      "note": "Ajay Pal is said to have united the chiefs in 1358; the date comes from the family roll. The Panwar kings had joined the 52 small hill forts of Garhwal into one kingdom. (Atkinson 1884 p.446)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "atkinson1884",
         "wikipedia"
       ],
       "status": "draft",

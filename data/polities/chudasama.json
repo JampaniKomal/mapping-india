@@ -56,9 +56,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Founded in the late 9th century by Chudachandra, according to tradition.",
+      "note": "Founded in the late 9th century by Chudachandra, according to tradition. (Wilberforce-Bell 1916 p.53)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "wilberforce1916",
         "wikipedia"
       ],
       "status": "draft",
@@ -71,9 +72,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Saurashtra after Pratihara power fades. Graharipu fought Mularaja of the Chaulukyas in the later 10th century. Early rulers at Vanthali and Junagadh, known mostly from later bardic poems. Siddharaja of Gujarat defeated Khangara about 1113.",
+      "note": "Saurashtra after Pratihara power fades. Graharipu fought Mularaja of the Chaulukyas in the later 10th century. Early rulers at Vanthali and Junagadh, known mostly from later bardic poems. Siddharaja of Gujarat defeated Khangara about 1113. (Wilberforce-Bell 1916 p.54)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "wilberforce1916",
         "wikipedia"
       ],
       "status": "draft",

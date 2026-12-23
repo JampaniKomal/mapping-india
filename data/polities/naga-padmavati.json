@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "From Morena and Jhansi south to Vidisha, judging by where their coins are found.",
+      "note": "From Morena and Jhansi south to Vidisha, judging by where their coins are found. (Raychaudhuri 1923 p.256)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "raychaudhuri1923",
         "wikipedia"
       ],
       "status": "draft",
@@ -37,9 +38,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Mathura added. The last king, Ganapati-naga, was defeated by Samudragupta.",
+      "note": "Mathura added. The last king, Ganapati-naga, was defeated by Samudragupta. (Raychaudhuri 1923 p.256; Smith 1914 p.283)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "raychaudhuri1923",
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

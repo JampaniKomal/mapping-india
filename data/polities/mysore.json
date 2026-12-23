@@ -81,10 +81,11 @@
       "date_precision": "exact",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The Wodeyars were small chiefs around Mysore. Drawn apart from the defeat of Vijayanagara in 1565, though they still paid tribute.",
+      "confidence": "medium",
+      "note": "The Wodeyars were small chiefs around Mysore. Drawn apart from the defeat of Vijayanagara in 1565, though they still paid tribute. (Rice 1909 p.127)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -53,10 +53,11 @@
       "date_precision": "exact",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Lohani and other Afghan nobles had broken with the Lodis before 1526. After Panipat they held the country from Bihar to Kannauj.",
+      "confidence": "medium",
+      "note": "Lohani and other Afghan nobles had broken with the Lodis before 1526. After Panipat they held the country from Bihar to Kannauj. (Ferishta vol. 1 p.598; Ferishta vol. 2 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ferishta1829",
         "wikipedia"
       ],
       "status": "draft",

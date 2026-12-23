@@ -72,9 +72,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Early chiefs named in copper plates of the 9th and 10th centuries. Their first seat is not certain. A small feudatory state around Anumakonda.",
+      "note": "Early chiefs named in copper plates of the 9th and 10th centuries. Their first seat is not certain. A small feudatory state around Anumakonda. Sewell first names them at Hanamkonda about 1100. (Sewell 1932 p.96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

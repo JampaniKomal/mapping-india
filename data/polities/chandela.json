@@ -96,10 +96,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "independence",
-      "confidence": "low",
-      "note": "Karna of Tripuri took most of the kingdom for more than ten years.",
+      "confidence": "medium",
+      "note": "Karna of Tripuri took most of the kingdom for more than ten years. (Ray vol. 2 p.696)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -127,10 +128,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Madanavarman (about 1128-65) rules the widest Chandela kingdom; in 1134 he was staying at Bhilsa.",
+      "confidence": "medium",
+      "note": "Madanavarman (about 1128-65) rules the widest Chandela kingdom; in 1134 he was staying at Bhilsa. (Ray vol. 2 p.736)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -159,10 +161,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Trailokyavarman wins Kalinjar back within a few years; Kalpi stays with Delhi.",
+      "confidence": "medium",
+      "note": "Trailokyavarman wins Kalinjar back within a few years; Kalpi stays with Delhi. (Ray vol. 2 p.727)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -174,10 +177,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Land taken from the last Kalachuris of Tripuri; chiefs there name Trailokyavarman as overlord.",
+      "confidence": "medium",
+      "note": "Land taken from the last Kalachuris of Tripuri; chiefs there name Trailokyavarman as overlord. (Ray vol. 2 p.727)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -206,9 +210,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The north-west goes to Delhi. Hammiravarman's last inscription is of 1308; the next year a record near Damoh names the sultan of Delhi instead.",
+      "note": "The north-west goes to Delhi. Hammiravarman's last inscription is of 1308; the next year a record near Damoh names the sultan of Delhi instead. (Ray vol. 2 p.736)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

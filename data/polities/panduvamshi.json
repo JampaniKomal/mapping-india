@@ -25,9 +25,11 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Tivaradeva and his successors reunite South Kosala. The long reign of Balarjuna is placed either about 595-655 or about 730-790, so the end of the dynasty is uncertain.",
+      "note": "Tivaradeva and his successors reunite South Kosala. The long reign of Balarjuna is placed either about 595-655 or about 730-790, so the end of the dynasty is uncertain. Hira Lal and Banerji put these kings later, about 800. (Hira Lal 1916 p.120; Banerji 1930 p.134)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hiralal1916",
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",

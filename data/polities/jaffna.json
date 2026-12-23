@@ -60,9 +60,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The far north under Magha and his followers. The start of the kingdom is dated differently by historians.",
+      "note": "The far north under Magha and his followers. The start of the kingdom is dated differently by historians. (Codrington 1926 p.76, 84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "wikipedia"
       ],
       "status": "draft",

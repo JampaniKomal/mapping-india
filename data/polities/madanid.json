@@ -46,10 +46,11 @@
       },
       "begin_change": "independence",
       "end_change": "unknown",
-      "confidence": "low",
-      "note": "The Banu Ma'dan rule from Kech with the title maharaja. In 971 they had to recognise the Buyids of Persia for a time, and later they were bound to Ghazni until about 1078.",
+      "confidence": "medium",
+      "note": "The Banu Ma'dan rule from Kech with the title maharaja. In 971 they had to recognise the Buyids of Persia for a time, and later they were bound to Ghazni until about 1078. (Ray vol. 1 p.20)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

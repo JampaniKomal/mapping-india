@@ -285,10 +285,11 @@
       "date_precision": "circa",
       "begin_change": "collapse",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Only Shikarpur, far to the south, is still held in the Durrani name.",
+      "confidence": "medium",
+      "note": "Only Shikarpur, far to the south, is still held in the Durrani name. (Imperial Gazetteer vol. 23 p.120)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

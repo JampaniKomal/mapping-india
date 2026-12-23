@@ -73,10 +73,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Arghuns of Kandahar",
-      "confidence": "low",
-      "note": "His son Muhammad Mukim holds Kabul for two years, until Babur takes it.",
+      "confidence": "medium",
+      "note": "His son Muhammad Mukim holds Kabul for two years, until Babur takes it. (Tarikh-i-Rashidi 1895 p.177)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "elias1895",
         "wikipedia"
       ],
       "status": "draft",

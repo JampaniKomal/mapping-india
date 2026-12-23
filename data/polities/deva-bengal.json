@@ -22,9 +22,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The first Devas around present-day Comilla, as Sena power shrinks.",
+      "note": "The first Devas around present-day Comilla, as Sena power shrinks. (Ray vol. 1 p.383)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -36,10 +37,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Damodaradeva, whose copper plates of 1231-43 come from Comilla and Chittagong.",
+      "confidence": "medium",
+      "note": "Damodaradeva, whose copper plates of 1231-43 come from Comilla and Chittagong. (Ray vol. 1 p.383)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -51,10 +53,11 @@
       "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Dasharathadeva moves to Vikramapura. He is probably the \"Danuj Rai\" who met Balban in 1281.",
+      "confidence": "medium",
+      "note": "Dasharathadeva moves to Vikramapura. He is probably the \"Danuj Rai\" who met Balban in 1281. (Ray vol. 1 p.383)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -70,9 +73,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Dhaka side goes to the sultans of Lakhnauti step by step. Kings known from a few copper plates. They vanish from the record as the sultans of Lakhnauti reach the east.",
+      "note": "The Dhaka side goes to the sultans of Lakhnauti step by step. Kings known from a few copper plates. They vanish from the record as the sultans of Lakhnauti reach the east. (Ray vol. 1 p.383)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

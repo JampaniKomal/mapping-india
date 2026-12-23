@@ -46,9 +46,10 @@
       "end_change": "conquest",
       "name": "Cholas of Pottapi",
       "confidence": "low",
-      "note": "A later branch in the hills east of Cuddapah.",
+      "note": "A later branch in the hills east of Cuddapah. (Sewell 1932 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",
@@ -62,9 +63,10 @@
       "end_change": "conquest",
       "name": "Cholas of Pottapi",
       "confidence": "low",
-      "note": "The plain is free after the fall of the Rashtrakutas. Rajaraja I takes the country by 998.",
+      "note": "The plain is free after the fall of the Rashtrakutas. Rajaraja I takes the country by 998. (Sewell 1932 p.21)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

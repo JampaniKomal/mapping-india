@@ -36,10 +36,11 @@
         "to": "circa"
       },
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The Rattas around Saundatti on the Malaprabha.",
+      "confidence": "medium",
+      "note": "The Rattas around Saundatti on the Malaprabha. (Bombay Gazetteer vol. 1.2 p.550)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

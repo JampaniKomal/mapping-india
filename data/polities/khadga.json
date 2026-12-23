@@ -21,10 +21,11 @@
       "date_precision": "circa",
       "begin_change": "unknown",
       "end_change": "unknown",
-      "confidence": "low",
-      "note": "Known from copper plates and a Chinese pilgrim's account of King Rajabhata.",
+      "confidence": "medium",
+      "note": "Known from copper plates and a Chinese pilgrim's account of King Rajabhata. (Bhattasali 1929 p.6)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bhattasali1929",
         "wikipedia"
       ],
       "status": "draft",

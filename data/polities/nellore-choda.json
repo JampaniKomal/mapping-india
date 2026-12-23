@@ -56,10 +56,11 @@
       },
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Nellore and the Penner valley under several related families.",
+      "confidence": "medium",
+      "note": "Nellore and the Penner valley under several related families. (Sewell 1932 p.105, 134)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

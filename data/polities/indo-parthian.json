@@ -70,9 +70,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Later rulers in Sakastan, Arachosia and Turan, known mostly from coins, until they submit to the first Sasanian king.",
+      "note": "Later rulers in Sakastan, Arachosia and Turan, known mostly from coins, until they submit to the first Sasanian king. (Cambridge History vol. 1 p.580)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",

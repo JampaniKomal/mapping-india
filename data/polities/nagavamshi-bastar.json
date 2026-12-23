@@ -21,10 +21,12 @@
       "date_precision": "circa",
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Naga chiefs of Kannada origin, perhaps brought here by the Chola campaign of 1022. King Jagadekabhushana died about 1060.",
+      "confidence": "medium",
+      "note": "Naga chiefs of Kannada origin, perhaps brought here by the Chola campaign of 1022. King Jagadekabhushana died about 1060. (Ray vol. 1 p.470; Hira Lal 1916 p.viii)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
+        "hiralal1916",
         "wikipedia"
       ],
       "status": "draft",
@@ -37,9 +39,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Someshvara's commanders, of a Telugu Choda family, take the Kosala country from the Somavamshis in 1069.",
+      "note": "Someshvara's commanders, of a Telugu Choda family, take the Kosala country from the Somavamshis in 1069. (Ray vol. 1 p.470; Hira Lal 1916 p.viii)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
+        "hiralal1916",
         "wikipedia"
       ],
       "status": "draft",
@@ -51,10 +55,12 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Someshvara was beaten by Jajalladeva of Ratnapura. Later Naga kings are known only from scattered inscriptions, which run to 1324.",
+      "confidence": "medium",
+      "note": "Someshvara was beaten by Jajalladeva of Ratnapura. Later Naga kings are known only from scattered inscriptions, which run to 1324. (Ray vol. 1 p.470; Hira Lal 1916 p.viii)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
+        "hiralal1916",
         "wikipedia"
       ],
       "status": "draft",

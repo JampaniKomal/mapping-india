@@ -243,10 +243,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The north is lost. Ravi Varma of Venad raided it from 1312, and a Kakatiya army took Kanchi in 1316.",
+      "confidence": "medium",
+      "note": "The north is lost. Ravi Varma of Venad raided it from 1312, and a Kakatiya army took Kanchi in 1316. (Sewell 1932 p.179, 181)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",
@@ -263,9 +264,10 @@
       "end_change": "succession",
       "name": "Pandya chiefs of the Tirunelveli country",
       "confidence": "low",
-      "note": "Pandya princes go on ruling in the far south after Madurai is lost.",
+      "note": "Pandya princes go on ruling in the far south after Madurai is lost. (Sewell 1932 p.380)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",
@@ -281,10 +283,11 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "name": "Pandyas of Tenkasi",
-      "confidence": "low",
-      "note": "A line at Tenkasi, independent for much of the century. It lived on under Vijayanagara for another hundred years.",
+      "confidence": "medium",
+      "note": "A line at Tenkasi, independent for much of the century. It lived on under Vijayanagara for another hundred years. (Sewell 1932 p.213)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

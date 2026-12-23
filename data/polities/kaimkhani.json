@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Ruled Fatehpur and Jhunjhunu from 1384. Sources disagree on the end: some say the Shekhawats took over in 1445, others that the nawabs lasted until 1731.",
+      "note": "Ruled Fatehpur and Jhunjhunu from 1384. Sources disagree on the end: some say the Shekhawats took over in 1445, others that the nawabs lasted until 1731. (Tod vol. 3 p.1421, 1423)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tod1829",
         "wikipedia"
       ],
       "status": "draft",

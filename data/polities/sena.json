@@ -56,9 +56,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The south-west goes to the Eastern Gangas.",
+      "note": "The south-west goes to the Eastern Gangas. (Ray vol. 1 p.469)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -121,9 +122,10 @@
       "end_change": "conquest",
       "name": "Senas of Vikramapura",
       "confidence": "low",
-      "note": "Later members of the family are known only by name.",
+      "note": "Later members of the family are known only by name. (Ray vol. 1 p.354)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

@@ -15,9 +15,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Ishvarasena's inscription at Nashik. The dynasty may have lasted to c. 370; its limits are not known.",
+      "note": "Ishvarasena's inscription at Nashik. The dynasty may have lasted to c. 370; its limits are not known. (Jouveau-Dubreuil 1920 p.80)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",

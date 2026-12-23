@@ -246,10 +246,11 @@
       "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "succession",
-      "confidence": "low",
-      "note": "Sandhya, king at North Guwahati, defeats an army of Bengal about 1257 and moves west to Kamatapur.",
+      "confidence": "medium",
+      "note": "Sandhya, king at North Guwahati, defeats an army of Bengal about 1257 and moves west to Kamatapur. (Ray vol. 1 p.264)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

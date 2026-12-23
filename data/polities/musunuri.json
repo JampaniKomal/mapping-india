@@ -37,10 +37,11 @@
       },
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Prolaya Nayaka leads the chiefs of the lower Godavari against Delhi's governors.",
+      "confidence": "medium",
+      "note": "Prolaya Nayaka leads the chiefs of the lower Godavari against Delhi's governors. (Somasekhara Sarma p.17)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",

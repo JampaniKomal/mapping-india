@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Ngawang Namgyal came from Tibet in 1616 and won over the western valleys.",
+      "note": "Ngawang Namgyal came from Tibet in 1616 and won over the western valleys. (Imperial Gazetteer vol. 8 p.156)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -40,9 +41,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The centre and east had been joined by about 1656. The eastern Duars, plains at the foot of the hills, are drawn with Bhutan from now.",
+      "note": "The centre and east had been joined by about 1656. The eastern Duars, plains at the foot of the hills, are drawn with Bhutan from now. (Imperial Gazetteer vol. 8 p.156)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -58,9 +60,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The western Duars were taken over from Cooch Behar in the late 1600s.",
+      "note": "The western Duars were taken over from Cooch Behar in the late 1600s. (Imperial Gazetteer vol. 8 p.156)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -248,9 +248,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The great fort of Ranthambore is handed over by its Mughal garrison.",
+      "note": "The great fort of Ranthambore is handed over by its Mughal garrison. (Tod vol. 3 p.1506)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tod1829",
         "wikipedia"
       ],
       "status": "draft",

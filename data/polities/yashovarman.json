@@ -69,9 +69,10 @@
       "begin_change": "collapse",
       "end_change": "succession",
       "confidence": "low",
-      "note": "Little-known successors. Jain writers give a son, Ama, who ruled at Gwalior.",
+      "note": "Little-known successors. Jain writers give a son, Ama, who ruled at Gwalior. (Smith 1914 p.378)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

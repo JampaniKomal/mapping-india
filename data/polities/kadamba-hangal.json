@@ -31,10 +31,11 @@
     {
       "overlord": "seuna",
       "relation": "vassal",
-      "from": 1232,
+      "from": 1216,
       "to": 1296,
-      "note": "Kamadeva and his successors under the Seunas.",
+      "note": "Officers of the Seuna king Singhana served in the Banavasi province by 1215. (Bombay Gazetteer vol. 1.2 p.523)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     }
@@ -44,44 +45,46 @@
       "name": "Hangal",
       "coordinates": [75.12, 14.77],
       "from": 1026,
-      "to": 1216
+      "to": 1253
     },
     {
       "name": "Banavasi",
       "coordinates": [75.02, 14.53],
-      "from": 1216,
+      "from": 1253,
       "to": 1296
     }
   ],
   "territories": [
     {
       "from": 1026,
-      "to": 1216,
+      "to": 1253,
       "date_precision": {
         "from": "decade",
         "to": "circa"
       },
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Banavasi and Hangal. Ballala II besieged Hangal in 1196. (Imperial Gazetteer vol. 13 p.24)",
+      "note": "Banavasi and Hangal. Ballala II besieged Hangal in 1196 and may have held it for some years. Mallikarjuna rules both places in records of 1231 to 1252. (Imperial Gazetteer vol. 13 p.24; Bombay Gazetteer vol. 1.2 p.563, 564)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",
       "regions": "savanur banavasi-region"
     },
     {
-      "from": 1216,
+      "from": 1253,
       "to": 1296,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Hangal is lost; the family holds the Malnad until the Hoysalas take it.",
+      "note": "No dated record of the family at Hangal is later than 1252. They are taken to hold the Malnad until the Hoysalas take it. (Bombay Gazetteer vol. 1.2 p.564)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

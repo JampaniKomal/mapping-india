@@ -28,9 +28,10 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Zabulistan, after the Hephthalites defeated the Sasanian king in 484.",
+      "note": "Zabulistan, after the Hephthalites defeated the Sasanian king in 484. (Smith 1914 p.316)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

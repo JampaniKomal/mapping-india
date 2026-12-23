@@ -67,9 +67,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "low",
-      "note": "Shashthadeva takes Goa from the Shilaharas.",
+      "note": "Shashthadeva takes Goa from the Shilaharas. (Bombay Gazetteer vol. 1.2 p.566)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",
@@ -81,10 +82,11 @@
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Goa with the uplands behind it. Goa and Belgaum under Shashthadeva and his line.",
+      "confidence": "medium",
+      "note": "Goa with the uplands behind it. Goa and Belgaum under Shashthadeva and his line. (Bombay Gazetteer vol. 1.2 p.566)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

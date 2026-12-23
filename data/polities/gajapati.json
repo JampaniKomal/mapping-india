@@ -210,10 +210,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Southern governors",
-      "confidence": "low",
-      "note": "Bengal took the centre in 1568. The coast south of Chilika was held by local lords until Golconda took it.",
+      "confidence": "medium",
+      "note": "Bengal took the centre in 1568. The coast south of Chilika was held by local lords until Golconda took it. (Banerji 1930 p.7)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",

@@ -40,9 +40,10 @@
       "begin_change": "succession",
       "end_change": "independence",
       "confidence": "low",
-      "note": "Barha Tegin drives an Arab garrison from Kabul soon after 665 and takes Zabulistan.",
+      "note": "Barha Tegin drives an Arab garrison from Kabul soon after 665 and takes Zabulistan. (Ray vol. 1 p.62)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

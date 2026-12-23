@@ -38,10 +38,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "collapse",
-      "confidence": "low",
-      "note": "Vijayabahu I takes Polonnaruwa in 1070 and unites the island.",
+      "confidence": "medium",
+      "note": "Vijayabahu I takes Polonnaruwa in 1070 and unites the island. (Codrington 1926 p.57)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "wikipedia"
       ],
       "status": "draft",
@@ -54,10 +55,11 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "name": "Divided kingdom of Polonnaruwa",
-      "confidence": "low",
-      "note": "Rival branches of one family rule: kings at Polonnaruwa in the north, princes in the south-west and in Rohana. The map shows them together.",
+      "confidence": "medium",
+      "note": "Rival branches of one family rule: kings at Polonnaruwa in the north, princes in the south-west and in Rohana. The map shows them together. (Codrington 1926 p.58)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "wikipedia"
       ],
       "status": "draft",

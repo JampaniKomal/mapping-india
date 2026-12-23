@@ -43,10 +43,11 @@
       "date_precision": "circa",
       "begin_change": "founding",
       "end_change": "annexation",
-      "confidence": "low",
-      "note": "The Dadda line between the Mahi and Kim rivers, known from copper plates. Jayabhata's plates of 736 claim a victory over an Arab army at Valabhi. Nothing is heard of the family after the raid of 739.",
+      "confidence": "medium",
+      "note": "The Dadda line between the Mahi and Kim rivers, known from copper plates. Jayabhata's plates of 736 claim a victory over an Arab army at Valabhi. Nothing is heard of the family after the raid of 739. (Bombay Gazetteer vol. 1.1 p.56)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

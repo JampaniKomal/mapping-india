@@ -12,10 +12,11 @@
       "from": 1236,
       "to": 1266,
       "date_precision": "circa",
-      "confidence": "low",
-      "note": "A Turkic group that came with the Khwarazmian armies. It stood between the Mongols and Delhi and changed sides several times.",
+      "confidence": "medium",
+      "note": "A Turkic group that came with the Khwarazmian armies. It stood between the Mongols and Delhi and changed sides several times. (Cambridge History vol. 3 p.60)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

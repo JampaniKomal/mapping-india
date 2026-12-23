@@ -14,9 +14,10 @@
       "date_precision": "century",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Successors of Kharavela in Kalinga and South Kosala; Smith 1914 (p.207n) dates Kharavela to 223 BCE, the modern view to the 1st century BCE.",
+      "note": "Successors of Kharavela in Kalinga and South Kosala; Smith 1914 (p.207n) dates Kharavela to 223 BCE, the modern view to the 1st century BCE. (Banerji 1930 p.71)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",
@@ -29,9 +30,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Kalinga only; South Kosala is lost for a time to the Satavahanas. Little is known of these kings.",
+      "note": "Kalinga only; South Kosala is lost for a time to the Satavahanas. Little is known of these kings. (Banerji 1930 p.83)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",

@@ -54,9 +54,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Bactria lost to the Kidarites; Sasanian coins are still struck at Kabul until the Alchon Huns take over its mint about 385.",
+      "note": "Bactria lost to the Kidarites; Sasanian coins are still struck at Kabul until the Alchon Huns take over its mint about 385. Smith keeps Kushan kings at Kabul until the fifth century. (Smith 1914 p.274)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

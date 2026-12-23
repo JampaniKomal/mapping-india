@@ -337,9 +337,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "low",
-      "note": "Min Bin of Arakan took Chittagong in the war of 1532.",
+      "note": "Min Bin of Arakan took Chittagong in the war of 1532. (Phayre 1883 p.80)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "phayre1883",
         "wikipedia"
       ],
       "status": "draft",

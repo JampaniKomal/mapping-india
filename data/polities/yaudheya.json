@@ -39,9 +39,10 @@
       "date_precision": "century",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Haryana and the edge of the Punjab, before the Kushans.",
+      "note": "Haryana and the edge of the Punjab, before the Kushans. (Cambridge History vol. 1 p.528)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",
@@ -54,9 +55,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Independent again as Kushan power fades; coins are found from Bahawalpur to Ludhiana, Delhi and Saharanpur.",
+      "note": "Independent again as Kushan power fades; coins are found from Bahawalpur to Ludhiana, Delhi and Saharanpur. (Cambridge History vol. 1 p.528)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",

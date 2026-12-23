@@ -145,10 +145,11 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The last coast north of the Naf is Bengal's. The Burmese conquer the kingdom at the end of 1784.",
+      "confidence": "medium",
+      "note": "The last coast north of the Naf is Bengal's. The Burmese conquer the kingdom at the end of 1784. (Imperial Gazetteer vol. 5 p.193)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

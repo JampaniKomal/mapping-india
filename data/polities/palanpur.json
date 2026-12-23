@@ -73,9 +73,10 @@
       "name": "Khans of Jalor",
       "short_name": "Jalor",
       "confidence": "low",
-      "note": "By tradition this Lohani Afghan family founded its state about 1370. Its khans held Jalor until Marwar took it in 1538. A small Afghan state between Gujarat and Marwar.",
+      "note": "By tradition this Lohani Afghan family founded its state about 1370. Its khans held Jalor until Marwar took it in 1538. A small Afghan state between Gujarat and Marwar. (Imperial Gazetteer vol. 19 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -93,9 +94,10 @@
       "name": "Khans of Jalor",
       "short_name": "Jalor",
       "confidence": "low",
-      "note": "Bhinmal is taken to be theirs once Gujarat falls apart. Maldeo of Marwar took Jalor in 1538 and led its ruler, Sikandar Khan, to Jodhpur as a prisoner.",
+      "note": "Bhinmal is taken to be theirs once Gujarat falls apart. Maldeo of Marwar took Jalor in 1538 and led its ruler, Sikandar Khan, to Jodhpur as a prisoner. (Imperial Gazetteer vol. 14 p.30; Imperial Gazetteer vol. 19 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

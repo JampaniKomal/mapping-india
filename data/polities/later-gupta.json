@@ -55,9 +55,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The last known king, Jivitagupta II, was probably the king of Magadha killed by Yashovarman of Kannauj.",
+      "note": "The last known king, Jivitagupta II, was probably the king of Magadha killed by Yashovarman of Kannauj. (Fleet 1888 p.215)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "fleet1888",
         "wikipedia"
       ],
       "status": "draft",

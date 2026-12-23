@@ -385,10 +385,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Chola Kingdom",
-      "confidence": "low",
-      "note": "Rajendra III keeps the Kaveri delta under the Pandyas. Nothing is heard of him after 1279.",
+      "confidence": "medium",
+      "note": "Rajendra III keeps the Kaveri delta under the Pandyas. Nothing is heard of him after 1279. (Sewell 1932 p.154, 157)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

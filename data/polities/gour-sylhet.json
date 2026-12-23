@@ -24,9 +24,10 @@
       },
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kings known from the Bhatera copper plates and later tradition. The kingdom was split in two for part of the 12th and 13th centuries. Raja Gour Govinda is remembered in the stories about the conquest of Sylhet.",
+      "note": "Kings known from the Bhatera copper plates and later tradition. The kingdom was split in two for part of the 12th and 13th centuries. Raja Gour Govinda is remembered in the stories about the conquest of Sylhet. (Ray vol. 1 p.266)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

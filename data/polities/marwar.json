@@ -119,9 +119,10 @@
       "end_change": "conquest",
       "name": "Rathores of Pali",
       "confidence": "low",
-      "note": "Rao Siha settles at Pali, by tradition in 1243, at the request of its people. He died in 1273.",
+      "note": "Rao Siha settles at Pali, by tradition in 1243, at the request of its people. He died in 1273. The Gazetteer puts it about 1212. (Imperial Gazetteer vol. 14 p.183)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -135,9 +136,10 @@
       "end_change": "succession",
       "name": "Rathores of Khed",
       "confidence": "low",
-      "note": "Rao Asthana takes Khed and the lower Luni valley. He died about 1291 fighting an army of Delhi.",
+      "note": "Rao Asthana takes Khed and the lower Luni valley. He died about 1291 fighting an army of Delhi. (Tod vol. 2 p.943)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tod1829",
         "wikipedia"
       ],
       "status": "draft",
@@ -154,9 +156,10 @@
       "end_change": "conquest",
       "name": "Rathores of Khed",
       "confidence": "low",
-      "note": "Rao Dhuhad and his sons in Mallani and towards Phalodi; Pali is no longer theirs. Rathore chiefs around Khed and Mahewa in the desert; several of the early rulers died in battle.",
+      "note": "Rao Dhuhad and his sons in Mallani and towards Phalodi; Pali is no longer theirs. Rathore chiefs around Khed and Mahewa in the desert; several of the early rulers died in battle. (Imperial Gazetteer vol. 14 p.183)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -169,7 +172,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rao Chunda makes Mandore his capital in 1395 and beats off a siege from Gujarat the next year. (Imperial Gazetteer vol. 14 p.183; Cambridge History vol. 3 p.522)",
+      "note": "Rao Chunda makes Mandore his capital in 1395 and beats off a siege from Gujarat the next year. The Gazetteer dates the capture to 1381. (Imperial Gazetteer vol. 14 p.183; Cambridge History vol. 3 p.522)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -219,10 +222,11 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Ranmal is killed at Chittor in 1438; his son Jodha holds out in the desert.",
+      "confidence": "medium",
+      "note": "Ranmal is killed at Chittor in 1438; his son Jodha holds out in the desert. (Imperial Gazetteer vol. 14 p.183)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

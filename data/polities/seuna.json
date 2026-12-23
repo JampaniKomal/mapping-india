@@ -75,10 +75,11 @@
       },
       "begin_change": "founding",
       "end_change": "succession",
-      "confidence": "low",
-      "note": "Dridhaprahara is the first known ruler. His son Seunachandra founded Seunapura, perhaps present-day Sinnar.",
+      "confidence": "medium",
+      "note": "Dridhaprahara is the first known ruler. His son Seunachandra founded Seunapura, perhaps present-day Sinnar. (Bombay Gazetteer vol. 1.2 p.231)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",
@@ -90,10 +91,11 @@
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "A larger vassal state in Khandesh and the upper Godavari valley. Its exact limits before 1000 are not recorded. The Nasik and Devagiri country, ruled first from Seunapura (possibly Sinnar).",
+      "confidence": "medium",
+      "note": "A larger vassal state in Khandesh and the upper Godavari valley. Its exact limits before 1000 are not recorded. The Nasik and Devagiri country, ruled first from Seunapura (possibly Sinnar). (Bombay Gazetteer vol. 1.2 p.231)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",
@@ -105,10 +107,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "independence",
-      "confidence": "low",
-      "note": "The Seunas grow while the Chalukya empire breaks up.",
+      "confidence": "medium",
+      "note": "The Seunas grow while the Chalukya empire breaks up. (Bombay Gazetteer vol. 1.2 p.235)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",
@@ -162,18 +165,33 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -belgaum -mudhol -jamkhandi ratnagiri rajapur gulbarga-region raichur-doab"
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -belgaum -savanur -mudhol -jamkhandi ratnagiri rajapur gulbarga-region raichur-doab"
     },
     {
       "from": 1238,
-      "to": 1265,
+      "to": 1253,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
       "confidence": "medium",
       "note": "Singhana's general Bichana takes the Ratta country and overcomes the Kadambas of Goa. (Imperial Gazetteer vol. 2 p.341)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -savanur ratnagiri rajapur savantvadi gulbarga-region raichur-doab"
+    },
+    {
+      "from": 1253,
+      "to": 1265,
+      "date_precision": "circa",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Hangal country comes directly under the Seunas; a record there counts the years of King Mahadeva in 1269. (Bombay Gazetteer vol. 1.2 p.527)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1896",
         "igi1909",
         "wikipedia"
       ],

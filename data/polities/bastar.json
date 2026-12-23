@@ -58,9 +58,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Annamdev is said to have come here after the fall of Warangal. The Jeypore plateau, which had rulers of its own at Nandapur, is drawn with it.",
+      "note": "Annamdev is said to have come here after the fall of Warangal. The Jeypore plateau, which had rulers of its own at Nandapur, is drawn with it. (Hira Lal 1916 p.215)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hiralal1916",
         "wikipedia"
       ],
       "status": "draft",

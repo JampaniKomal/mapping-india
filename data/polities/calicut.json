@@ -28,9 +28,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Chiefs of Eranad take Calicut after the Chera kingdom breaks up. Dates for their growth rest on later tradition.",
+      "note": "Chiefs of Eranad take Calicut after the Chera kingdom breaks up. Dates for their growth rest on later tradition. (Logan 1887 p.265)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "logan1887",
         "wikipedia"
       ],
       "status": "draft",

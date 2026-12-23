@@ -44,9 +44,10 @@
       "end_change": "succession",
       "name": "Kashmir (local kings)",
       "confidence": "low",
-      "note": "Local kings after the Huns, known only from Kalhana's much later chronicle.",
+      "note": "Local kings after the Huns, known only from Kalhana's much later chronicle. (Ray vol. 1 p.112)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -231,10 +232,11 @@
       "begin_change": "succession",
       "end_change": "collapse",
       "name": "Kashmir (later kings)",
-      "confidence": "low",
-      "note": "Kings after the Loharas, known only from short later chronicles.",
+      "confidence": "medium",
+      "note": "Kings after the Loharas, known only from short later chronicles. (Ray vol. 1 p.174)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

@@ -34,9 +34,10 @@
       "begin_change": "founding",
       "end_change": "succession",
       "confidence": "low",
-      "note": "Chilarai of the Koch kingdom took the Barak valley from Tripura in 1562, and his line stayed on. The state joined the Kachari kingdom by marriage in 1745.",
+      "note": "Chilarai of the Koch kingdom took the Barak valley from Tripura in 1562, and his line stayed on. The state joined the Kachari kingdom by marriage in 1745. (Gait 1906 p.246)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

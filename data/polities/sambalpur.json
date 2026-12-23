@@ -51,9 +51,10 @@
       "name": "Chauhans of Patna",
       "short_name": "Patnagarh",
       "confidence": "low",
-      "note": "Ramai Deo is said to have brought the hill chiefs of western Orissa together about 1360. His heirs, the Chauhan rajas of Patna, led a league of hill forts. Kalahandi, which had a line of its own, is drawn with it.",
+      "note": "Ramai Deo is said to have brought the hill chiefs of western Orissa together about 1360. His heirs, the Chauhan rajas of Patna, led a league of hill forts. Kalahandi, which had a line of its own, is drawn with it. Cobden-Ramsay dates the family to about 1400. (Cobden-Ramsay 1910 p.282)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "cobdenramsay1910",
         "wikipedia"
       ],
       "status": "draft",

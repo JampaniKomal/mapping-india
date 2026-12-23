@@ -57,9 +57,10 @@
       },
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Ahom chronicles find the Kacharis south of the Brahmaputra in the 13th century; written records of their own are few. The ruins at Dimapur show a large town. They held the Dhansiri valley and the land up to the Kolong river.",
+      "note": "Ahom chronicles find the Kacharis south of the Brahmaputra in the 13th century; written records of their own are few. The ruins at Dimapur show a large town. They held the Dhansiri valley and the land up to the Kolong river. (Gait 1906 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "wikipedia"
       ],
       "status": "draft",

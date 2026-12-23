@@ -21,10 +21,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Sistan, Bost and Kandahar taken from the Saffarids in 911-12. Sistan was soon lost again; Turkic commanders held Bost.",
+      "confidence": "medium",
+      "note": "Sistan, Bost and Kandahar taken from the Saffarids in 911-12. Sistan was soon lost again; Turkic commanders held Bost. (Sykes 1915 vol. 2 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",

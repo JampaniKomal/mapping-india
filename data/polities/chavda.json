@@ -59,9 +59,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Vanaraja is said to have founded Anahilapataka; the chronicles give 746 or 765. Medieval king lists are the main source.",
+      "note": "Vanaraja is said to have founded Anahilapataka; the chronicles give 746 or 765. Medieval king lists are the main source. (Bombay Gazetteer vol. 1.1 p.152)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

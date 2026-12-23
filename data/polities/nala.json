@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Bastar and Nabarangpur country; the site of Pushkari is debated. Defeated by the Chalukya king Kirtivarman I.",
+      "note": "The Bastar and Nabarangpur country; the site of Pushkari is debated. Defeated by the Chalukya king Kirtivarman I. (Bombay Gazetteer vol. 1.2 p.282)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

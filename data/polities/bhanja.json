@@ -34,9 +34,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Khinjali, the hill country of Baudh and Phulbani, until the Somavamshis take it.",
+      "note": "Khinjali, the hill country of Baudh and Phulbani, until the Somavamshis take it. (Banerji 1930 p.165, 6)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",

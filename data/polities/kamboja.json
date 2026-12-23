@@ -15,9 +15,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Rajyapala and his sons issue plates from Priyangu, a place not yet identified.",
+      "note": "Rajyapala and his sons issue plates from Priyangu, a place not yet identified. (Ray vol. 1 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -46,9 +47,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "North Bengal lost to Mahipala I. Dharmapala of Dandabhukti, defeated by Rajendra Chola's army about 1023, was probably of this family.",
+      "note": "North Bengal lost to Mahipala I. Dharmapala of Dandabhukti, defeated by Rajendra Chola's army about 1023, was probably of this family. (Ray vol. 1 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

@@ -52,9 +52,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Founded about 1340. It survived in the hills through every later period; after Champaner's fall it is drawn as part of Gujarat.",
+      "note": "Founded about 1340. It survived in the hills through every later period; after Champaner's fall it is drawn as part of Gujarat. The Gazetteer dates the Gohel line from about 1470. (Imperial Gazetteer vol. 21 p.80)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

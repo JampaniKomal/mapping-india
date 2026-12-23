@@ -25,9 +25,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "An old chiefly line of the Ezhimala hill, close to the Cheras.",
+      "note": "An old chiefly line of the Ezhimala hill, close to the Cheras. Logan has only the tradition of a Perumal of Mount Deli. (Logan 1887 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "logan1887",
         "wikipedia"
       ],
       "status": "draft",
@@ -40,9 +41,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "low",
-      "note": "King Vikrama Rama is named in an inscription of 929. The hold on the Kasaragod coast is assumed. Kings of Kolla-desam, under Chera and at times Chola overlordship.",
+      "note": "King Vikrama Rama is named in an inscription of 929. The hold on the Kasaragod coast is assumed. Kings of Kolla-desam, under Chera and at times Chola overlordship. (Logan 1887 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "logan1887",
         "wikipedia"
       ],
       "status": "draft",

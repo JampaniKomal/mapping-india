@@ -21,9 +21,10 @@
       "date_precision": "circa",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Strato II and Strato III, the last known Indo-Greek kings, in the eastern Punjab until about 10 CE.",
+      "note": "Strato II and Strato III, the last known Indo-Greek kings, in the eastern Punjab until about 10 CE. (Cambridge History vol. 1 p.575)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",

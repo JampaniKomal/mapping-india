@@ -39,10 +39,11 @@
       "date_precision": "circa",
       "begin_change": "founding",
       "end_change": "collapse",
-      "confidence": "low",
-      "note": "Known from their own inscriptions of the 10th century. They disappear with the Rashtrakutas.",
+      "confidence": "medium",
+      "note": "Known from their own inscriptions of the 10th century. They disappear with the Rashtrakutas. (Bombay Gazetteer vol. 1.2 p.212)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

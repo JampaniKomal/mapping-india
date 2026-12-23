@@ -47,9 +47,9 @@
   </p>
   <h3>Sources and corrections</h3>
   <p>
-    Every border lists the sources it was drawn from. This is a first version: about one in six borders rests on English
-    Wikipedia alone and is drawn paler, as low confidence; the others also rest on older reference works, such as the
-    Imperial Gazetteer of India (1907-1909). A border stays marked "draft" until a person has checked it against its sources, and so far all of them are drafts. The
+    Every border lists the sources it was drawn from. This is a first version. Nearly all borders cite older books that
+    are free to read, such as the Imperial Gazetteer of India (1907-1909), and most notes name the page. Paler land is
+    less certain. A border stays marked "draft" until a person has checked it against its sources, and so far all of them are drafts. The
     weakest parts are listed
     <a href="https://github.com/{REPO}/blob/main/docs/WEAK_SPOTS.md" target="_blank" rel="noopener">on GitHub</a>.
   </p>

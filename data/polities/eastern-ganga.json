@@ -34,9 +34,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Ganga era begins c. 498; small kingdom of central Kalinga.",
+      "note": "The Ganga era begins c. 498; small kingdom of central Kalinga. Banerji starts the Ganga era later. (Banerji 1930 p.228, 229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",
@@ -129,10 +130,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Anangabhima III takes the upper Mahanadi from the Kalachuris of Ratnapura.",
+      "confidence": "medium",
+      "note": "Anangabhima III takes the upper Mahanadi from the Kalachuris of Ratnapura. (Ray vol. 1 p.478)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

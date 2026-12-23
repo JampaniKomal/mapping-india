@@ -56,10 +56,11 @@
       },
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Gonka I, known from 1076, and his successors at Chandavolu.",
+      "confidence": "medium",
+      "note": "Gonka I, known from 1076, and his successors at Chandavolu. (Sewell 1932 p.86, 90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",
@@ -87,10 +88,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Prithvishvara, the last chief, ruled from Pithapuram. Ganapati of Warangal then takes the delta.",
+      "confidence": "medium",
+      "note": "Prithvishvara, the last chief, ruled from Pithapuram. Ganapati of Warangal then takes the delta. (Duff 1899 p.309)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "duff1899",
         "wikipedia"
       ],
       "status": "draft",

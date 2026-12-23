@@ -36,10 +36,11 @@
       },
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Kongoda, the coast around the Chilika lake. They fade from the records early in the 8th century and the Bhauma-Karas follow.",
+      "confidence": "medium",
+      "note": "Kongoda, the coast around the Chilika lake. They fade from the records early in the 8th century and the Bhauma-Karas follow. (Banerji 1930 p.119, 122)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "banerji1930",
         "wikipedia"
       ],
       "status": "draft",

@@ -30,9 +30,10 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "The family may go back to the 7th century. Only the Gorakhpur country, where no other state is known, is drawn. The last known king, Sodhadeva, was ruling in 1079.",
+      "note": "The family may go back to the 7th century. Only the Gorakhpur country, where no other state is known, is drawn. The last known king, Sodhadeva, was ruling in 1079. (Ray vol. 2 p.741)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

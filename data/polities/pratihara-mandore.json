@@ -34,9 +34,10 @@
       "begin_change": "succession",
       "end_change": "annexation",
       "confidence": "low",
-      "note": "Known from inscriptions of 837 and 861. Mandore was their first seat and Merta their later one.",
+      "note": "Known from inscriptions of 837 and 861. Mandore was their first seat and Merta their later one. (Ray vol. 2 p.838)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

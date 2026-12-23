@@ -21,10 +21,11 @@
       "date_precision": "exact",
       "begin_change": "succession",
       "end_change": "unknown",
-      "confidence": "low",
-      "note": "Soon independent of Kondavidu in practice.",
+      "confidence": "medium",
+      "note": "Soon independent of Kondavidu in practice. (Somasekhara Sarma p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",
@@ -39,10 +40,11 @@
       },
       "begin_change": "unknown",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "After Kondavidu falls this branch holds the delta with help from Vijayanagara, until Kapilendra of Orissa takes it.",
+      "confidence": "medium",
+      "note": "After Kondavidu falls this branch holds the delta with help from Vijayanagara, until Kapilendra of Orissa takes it. (Somasekhara Sarma p.193)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",

@@ -20,10 +20,11 @@
       "to": 60,
       "date_precision": "circa",
       "end_change": "annexation",
-      "confidence": "low",
-      "note": "Rajuvula and Sodasa at Mathura. The satraps may have ended about 30 CE as Kushan vassals.",
+      "confidence": "medium",
+      "note": "Rajuvula and Sodasa at Mathura. The satraps may have ended about 30 CE as Kushan vassals. (Cambridge History vol. 1 p.526)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",

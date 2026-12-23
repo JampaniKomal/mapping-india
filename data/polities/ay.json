@@ -36,9 +36,10 @@
       },
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Ptolemy (2nd century) places the \"Aioi\" from the Pamba river to Cape Comorin; usually subject to the Pandyas. A buffer between the Pandyas and the Cheras. Their own copper plates begin in the later 9th century.",
+      "note": "Ptolemy (2nd century) places the \"Aioi\" from the Pamba river to Cape Comorin; usually subject to the Pandyas. A buffer between the Pandyas and the Cheras. Their own copper plates begin in the later 9th century. (Nagam Aiya 1906 p.241)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "aiya1906",
         "wikipedia"
       ],
       "status": "draft",
@@ -50,10 +51,11 @@
       "date_precision": "century",
       "begin_change": "unknown",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The last Ay king known from records ruled about 911-920. Quilon and Alleppey may by then have been under Venad, a district of the Cheras. The last Ay kings, before the Cholas take Vizhinjam and the far south.",
+      "confidence": "medium",
+      "note": "The last Ay king known from records ruled about 911-920. Quilon and Alleppey may by then have been under Venad, a district of the Cheras. The last Ay kings, before the Cholas take Vizhinjam and the far south. (Sewell 1932 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

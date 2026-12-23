@@ -24,10 +24,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Jatavarman and his successors, known from a few copper plates. The last, Bhojavarman, ruled in the early 12th century.",
+      "confidence": "medium",
+      "note": "Jatavarman and his successors, known from a few copper plates. The last, Bhojavarman, ruled in the early 12th century. (Ray vol. 1 p.332)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

@@ -87,9 +87,11 @@
       "end_change": "conquest",
       "name": "Perumpadappu (Cochin)",
       "confidence": "low",
-      "note": "The Perumpadappu chiefs, one of several small powers after the Chera kingdom breaks up. Little is known of them before about 1500.",
+      "note": "The Perumpadappu chiefs, one of several small powers after the Chera kingdom breaks up. Little is known of them before about 1500. (Logan 1887 p.242; Imperial Gazetteer vol. 10 p.342)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "logan1887",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -106,9 +108,10 @@
       "end_change": "succession",
       "name": "Perumpadappu (Cochin)",
       "confidence": "low",
-      "note": "Ponnani goes to the Zamorins of Calicut. The family that later ruled from Cochin, with its seat at Mahodayapuram near the old port of Kodungallur.",
+      "note": "Ponnani goes to the Zamorins of Calicut. The family that later ruled from Cochin, with its seat at Mahodayapuram near the old port of Kodungallur. (Logan 1887 p.242)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "logan1887",
         "wikipedia"
       ],
       "status": "draft",

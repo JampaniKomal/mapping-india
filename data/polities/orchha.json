@@ -88,9 +88,10 @@
       "end_change": "conquest",
       "name": "Bundelas of Garh Kundar",
       "confidence": "low",
-      "note": "Bundela chiefs at the fort of Kundar since the late 13th century by their own tradition; drawn from Delhi's collapse.",
+      "note": "Bundela chiefs at the fort of Kundar since the late 13th century by their own tradition; drawn from Delhi's collapse. (Imperial Gazetteer vol. 19 p.242)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -134,10 +135,11 @@
       "date_precision": "decade",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The branch at Chanderi goes its own way.",
+      "confidence": "medium",
+      "note": "The branch at Chanderi goes its own way. (Imperial Gazetteer vol. 19 p.244)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

@@ -15,9 +15,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Gopachandra and his successors, known from copper plates and gold coins in the Bengal delta.",
+      "note": "Gopachandra and his successors, known from copper plates and gold coins in the Bengal delta. (Bhattasali 1929 p.2)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bhattasali1929",
         "wikipedia"
       ],
       "status": "draft",
@@ -30,9 +31,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "West Bengal lost to Shashanka's Gauda.",
+      "note": "West Bengal lost to Shashanka's Gauda. (Bhattasali 1929 p.2)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bhattasali1929",
         "wikipedia"
       ],
       "status": "draft",

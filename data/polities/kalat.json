@@ -56,10 +56,11 @@
       },
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Mir Ahmad Khan became the first khan in 1666. Only the hills around Kalat and Khuzdar are drawn at first.",
+      "confidence": "medium",
+      "note": "Mir Ahmad Khan became the first khan in 1666. Only the hills around Kalat and Khuzdar are drawn at first. (Imperial Gazetteer vol. 6 p.277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

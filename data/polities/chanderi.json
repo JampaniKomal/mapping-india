@@ -32,10 +32,11 @@
       "date_precision": "decade",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "A branch of Orchha that had held Chanderi for the Mughals. Sindhia's general takes the fort in 1811.",
+      "confidence": "medium",
+      "note": "A branch of Orchha that had held Chanderi for the Mughals. Sindhia's general takes the fort in 1811. (Imperial Gazetteer vol. 10 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

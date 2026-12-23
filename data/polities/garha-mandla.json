@@ -69,9 +69,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Older by tradition; Kharji (1440-60) is the first ruler with rough dates.",
+      "note": "Older by tradition; Kharji (1440-60) is the first ruler with rough dates. (Imperial Gazetteer vol. 17 p.160)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

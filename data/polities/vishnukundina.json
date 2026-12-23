@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Early kings in southern Telangana.",
+      "note": "Early kings in southern Telangana. (Jouveau-Dubreuil 1920 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",
@@ -36,10 +37,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Telangana and the Krishna-Godavari region after the Salankayanas. Later capitals at Amaravati and Denduluru are not shown (their years are unverified).",
+      "confidence": "medium",
+      "note": "Telangana and the Krishna-Godavari region after the Salankayanas. Later capitals at Amaravati and Denduluru are not shown (their years are unverified). (Jouveau-Dubreuil 1920 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",
@@ -52,9 +54,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "After losing Vengi to the Chalukyas (616), an inland remnant; Madhava Varma IV died fighting them in 621, and Vishnukundina rule ended by 624.",
+      "note": "After losing Vengi to the Chalukyas (616), an inland remnant; Madhava Varma IV died fighting them in 621, and Vishnukundina rule ended by 624. (Jouveau-Dubreuil 1920 p.92)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",

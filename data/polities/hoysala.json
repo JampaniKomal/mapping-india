@@ -58,10 +58,11 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "name": "Hoysala chiefs",
-      "confidence": "low",
-      "note": "Hill chiefs; a Chola inscription of 1006 already records a fight with them.",
+      "confidence": "medium",
+      "note": "Hill chiefs; a Chola inscription of 1006 already records a fight with them. (Rice 1909 p.86)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -207,10 +208,11 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The northern edge goes to Kampili.",
+      "confidence": "medium",
+      "note": "The northern edge goes to Kampili. (Sewell 1932 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

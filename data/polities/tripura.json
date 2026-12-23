@@ -69,9 +69,10 @@
       },
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The start is a guess: the royal chronicle lists many early kings who cannot be dated, and the first firm records are of the 15th century. The capital was Rangamati (Udaipur).",
+      "note": "The start is a guess: the royal chronicle lists many early kings who cannot be dated, and the first firm records are of the 15th century. The capital was Rangamati (Udaipur). (Imperial Gazetteer vol. 13 p.118)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

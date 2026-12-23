@@ -196,11 +196,26 @@ test("web: labels place largest first, step off capital dots, and hide when they
 test("web: a big state's label takes its first spot that is on screen and not under a panel", () => {
   const screen = [0, 0, 800, 600], title = [0, 0, 300, 100];
   const spots = (...at) => place([{ spots: at.map(([x, y]) => ({ x, y })), w: 60, h: 14, areaPx: 1e6 }], [], screen, [title])[0];
-  assert.deepEqual(spots([400, 300], [500, 300]), { spot: 0, dy: 0 }, "the first is fine");
-  assert.deepEqual(spots([280, 50], [500, 300]), { spot: 1, dy: 0 }, "the first is under the title");
-  assert.deepEqual(spots([-200, 300], [790, 300], [500, 300]), { spot: 2, dy: 0 }, "the first is off screen, the second cut by its edge");
-  assert.deepEqual(spots([-200, 300], [-500, 300]), { spot: 0, dy: 0 }, "none on screen: the first, for when the map is dragged");
+  assert.deepEqual(spots([400, 300], [500, 300]), { spot: 0, dx: 0, dy: 0 }, "the first is fine");
+  assert.deepEqual(spots([280, 50], [500, 300]), { spot: 1, dx: 0, dy: 0 }, "the first is under the title");
+  assert.deepEqual(spots([-200, 300], [790, 300], [500, 300]), { spot: 2, dx: 0, dy: 0 }, "the first is off screen, the second cut by its edge");
+  assert.deepEqual(spots([-200, 300], [-500, 300]), { spot: 0, dx: 0, dy: 0 }, "none on screen: the first, for when the map is dragged");
   assert.equal(spots([280, 50]), null, "half a name under a panel is worse than none");
+});
+
+test("web: a big state's label moves a little when none of its spots is free", () => {
+  const screen = [0, 0, 800, 600], title = [0, 0, 300, 100];
+  const one = (at, dots = [], areaPx = 1e6) => place([{ spots: at.map(([x, y]) => ({ x, y })), w: 60, h: 14, areaPx }], dots, screen, [title])[0];
+  // its land lies behind the title and shows only below it: the name hangs just under the title
+  const under = one([[200, 40], [200, 85]]);
+  assert.deepEqual([under.spot, under.dx], [1, 0]);
+  assert.ok(85 + under.dy - 8 >= 100 && under.dy <= 28, `moved ${under.dy}`);
+  // cut by the edge of the screen: it moves in from the edge, no further than it must
+  const edge = one([[775, 300]]);
+  assert.ok(edge.dx <= -7 && edge.dx >= -8 && edge.dy === 0, `moved ${edge.dx}, ${edge.dy}`);
+  // a small state's name does not wander, and a big one's not far
+  assert.equal(one([[200, 85]], [], 3000), null);
+  assert.equal(one([[200, 40]]), null);
 });
 
 // --- timeline (3.2) ---------------------------------------------------------------------------------

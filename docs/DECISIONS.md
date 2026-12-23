@@ -6,6 +6,36 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 23 Dec 2026: old books behind the borders that had only Wikipedia (Claude's calls, delegated)
+
+Komal: "Start todyas run", with usage to spare. Claude proposed this work; Komal agreed to the downloads ("Yes, download them"). Now **462 states, 1,831 borders and 208 events on 860 pieces of land.**
+
+### What was done
+
+- **295 borders had rested on Wikipedia alone; 7 still do.** The others now cite an old history book, with the page in the note.
+- **About 50 more books** were fetched from archive.org as plain text, and only for looking things up. They stay on Komal's laptop and never go to GitHub. 29 of them are new in `data/sources.json`.
+- **Every page number was checked by a program:** 324 references, each with a few words that must stand on the page named, or one page either side. Six failed at first and were looked up again.
+- **132 borders went from `low` to `medium`,** because the book shows inscriptions, coins or chronicles behind them. Borders known only from family tradition or late poems stayed `low`, even with a book.
+- **The 7 left:** the kings of Parata, the Kongu Cheras (two borders), the first Kalachuris of Tripuri (two), the Devas of Samatata and the last Khasa kings. None of the books knows them.
+
+### Where a book changed the map
+
+- **Hangal stays with the Kadambas until 1253.** The map had it lost in 1216, but Mallikarjuna's inscriptions of 1231, 1241 and 1252 name him as ruler of Banavasi and Hangal (Fleet, in the Bombay Gazetteer). The Seunas are their overlords from 1216, not 1232.
+- **Baglan pays the Delhi governors of Devagiri from 1313 to 1347** (Imperial Gazetteer).
+
+### Where a book disagrees and the map stays
+
+The note names the other view. Newer research, which the map follows here, has more inscriptions and coins to go by than these books had.
+
+- **Later dates in the books:** the Kidarites (about 430, map 385), Guge and Ladakh (about 975-1000, map 912 and 930), the Sammas in Kutch (about 1320, map 1150), Rajpipla (about 1470, map 1340), the Chauhans of Sambalpur (about 1400, map 1360), the Pandavas of South Kosala (about 800, map 600).
+- **Earlier dates in the books:** the Rathors in Marwar (about 1212, map 1243) and at Mandore (1381, map 1395).
+
+### Names on the map
+
+- **Two big states had no name:** the Kushano-Sasanians on a desktop, whose land lies behind the title, and the East India Company in 1849-1852 on a phone. Now, when none of a big state's places for its name is free, the name moves a little until it fits. All 731 maps were checked on a desktop and a phone: no big state is without a name and no names overlap.
+
+---
+
 ## 22 Dec 2026, evening: the helpers' research goes into the map (Claude's calls, delegated)
 
 Komal: "Antigravity cooked", and then "do all necessary steps, dont ask me always to commit and push do it". Now **462 states, 1,830 borders and 208 events on 860 pieces of land.**

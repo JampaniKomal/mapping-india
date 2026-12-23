@@ -59,10 +59,11 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "low",
-      "note": "Bihar is added to the nawab's charge.",
+      "confidence": "medium",
+      "note": "Bihar is added to the nawab's charge. (Oxford History 1923 p.487)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia"
       ],
       "status": "draft",

@@ -30,10 +30,11 @@
       },
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Prolaya Vema Reddi sets himself up at Addanki about 1325.",
+      "confidence": "medium",
+      "note": "Prolaya Vema Reddi sets himself up at Addanki about 1325. (Somasekhara Sarma p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",
@@ -45,10 +46,11 @@
       "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Spreads over the lower Krishna and inland to Srisailam.",
+      "confidence": "medium",
+      "note": "Spreads over the lower Krishna and inland to Srisailam. (Somasekhara Sarma p.85)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",
@@ -60,10 +62,11 @@
       "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The capital is moved to the fort of Kondavidu, in what year is not known, and rule reaches the Godavari.",
+      "confidence": "medium",
+      "note": "The capital is moved to the fort of Kondavidu, in what year is not known, and rule reaches the Godavari. (Somasekhara Sarma p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",
@@ -78,10 +81,11 @@
       },
       "begin_change": "conquest",
       "end_change": "succession",
-      "confidence": "low",
-      "note": "The south and west are lost to Vijayanagara.",
+      "confidence": "medium",
+      "note": "The south and west are lost to Vijayanagara. (Somasekhara Sarma p.128)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarma1948",
         "wikipedia"
       ],
       "status": "draft",

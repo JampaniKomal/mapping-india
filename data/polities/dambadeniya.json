@@ -39,10 +39,11 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Sinhala princes hold out in the south-west against Magha. Vijayabahu III makes the rock of Dambadeniya his seat about 1220.",
+      "confidence": "medium",
+      "note": "Sinhala princes hold out in the south-west against Magha. Vijayabahu III makes the rock of Dambadeniya his seat about 1220. (Codrington 1926 p.76)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "wikipedia"
       ],
       "status": "draft",

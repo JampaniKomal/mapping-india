@@ -34,9 +34,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Ghazni and Gardez. Alp-Tegin took Ghazni in 962; the Lawiks came back for a short time about 965.",
+      "note": "Ghazni and Gardez. Alp-Tegin took Ghazni in 962; the Lawiks came back for a short time about 965. (Ray vol. 1 p.79)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Krishnaraja, on Vakataka and Traikutaka ground. The site of Mahishmati is debated; Maheshwar is one candidate.",
+      "note": "Krishnaraja, on Vakataka and Traikutaka ground. The site of Mahishmati is debated; Maheshwar is one candidate. (Jouveau-Dubreuil 1920 p.82)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",
@@ -36,10 +37,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "succession",
-      "confidence": "low",
-      "note": "Shankaragana holds Ujjain by 597.",
+      "confidence": "medium",
+      "note": "Shankaragana holds Ujjain by 597. (Jouveau-Dubreuil 1920 p.82)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",
@@ -51,10 +53,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Buddharaja issues a grant from Vidisha in 608.",
+      "confidence": "medium",
+      "note": "Buddharaja issues a grant from Vidisha in 608. (Jouveau-Dubreuil 1920 p.82)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",
@@ -67,9 +70,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Pressed by the Chalukyas and Maitrakas; gone before 630.",
+      "note": "Pressed by the Chalukyas and Maitrakas; gone before 630. (Bombay Gazetteer vol. 1.2 p.295)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ],
       "status": "draft",

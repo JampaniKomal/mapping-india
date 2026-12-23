@@ -15,9 +15,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Mongol troops known as Qara'unas or Neguderis control the land from Kandahar to the Indus after the Mongol Empire divides.",
+      "note": "Mongol troops known as Qara'unas or Neguderis control the land from Kandahar to the Indus after the Mongol Empire divides. (Tarikh-i-Rashidi 1895, introduction p.80)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "elias1895",
         "wikipedia"
       ],
       "status": "draft",
@@ -33,9 +34,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Held by the Qara'unas, Mongol troops settled around Ghazni and Kabul under princes of the Chagatai house. They moved against the Punjab in most decades and reached Delhi in 1299 and 1303.",
+      "note": "Held by the Qara'unas, Mongol troops settled around Ghazni and Kabul under princes of the Chagatai house. They moved against the Punjab in most decades and reached Delhi in 1299 and 1303. (Cambridge History vol. 3 p.102)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -47,10 +49,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "independence",
-      "confidence": "low",
-      "note": "After Tarmashirin's raid of about 1327 the Indus is taken as the border with Delhi.",
+      "confidence": "medium",
+      "note": "After Tarmashirin's raid of about 1327 the Indus is taken as the border with Delhi. (Cambridge History vol. 3 p.143)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",
@@ -63,10 +66,11 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "name": "Qara'unas (western Chagatai)",
-      "confidence": "low",
-      "note": "The khanate splits. In its western half the amirs of the Qara'unas rule until Timur defeats them (1370) and reaches Kandahar (1383).",
+      "confidence": "medium",
+      "note": "The khanate splits. In its western half the amirs of the Qara'unas rule until Timur defeats them (1370) and reaches Kandahar (1383). (Sykes 1915 vol. 2 p.196)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",

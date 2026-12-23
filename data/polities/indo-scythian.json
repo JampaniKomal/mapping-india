@@ -21,9 +21,10 @@
       "date_precision": "circa",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Successors of Azes and local satraps in Gandhara and Taxila, until Gondophares takes the region about 20 CE.",
+      "note": "Successors of Azes and local satraps in Gandhara and Taxila, until Gondophares takes the region about 20 CE. (Cambridge History vol. 1 p.573)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",

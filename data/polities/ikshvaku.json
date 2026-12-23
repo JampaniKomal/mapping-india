@@ -22,9 +22,10 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "low",
-      "note": "Krishna valley and coastal Andhra.",
+      "note": "Krishna valley and coastal Andhra. (Jouveau-Dubreuil 1920 p.45)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",
@@ -37,9 +38,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The delta passes to the Salankayanas of Vengi.",
+      "note": "The delta passes to the Salankayanas of Vengi. (Jouveau-Dubreuil 1920 p.45)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "jouveau1920",
         "wikipedia"
       ],
       "status": "draft",

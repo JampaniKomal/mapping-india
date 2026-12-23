@@ -15,9 +15,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Valluvakonatiri chiefs in the hills and on the Ponnani river after the Chera kingdom breaks up. The date of their loss to Calicut is uncertain.",
+      "note": "The Valluvakonatiri chiefs in the hills and on the Ponnani river after the Chera kingdom breaks up. The date of their loss to Calicut is uncertain. (Logan 1887 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "logan1887",
         "wikipedia"
       ],
       "status": "draft",

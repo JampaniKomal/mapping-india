@@ -27,9 +27,10 @@
       "date_precision": "century",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The \"Mitra\" kings of Ahichchhatra, known from their coins; exact years unknown.",
+      "note": "The \"Mitra\" kings of Ahichchhatra, known from their coins; exact years unknown. (Cambridge History vol. 1 p.526)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rapson1922",
         "wikipedia"
       ],
       "status": "draft",
@@ -42,9 +43,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Independent again after the Kushans; the last king, Achyuta, was defeated by Samudragupta.",
+      "note": "Independent again after the Kushans; the last king, Achyuta, was defeated by Samudragupta. (Raychaudhuri 1923 p.274)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "raychaudhuri1923",
         "wikipedia"
       ],
       "status": "draft",

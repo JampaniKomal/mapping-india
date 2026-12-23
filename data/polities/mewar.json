@@ -128,10 +128,11 @@
       },
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Guhila chiefs around Nagda and Ahar. The first dated inscription of the family is of 646.",
+      "confidence": "medium",
+      "note": "Guhila chiefs around Nagda and Ahar. The first dated inscription of the family is of 646. (Ray vol. 2 p.1165)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -175,10 +176,11 @@
       "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Chittor held by the Paramaras of Malwa, later by the Chaulukyas of Gujarat.",
+      "confidence": "medium",
+      "note": "Chittor held by the Paramaras of Malwa, later by the Chaulukyas of Gujarat. (Ray vol. 2 p.1162)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -190,10 +192,11 @@
       "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "The hill country, while Chahamanas and Chaulukyas press in from both sides. Samantasimha lost the throne in the 1170s and founded Vagad.",
+      "confidence": "medium",
+      "note": "The hill country, while Chahamanas and Chaulukyas press in from both sides. Samantasimha lost the throne in the 1170s and founded Vagad. (Ray vol. 2 p.1183)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -226,9 +229,10 @@
       "end_change": "conquest",
       "name": "Mewar (Sisodia chiefs)",
       "confidence": "low",
-      "note": "Chittor is a Delhi fort. The junior branch at Sisoda keeps up the fight from the hills; how much it held is not known.",
+      "note": "Chittor is a Delhi fort. The junior branch at Sisoda keeps up the fight from the hills; how much it held is not known. (Ray vol. 2 p.1196)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

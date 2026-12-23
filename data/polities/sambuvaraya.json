@@ -29,10 +29,11 @@
       },
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "A family that had served the Cholas. Two of its chiefs, of 1322 and 1337, dated inscriptions in their own years.",
+      "confidence": "medium",
+      "note": "A family that had served the Cholas. Two of its chiefs, of 1322 and 1337, dated inscriptions in their own years. (Sewell 1932 p.187)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ],
       "status": "draft",

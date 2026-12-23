@@ -119,9 +119,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Nadir, general of the last Safavids, drives the Hotaks out of Iran.",
+      "note": "Nadir, general of the last Safavids, drives the Hotaks out of Iran. (Sykes 1915 vol. 2 p.335)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",

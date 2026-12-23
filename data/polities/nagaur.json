@@ -52,10 +52,11 @@
       },
       "begin_change": "founding",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Shams Khan sets himself up at Nagaur, until Rao Chunda takes the town.",
+      "confidence": "medium",
+      "note": "Shams Khan sets himself up at Nagaur, until Rao Chunda takes the town. (Bayley 1886 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bayley1886",
         "wikipedia"
       ],
       "status": "draft",
@@ -70,10 +71,11 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "His family returns after Chunda's death. After a defeat in 1455 the town is said to have passed to Mewar for a time. Daulat Khan was the last of the line. Maldeo of Marwar drove him out in 1534.",
+      "confidence": "medium",
+      "note": "His family returns after Chunda's death. After a defeat in 1455 the town is said to have passed to Mewar for a time. Daulat Khan was the last of the line. Maldeo of Marwar drove him out in 1534. (Bayley 1886 p.148)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bayley1886",
         "wikipedia"
       ],
       "status": "draft",

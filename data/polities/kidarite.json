@@ -44,9 +44,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Crossing into Gandhara while the Alchon Huns hold Kabul.",
+      "note": "Crossing into Gandhara while the Alchon Huns hold Kabul. Duff dates it about 430. (Duff 1899 p.32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "duff1899",
         "wikipedia"
       ],
       "status": "draft",
@@ -59,9 +60,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The north-western Punjab and Kashmir replace the last Kushans; Peshawar was probably taken between 390 and 410.",
+      "note": "The north-western Punjab and Kashmir replace the last Kushans; Peshawar was probably taken between 390 and 410. Duff dates it about 430. (Duff 1899 p.32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "duff1899",
         "wikipedia"
       ],
       "status": "draft",
@@ -74,9 +76,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Bactria lost to the Hephthalites; the kingdom goes on in Gandhara until the Alchon Huns take it.",
+      "note": "Bactria lost to the Hephthalites; the kingdom goes on in Gandhara until the Alchon Huns take it. (Duff 1899 p.32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "duff1899",
         "wikipedia"
       ],
       "status": "draft",

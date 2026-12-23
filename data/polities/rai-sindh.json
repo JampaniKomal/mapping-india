@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "succession",
       "confidence": "low",
-      "note": "Four provinces: Brahmanabad, Sehwan, Iskalanda and Multan. Everything known comes from the Chachnama, a 13th-century work.",
+      "note": "Four provinces: Brahmanabad, Sehwan, Iskalanda and Multan. Everything known comes from the Chachnama, a 13th-century work. (Ray vol. 1 p.3, 5)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",

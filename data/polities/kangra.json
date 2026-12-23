@@ -77,10 +77,11 @@
       "date_precision": "decade",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "low",
-      "note": "Jalandhara and Trigarta in the accounts of Chinese pilgrims and of Kalhana. Under Harsha until his death in 647. The family later called itself Katoch.",
+      "confidence": "medium",
+      "note": "Jalandhara and Trigarta in the accounts of Chinese pilgrims and of Kalhana. Under Harsha until his death in 647. The family later called itself Katoch. (Hutchison and Vogel vol. 1 p.105)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hutchison1933",
         "wikipedia"
       ],
       "status": "draft",
