@@ -216,7 +216,7 @@
         "smith1914"
       ],
       "status": "draft",
-      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor bangalore kolar tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu jaffna-region rajarata"
+      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor bangalore kolar chik-ballapur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu jaffna-region rajarata"
     },
     {
       "from": 1004,
@@ -234,7 +234,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu trivandrum nagercoil jaffna-region rajarata"
+      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor gangavadi -piriyapatna tondaimandalam nadu-naadu salem dharmapuri krishnagiri cholamandalam pandya-nadu trivandrum nagercoil jaffna-region rajarata"
     },
     {
       "from": 1017,
@@ -251,7 +251,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu trivandrum nagercoil jaffna-region rajarata maya-rata kandy-region ruhuna"
+      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor gangavadi -piriyapatna tondaimandalam nadu-naadu salem dharmapuri krishnagiri cholamandalam pandya-nadu trivandrum nagercoil jaffna-region rajarata maya-rata kandy-region ruhuna"
     },
     {
       "from": 1029,
@@ -270,7 +270,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu trivandrum nagercoil jaffna-region rajarata maya-rata kandy-region"
+      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor gangavadi -piriyapatna tondaimandalam nadu-naadu salem dharmapuri krishnagiri cholamandalam pandya-nadu trivandrum nagercoil jaffna-region rajarata maya-rata kandy-region"
     },
     {
       "from": 1070,
@@ -290,7 +290,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khammam bhadrachalam golugonda vengi palnad ongole nellore-region cumbum cuddapah siddhavatam madanapalle chandragiri chittoor coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu trivandrum nagercoil"
+      "regions": "khammam bhadrachalam golugonda vengi -amalapuram palnad ongole nellore-region cumbum cuddapah siddhavatam madanapalle chandragiri chittoor gangavadi -piriyapatna tondaimandalam nadu-naadu salem dharmapuri krishnagiri cholamandalam pandya-nadu trivandrum nagercoil"
     },
     {
       "from": 1101,
@@ -307,7 +307,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khammam bhadrachalam golugonda vengi palnad ongole nellore-region cumbum cuddapah siddhavatam madanapalle chandragiri chittoor coorg gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam trivandrum nagercoil"
+      "regions": "khammam bhadrachalam golugonda vengi -amalapuram palnad ongole nellore-region cumbum cuddapah siddhavatam madanapalle chandragiri chittoor gangavadi -piriyapatna tondaimandalam nadu-naadu salem dharmapuri krishnagiri cholamandalam trivandrum nagercoil"
     },
     {
       "from": 1117,
@@ -325,14 +325,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor tondaimandalam nadu-naadu kongu -nilgiri cholamandalam"
+      "regions": "ongole nellore-region cuddapah siddhavatam madanapalle chandragiri chittoor tondaimandalam nadu-naadu salem dharmapuri krishnagiri cholamandalam"
     },
     {
       "from": 1133,
-      "to": 1216,
+      "to": 1180,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "succession",
       "name": "Chola Empire",
       "confidence": "medium",
       "note": "Vengi is recovered, but its Telugu governors rule more and more on their own. Kulottunga III (1178-1216) still leads the south. (Imperial Gazetteer vol. 2 p.340)",
@@ -342,7 +342,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "madanapalle chandragiri chittoor tondaimandalam nadu-naadu kongu -nilgiri cholamandalam"
+      "regions": "madanapalle chandragiri chittoor tondaimandalam nadu-naadu salem dharmapuri krishnagiri cholamandalam"
+    },
+    {
+      "from": 1180,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Chola Empire",
+      "confidence": "medium",
+      "note": "The Adigaimans of Tagadur rule the Dharmapuri country as vassals. (Sewell 1932 p.128, 322)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "madanapalle chandragiri chittoor tondaimandalam nadu-naadu salem cholamandalam"
     },
     {
       "from": 1216,
@@ -359,7 +376,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "madanapalle chandragiri chittoor tondaimandalam nadu-naadu salem dharmapuri krishnagiri karur cholamandalam -pudukkottai"
+      "regions": "madanapalle chandragiri chittoor tondaimandalam nadu-naadu salem cholamandalam -pudukkottai"
     },
     {
       "from": 1231,

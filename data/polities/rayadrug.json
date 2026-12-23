@@ -1,0 +1,64 @@
+{
+  "id": "rayadrug",
+  "name": "Rayadrug",
+  "short_name": "Rayadrug",
+  "color": "#b8a12e",
+  "summary": "Chiefs of Kundurpi and the great hill fort of Rayadrug, south of Bellary.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1687,
+      "to": 1724,
+      "note": "(Imperial Gazetteer vol. 18 p.177)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "hyderabad",
+      "relation": "tributary",
+      "from": 1724,
+      "to": 1762,
+      "note": "Drawn like the rest of the Bellary country.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1762,
+      "to": 1787,
+      "note": "The chief came of his own will and served Haidar Ali in war. (Bowring 1893 p.34)",
+      "sources": [
+        "bowring1893"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rayadrug",
+      "coordinates": [76.85, 14.7],
+      "from": 1687,
+      "to": 1787
+    }
+  ],
+  "territories": [
+    {
+      "from": 1687,
+      "to": 1787,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The chief of Kundurpi was one of those who paid tribute to the Mughal province of Sira. His family took the hill of Rayadrug, built most of its walls and was strongest about 1750. Haidar Ali was their friend; Tipu took the fort by a trick and locked up the chief. (Imperial Gazetteer vol. 21 p.275; vol. 18 p.177)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "bowring1893"
+      ],
+      "status": "draft",
+      "regions": "rayadrug"
+    }
+  ]
+}

@@ -63,19 +63,32 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh sambalpur patna-state sonpur kalahandi khariar"
+      "regions": "chhattisgarh -kawardha -surguja -jashpur -korea -chang-bhakar -dharamjaigarh sambalpur patna-state sonpur kalahandi khariar"
     },
     {
       "from": 1220,
+      "to": 1350,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The lands on the Mahanadi in the east are lost to Anangabhima III of Odisha. Few records survive after about 1220. (Imperial Gazetteer vol. 8 on Bilaspur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chhattisgarh -kawardha"
+    },
+    {
+      "from": 1350,
       "to": 1400,
-      "date_precision": {
-        "from": "circa",
-        "to": "century"
-      },
+      "date_precision": "century",
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "low",
-      "note": "The lands on the Mahanadi in the east are lost to Anangabhima III of Odisha. Few records survive after about 1220. (Imperial Gazetteer vol. 8 on Bilaspur)",
+      "note": "The Nagas of Kawardha are not named after 1349. (Hira Lal 1916 p.163-164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

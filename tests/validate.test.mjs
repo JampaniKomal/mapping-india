@@ -58,6 +58,7 @@ test("a capital outside its own state's land gives a warning", () => {
   assert.match(warns(cap([80.5, 22.5])), /capital 0 \(C\): test does not hold s1 in 100/);
   assert.match(warns(cap([80.5, 24.5], 100, 220)), /test does not hold n1 in 200/);
   assert.match(warns(cap([95, 24.5])), /not on any district/);
+  assert.equal(warns(cap([80.5, 23.95])), "", "a few km over the border is fine");
   // held by two borders in a row, with no year missing
   const p = polity({ capitals: cap([80.5, 24.5], 100, 300) });
   p.data.territories.push({ ...p.data.territories[0], from: 200, to: 300, regions: "north" });
@@ -114,12 +115,14 @@ test("short_name is required and short", () => {
   assert.match(run([polity({}, { short_name: "A Very Long State Name Here" })]).warnings.join(), /territory 0 .*"short_name" is 27 characters/);
 });
 
-test("wikidata must be a Q id; missing is only a warning", () => {
+test("wikidata must be a Q id; missing beside a Wikipedia article is only a warning", () => {
   assert.match(run([polity({ wikidata: "11774" })]).errors.join(), /"wikidata" must look like/);
   assert.match(run([polity({ wikidata: "Q0" })]).errors.join(), /"wikidata" must look like/);
-  const { errors, warnings } = run([polity({ wikidata: undefined })]);
+  const { errors, warnings } = run([polity({ wikidata: undefined, wikipedia: "https://en.wikipedia.org/wiki/Test" })]);
   assert.deepEqual(errors, []);
   assert.match(warnings.join(), /no "wikidata" id/);
+  // a small state without an article of its own needs neither
+  assert.doesNotMatch(run([polity({ wikidata: undefined })]).warnings.join(), /no "wikidata" id/);
 });
 
 test("summary over 160 characters gives a warning", () => {

@@ -6,6 +6,44 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 23 Dec 2026, later: small ruling families get their own land (Claude's calls, delegated)
+
+The same run went on: the books fetched in the morning also describe many small families that the map had kept inside a larger state. Now **501 states, 1,954 borders and 208 events on 880 pieces of land.**
+
+### What was added
+
+- **39 states and 20 new pieces of land.** Before this, the map showed the great kingdoms of the south and the hills as if nobody stood between the king and the village.
+- **Kannada country, 850-1300:** the Santaras (until 1606), Changalvas (until 1644), Kongalvas, Pandyas of Uchchangi, Sindas of Yelburga and of Belagutti, Guttas, and the Cholas of Nidugal.
+- **Kannada country, 1450-1800:** Ummattur, Channapatna, the Kempe Gowdas of Yelahanka (who founded Bangalore), Sugatur, Chik-Ballapur, the Nayakas of Belur and of Tarikere, the Harati chiefs, Harpanahalli and Rayadrug.
+- **Andhra and Tamil country:** the Haihayas of Kona, the Kota chiefs of Amaravati, the Kayasthas, the Kongu Cholas and the Adigaimans.
+- **Rajasthan, the Ganga plain and central India:** the Guhilas of Chatsu, the Rashtrakutas of Hastikundi and of Badaun, the Paramaras of Vagada, Jalor and Kiradu, and the Nagas of Kawardha. Kanker now begins in 1130 instead of 1818.
+- **Punjab and Kashmir hills:** Lohara, Punch, Rajauri, Bhimber, Basohli, Jasrota, Nurpur, Guler and Jaswan.
+
+### Which families are drawn
+
+- **Drawn** if a book gives the town, the years and the overlord, and the land around the town can be told apart from its neighbours. A vassal holds its own land and shows its overlord's colour as a strip.
+- **Not drawn** if only a name or one inscription is known. These stay inside the larger state and are named in [WEAK_SPOTS.md](WEAK_SPOTS.md), so nobody thinks they were forgotten.
+- **Their land is one or a few pieces around the old capital.** The books give the town, not the limits, and the notes and WEAK_SPOTS say so.
+- **Confidence:** `medium` where inscriptions or chronicles show the core, `low` where only a family roll or a tradition does.
+
+### What changed for the large states
+
+- **Mysore** gets Ummattur in 1613, Channapatna in 1630 (it was 1646), Piriyapatna in 1644, Magadi in 1728, Chik-Ballapur in 1762 and Nidugal in 1784.
+- **Jalor** belongs to a Paramara family from 985 to 1181, not to the Chahamanas of Nadol.
+- **Basavapatna,** east of Shimoga, goes to Bijapur in 1638 and to the Mughals in 1686.
+- **Kashmir** is the valley alone for much of the time. Rajauri and Lohara pay it now and then.
+- **The north between the Sutlej and Benares, 650-725, stays empty.** The books were searched again and name no state there.
+
+### Checks and tools
+
+- **265 page references in the new notes** were tested by a program: the names and years in the note should stand on the page. Where they did not, the page was read.
+- **No article, no warning.** 27 of the new families have no Wikipedia article of their own. The data check asks for a Wikidata id only when a state has an article.
+- **A capital may lie up to 7 km outside its state's land** without a warning, because the lines are only good to 10-20 km ([REGIONS.md](REGIONS.md)).
+- **Better sizes.** The script that draws the pieces now ends in smaller steps. 91 of the 111 princely states with a known area are within 5% of it, 101 within 12%.
+- 95 tests, the format check, the data check and the type check pass. The built site was checked at all 755 different maps, on a desktop and a phone: no errors, no names on top of each other, and no big state without a name.
+
+---
+
 ## 23 Dec 2026: old books behind the borders that had only Wikipedia (Claude's calls, delegated)
 
 Komal: "Start todyas run", with usage to spare. Claude proposed this work; Komal agreed to the downloads ("Yes, download them"). Now **462 states, 1,831 borders and 208 events on 860 pieces of land.**

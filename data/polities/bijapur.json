@@ -80,7 +80,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad raichur-doab -koppal"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -guttal -gadag south-konkan -mahad raichur-doab -koppal"
     },
     {
       "from": 1503,
@@ -99,7 +99,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad gulbarga-region -bidar raichur-doab -koppal"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -guttal -gadag south-konkan -mahad gulbarga-region -bidar raichur-doab -koppal"
     },
     {
       "from": 1510,
@@ -115,7 +115,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab -koppal"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -guttal -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab -koppal"
     },
     {
       "from": 1520,
@@ -132,7 +132,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar shorapur"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -guttal -gadag south-konkan -mahad -goa gulbarga-region -bidar shorapur"
     },
     {
       "from": 1565,
@@ -151,7 +151,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha -dharwar -savanur -guttal -gadag south-konkan -mahad -goa gulbarga-region -bidar raichur-doab"
     },
     {
       "from": 1575,
@@ -170,7 +170,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha south-konkan -mahad -goa gulbarga-region -bidar raichur-doab adoni bellary-region"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot south-maratha south-konkan -mahad -goa gulbarga-region -bidar raichur-doab adoni bellary sandur vijayanagara"
     },
     {
       "from": 1619,
@@ -189,7 +189,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander udgir satara phaltan aundh pandharpur sholapur akalkot south-maratha south-konkan -mahad -goa gulbarga-region raichur-doab adoni bellary-region"
+      "regions": "nander udgir satara phaltan aundh pandharpur sholapur akalkot south-maratha south-konkan -mahad -goa gulbarga-region raichur-doab adoni bellary sandur vijayanagara"
     },
     {
       "from": 1627,
@@ -208,7 +208,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander udgir satara phaltan aundh pandharpur sholapur akalkot south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga-region raichur-doab adoni bellary-region"
+      "regions": "nander udgir satara phaltan aundh pandharpur sholapur akalkot south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga-region raichur-doab adoni bellary sandur vijayanagara"
     },
     {
       "from": 1636,
@@ -227,23 +227,41 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab adoni bellary-region"
+      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab adoni bellary sandur vijayanagara"
     },
     {
       "from": 1638,
-      "to": 1646,
+      "to": 1640,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "founding",
       "confidence": "medium",
-      "note": "Ranadulla Khan and Shahji took Bangalore in 1638, then Sira and Kolar. Kurnool, taken by a Bijapur officer some time in the early 1600s, is shown from the same year. (for Sinhagad: Imperial Gazetteer vol. 23 p.12)",
+      "note": "Ranadulla Khan and Shahji took Bangalore in 1638, then Sira and Kolar. Kurnool, taken by a Bijapur officer some time in the early 1600s, is shown from the same year. (for Sinhagad: Imperial Gazetteer vol. 23 p.12) Basavapatna and Sante-Bennur were taken in 1637. (Rice 1909 p.162)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni bellary-region sira tumkur bangalore kolar"
+      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni bellary sandur vijayanagara nolambavadi -chitradurga honnali bangalore kolar"
+    },
+    {
+      "from": 1640,
+      "to": 1646,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Harati chiefs hold out at the fort of Nidugal. (Imperial Gazetteer vol. 19 p.84)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni bellary sandur vijayanagara sira tumkur honnali bangalore kolar"
     },
     {
       "from": 1646,
@@ -262,7 +280,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore dharmapuri krishnagiri"
+      "regions": "osmanabad desh -nasik -junnar -ahmadnagar -sangamner south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary sandur vijayanagara sira tumkur honnali bangalore kolar vellore dharmapuri krishnagiri"
     },
     {
       "from": 1647,
@@ -278,7 +296,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore dharmapuri krishnagiri"
+      "regions": "osmanabad satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary sandur vijayanagara sira tumkur honnali bangalore kolar vellore dharmapuri krishnagiri"
     },
     {
       "from": 1649,
@@ -294,7 +312,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "osmanabad satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
+      "regions": "osmanabad satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha thana kolaba south-konkan -savantvadi -goa gulbarga-region raichur-doab kurnool banganapalle adoni penukonda bellary sandur vijayanagara sira tumkur honnali bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1657,
@@ -313,7 +331,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
+      "regions": "satara phaltan aundh pandharpur sholapur akalkot karmala south-maratha dabhol ratnagiri rajapur goa-new-conquests gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary sandur vijayanagara sira tumkur honnali bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1659,
@@ -329,7 +347,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "phaltan aundh pandharpur sholapur akalkot karmala south-maratha goa-new-conquests gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
+      "regions": "phaltan aundh pandharpur sholapur akalkot karmala south-maratha goa-new-conquests gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary sandur vijayanagara sira tumkur honnali bangalore kolar vellore tiruvannamalai gingee pondicherry nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1674,
@@ -348,7 +366,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pandharpur sholapur akalkot karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
+      "regions": "pandharpur sholapur akalkot karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary sandur vijayanagara sira tumkur honnali bangalore kolar vellore tiruvannamalai gingee nadu-naadu dharmapuri krishnagiri"
     },
     {
       "from": 1677,
@@ -364,7 +382,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pandharpur sholapur akalkot karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary-region sira tumkur bangalore kolar"
+      "regions": "pandharpur sholapur akalkot karmala south-maratha -kolhapur gulbarga malkhed raichur-doab kurnool banganapalle adoni penukonda bellary sandur vijayanagara sira tumkur honnali bangalore kolar"
     }
   ]
 }

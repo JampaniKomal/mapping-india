@@ -201,7 +201,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "erode coimbatore dharapuram pudukkottai pandya-nadu"
+      "regions": "pudukkottai pandya-nadu"
     },
     {
       "from": 1258,
@@ -218,16 +218,33 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chandragiri chittoor kanchipuram madras vellore pulicat kongu -dharmapuri -krishnagiri -nilgiri uraiyur pudukkottai pandya-nadu"
+      "regions": "chandragiri chittoor kanchipuram madras vellore pulicat salem uraiyur pudukkottai pandya-nadu"
     },
     {
       "from": 1279,
-      "to": 1316,
+      "to": 1281,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
       "note": "Maravarman Kulasekhara ends Chola rule. Marco Polo visited the Pandya port of Kayal in 1288 and 1293. (Oxford History 1923 p.215) Two brothers fight for the throne after their father's death in 1310, and Malik Kafur plunders Madurai in 1311. (Imperial Gazetteer vol. 2 p.363)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chandragiri chittoor tondaimandalam nadu-naadu salem cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1281,
+      "to": 1316,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Kongu Cholas are not named after this, and the Kongu country is drawn with the kingdom. (Sewell 1932 p.362)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",

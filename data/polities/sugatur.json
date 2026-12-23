@@ -1,0 +1,37 @@
+{
+  "id": "sugatur",
+  "name": "Chiefs of Sugatur",
+  "short_name": "Sugatur",
+  "color": "#b8a12e",
+  "summary": "Chiefs of the Kolar country under the Vijayanagara kings, founders of Hoskote.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1451,
+      "to": 1638,
+      "note": "(Rice 1909 p.165-166)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1451,
+      "to": 1638,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Inscriptions of the family begin in 1451. Tamme Gauda won the title Chikka Raya and land from Hoskote to Punganur for his help in war. When Bijapur took Kolar the chief moved to Anekal. (Rice 1909 p.165-166; Imperial Gazetteer vol. 15 p.371; vol. 18 p.176)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kolar"
+    }
+  ]
+}

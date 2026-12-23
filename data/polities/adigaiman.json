@@ -1,0 +1,45 @@
+{
+  "id": "adigaiman",
+  "name": "Adigaimans of Tagadur",
+  "short_name": "Adigaimans",
+  "color": "#b8a12e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Athiyaman_(Sathiyaputhra)",
+  "wikidata": "Q16133863",
+  "summary": "Old chiefs of Tagadur, now Dharmapuri, known already to the early Tamil poems.",
+  "overlords": [
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1180,
+      "to": 1216,
+      "note": "Vassal of Kulottunga III. (Sewell 1932 p.322)",
+      "sources": [
+        "sewell1932"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Tagadur (Dharmapuri)",
+      "coordinates": [78.16, 12.13],
+      "from": 1180,
+      "to": 1231
+    }
+  ],
+  "territories": [
+    {
+      "from": 1180,
+      "to": 1231,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Rajaraja-Adigan and his son Vidukadalagiya-Perumal, who is dated to 1198-1200, call themselves lords of the three rivers, the Palar, Pennar and Kaveri. (Sewell 1932 p.128, 322)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "dharmapuri krishnagiri"
+    }
+  ]
+}

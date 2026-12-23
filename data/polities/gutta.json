@@ -1,0 +1,63 @@
+{
+  "id": "gutta",
+  "name": "Guttas of Guttal",
+  "short_name": "Guttas",
+  "color": "#d0a04b",
+  "summary": "Vassal family of the Haveri country who claimed descent from the Guptas.",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1115,
+      "to": 1163,
+      "note": "(Bombay Gazetteer vol. 1.2 p.579-580)",
+      "sources": [
+        "bombay1896"
+      ]
+    },
+    {
+      "overlord": "kalachuri-kalyani",
+      "relation": "vassal",
+      "from": 1163,
+      "to": 1184,
+      "note": "(Bombay Gazetteer vol. 1.2 p.580-581)",
+      "sources": [
+        "bombay1896"
+      ]
+    },
+    {
+      "overlord": "seuna",
+      "relation": "vassal",
+      "from": 1213,
+      "to": 1265,
+      "note": "Joyideva II served Singhana in 1238. (Bombay Gazetteer vol. 1.2 p.583-584)",
+      "sources": [
+        "bombay1896"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Guttal",
+      "coordinates": [75.63, 14.84],
+      "from": 1115,
+      "to": 1265
+    }
+  ],
+  "territories": [
+    {
+      "from": 1115,
+      "to": 1265,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Malla or Mallideva is known about 1115, Joyideva I in 1181, Vira-Vikramaditya II from 1182 to 1213 and Gutta III up to 1265. Their own land was the district around Guttal; Vira-Vikramaditya also governed the Banavasi province for a time. (Bombay Gazetteer vol. 1.2 p.578-584)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1896"
+      ],
+      "status": "draft",
+      "regions": "guttal"
+    }
+  ]
+}

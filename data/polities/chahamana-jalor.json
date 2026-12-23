@@ -57,7 +57,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jodhpur pali jalor bhinmal godwar"
+      "regions": "jodhpur pali jalor bhinmal godwar bali"
     },
     {
       "from": 1226,
@@ -73,7 +73,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor bhinmal godwar"
+      "regions": "pali jalor bhinmal godwar bali"
     },
     {
       "from": 1243,
@@ -89,7 +89,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jalor bhinmal godwar"
+      "regions": "jalor bhinmal godwar bali"
     },
     {
       "from": 1291,
@@ -108,7 +108,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor bhinmal godwar"
+      "regions": "pali jalor bhinmal godwar bali"
     }
   ]
 }

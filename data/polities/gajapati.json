@@ -184,7 +184,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kalinga rajahmundry pithapuram yanam utkala orissa-hills rayagada ghumsur midnapore tamluk"
+      "regions": "kalinga rajahmundry pithapuram amalapuram yanam utkala orissa-hills rayagada ghumsur midnapore tamluk"
     },
     {
       "from": 1541,
@@ -201,7 +201,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kalinga rajahmundry pithapuram yanam utkala orissa-hills ghumsur midnapore tamluk"
+      "regions": "kalinga rajahmundry pithapuram amalapuram yanam utkala orissa-hills ghumsur midnapore tamluk"
     },
     {
       "from": 1568,
@@ -218,7 +218,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kalinga -ganjam rajahmundry pithapuram yanam"
+      "regions": "kalinga -ganjam rajahmundry pithapuram amalapuram yanam"
     }
   ]
 }

@@ -51,7 +51,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "braj -aligarh kannauj-region rohilkhand awadh purvanchal -sonbhadra pataliputra arrah"
+      "regions": "braj -aligarh kannauj-region rohilkhand -budaun awadh purvanchal -sonbhadra pataliputra arrah"
     },
     {
       "from": 1146,
@@ -71,7 +71,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "braj -aligarh kannauj-region rohilkhand awadh purvanchal -sonbhadra arrah"
+      "regions": "braj -aligarh kannauj-region rohilkhand -budaun awadh purvanchal -sonbhadra arrah"
     },
     {
       "from": 1194,
@@ -88,7 +88,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kannauj-region rohilkhand awadh purvanchal -sonbhadra arrah"
+      "regions": "kannauj-region rohilkhand -budaun awadh purvanchal -sonbhadra arrah"
     }
   ]
 }

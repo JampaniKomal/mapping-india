@@ -1,0 +1,74 @@
+{
+  "id": "harpanahalli",
+  "name": "Harpanahalli",
+  "short_name": "Harpanahalli",
+  "color": "#f5b041",
+  "summary": "Chiefs of the western Bellary country, who paid tribute to every great power in turn.",
+  "overlords": [
+    {
+      "overlord": "bijapur",
+      "relation": "tributary",
+      "from": 1575,
+      "to": 1686,
+      "note": "Drawn as tributary for the whole time; the terms are not known. (Imperial Gazetteer vol. 13 p.58)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1687,
+      "to": 1724,
+      "note": "One of the states that paid tribute to the province of Sira. (Imperial Gazetteer vol. 18 p.177)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "hyderabad",
+      "relation": "tributary",
+      "from": 1724,
+      "to": 1762,
+      "note": "Drawn like the rest of the Bellary country.",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "tributary",
+      "from": 1762,
+      "to": 1787,
+      "note": "Made to submit and pay tribute by Haidar Ali. (Bowring 1893 p.34)",
+      "sources": [
+        "bowring1893"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Harpanahalli",
+      "coordinates": [75.98, 14.78],
+      "from": 1575,
+      "to": 1787
+    }
+  ],
+  "territories": [
+    {
+      "from": 1575,
+      "to": 1787,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "The chiefs rose to power after the defeat of Vijayanagara in 1565. By the end of the 17th century they held 460 villages. They helped Haidar Ali, but his son Tipu seized the chief and took the land. (Imperial Gazetteer vol. 13 p.58)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "bowring1893"
+      ],
+      "status": "draft",
+      "regions": "harpanahalli"
+    }
+  ]
+}

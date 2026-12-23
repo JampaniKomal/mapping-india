@@ -1,0 +1,59 @@
+{
+  "id": "channapatna",
+  "name": "Channapatna",
+  "short_name": "Channapatna",
+  "color": "#f5b041",
+  "summary": "Chiefs from the Baramahal who were given Channapatna for saving Penukonda.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1577,
+      "to": 1646,
+      "note": "(Rice 1909 p.164)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Channapatna",
+      "coordinates": [77.21, 12.65],
+      "from": 1577,
+      "to": 1630
+    }
+  ],
+  "territories": [
+    {
+      "from": 1577,
+      "to": 1630,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Jagadeva Raya beats back an attack on Penukonda in 1577 and is given land in Mysore besides his own Baramahal. He makes Channapatna his capital. (Rice 1909 p.164; Imperial Gazetteer vol. 18 p.176; vol. 10 p.174)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "channapatna dharmapuri krishnagiri"
+    },
+    {
+      "from": 1630,
+      "to": 1646,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Channapatna is lost to Mysore. The family is taken to have kept the Baramahal until Bijapur came. (Imperial Gazetteer vol. 6 p.426; vol. 10 p.174)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "rice1909"
+      ],
+      "status": "draft",
+      "regions": "dharmapuri krishnagiri"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ummattur",
+  "name": "Ummattur",
+  "short_name": "Ummattur",
+  "color": "#d0a04b",
+  "summary": "Chiefs of southern Mysore with an island fort at Sivasamudram, rivals of the early Wodeyars.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1510,
+      "to": 1610,
+      "note": "(Rice 1909 p.155)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ummattur",
+      "coordinates": [76.9, 12.07],
+      "from": 1491,
+      "to": 1613
+    }
+  ],
+  "territories": [
+    {
+      "from": 1491,
+      "to": 1510,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The chiefs take royal titles in 1491. Ganga Raja rebels openly after 1505; the country up to Bangalore is called after his fort of Sivasamudram, and he even claims Penukonda. (Rice 1909 p.155; Imperial Gazetteer vol. 24 p.119)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "talakad channapatna terakanambi"
+    },
+    {
+      "from": 1510,
+      "to": 1613,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Krishnadevaraya takes the fort of Sivasamudram in 1510 and the chiefs submit. The Raja of Mysore takes Ummattur in 1613, and the line ends. (Rice 1909 p.155; Imperial Gazetteer vol. 24 p.119)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "talakad terakanambi"
+    }
+  ]
+}

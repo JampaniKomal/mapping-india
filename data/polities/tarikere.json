@@ -1,0 +1,65 @@
+{
+  "id": "tarikere",
+  "name": "Nayakas of Basavapatna and Tarikere",
+  "short_name": "Tarikere",
+  "color": "#ac8632",
+  "summary": "Chiefs of the hills east of Shimoga, first at Basavapatna and then at Tarikere.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1605,
+      "to": 1638,
+      "note": "One chief was still called the right hand of the emperor in 1649. (Rice 1909 p.162)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Basavapatna",
+      "coordinates": [75.81, 14.2],
+      "from": 1605,
+      "to": 1638
+    },
+    {
+      "name": "Tarikere",
+      "coordinates": [75.81, 13.71],
+      "from": 1659,
+      "to": 1761
+    }
+  ],
+  "territories": [
+    {
+      "from": 1605,
+      "to": 1638,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "The family appears early in the 17th century. Its second chief builds the fort of Basavapatna and holds the land from Harihar down to Tarikere. (Rice 1909 p.162)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "honnali tarikere"
+    },
+    {
+      "from": 1638,
+      "to": 1761,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Bijapur took Basavapatna in 1637 and the chiefs moved south; they built the town and fort of Tarikere in 1659. Haidar Ali conquered them in 1761. (Rice 1909 p.162; Imperial Gazetteer vol. 23 p.251)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tarikere"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "paramara-vagada",
+  "name": "Paramaras of Vagada",
+  "short_name": "Vagada Paramaras",
+  "color": "#e9b44c",
+  "summary": "Branch of the Paramaras of Malwa in the Banswara and Dungarpur country.",
+  "overlords": [
+    {
+      "overlord": "paramara",
+      "relation": "vassal",
+      "from": 950,
+      "to": 1136,
+      "note": "Named as vassals of Bhoja and Jayasimha; later records name no overlord. (Ray vol. 2 p.922-923)",
+      "sources": [
+        "ray1931"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Arthuna",
+      "coordinates": [74.1, 23.5],
+      "from": 950,
+      "to": 1136
+    }
+  ],
+  "territories": [
+    {
+      "from": 950,
+      "to": 1136,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Kakka fell on the Narmada fighting for Siyaka II of Malwa; Satyaraja served Bhoja, and Mandalika, known in 1059, served Jayasimha. Vijayaraja, named in 1109, is the last one known. (Ray vol. 2 p.920-924)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "dungarpur banswara"
+    }
+  ]
+}

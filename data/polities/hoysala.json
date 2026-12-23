@@ -66,15 +66,12 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "halebidu"
+      "regions": "halebidu belur manjarabad kalasa"
     },
     {
       "from": 1026,
-      "to": 1117,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
+      "to": 1066,
+      "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
@@ -85,7 +82,23 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "halebidu chikmagalur"
+      "regions": "hoysala-nad -coorg -arkalgud"
+    },
+    {
+      "from": 1066,
+      "to": 1117,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kalasa in the western hills comes under the Santaras. (Imperial Gazetteer vol. 14 p.264)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "hoysala-nad -coorg -arkalgud -kalasa"
     },
     {
       "from": 1117,
@@ -102,7 +115,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "hoysala-nad gangavadi nilgiri"
+      "regions": "hoysala-nad -coorg -kalasa gangavadi -piriyapatna nilgiri"
     },
     {
       "from": 1177,
@@ -118,7 +131,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda harpanahalli nolambavadi hoysala-nad gangavadi nilgiri"
+      "regions": "penukonda harpanahalli chitradurga tumkur hoysala-nad -coorg -kalasa gangavadi -piriyapatna nilgiri"
     },
     {
       "from": 1192,
@@ -135,7 +148,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar gadag badami raichur-doab adoni gooty penukonda bellary-region nolambavadi hoysala-nad gangavadi nilgiri"
+      "regions": "dharwar gadag badami raichur-doab adoni gooty penukonda bellary-region -rayadrug chitradurga tumkur hoysala-nad -coorg -kalasa gangavadi -piriyapatna nilgiri"
     },
     {
       "from": 1216,
@@ -151,7 +164,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda bellary-region nolambavadi hoysala-nad gangavadi nilgiri"
+      "regions": "penukonda bellary-region -rayadrug chitradurga tumkur hoysala-nad -coorg -kalasa gangavadi -piriyapatna nilgiri"
     },
     {
       "from": 1231,
@@ -168,11 +181,11 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda bellary-region nolambavadi hoysala-nad gangavadi kongu -erode -coimbatore -dharapuram uraiyur"
+      "regions": "penukonda bellary-region -rayadrug chitradurga tumkur hoysala-nad -coorg -kalasa gangavadi -piriyapatna salem dharmapuri krishnagiri nilgiri uraiyur"
     },
     {
       "from": 1258,
-      "to": 1296,
+      "to": 1292,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
@@ -184,14 +197,30 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda madanapalle bellary-region nolambavadi hoysala-nad gangavadi dharmapuri krishnagiri nilgiri"
+      "regions": "penukonda madanapalle bellary-region -rayadrug chitradurga tumkur hoysala-nad -coorg -kalasa gangavadi -piriyapatna dharmapuri krishnagiri nilgiri"
+    },
+    {
+      "from": 1292,
+      "to": 1296,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Cholas of Nidugal are not named after this, and their land is drawn with the kingdom. (Sewell 1932 p.169)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "penukonda madanapalle bellary-region -rayadrug nolambavadi hoysala-nad -coorg -kalasa gangavadi -piriyapatna dharmapuri krishnagiri nilgiri"
     },
     {
       "from": 1296,
-      "to": 1313,
+      "to": 1300,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "independence",
+      "end_change": "conquest",
       "confidence": "medium",
       "note": "Ballala III takes the Banavasi country while the Seunas are weakened. Ballala III's kingdom. His capital was plundered early in 1311. (Imperial Gazetteer vol. 2 p.343, 363)",
       "method": "drawn from the sources' descriptions",
@@ -200,7 +229,23 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "penukonda madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+      "regions": "penukonda madanapalle bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -coorg -kalasa gangavadi -piriyapatna dharmapuri krishnagiri"
+    },
+    {
+      "from": 1300,
+      "to": 1313,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "No Changalva king is named for more than a century, and their land is drawn with the kingdom. (Sewell 1932 p.339)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "penukonda madanapalle bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 1313,
@@ -216,7 +261,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda madanapalle nolambavadi banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+      "regions": "penukonda madanapalle nolambavadi banavasi-region hoysala-nad -kalasa gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 1323,
@@ -232,7 +277,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda madanapalle nolambavadi banavasi-region hoysala-nad gangavadi tiruvannamalai kongu -nilgiri"
+      "regions": "penukonda madanapalle nolambavadi banavasi-region hoysala-nad -kalasa gangavadi tiruvannamalai kongu -nilgiri"
     },
     {
       "from": 1336,
@@ -251,7 +296,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "madanapalle sira tumkur banavasi-region hoysala-nad gangavadi tiruvannamalai kongu -nilgiri"
+      "regions": "madanapalle nolambavadi -chitradurga banavasi-region hoysala-nad -kalasa gangavadi tiruvannamalai kongu -nilgiri"
     }
   ]
 }

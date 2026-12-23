@@ -268,7 +268,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar ajmer kishangarh mewar-region"
+      "regions": "godwar bali ajmer kishangarh mewar-region"
     },
     {
       "from": 1438,
@@ -284,7 +284,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jodhpur pali godwar tonk ranthambore ajmer kishangarh mewar-region"
+      "regions": "jodhpur pali godwar bali tonk ranthambore ajmer kishangarh mewar-region"
     },
     {
       "from": 1446,
@@ -300,7 +300,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jodhpur pali godwar tonk ajmer kishangarh mewar-region"
+      "regions": "jodhpur pali godwar bali tonk ajmer kishangarh mewar-region"
     },
     {
       "from": 1453,
@@ -316,7 +316,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar tonk ajmer kishangarh mewar-region"
+      "regions": "godwar bali tonk ajmer kishangarh mewar-region"
     },
     {
       "from": 1519,
@@ -335,7 +335,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura raisen bhilsa sironj sheopur guna chanderi"
+      "regions": "godwar bali tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura raisen bhilsa sironj sheopur guna chanderi"
     },
     {
       "from": 1528,
@@ -351,7 +351,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura sheopur"
+      "regions": "godwar bali tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura sheopur"
     },
     {
       "from": 1532,
@@ -370,7 +370,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar tonk mewar-region"
+      "regions": "godwar bali tonk mewar-region"
     },
     {
       "from": 1535,
@@ -386,7 +386,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "godwar ranthambore mewar-region sheopur"
+      "regions": "godwar bali ranthambore mewar-region sheopur"
     },
     {
       "from": 1542,
@@ -402,7 +402,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "godwar mewar-region"
+      "regions": "godwar bali mewar-region"
     },
     {
       "from": 1568,
@@ -475,7 +475,7 @@
         "aitchison1909"
       ],
       "status": "draft",
-      "regions": "godwar mewar-region -shahpura"
+      "regions": "godwar bali mewar-region -shahpura"
     },
     {
       "from": 1770,

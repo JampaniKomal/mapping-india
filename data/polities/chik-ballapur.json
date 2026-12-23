@@ -1,0 +1,55 @@
+{
+  "id": "chik-ballapur",
+  "name": "Chik-Ballapur",
+  "short_name": "Chik-Ballapur",
+  "color": "#f5b041",
+  "summary": "Chiefs of the Avati family in the hills around Nandi.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1479,
+      "to": 1638,
+      "note": "(Imperial Gazetteer vol. 10 p.221)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "bijapur",
+      "relation": "tributary",
+      "from": 1638,
+      "to": 1686,
+      "note": "The Kolar country was subdued by Bijapur; the terms are not known. (Imperial Gazetteer vol. 15 p.371)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chik-Ballapur",
+      "coordinates": [77.73, 13.43],
+      "from": 1479,
+      "to": 1762
+    }
+  ],
+  "territories": [
+    {
+      "from": 1479,
+      "to": 1762,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded about 1479 by a chief of the Avati family, which had come from the east. Devanhalli in the south, held by a brother line, fell to Mysore in 1749. Haidar Ali took the town after a hard siege soon after 1761. (Imperial Gazetteer vol. 10 p.221; vol. 11 p.273; Rice 1909 p.164-165; Bowring 1893 p.34)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "rice1909",
+        "bowring1893"
+      ],
+      "status": "draft",
+      "regions": "chik-ballapur"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "nurpur",
+  "name": "Nurpur State",
+  "short_name": "Nurpur",
+  "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nurpur_kingdom",
+  "wikidata": "Q21012997",
+  "summary": "Hill state between the Ravi and Kangra, ruled first from Pathankot and later from Nurpur.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1558,
+      "to": 1752,
+      "note": "(Hutchison and Vogel vol. 1 p.224)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "kangra",
+      "relation": "tributary",
+      "from": 1786,
+      "to": 1805,
+      "note": "Under Sansar Chand of Kangra. (Hutchison and Vogel vol. 1 p.262)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1809,
+      "to": 1815,
+      "note": "(Hutchison and Vogel vol. 1 p.263)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Pathankot",
+      "coordinates": [75.65, 32.27],
+      "from": 1000,
+      "to": 1590
+    },
+    {
+      "name": "Nurpur",
+      "coordinates": [75.88, 32.3],
+      "from": 1590,
+      "to": 1815
+    }
+  ],
+  "territories": [
+    {
+      "from": 1000,
+      "to": 1558,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Said to have been founded about 1000 by Jhet Pal, who came from Delhi. Ibrahim of Ghazni (1059-99) took its fort of Dhameri after a siege. (Hutchison and Vogel vol. 1 p.52, 217-218)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "nurpur"
+    },
+    {
+      "from": 1558,
+      "to": 1815,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Raja Bakht Mal sided with the last Sur king and was put to death in 1558. Raja Basu (1580-1613) began the fort of Nurpur. Shahpur on the Ravi was a state apart from 1650 to 1781. The Sikhs annexed Nurpur in 1815. (Hutchison and Vogel vol. 1 p.218, 223-224, 262-264)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "nurpur"
+    }
+  ]
+}

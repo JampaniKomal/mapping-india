@@ -1,0 +1,51 @@
+{
+  "id": "pandya-uchchangi",
+  "name": "Pandyas of Uchchangi",
+  "short_name": "Uchchangi Pandyas",
+  "color": "#b8a12e",
+  "summary": "Chiefs of the Nolambavadi country around the hill fort of Uchchangi, under the Western Chalukyas.",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1079,
+      "to": 1163,
+      "note": "Governors who passed the office from father to son. Vijaya-Pandya, who came after, seems to have had no overlord. (Rice 1909 p.150-151)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bettur",
+      "coordinates": [75.95, 14.5],
+      "from": 1079,
+      "to": 1125
+    },
+    {
+      "name": "Uchchangi",
+      "coordinates": [76.06, 14.56],
+      "from": 1125,
+      "to": 1177
+    }
+  ],
+  "territories": [
+    {
+      "from": 1079,
+      "to": 1177,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Tribhuvanamalla-Pandya governs Nolambavadi for the Chalukyas from Bettur near Davangere; later the hill fort of Uchchangi is the seat. Vira-Pandya ruled in the 1140s. The Hoysala king Vishnuvardhana took the fort for a while about 1136. Ballala II took it for good about 1177 and gave it back to Kama-Deva as his vassal. (Rice 1909 p.149-151; Sewell 1932 p.87, 102)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "sewell1932",
+        "bombay1896"
+      ],
+      "status": "draft",
+      "regions": "harpanahalli chitradurga"
+    }
+  ]
+}

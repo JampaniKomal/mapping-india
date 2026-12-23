@@ -170,10 +170,10 @@
     },
     {
       "from": 950,
-      "to": 1003,
+      "to": 970,
       "date_precision": "circa",
       "begin_change": "succession",
-      "end_change": "succession",
+      "end_change": "independence",
       "name": "Kashmir (Didda's house)",
       "confidence": "medium",
       "note": "Didda, a princess of the hill state of Lohara (Punch), is queen, then regent, and rules in her own name from 980. (Smith 1914 p.374-375)",
@@ -183,7 +183,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajauri punch kashmir-valley"
+      "regions": "rajauri kashmir-valley"
+    },
+    {
+      "from": 970,
+      "to": 1003,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "succession",
+      "name": "Kashmir (Didda's house)",
+      "confidence": "medium",
+      "note": "Rajapuri has kings of its own. (Stein vol. 2 p.433)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kashmir-valley"
     },
     {
       "from": 1003,
@@ -203,20 +220,34 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajauri punch kashmir-valley"
+      "regions": "kashmir-valley"
     },
     {
       "from": 1033,
-      "to": 1172,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
+      "to": 1089,
+      "date_precision": "decade",
       "begin_change": "collapse",
+      "end_change": "conquest",
+      "name": "Kashmir (Lohara dynasty)",
+      "confidence": "medium",
+      "note": "The valley and the western passes. (for Kashmir valley: Smith 1914 p.375)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kashmir-valley"
+    },
+    {
+      "from": 1089,
+      "to": 1172,
+      "date_precision": "circa",
+      "begin_change": "conquest",
       "end_change": "succession",
       "name": "Kashmir (Lohara dynasty)",
       "confidence": "medium",
-      "note": "The valley and the western passes. The hill chiefs of Rajauri act on their own in most reigns. (for Kashmir valley: Smith 1914 p.375)",
+      "note": "King Utkarsha of Lohara takes the throne of Kashmir, and the two kingdoms are joined. His nephew Sussala held Lohara apart from 1101 to 1112. (Stein vol. 2 p.295-296)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
@@ -291,27 +322,42 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "hazara rajauri punch kashmir-valley"
+      "regions": "hazara kashmir-valley"
     },
     {
       "from": 1389,
-      "to": 1540,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1450,
+      "date_precision": "circa",
       "begin_change": "unknown",
       "end_change": "conquest",
       "name": "Kashmir Sultanate (Shah Mir dynasty)",
       "confidence": "medium",
-      "note": "Sikandar submitted to Timur in 1398 and was spared a raid. Under Zain-ul-Abidin (1420-70) Ladakh and Baltistan paid tribute. (Imperial Gazetteer vol. 2 p.373-374) The valley with Punch and Rajauri. Rival nobles set sultans up and put them down.",
+      "note": "Sikandar submitted to Timur in 1398 and was spared a raid. Under Zain-ul-Abidin (1420-70) Ladakh and Baltistan paid tribute. (Imperial Gazetteer vol. 2 p.373-374) The valley, with Rajauri under its own rajas as a vassal. Rival nobles set sultans up and put them down.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajauri punch kashmir-valley"
+      "regions": "kashmir-valley"
+    },
+    {
+      "from": 1450,
+      "to": 1540,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kashmir Sultanate (Shah Mir dynasty)",
+      "confidence": "medium",
+      "note": "Haji Khan, a son of Sultan Zain ul-Abidin, conquers Lohara and lives at Punch. (Hutchison and Vogel vol. 2 p.720)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "punch kashmir-valley"
     },
     {
       "from": 1540,
@@ -331,7 +377,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "rajauri punch kashmir-valley"
+      "regions": "punch kashmir-valley"
     },
     {
       "from": 1551,
@@ -348,7 +394,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajauri punch kashmir-valley"
+      "regions": "punch kashmir-valley"
     },
     {
       "from": 1561,
@@ -368,7 +414,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "rajauri punch kashmir-valley"
+      "regions": "punch kashmir-valley"
     }
   ]
 }

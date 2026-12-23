@@ -1,0 +1,69 @@
+{
+  "id": "kota-amaravati",
+  "name": "Kota chiefs of Amaravati",
+  "short_name": "Kota chiefs",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kota_Vamsa",
+  "wikidata": "Q6433831",
+  "summary": "Chiefs of Dharanikota, the old town beside the Buddhist stupa of Amaravati.",
+  "overlords": [
+    {
+      "overlord": "velanati-choda",
+      "relation": "vassal",
+      "from": 1100,
+      "to": 1216,
+      "note": "Related by marriage. (Sewell 1932 p.363)",
+      "sources": [
+        "sewell1932"
+      ]
+    },
+    {
+      "overlord": "kakatiya",
+      "relation": "vassal",
+      "from": 1216,
+      "to": 1276,
+      "note": "Related by marriage. (Sewell 1932 p.363)",
+      "sources": [
+        "sewell1932"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dharanikota (Amaravati)",
+      "coordinates": [80.34, 16.58],
+      "from": 1100,
+      "to": 1276
+    }
+  ],
+  "territories": [
+    {
+      "from": 1100,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Bhima I is put at about 1100. His family married into the house of Velanadu; Keta II is dated from 1182 to 1231. (Sewell 1932 p.363)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "amaravati"
+    },
+    {
+      "from": 1216,
+      "to": 1276,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Beta married Ganapamba, a daughter of the Kakatiya king Ganapati. Later chiefs are dated up to 1265, and a Kota-Rudra to 1275-76. (Sewell 1932 p.156, 363)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "amaravati"
+    }
+  ]
+}

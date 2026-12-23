@@ -17,7 +17,7 @@ Mapping India shows, year by year from 1 to 1947 CE, which states held which lan
   "short_name": "Rashtrakuta",                // the label on the map: 20 letters at most, no "Empire" or "Dynasty"
   "color": "#7b4fa0",
   "wikipedia": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty",
-  "wikidata": "Q856691",                      // the Wikidata item of that article
+  "wikidata": "Q856691",                      // the Wikidata item of that article (leave both out if there is no article)
   "summary": "One neutral sentence, under 160 characters.",
   "overlords": [ … ],                         // optional: years as a vassal or tributary (below)
   "capitals": [ { "name": "Manyakheta", "coordinates": [77.16, 17.18], "from": 818, "to": 973 } ],

@@ -1,0 +1,79 @@
+{
+  "id": "guler",
+  "name": "Guler State",
+  "short_name": "Guler",
+  "color": "#c08552",
+  "wikipedia": "https://en.wikipedia.org/wiki/Guler_chieftaincy",
+  "wikidata": "Q17311418",
+  "summary": "Hill state west of Kangra, ruled by the elder line of the Kangra family from Haripur.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1572,
+      "to": 1752,
+      "note": "The first year is approximate. (Hutchison and Vogel vol. 1 p.206)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "kangra",
+      "relation": "tributary",
+      "from": 1786,
+      "to": 1805,
+      "note": "Under Sansar Chand of Kangra. (Hutchison and Vogel vol. 1 p.206)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1809,
+      "to": 1813,
+      "note": "(Hutchison and Vogel vol. 1 p.207)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Haripur",
+      "coordinates": [76.17, 31.99],
+      "from": 1405,
+      "to": 1813
+    }
+  ],
+  "territories": [
+    {
+      "from": 1405,
+      "to": 1572,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Hari Chand of Kangra was lost on a hunt and thought dead. When he came back his brother was on the throne, so he built Haripur and made a state of his own. (Hutchison and Vogel vol. 1 p.51, 199-200)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "guler"
+    },
+    {
+      "from": 1572,
+      "to": 1813,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Its rajas served the Mughals. Ranjit Singh called the raja to Lahore in 1813, held him there and took the state. (Hutchison and Vogel vol. 1 p.206-207)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "guler"
+    }
+  ]
+}

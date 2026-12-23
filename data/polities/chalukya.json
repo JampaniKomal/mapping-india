@@ -51,7 +51,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "satara pandharpur sholapur akalkot south-maratha south-konkan gulbarga-region -bidar raichur-doab adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "satara pandharpur sholapur akalkot south-maratha south-konkan gulbarga-region -bidar raichur-doab adoni bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 610,
@@ -67,7 +67,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marathwada -devagiri -jalna desh -nasik -junnar -sangamner south-maratha south-konkan gulbarga-region raichur-doab adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "marathwada -devagiri -jalna desh -nasik -junnar -sangamner south-maratha south-konkan gulbarga-region raichur-doab adoni bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 616,
@@ -83,7 +83,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar chanda marathwada -devagiri -jalna desh -nasik -junnar -sangamner south-maratha south-konkan gulbarga-region raichur-doab medak indur panagal vizagapatam golugonda vengi adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "berar chanda marathwada -devagiri -jalna desh -nasik -junnar -sangamner south-maratha south-konkan gulbarga-region raichur-doab medak indur panagal vizagapatam golugonda vengi adoni bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 620,
@@ -99,7 +99,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab medak indur adilabad panagal vizagapatam golugonda vengi adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab medak indur adilabad panagal vizagapatam golugonda vengi adoni bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 624,
@@ -115,7 +115,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 642,
@@ -131,7 +131,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha -badami north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha -badami north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 655,
@@ -152,7 +152,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "lata -broach burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 668,
@@ -169,7 +169,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik south-maratha south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik south-maratha south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 740,
@@ -186,7 +186,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "rajpipla lata burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "rajpipla lata burhanpur khandesh berar nagpur-region -aheri -sironcha marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 753,
@@ -207,7 +207,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "south-maratha south-konkan raichur-doab kurnool banganapalle adoni gooty bellary-region chitradurga banavasi-region chikmagalur"
+      "regions": "south-maratha south-konkan raichur-doab kurnool banganapalle adoni gooty bellary-region -rayadrug chitradurga banavasi-region chikmagalur tarikere"
     }
   ]
 }

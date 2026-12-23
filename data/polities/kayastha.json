@@ -1,0 +1,51 @@
+{
+  "id": "kayastha",
+  "name": "Kayasthas of Cuddapah",
+  "short_name": "Kayasthas",
+  "color": "#d0a04b",
+  "summary": "Generals of the Kakatiyas who became rulers of the Cuddapah and Kurnool country.",
+  "overlords": [
+    {
+      "overlord": "kakatiya",
+      "relation": "vassal",
+      "from": 1255,
+      "to": 1278,
+      "note": "(Sewell 1932 p.359)",
+      "sources": [
+        "sewell1932"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1255,
+      "to": 1278,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Gangaya-Sahini, a general of the Kakatiya king Ganapati, is known in 1255. The family gained large lands in Kurnool and beyond, and governed them for Warangal. (Sewell 1932 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "cuddapah siddhavatam"
+    },
+    {
+      "from": 1278,
+      "to": 1291,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Ambadeva rules on his own and claims to have put a king back on the throne of Nellore. Records name him from 1273 to 1302; Prataparudra beat him about 1291. (Sewell 1932 p.159, 169, 359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "cuddapah siddhavatam"
+    }
+  ]
+}

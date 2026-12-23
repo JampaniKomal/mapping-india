@@ -52,7 +52,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami koppal adoni gooty penukonda bellary-region chitradurga"
+      "regions": "dharwar savanur guttal gadag badami koppal adoni gooty penukonda bellary-region -rayadrug chitradurga"
     },
     {
       "from": 1343,
@@ -69,7 +69,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami koppal nellore-region rayalaseema -cumbum -chandragiri -chittoor bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tiruvannamalai kongu -nilgiri"
+      "regions": "dharwar savanur guttal gadag badami koppal nellore-region rayalaseema -cumbum -chandragiri -chittoor bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi tiruvannamalai kongu -nilgiri"
     },
     {
       "from": 1363,
@@ -89,7 +89,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami koppal nellore-region rayalaseema -cumbum bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam kongu -nilgiri"
+      "regions": "dharwar savanur guttal gadag badami koppal nellore-region rayalaseema -cumbum bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi tondaimandalam kongu -nilgiri"
     },
     {
       "from": 1371,
@@ -106,7 +106,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests koppal nellore-region rayalaseema -cumbum bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal nellore-region rayalaseema -cumbum bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1386,
@@ -127,14 +127,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests koppal ongole nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal ongole nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1424,
-      "to": 1443,
+      "to": 1425,
       "date_precision": "exact",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "founding",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
       "note": "Kondavidu annexed. Deva Raya II (1423-46) also fought in Kerala, whose rulers kept their states. (for Old Goa: Imperial Gazetteer vol. 12 p.251)",
@@ -144,17 +144,31 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests koppal guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1425,
+      "to": 1443,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "Kings of the Changalva family are named again at Piriyapatna and in northern Coorg. (Sewell 1932 p.339)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -piriyapatna tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1443,
-      "to": 1454,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1451,
+      "date_precision": "exact",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "succession",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
       "note": "The Raichur Doab gained (Imperial Gazetteer vol. 2 p.345); other writers say part of it was lost in the same war.",
@@ -164,7 +178,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -piriyapatna tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1451,
+      "to": 1454,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "The chiefs of Sugatur rule the Kolar country as vassals. (Rice 1909 p.165-166)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1454,
@@ -181,7 +212,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests raichur-doab -shorapur nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1463,
@@ -198,14 +229,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur gadag badami goa goa-new-conquests raichur-doab -shorapur rayalaseema -chandragiri bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam -pulicat nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur rayalaseema -chandragiri bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna mangalore barkur tondaimandalam -pulicat nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1470,
-      "to": 1485,
+      "to": 1479,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "succession",
+      "end_change": "founding",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
       "note": "Goa and Belgaum lost to the Bahmanis. The governor Saluva Narasimha wins back the east coast. (Imperial Gazetteer vol. 12 Goa)",
@@ -215,7 +246,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1479,
+      "to": 1485,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "succession",
+      "name": "Vijayanagara (Sangama dynasty)",
+      "confidence": "medium",
+      "note": "The chiefs of Chik-Ballapur rule the hills around Nandi as vassals. (Imperial Gazetteer vol. 10 p.221)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1485,
@@ -235,14 +283,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1489,
-      "to": 1493,
+      "to": 1491,
       "date_precision": "exact",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "independence",
       "name": "Vijayanagara (Saluva dynasty)",
       "confidence": "medium",
       "note": "Udayagiri lost to Orissa. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
@@ -252,7 +300,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami raichur-doab -shorapur venkatagiri rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1491,
+      "to": 1493,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Saluva dynasty)",
+      "confidence": "medium",
+      "note": "The chiefs of Ummattur in the south take royal titles of their own. (Rice 1909 p.155)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore bangalore magadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1493,
@@ -272,15 +337,12 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag koppal venkatagiri rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "dharwar savanur guttal gadag koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore bangalore magadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1499,
-      "to": 1513,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1510,
+      "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Vijayanagara (Saluva, then Tuluva dynasty)",
@@ -292,7 +354,25 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag koppal venkatagiri rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore bangalore magadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+    },
+    {
+      "from": 1510,
+      "to": 1513,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Saluva, then Tuluva dynasty)",
+      "confidence": "medium",
+      "note": "Krishnadevaraya takes the fort of Sivasamudram from the rebel chief of Ummattur. The Kempe Gowdas of Yelahanka hold the Bangalore country as vassals. (Rice 1909 p.155, 165)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur guttal gadag koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
     },
     {
       "from": 1513,
@@ -310,7 +390,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag koppal nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag koppal nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
     },
     {
       "from": 1515,
@@ -328,7 +408,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag koppal guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag koppal guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi mangalore barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
     },
     {
       "from": 1520,
@@ -348,7 +428,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu kongu cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -belur -manjarabad -kalasa mysore channapatna magadi mangalore barkur tondaimandalam nadu-naadu kongu cholamandalam pandya-nadu"
     },
     {
       "from": 1529,
@@ -364,7 +444,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur tondaimandalam nadu-naadu dharmapuri krishnagiri nilgiri cholamandalam -uraiyur -ariyalur -pudukkottai"
+      "regions": "dharwar savanur guttal gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -belur -manjarabad -kalasa mysore channapatna magadi mangalore barkur tondaimandalam nadu-naadu dharmapuri krishnagiri nilgiri cholamandalam -uraiyur -ariyalur -pudukkottai"
     },
     {
       "from": 1532,
@@ -383,15 +463,12 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region nolambavadi banavasi-region hoysala-nad gangavadi mangalore barkur kanchipuram madras vellore pulicat dharmapuri krishnagiri nilgiri"
+      "regions": "dharwar savanur guttal gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -belur -manjarabad -kalasa mysore channapatna magadi mangalore barkur kanchipuram madras vellore pulicat dharmapuri krishnagiri nilgiri"
     },
     {
       "from": 1565,
-      "to": 1575,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1570,
+      "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Aravidu dynasty",
@@ -403,17 +480,31 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag guntur-region nellore-region rayalaseema bellary-region nolambavadi halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+      "regions": "dharwar savanur guttal gadag guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi halebidu chikmagalur arkalgud tarikere channapatna magadi kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1570,
+      "to": 1575,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Aravidu dynasty",
+      "confidence": "medium",
+      "note": "Magadi and Savandurga go to the Kempe Gowdas of Bangalore. (Rice 1909 p.165)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur guttal gadag guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi halebidu chikmagalur arkalgud tarikere channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
     },
     {
       "from": 1575,
-      "to": 1579,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1577,
+      "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "treaty",
       "confidence": "medium",
       "note": "Bijapur took Adoni, Dharwar and Bankapur by about 1575. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
@@ -422,7 +513,23 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "guntur-region nellore-region rayalaseema -adoni nolambavadi halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+      "regions": "guntur-region nellore-region rayalaseema -adoni nolambavadi halebidu chikmagalur arkalgud tarikere channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+    },
+    {
+      "from": 1577,
+      "to": 1579,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Jagadeva Raya gets Channapatna and the Baramahal to rule as a vassal. (Rice 1909 p.164)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "guntur-region nellore-region rayalaseema -adoni nolambavadi halebidu chikmagalur arkalgud tarikere kanchipuram madras vellore pulicat"
     },
     {
       "from": 1579,
@@ -441,17 +548,14 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "nellore-region rayalaseema -cumbum -adoni nolambavadi halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+      "regions": "nellore-region rayalaseema -cumbum -adoni nolambavadi halebidu chikmagalur arkalgud tarikere kanchipuram madras vellore pulicat"
     },
     {
       "from": 1588,
-      "to": 1610,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1605,
+      "date_precision": "circa",
       "begin_change": "independence",
-      "end_change": "conquest",
+      "end_change": "founding",
       "confidence": "medium",
       "note": "The nayaks of Chitradurga acted more and more on their own. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
@@ -460,15 +564,28 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nellore-region rayalaseema -cumbum -adoni sira tumkur halebidu chikmagalur gangavadi -mysore kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+      "regions": "nellore-region rayalaseema -cumbum -adoni nolambavadi -chitradurga halebidu chikmagalur arkalgud tarikere kanchipuram madras vellore pulicat"
+    },
+    {
+      "from": 1605,
+      "to": 1610,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The chiefs of Basavapatna make a state of their own east of Shimoga. (Rice 1909 p.162)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nellore-region rayalaseema -cumbum -adoni nolambavadi -chitradurga halebidu chikmagalur arkalgud kanchipuram madras vellore pulicat"
     },
     {
       "from": 1610,
       "to": 1638,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
@@ -479,7 +596,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nellore-region rayalaseema -cumbum -adoni sira tumkur halebidu chikmagalur bangalore kolar channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+      "regions": "nellore-region rayalaseema -cumbum -adoni nolambavadi -chitradurga halebidu chikmagalur arkalgud kanchipuram madras vellore pulicat"
     },
     {
       "from": 1638,
@@ -498,7 +615,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nellore-region rayalaseema -kurnool -banganapalle -cumbum -adoni halebidu chikmagalur channapatna kanchipuram madras vellore pulicat dharmapuri krishnagiri"
+      "regions": "nellore-region rayalaseema -kurnool -banganapalle -cumbum -adoni halebidu chikmagalur arkalgud kanchipuram madras vellore pulicat"
     },
     {
       "from": 1640,
@@ -517,7 +634,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "nellore-region rayalaseema -kurnool -banganapalle -cumbum -adoni halebidu chikmagalur channapatna kanchipuram vellore pulicat dharmapuri krishnagiri"
+      "regions": "nellore-region rayalaseema -kurnool -banganapalle -cumbum -adoni halebidu chikmagalur arkalgud kanchipuram vellore pulicat"
     }
   ]
 }

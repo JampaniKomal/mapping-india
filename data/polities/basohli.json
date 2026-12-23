@@ -1,0 +1,108 @@
+{
+  "id": "basohli",
+  "name": "Basohli State",
+  "short_name": "Basohli",
+  "color": "#b8a12e",
+  "summary": "Hill state on the Ravi, first called Vallapura or Balor, known for its school of painting.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "tributary",
+      "from": 1063,
+      "to": 1089,
+      "note": "Its king came to Srinagar with the other hill kings in the winter of 1087-88. (Hutchison and Vogel vol. 2 p.589, 594)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1590,
+      "to": 1752,
+      "note": "(Hutchison and Vogel vol. 2 p.600)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "jammu",
+      "relation": "vassal",
+      "from": 1757,
+      "to": 1781,
+      "note": "Under the control of Ranjit Dev. (Hutchison and Vogel vol. 2 p.607)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1809,
+      "to": 1836,
+      "note": "(Hutchison and Vogel vol. 2 p.611)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vallapura (Balor)",
+      "coordinates": [75.6, 32.62],
+      "from": 1050,
+      "to": 1630
+    },
+    {
+      "name": "Basohli",
+      "coordinates": [75.82, 32.5],
+      "from": 1630,
+      "to": 1836
+    }
+  ],
+  "territories": [
+    {
+      "from": 1050,
+      "to": 1170,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Kalasha, king of Vallapura, ruled from about 1050 until after 1088, and his family is named in the Kashmir wars of the 12th century. (Hutchison and Vogel vol. 2 p.588-590; Stein vol. 2 p.432)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "stein1900",
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "basohli"
+    },
+    {
+      "from": 1170,
+      "to": 1590,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "For these four centuries there is little more than a list of names, and the list has gaps. (Hutchison and Vogel vol. 2 p.589, 598)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "basohli"
+    },
+    {
+      "from": 1590,
+      "to": 1836,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "The rajas are named again in the Mughal books. Bhupat Pal won the state back from Nurpur in 1627 and moved to Basohli. Ranjit Singh gave the state to Hira Singh of the Jammu family in 1836. (Hutchison and Vogel vol. 2 p.601, 612)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "basohli"
+    }
+  ]
+}

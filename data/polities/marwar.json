@@ -197,7 +197,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -jalor -bhinmal -godwar -sirohi"
+      "regions": "marwar-region -jalor -bhinmal -godwar -bali -sirohi"
     },
     {
       "from": 1428,
@@ -268,7 +268,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -jalor -bhinmal -godwar -sirohi tonk ajmer-region"
+      "regions": "marwar-region -jalor -bhinmal -godwar -bali -sirohi tonk ajmer-region"
     },
     {
       "from": 1538,
@@ -287,7 +287,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pokaran marwar-region -godwar -sirohi tonk ajmer-region"
+      "regions": "pokaran marwar-region -godwar -bali -sirohi tonk ajmer-region"
     },
     {
       "from": 1542,
@@ -303,7 +303,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pokaran bikaner churu marwar-region -godwar -sirohi tonk ajmer-region"
+      "regions": "pokaran bikaner churu marwar-region -godwar -bali -sirohi tonk ajmer-region"
     },
     {
       "from": 1544,
@@ -335,7 +335,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pokaran marwar-region -nagaur -godwar -sirohi"
+      "regions": "pokaran marwar-region -nagaur -godwar -bali -sirohi"
     },
     {
       "from": 1564,
@@ -389,7 +389,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -nagaur -godwar -sirohi"
+      "regions": "marwar-region -nagaur -godwar -bali -sirohi"
     },
     {
       "from": 1679,
@@ -421,7 +421,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -nagaur -godwar -sirohi"
+      "regions": "marwar-region -nagaur -godwar -bali -sirohi"
     },
     {
       "from": 1708,
@@ -437,7 +437,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -godwar -sirohi"
+      "regions": "marwar-region -godwar -bali -sirohi"
     },
     {
       "from": 1743,
@@ -453,7 +453,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -godwar -sirohi ajmer"
+      "regions": "marwar-region -godwar -bali -sirohi ajmer"
     },
     {
       "from": 1756,
@@ -469,7 +469,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -godwar -sirohi"
+      "regions": "marwar-region -godwar -bali -sirohi"
     },
     {
       "from": 1770,

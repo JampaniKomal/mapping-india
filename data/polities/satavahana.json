@@ -82,7 +82,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nimar khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana vengi guntur-region kurnool banganapalle cumbum adoni bellary-region banavasi-region"
+      "regions": "nimar khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana vengi guntur-region kurnool banganapalle cumbum adoni bellary-region -rayadrug banavasi-region"
     },
     {
       "from": 150,
@@ -98,7 +98,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandesh berar nagpur-region marathwada desh south-maratha south-konkan gulbarga-region raichur-doab telangana vengi guntur-region kurnool banganapalle cumbum adoni bellary-region banavasi-region"
+      "regions": "khandesh berar nagpur-region marathwada desh south-maratha south-konkan gulbarga-region raichur-doab telangana vengi guntur-region kurnool banganapalle cumbum adoni bellary-region -rayadrug banavasi-region"
     },
     {
       "from": 170,
@@ -114,7 +114,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lata -broach nimar -barwani khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana vizagapatam vengi guntur-region kurnool banganapalle cumbum adoni bellary-region banavasi-region"
+      "regions": "lata -broach nimar -barwani khandesh berar nagpur-region marathwada desh south-maratha north-konkan south-konkan gulbarga-region raichur-doab telangana vizagapatam vengi guntur-region kurnool banganapalle cumbum adoni bellary-region -rayadrug banavasi-region"
     },
     {
       "from": 203,
@@ -130,7 +130,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur-region marathwada desh -nasik -junnar -sangamner south-maratha -dharwar -savanur gulbarga-region raichur-doab telangana vengi guntur-region kurnool banganapalle cumbum adoni bellary sandur"
+      "regions": "berar nagpur-region marathwada desh -nasik -junnar -sangamner south-maratha -dharwar -savanur -guttal gulbarga-region raichur-doab telangana vengi guntur-region kurnool banganapalle cumbum adoni bellary sandur"
     }
   ]
 }

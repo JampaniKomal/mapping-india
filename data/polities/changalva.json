@@ -1,0 +1,97 @@
+{
+  "id": "changalva",
+  "name": "Changalvas",
+  "short_name": "Changalvas",
+  "color": "#b8a12e",
+  "summary": "Kings of Changa-nad, the country around Hunsur and Piriyapatna, and of eastern Coorg.",
+  "overlords": [
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1004,
+      "to": 1117,
+      "note": "(Rice 1909 p.142; Imperial Gazetteer vol. 11 p.9)",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "hoysala",
+      "relation": "vassal",
+      "from": 1174,
+      "to": 1300,
+      "note": "Beaten by the general of Ballala II in 1174. (Imperial Gazetteer vol. 11 p.10)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1425,
+      "to": 1610,
+      "note": "Under the viceroy at Seringapatam, until he gave the town up to Mysore in 1610. (Imperial Gazetteer vol. 11 p.10-11)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Piriyapatna",
+      "coordinates": [76.1, 12.34],
+      "from": 1502,
+      "to": 1644
+    }
+  ],
+  "territories": [
+    {
+      "from": 1004,
+      "to": 1300,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Beaten by the Cholas at Panasoge on the Kaveri about 1004, they rule on as vassals. After wars with the Hoysalas up to 1174 they draw back into Coorg, with a capital near Siddapur in 1245-52. Kings are known up to 1298. (Rice 1909 p.141-143; Imperial Gazetteer vol. 11 p.9-10; Sewell 1932 p.339)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "coorg piriyapatna"
+    },
+    {
+      "from": 1425,
+      "to": 1502,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "After a break of about a century kings are named again from about 1425. (Sewell 1932 p.339)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932",
+        "rice1909"
+      ],
+      "status": "draft",
+      "regions": "piriyapatna"
+    },
+    {
+      "from": 1502,
+      "to": 1644,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Nanja-Raja (1502-33) founds Nanjarayapatna in northern Coorg; Piriya-Raja rebuilds Singapatna and names it Piriyapatna after himself. Mysore took the town in 1644, and the last king died in its defence. (Rice 1909 p.143-144; Imperial Gazetteer vol. 11 p.10-11)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "piriyapatna"
+    }
+  ]
+}

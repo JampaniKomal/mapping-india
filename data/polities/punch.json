@@ -1,0 +1,55 @@
+{
+  "id": "punch",
+  "name": "Punch State",
+  "short_name": "Punch",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/History_of_Poonch_district",
+  "wikidata": "Q2090315",
+  "summary": "Hill state south of the Pir Panjal with a line of Muslim rajas, under the Mughals and the Durranis.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1620,
+      "to": 1752,
+      "note": "(Hutchison and Vogel vol. 2 p.721)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "durrani",
+      "relation": "vassal",
+      "from": 1752,
+      "to": 1819,
+      "note": "(Hutchison and Vogel vol. 2 p.722)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Punch",
+      "coordinates": [74.1, 33.77],
+      "from": 1620,
+      "to": 1819
+    }
+  ],
+  "territories": [
+    {
+      "from": 1620,
+      "to": 1819,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Siraj ud-Din Khan, whose family came from Jodhpur, was made ruler here in the reign of Jahangir. The last raja, Ruhullah Khan, helped the Afghans of Kashmir against the Sikhs and was driven out in 1819. (Hutchison and Vogel vol. 2 p.721-723)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "punch"
+    }
+  ]
+}

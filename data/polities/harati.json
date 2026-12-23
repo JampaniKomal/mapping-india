@@ -1,0 +1,54 @@
+{
+  "id": "harati",
+  "name": "Harati chiefs of Nidugal",
+  "short_name": "Nidugal",
+  "color": "#ac8632",
+  "summary": "Chiefs of the hill fort of Nidugal, between Sira and Penukonda.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1640,
+      "to": 1646,
+      "note": "(Rice 1909 p.163)",
+      "sources": [
+        "rice1909"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1784,
+      "note": "(Imperial Gazetteer vol. 19 p.84)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Nidugal",
+      "coordinates": [77.08, 14.15],
+      "from": 1640,
+      "to": 1784
+    }
+  ],
+  "territories": [
+    {
+      "from": 1640,
+      "to": 1784,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "The Vijayanagara king put the family over the country from Sira to Nidugal in 1640. Bijapur soon drove them out of the plains, and they settled at the fort of Nidugal. Haidar Ali made them pay tribute in 1761 and Tipu Sultan took their land in 1784. (Rice 1909 p.163-164; Imperial Gazetteer vol. 19 p.84; vol. 10 p.291)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nidugal"
+    }
+  ]
+}

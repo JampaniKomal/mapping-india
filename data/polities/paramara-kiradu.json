@@ -1,0 +1,43 @@
+{
+  "id": "paramara-kiradu",
+  "name": "Paramaras of Kiradu",
+  "short_name": "Kiradu Paramaras",
+  "color": "#d0a04b",
+  "summary": "Branch of the Paramaras at Kiradu, near Barmer on the edge of the desert.",
+  "overlords": [
+    {
+      "overlord": "chaulukya",
+      "relation": "vassal",
+      "from": 1141,
+      "to": 1178,
+      "note": "Someshvara served Jayasimha and Kumarapala. (Ray vol. 2 p.926)",
+      "sources": [
+        "ray1931"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kiradu",
+      "coordinates": [71.1, 25.75],
+      "from": 1010,
+      "to": 1178
+    }
+  ],
+  "territories": [
+    {
+      "from": 1010,
+      "to": 1178,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Devaraja or Dhandhuka became ruler of Maru after winning over a king Durlabharaja, perhaps the Chaulukya of about 1010-22. Someshvara got back his lost throne with Chaulukya help about 1141 and is named until 1161. The Nadol Chahamanas held Kiradu for a while about 1153. (Ray vol. 2 p.925-927)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "mallani"
+    }
+  ]
+}

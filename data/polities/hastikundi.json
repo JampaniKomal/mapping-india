@@ -1,0 +1,32 @@
+{
+  "id": "hastikundi",
+  "name": "Rashtrakutas of Hastikundi",
+  "short_name": "Hastikundi",
+  "color": "#e9b44c",
+  "summary": "Small line at Hathundi in Marwar, where the lands of three larger kingdoms met.",
+  "capitals": [
+    {
+      "name": "Hastikundi (Hathundi)",
+      "coordinates": [73.22, 25.05],
+      "from": 916,
+      "to": 998
+    }
+  ],
+  "territories": [
+    {
+      "from": 916,
+      "to": 998,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Vidagdha made a gift to a Jain temple in 916; Mammata renewed it in 939 and Balaprasada's town restored the temple in 997. His father Dhavala had sheltered a prince of Nadol and a king whose name is lost. (Ray vol. 1 p.560-562; Imperial Gazetteer vol. 6 p.247)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bali"
+    }
+  ]
+}

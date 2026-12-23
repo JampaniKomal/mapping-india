@@ -107,13 +107,13 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Hoshangabad is taken from Bhopal. (Imperial Gazetteer vol. 13 on Hoshangabad)",
+      "note": "Hoshangabad is taken from Bhopal. (Imperial Gazetteer vol. 13 on Hoshangabad) The chief of Kanker is driven out. (Imperial Gazetteer vol. 14 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
       ],
       "status": "draft",
-      "regions": "dahala -saugor -damoh -harda chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh nagpur-region sambalpur patna-state sonpur khariar"
+      "regions": "dahala -saugor -damoh -harda chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh kanker nagpur-region sambalpur patna-state sonpur khariar"
     },
     {
       "from": 1818,

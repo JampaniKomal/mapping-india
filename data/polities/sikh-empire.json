@@ -61,10 +61,10 @@
     },
     {
       "from": 1809,
-      "to": 1813,
+      "to": 1812,
       "date_precision": "circa",
       "begin_change": "treaty",
-      "end_change": "conquest",
+      "end_change": "annexation",
       "confidence": "high",
       "note": "The treaty of Amritsar fixes the Sutlej as the border with the British. In the same year Kangra is taken from the Gurkhas. (Imperial Gazetteer vol. 2 p.503)",
       "method": "drawn from the sources' descriptions",
@@ -73,11 +73,28 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra nurpur"
+      "regions": "salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra"
+    },
+    {
+      "from": 1812,
+      "to": 1813,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The hill state of Bhimber is annexed. (Hutchison and Vogel vol. 2 p.727)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra bhimber"
     },
     {
       "from": 1813,
-      "to": 1818,
+      "to": 1815,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
@@ -89,7 +106,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock rawalpindi salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra nurpur"
+      "regions": "attock rawalpindi salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra guler bhimber"
+    },
+    {
+      "from": 1815,
+      "to": 1818,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Nurpur and Jaswan are annexed. (Hutchison and Vogel vol. 1 p.209, 263-264)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "attock rawalpindi salt-range jhelum chaj rechna bari -mailsi -multan jullundur hoshiarpur kangra nurpur guler jaswan bhimber"
     },
     {
       "from": 1818,
@@ -105,7 +139,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock hazara sind-sagar -mianwali -bhakkar chaj rechna bari jullundur hoshiarpur kangra nurpur"
+      "regions": "attock hazara sind-sagar -mianwali -bhakkar chaj rechna bari jullundur hoshiarpur kangra nurpur guler jaswan bhimber"
     },
     {
       "from": 1819,
@@ -121,7 +155,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock hazara sind-sagar -mianwali -bhakkar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+      "regions": "attock hazara sind-sagar -mianwali -bhakkar chaj rechna bari jullundur hoshiarpur kangra nurpur guler jaswan punch bhimber kashmir-valley"
     },
     {
       "from": 1821,
@@ -137,7 +171,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock hazara derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+      "regions": "attock hazara derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur guler jaswan punch bhimber kashmir-valley"
     },
     {
       "from": 1823,
@@ -153,7 +187,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "attock hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+      "regions": "attock hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur guler jaswan punch bhimber kashmir-valley"
     },
     {
       "from": 1834,
@@ -169,7 +203,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur rajauri punch bhimber kashmir-valley"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra nurpur guler jaswan punch bhimber kashmir-valley"
     },
     {
       "from": 1840,
@@ -185,7 +219,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi -suket rajauri punch bhimber kashmir-valley"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi -suket punch bhimber kashmir-valley"
     },
     {
       "from": 1842,
@@ -201,7 +235,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi -suket rajauri punch bhimber kashmir-valley gilgit astor"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur kangra-hills -chamba -mandi -suket punch bhimber kashmir-valley gilgit astor"
     },
     {
       "from": 1846,

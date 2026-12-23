@@ -85,26 +85,71 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jullundur-region kangra nurpur"
+      "regions": "jullundur-region kangra nurpur guler jaswan"
     },
     {
       "from": 964,
-      "to": 1809,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
+      "to": 1000,
+      "date_precision": "decade",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "founding",
       "confidence": "low",
-      "note": "The plains go to Jayapala of the Hindu Shahis; the Katoch rajas keep the fort of Kangra and its valley. An army of Muhammad bin Tughluq failed here in 1333 (Imperial Gazetteer vol. 2 p.364), and in 1620 the rajas lost the fort. Sansar Chand, from about 1775, led these hills until 1809. Nurpur, a state of its own, is drawn with Kangra.",
+      "note": "The plains go to Jayapala of the Hindu Shahis; the Katoch rajas keep the fort of Kangra and its valley. (Hutchison and Vogel vol. 1 p.50)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kangra nurpur"
+      "regions": "kangra nurpur guler jaswan"
+    },
+    {
+      "from": 1000,
+      "to": 1170,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "founding",
+      "confidence": "low",
+      "note": "Pathankot and Dhameri, later Nurpur, become a state of their own. (Hutchison and Vogel vol. 1 p.52)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kangra guler jaswan"
+    },
+    {
+      "from": 1170,
+      "to": 1405,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "founding",
+      "confidence": "low",
+      "note": "Jaswan becomes a state of a younger line. (Hutchison and Vogel vol. 1 p.207-208) An army of Muhammad bin Tughluq failed here in 1333. (Imperial Gazetteer vol. 2 p.364)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kangra guler"
+    },
+    {
+      "from": 1405,
+      "to": 1809,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Guler becomes a state of the elder line. (Hutchison and Vogel vol. 1 p.51) The rajas lost the fort of Kangra to the Mughals in 1620. Sansar Chand, from about 1775, led these hills until 1809. (Hutchison and Vogel vol. 1 p.50)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kangra"
     }
   ]
 }

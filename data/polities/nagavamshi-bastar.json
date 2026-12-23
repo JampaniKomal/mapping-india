@@ -51,10 +51,10 @@
     },
     {
       "from": 1114,
-      "to": 1324,
+      "to": 1130,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "founding",
       "confidence": "medium",
       "note": "Someshvara was beaten by Jajalladeva of Ratnapura. Later Naga kings are known only from scattered inscriptions, which run to 1324. (Ray vol. 1 p.470; Hira Lal 1916 p.viii)",
       "method": "drawn from the sources' descriptions",
@@ -65,6 +65,23 @@
       ],
       "status": "draft",
       "regions": "bastar jeypore umerkote"
+    },
+    {
+      "from": 1130,
+      "to": 1324,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Kanker has kings of its own. (Hira Lal 1916 p.159-160)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931",
+        "hiralal1916",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bastar -kanker jeypore umerkote"
     }
   ]
 }

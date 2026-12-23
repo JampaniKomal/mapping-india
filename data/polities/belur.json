@@ -1,0 +1,77 @@
+{
+  "id": "belur",
+  "name": "Nayakas of Belur",
+  "short_name": "Belur Nayakas",
+  "color": "#b8a12e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nayakas_of_Belur",
+  "wikidata": "Q127514233",
+  "summary": "Chiefs of Belur and the hills of Balam, now Manjarabad, first under Vijayanagara.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1520,
+      "to": 1646,
+      "note": "(Rice 1909 p.161)",
+      "sources": [
+        "rice1909"
+      ]
+    },
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1694,
+      "to": 1802,
+      "note": "(Rice 1909 p.161)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Belur",
+      "coordinates": [75.86, 13.16],
+      "from": 1520,
+      "to": 1646
+    },
+    {
+      "name": "Aigur",
+      "coordinates": [75.8, 12.9],
+      "from": 1694,
+      "to": 1802
+    }
+  ],
+  "territories": [
+    {
+      "from": 1520,
+      "to": 1646,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Era Krishnappa Nayaka is given the Belur country early in the 16th century. Shivappa Nayaka of Keladi overruns it in 1645. (Rice 1909 p.161)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "belur manjarabad"
+    },
+    {
+      "from": 1694,
+      "to": 1802,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "A treaty between Mysore and Keladi leaves the family six districts in the hills. Tipu gave the chief Aigur after 1792. The last one tried to break free in 1799 and was caught and put to death two years later. (Rice 1909 p.161)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "manjarabad"
+    }
+  ]
+}

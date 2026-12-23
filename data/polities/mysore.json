@@ -22,8 +22,9 @@
       "relation": "tributary",
       "from": 1687,
       "to": 1724,
-      "note": "Chikka Devaraja made terms with Aurangzeb after 1687. Sent tribute to the Mughal Deccan.",
+      "note": "Chikka Devaraja made terms with Aurangzeb after 1687. One of the states that paid tribute to the province of Sira. (Imperial Gazetteer vol. 18 p.177)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -93,11 +94,8 @@
     },
     {
       "from": 1610,
-      "to": 1646,
-      "date_precision": {
-        "from": "exact",
-        "to": "decade"
-      },
+      "to": 1613,
+      "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
@@ -108,7 +106,58 @@
         "wikipedia"
       ],
       "status": "draft",
+      "regions": "mysore"
+    },
+    {
+      "from": 1613,
+      "to": 1630,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Ummattur is taken, and with it the south of the plateau. (Rice 1909 p.155; Imperial Gazetteer vol. 24 p.119)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
       "regions": "mysore talakad terakanambi"
+    },
+    {
+      "from": 1630,
+      "to": 1644,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Channapatna is taken from the family of Jagadeva Raya. (Rice 1909 p.164; Imperial Gazetteer vol. 10 p.174)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mysore talakad channapatna terakanambi"
+    },
+    {
+      "from": 1644,
+      "to": 1646,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Piriyapatna is taken from the last Changalva king, who dies in its defence. (Rice 1909 p.143-144)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mysore talakad channapatna terakanambi piriyapatna"
     },
     {
       "from": 1646,
@@ -120,14 +169,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Channapatna is shown with Mysore from the end of Vijayanagara. The true date is not clear; its own chiefs are listed until 1669. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
+      "note": "(for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gangavadi -bangalore -kolar"
+      "regions": "mysore talakad channapatna terakanambi piriyapatna"
     },
     {
       "from": 1673,
@@ -146,7 +195,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gangavadi -bangalore -kolar erode coimbatore dharapuram"
+      "regions": "mysore talakad channapatna terakanambi piriyapatna erode coimbatore dharapuram"
     },
     {
       "from": 1687,
@@ -165,14 +214,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur gangavadi -kolar erode coimbatore dharapuram"
+      "regions": "tumkur gangavadi -kolar -magadi -chik-ballapur erode coimbatore dharapuram"
     },
     {
       "from": 1690,
-      "to": 1736,
+      "to": 1694,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "treaty",
       "confidence": "medium",
       "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. The kingdom built up by Chikka Devaraja Wodeyar, who had died in 1704. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
@@ -181,7 +230,40 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu gangavadi -kolar kongu -karur -nilgiri"
+      "regions": "tumkur halebidu arkalgud belur manjarabad gangavadi -kolar -magadi -chik-ballapur kongu -karur -nilgiri"
+    },
+    {
+      "from": 1694,
+      "to": 1728,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Nayakas of Belur keep the hill country of Manjarabad. (Rice 1909 p.161)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu arkalgud belur gangavadi -kolar -magadi -chik-ballapur kongu -karur -nilgiri"
+    },
+    {
+      "from": 1728,
+      "to": 1736,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Magadi and the rock fort of Savandurga are taken from the Kempe Gowdas. (Rice 1909 p.165)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tumkur halebidu arkalgud belur gangavadi -kolar -chik-ballapur kongu -karur -nilgiri"
     },
     {
       "from": 1736,
@@ -197,7 +279,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu gangavadi -kolar kongu -nilgiri"
+      "regions": "tumkur halebidu arkalgud belur gangavadi -kolar -chik-ballapur kongu -nilgiri"
     },
     {
       "from": 1742,
@@ -213,16 +295,34 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu gangavadi -kolar kongu -nilgiri dindigul"
+      "regions": "tumkur halebidu arkalgud belur gangavadi -kolar -chik-ballapur kongu -nilgiri dindigul"
     },
     {
       "from": 1761,
+      "to": 1762,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Haidar Ali, the army's commander, takes control of the state and wins Sira and Tarikere; the Wodeyar kings keep the throne only. (for Sira: Bowring 1893 p.34; for Tarikere: Rice 1909 p.162)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "bowring1893",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sira tumkur halebidu arkalgud belur tarikere gangavadi -chik-ballapur kongu -nilgiri dindigul"
+    },
+    {
+      "from": 1762,
       "to": 1763,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Haidar Ali, the army's commander, takes control of the state and wins Sira; the Wodeyar kings keep the throne only. (for Sira: Bowring 1893 p.34; for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
+      "note": "Haidar Ali takes Chik-Ballapur. (Imperial Gazetteer vol. 10 p.221; Bowring 1893 p.34)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "bowring1893",
@@ -230,7 +330,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sira tumkur halebidu gangavadi kongu -nilgiri dindigul"
+      "regions": "sira tumkur halebidu arkalgud belur tarikere gangavadi kongu -nilgiri dindigul"
     },
     {
       "from": 1763,
@@ -246,7 +346,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sira tumkur banavasi-region -karwar halebidu chikmagalur gangavadi tuluva kongu -nilgiri dindigul"
+      "regions": "sira tumkur banavasi-region -karwar hoysala-nad -coorg -manjarabad gangavadi tuluva kongu -nilgiri dindigul"
     },
     {
       "from": 1764,
@@ -261,7 +361,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu -nilgiri dindigul"
+      "regions": "sira tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu -nilgiri dindigul"
     },
     {
       "from": 1766,
@@ -277,7 +377,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1768,
@@ -293,7 +393,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul wynad palghat"
+      "regions": "tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul wynad palghat"
     },
     {
       "from": 1774,
@@ -309,7 +409,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "sira tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1776,
@@ -325,7 +425,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gooty penukonda bellary-region sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "gooty penukonda bellary sandur vijayanagara sira tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1778,
@@ -341,7 +441,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar gadag badami gooty penukonda bellary-region sira tumkur banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "dharwar gadag badami gooty penukonda bellary sandur vijayanagara sira tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1779,
@@ -357,11 +457,11 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "dharwar gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary sandur vijayanagara nolambavadi -nidugal banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1780,
-      "to": 1786,
+      "to": 1784,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
@@ -373,7 +473,23 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "dharwar gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary sandur vijayanagara nolambavadi -nidugal banavasi-region hoysala-nad -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
+    },
+    {
+      "from": 1784,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Tipu Sultan takes the last land of the Harati chiefs of Nidugal. (Imperial Gazetteer vol. 10 p.291)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "dharwar gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary sandur vijayanagara nolambavadi banavasi-region hoysala-nad -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1786,
@@ -389,7 +505,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "dharwar savanur guttal gadag badami gooty penukonda cuddapah siddhavatam madanapalle bellary sandur vijayanagara nolambavadi banavasi-region hoysala-nad -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1787,
@@ -405,7 +521,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gooty penukonda cuddapah siddhavatam madanapalle bellary-region nolambavadi banavasi-region hoysala-nad gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "dharwar savanur guttal gooty penukonda cuddapah siddhavatam madanapalle bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1790,
@@ -421,7 +537,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gooty penukonda cuddapah siddhavatam madanapalle bellary-region -sandur nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "dharwar savanur guttal gooty penukonda cuddapah siddhavatam madanapalle bellary vijayanagara harpanahalli nolambavadi banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
     },
     {
       "from": 1792,
@@ -437,14 +553,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gooty penukonda bellary-region -sandur nolambavadi banavasi-region halebidu chikmagalur gangavadi tuluva kongu -salem -dharmapuri -krishnagiri wynad"
+      "regions": "gooty penukonda bellary vijayanagara harpanahalli nolambavadi banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu -salem -dharmapuri -krishnagiri wynad"
     },
     {
       "from": 1799,
-      "to": 1831,
+      "to": 1802,
       "date_precision": "exact",
       "begin_change": "treaty",
-      "end_change": "treaty",
+      "end_change": "conquest",
       "confidence": "high",
       "note": "Tipu Sultan dies defending Seringapatam. The British put a Wodeyar child on the throne of a smaller kingdom and share the rest with the Nizam. (Imperial Gazetteer vol. 2 p.490)",
       "method": "drawn from the sources' descriptions",
@@ -453,7 +569,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nolambavadi shimoga bednur halebidu chikmagalur gangavadi"
+      "regions": "nolambavadi shimoga bednur honnali hoysala-nad -coorg -manjarabad gangavadi"
+    },
+    {
+      "from": 1802,
+      "to": 1831,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "treaty",
+      "confidence": "high",
+      "note": "The last Nayaka of Belur is put to death, and the hills of Manjarabad are ruled directly. (Rice 1909 p.161)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nolambavadi shimoga bednur honnali hoysala-nad -coorg gangavadi"
     },
     {
       "from": 1831,
@@ -470,7 +603,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nolambavadi shimoga bednur halebidu chikmagalur gangavadi"
+      "regions": "nolambavadi shimoga bednur honnali hoysala-nad -coorg gangavadi"
     },
     {
       "from": 1881,
@@ -485,7 +618,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nolambavadi shimoga bednur halebidu chikmagalur gangavadi"
+      "regions": "nolambavadi shimoga bednur honnali hoysala-nad -coorg gangavadi"
     }
   ]
 }

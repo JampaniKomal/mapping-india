@@ -1,0 +1,79 @@
+{
+  "id": "jaswan",
+  "name": "Jaswan State",
+  "short_name": "Jaswan",
+  "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaswan",
+  "wikidata": "Q6164350",
+  "summary": "Hill state in the valley of the Sohan south of Kangra, the oldest branch of the Kangra family.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1572,
+      "to": 1752,
+      "note": "(Hutchison and Vogel vol. 1 p.208)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "kangra",
+      "relation": "tributary",
+      "from": 1786,
+      "to": 1805,
+      "note": "Under Sansar Chand of Kangra. (Hutchison and Vogel vol. 1 p.209)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1809,
+      "to": 1815,
+      "note": "(Hutchison and Vogel vol. 1 p.209)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rajpura",
+      "coordinates": [76.05, 31.65],
+      "from": 1170,
+      "to": 1815
+    }
+  ],
+  "territories": [
+    {
+      "from": 1170,
+      "to": 1572,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "By tradition a prince of the Kangra family, Purab Chand, made it a state of its own about 1170. (Hutchison and Vogel vol. 1 p.207-208)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "jaswan"
+    },
+    {
+      "from": 1572,
+      "to": 1815,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Raja Gobind Chand held Kangra fort against Akbar's army in 1572; the state joined the risings of 1588-89 and 1594-95. The Sikhs annexed it in 1815. (Hutchison and Vogel vol. 1 p.208-209)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "jaswan"
+    }
+  ]
+}

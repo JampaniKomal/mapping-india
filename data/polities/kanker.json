@@ -8,6 +8,36 @@
   "summary": "Small state between Chhattisgarh and Bastar.",
   "overlords": [
     {
+      "overlord": "kalachuri-ratnapura",
+      "relation": "vassal",
+      "from": 1130,
+      "to": 1741,
+      "note": "Drawn as a vassal for the whole time; the terms are not known. (Imperial Gazetteer vol. 14 p.402)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "vassal",
+      "from": 1741,
+      "to": 1761,
+      "note": "Had to send 500 men when called. (Imperial Gazetteer vol. 14 p.402)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "vassal",
+      "from": 1761,
+      "to": 1809,
+      "note": "Had to send 500 men when called. (Imperial Gazetteer vol. 14 p.402)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
       "overlord": "nagpur",
       "relation": "tributary",
       "from": 1818,
@@ -38,6 +68,12 @@
   ],
   "capitals": [
     {
+      "name": "Kakaira (Kanker)",
+      "coordinates": [81.49, 20.27],
+      "from": 1130,
+      "to": 1809
+    },
+    {
       "name": "Kanker",
       "coordinates": [81.49, 20.27],
       "from": 1818,
@@ -45,6 +81,35 @@
     }
   ],
   "territories": [
+    {
+      "from": 1130,
+      "to": 1324,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Kings of a Lunar line at Kakaira, now Kanker: the first known is Simharaja. Karnaraja built temples at Sihawa in 1191-92, Pamparaja gave villages near Kanker in 1213 and 1214, and Bhanudeva is named in 1320. (Hira Lal 1916 p.101, 159-160)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hiralal1916"
+      ],
+      "status": "draft",
+      "regions": "kanker"
+    },
+    {
+      "from": 1324,
+      "to": 1809,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Little is known of these centuries; the later chiefs claim the same Lunar line. An old record shows the chief allied to the Kalachuris of Chhattisgarh and holding Dhamtari under them. (Imperial Gazetteer vol. 14 p.402; Hira Lal 1916 p.159)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "hiralal1916"
+      ],
+      "status": "draft",
+      "regions": "kanker"
+    },
     {
       "from": 1818,
       "to": 1948,

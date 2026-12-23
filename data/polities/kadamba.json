@@ -29,7 +29,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag harpanahalli chitradurga banavasi-region"
+      "regions": "dharwar savanur guttal gadag harpanahalli chitradurga banavasi-region"
     },
     {
       "from": 430,
@@ -45,7 +45,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur gadag goa goa-new-conquests koppal vijayanagara harpanahalli chitradurga banavasi-region chikmagalur"
+      "regions": "belgaum dharwar savanur guttal gadag goa goa-new-conquests koppal vijayanagara harpanahalli chitradurga banavasi-region chikmagalur tarikere"
     },
     {
       "from": 543,
@@ -61,7 +61,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "goa goa-new-conquests harpanahalli chitradurga banavasi-region chikmagalur"
+      "regions": "goa goa-new-conquests harpanahalli chitradurga banavasi-region chikmagalur tarikere"
     }
   ]
 }

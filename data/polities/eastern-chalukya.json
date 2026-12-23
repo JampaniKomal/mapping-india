@@ -59,7 +59,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khammam bhadrachalam vizianagaram vizagapatam golugonda vengi guntur palnad"
+      "regions": "khammam bhadrachalam vizianagaram vizagapatam golugonda vengi guntur-region -ongole"
     },
     {
       "from": 848,
@@ -96,10 +96,10 @@
     },
     {
       "from": 998,
-      "to": 1070,
+      "to": 1063,
       "date_precision": "circa",
       "begin_change": "succession",
-      "end_change": "succession",
+      "end_change": "founding",
       "confidence": "medium",
       "note": "Shaktivarman I returns with a Chola army. (Imperial Gazetteer vol. 2 p.334; Oxford History 1923 p.211) The Vengi kingdom under Chola protection; the Western Chalukyas tried several times to win it. (Imperial Gazetteer vol. 2 p.334-335)",
       "method": "drawn from the sources' descriptions",
@@ -109,7 +109,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khammam bhadrachalam golugonda vengi guntur palnad cumbum"
+      "regions": "khammam bhadrachalam golugonda vengi guntur-region -ongole cumbum"
+    },
+    {
+      "from": 1063,
+      "to": 1070,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The Haihaya chiefs of Kona rule the central delta of the Godavari as vassals. (Sewell 1932 p.361)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khammam bhadrachalam golugonda vengi -amalapuram guntur-region -ongole cumbum"
     }
   ]
 }

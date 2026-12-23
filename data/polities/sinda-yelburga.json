@@ -1,0 +1,55 @@
+{
+  "id": "sinda-yelburga",
+  "name": "Sindas of Yelburga",
+  "short_name": "Yelburga Sindas",
+  "color": "#d0a04b",
+  "summary": "Vassal family of the Raichur Doab and the Badami country, with its seat at Yelburga.",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1076,
+      "to": 1163,
+      "note": "Vassals in good standing; Achugi II fought the Hoysalas and Goa for them. (Bombay Gazetteer vol. 1.2 p.573-575)",
+      "sources": [
+        "bombay1896"
+      ]
+    },
+    {
+      "overlord": "kalachuri-kalyani",
+      "relation": "vassal",
+      "from": 1163,
+      "to": 1184,
+      "note": "Chavunda II married a daughter of Bijjala. (Bombay Gazetteer vol. 1.2 p.575-577; Sewell 1932 p.393)",
+      "sources": [
+        "bombay1896",
+        "sewell1932"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Yelburga",
+      "coordinates": [76.05, 15.6],
+      "from": 1076,
+      "to": 1184
+    }
+  ],
+  "territories": [
+    {
+      "from": 1076,
+      "to": 1184,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Singa II governs the Kisukad Seventy around Pattadakal in 1076; Achugi II, Permadi I and Chavunda II add the Bagadage and Kelavadi districts, with a capital at Erambarage, now Yelburga. The last notice is of 1179. (Bombay Gazetteer vol. 1.2 p.572-577; Sewell 1932 p.393)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1896",
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "badami koppal"
+    }
+  ]
+}

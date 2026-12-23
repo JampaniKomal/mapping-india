@@ -114,14 +114,24 @@ function checkOverlaps(held, R, errors) {
   }
 }
 
-// A capital should lie on its own state's land while it is the capital.
+// A capital should lie on its own state's land while it is the capital. The borders are only good to a few
+// km, so a town within 0.07 degrees (about 7 km) of that land is fine too.
+const AROUND = [0, 1, 2, 3, 4, 5, 6, 7].map((k) => [0.07 * Math.cos((k * Math.PI) / 4), 0.07 * Math.sin((k * Math.PI) / 4)]);
 function checkCapitals(p, where, held, R, warnings) {
   (Array.isArray(p.capitals) ? p.capitals : []).forEach((c, k) => {
     if (!isInt(c.from) || !isInt(c.to) || !Array.isArray(c.coordinates)) return;
     const d = districtAt(c.coordinates, R);
     if (d < 0) return warnings.push(`${where} capital ${k} (${c.name}): not on any district of the map`);
-    let year = c.from; // walk through the years the state does hold the district; any left over is a problem
-    for (const h of held[d].filter((h) => h.id === p.id).sort((a, b) => a.from - b.from)) if (h.from <= year) year = Math.max(year, h.to);
+    const heldUntil = (ds) => { // walk through the years the state does hold the land
+      let year = c.from;
+      for (const h of [...ds].flatMap((i) => held[i]).filter((h) => h.id === p.id).sort((a, b) => a.from - b.from)) if (h.from <= year) year = Math.max(year, h.to);
+      return year;
+    };
+    let year = heldUntil([d]);
+    if (year < c.to) {
+      const [x, y] = c.coordinates;
+      year = heldUntil(new Set([d, ...AROUND.map(([dx, dy]) => districtAt([x + dx, y + dy], R, 0)).filter((i) => i >= 0)]));
+    }
     if (year < c.to) warnings.push(`${where} capital ${k} (${c.name}): ${p.id} does not hold ${R.districts[d].id} in ${year}`);
   });
 }
@@ -147,7 +157,7 @@ export function validate({ polities, sources, events, regions: R }) {
     else if (p.short_name.length > SHORT_NAME_MAX) warnings.push(`${where}: "short_name" is ${p.short_name.length} characters; map labels should be ${SHORT_NAME_MAX} or fewer`);
     if (!isStr(p.color) || !COLOR_RE.test(p.color)) errors.push(`${where}: "color" must look like #a1b2c3`);
     if (p.wikipedia != null && !/^https:\/\//.test(p.wikipedia)) errors.push(`${where}: "wikipedia" must be an https URL`);
-    if (p.wikidata == null) warnings.push(`${where}: no "wikidata" id (like "Q11774"; the item of the state's Wikipedia article)`);
+    if (p.wikidata == null) { if (p.wikipedia) warnings.push(`${where}: no "wikidata" id (like "Q11774"; the item of the state's Wikipedia article)`); }
     else if (typeof p.wikidata !== "string" || !QID_RE.test(p.wikidata)) errors.push(`${where}: "wikidata" must look like "Q11774"`);
     if (p.summary != null) {
       if (!isStr(p.summary)) errors.push(`${where}: "summary" must be text`);

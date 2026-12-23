@@ -120,7 +120,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "sira tumkur halebidu coorg gangavadi dharmapuri krishnagiri"
+      "regions": "nolambavadi -chitradurga hoysala-nad -chikmagalur -tarikere gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 757,
@@ -136,7 +136,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu coorg gangavadi dharmapuri krishnagiri"
+      "regions": "tumkur hoysala-nad -chikmagalur -tarikere gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 816,
@@ -152,7 +152,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu coorg gangavadi dharmapuri krishnagiri"
+      "regions": "tumkur hoysala-nad -chikmagalur -tarikere gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 874,
@@ -168,7 +168,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu coorg gangavadi -kolar"
+      "regions": "tumkur hoysala-nad -chikmagalur -tarikere gangavadi -kolar -chik-ballapur"
     },
     {
       "from": 915,
@@ -184,7 +184,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu coorg gangavadi"
+      "regions": "tumkur hoysala-nad -chikmagalur -tarikere gangavadi"
     },
     {
       "from": 949,
@@ -203,7 +203,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "savanur gadag tumkur banavasi-region hoysala-nad gangavadi"
+      "regions": "savanur guttal gadag tumkur banavasi-region -bednur hoysala-nad gangavadi"
     },
     {
       "from": 970,
@@ -219,7 +219,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "savanur gadag penukonda nolambavadi banavasi-region hoysala-nad gangavadi dharmapuri krishnagiri"
+      "regions": "savanur guttal gadag penukonda nolambavadi banavasi-region -bednur hoysala-nad gangavadi dharmapuri krishnagiri"
     },
     {
       "from": 977,
@@ -236,7 +236,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur halebidu coorg gangavadi"
+      "regions": "tumkur hoysala-nad -chikmagalur -tarikere gangavadi"
     },
     {
       "from": 998,
@@ -252,7 +252,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "halebidu coorg gangavadi -bangalore -kolar"
+      "regions": "hoysala-nad -chikmagalur -tarikere gangavadi -bangalore -kolar -chik-ballapur"
     }
   ]
 }

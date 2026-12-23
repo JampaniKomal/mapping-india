@@ -187,6 +187,8 @@ Loharu 28.43 75.80 a=575
 Kangra 32.10 76.27
 Chamba 32.60 76.20 32.45 76.35 a=8330
 Nurpur 32.27 75.85
+Guler 31.95 76.13
+Jaswan 31.68 76.10
 Kullu 31.90 77.15
 Mandi 31.76 76.97 a=3110
 Suket 31.52 76.90 a=1090
@@ -202,6 +204,7 @@ Nalagarh 31.05 76.72 a=663
 == jammu-region | Jammu hills
 Jammu 32.73 74.86
 Jasrota 32.50 75.50
+Basohli 32.55 75.72 32.62 75.58
 Kishtwar 33.31 75.77
 Bhadarwah 32.98 75.71
 Rajauri 33.38 74.35
@@ -270,6 +273,7 @@ Jalor 25.35 72.62
 Bhinmal 24.95 72.10
 Mallani 25.75 71.39
 Godwar 25.30 73.35
+Bali 25.09 73.24
 Sirohi 24.75 72.80 24.50 72.77 a=5090
 == dhundhar | Dhundhar and Shekhawati
 Jaipur 26.92 75.80
@@ -279,6 +283,7 @@ Tonk 26.10 75.82 a=4000
 Ranthambore 26.10 76.45
 Bairat 27.55 76.10
 Dausa 26.80 76.40
+Chatsu 26.60 75.95
 == mewat | Mewat and Matsya
 Alwar 27.55 76.60 a=8130
 Bharatpur 27.15 77.40 a=5130
@@ -521,6 +526,7 @@ Jath 17.05 75.24 a=2540
 Belgaum 15.85 74.55
 Dharwar 15.45 74.95
 Savanur 14.90 75.40
+Guttal 14.83 75.65 a=1142
 Gadag 15.40 75.65
 Badami 15.95 75.75
 Mudhol 16.31 75.28 a=955
@@ -580,11 +586,13 @@ Pithapuram 17.15 82.25
 Ellore 16.80 81.25
 Masulipatam 16.30 81.05
 Bezwada 16.65 80.60
+Amalapuram 16.58 82.00 a=1310
 Yanam 16.73 82.21 r=5
 == guntur-region | Guntur and Palnad
 Guntur 16.25 80.40
 Palnad 16.45 79.55
 Ongole 15.60 79.95
+Amaravati 16.57 80.35 a=1849
 == nellore-region | Nellore
 Nellore 14.40 79.95
 Udayagiri 14.95 79.40
@@ -604,6 +612,7 @@ Chittoor 13.22 79.05
 
 == bellary-region | Bellary
 Bellary 15.10 77.00
+Rayadrug 14.70 76.85 a=1626
 Sandur 15.07 76.56 a=417
 Vijayanagara 15.25 76.45
 Harpanahalli 14.80 76.00
@@ -611,16 +620,23 @@ Harpanahalli 14.80 76.00
 Chitradurga 14.25 76.50
 Sira 13.80 76.90
 Tumkur 13.30 77.05
+Nidugal 14.15 77.08 14.10 77.27 a=1357
 == banavasi-region | Banavasi and the Malnad
 Banavasi 14.54 75.02
 Shimoga 13.95 75.55
 Bednur 13.85 75.05
 Karwar 14.85 74.30 14.73 74.80
 Honavar 14.25 74.50
+Honnali 14.24 75.65 14.20 75.59 14.20 75.81 14.02 75.93 a=2061
 == hoysala-nad | Hoysala country
 Halebidu 13.05 76.05
 Chikmagalur 13.45 75.85
 Coorg 12.40 75.75 a=4100
+Arkalgud 12.77 76.05 a=680
+Belur 13.16 75.86 a=878
+Manjarabad 12.93 75.78 a=1134
+Kalasa 13.23 75.40 a=1127
+Tarikere 13.71 75.81 a=1212
 == gangavadi | Gangavadi
 Mysore 12.35 76.60
 Talakad 12.10 77.05
@@ -628,10 +644,14 @@ Bangalore 13.00 77.60
 Kolar 13.20 78.15
 Channapatna 12.65 77.25
 Terakanambi 11.85 76.60
+Piriyapatna 12.34 76.10 12.47 76.39 a=2320
+Magadi 12.96 77.22 a=930
+Chik-Ballapur 13.43 77.73 13.25 77.71 a=1256
 == tuluva | Tuluva (South Kanara)
 Mangalore 12.90 74.95
 Barkur 13.45 74.80
 Bekal 12.45 75.10
+Karkala 13.21 74.99
 
 == tondaimandalam | Tondaimandalam
 Kanchipuram 12.80 79.80

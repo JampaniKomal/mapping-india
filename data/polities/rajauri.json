@@ -1,0 +1,126 @@
+{
+  "id": "rajauri",
+  "name": "Rajauri State",
+  "short_name": "Rajauri",
+  "color": "#f0b27a",
+  "summary": "Hill state on the old road from the Punjab to Kashmir, called Rajapuri in the Kashmir chronicle.",
+  "overlords": [
+    {
+      "overlord": "kashmir",
+      "relation": "tributary",
+      "from": 1000,
+      "to": 1089,
+      "note": "Paid tribute after a war about 1000. Its king was among the eight who came to Srinagar in the winter of 1087-88. (Hutchison and Vogel vol. 2 p.670, 525)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "kashmir",
+      "relation": "vassal",
+      "from": 1360,
+      "to": 1586,
+      "note": "(Hutchison and Vogel vol. 2 p.680)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1586,
+      "to": 1752,
+      "note": "(Hutchison and Vogel vol. 2 p.684-686)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "durrani",
+      "relation": "vassal",
+      "from": 1752,
+      "to": 1819,
+      "note": "(Hutchison and Vogel vol. 2 p.691-692)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "vassal",
+      "from": 1819,
+      "to": 1846,
+      "note": "(Hutchison and Vogel vol. 2 p.692)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rajapuri (Rajauri)",
+      "coordinates": [74.31, 33.38],
+      "from": 970,
+      "to": 1846
+    }
+  ],
+  "territories": [
+    {
+      "from": 970,
+      "to": 1360,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "From the 10th century its chiefs act as free rulers, though Kashmir often sends armies against them; one of these made Prithvipala pay tribute about 1000. A king of Kashmir found shelter here in the reign of Sangramadeva (1236-52). (Stein vol. 2 p.433; Hutchison and Vogel vol. 2 p.670, 679)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "stein1900",
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "rajauri"
+    },
+    {
+      "from": 1360,
+      "to": 1586,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Its rajas are installed by the sultans of Kashmir. A Muslim line takes the place of the Hindu one, about 1500 in one account and in the time of Firuz Shah Tughluq in another. (Hutchison and Vogel vol. 2 p.679-682)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "rajauri"
+    },
+    {
+      "from": 1586,
+      "to": 1819,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The rajas keep the road to Kashmir for the Mughals; a daughter of Raja Taj ud-Din was married to Aurangzeb. Under the Durranis from 1752. (Hutchison and Vogel vol. 2 p.684-686)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "rajauri"
+    },
+    {
+      "from": 1819,
+      "to": 1846,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Ranjit Singh makes Rahimullah Khan raja in place of Agarullah Khan, who had sided with the Afghans. In 1846 the hills went to Gulab Singh of Jammu, and the family left for Kangra. (Hutchison and Vogel vol. 2 p.692-696)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "rajauri"
+    }
+  ]
+}

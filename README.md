@@ -6,7 +6,7 @@
 
 ![The map in 1760: the Maratha Confederacy across the middle, Durrani lands in the north-west, Bengal in the east, and about 150 other states](docs/images/map-1760.jpg)
 
-462 states, 1,831 borders and 208 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
+501 states, 1,954 borders and 208 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
 
 | 400 | 1030 | 1605 | 1856 |
 |---|---|---|---|
@@ -25,7 +25,7 @@ It works on phones, and offline after the first visit. Nothing on the page comes
 
 ## How sure is it?
 
-This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 1,824 of the 1,831 borders cite a book: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. Most notes name the page. The other 7 rest on English Wikipedia alone and are marked low confidence. The map shows doubt: the paler the colour, the less certain the land.
+This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 1,947 of the 1,954 borders cite a book: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. Most notes name the page. The other 7 rest on English Wikipedia alone and are marked low confidence. The map shows doubt: the paler the colour, the less certain the land.
 
 [Where the map is weakest](docs/WEAK_SPOTS.md) lists, century by century, what is guessed, what is missing and where the sources disagree. If you know one of those subjects, that is where help counts most.
 
@@ -61,7 +61,7 @@ Keys: `←` `→` step a year (with Shift, ten), `Home` and `End` go to the firs
 
 ## How it fits together
 
-The trick is that borders are not drawings. The land is cut once, like a jigsaw, into **860 pieces**. Each piece, a *historical district*, is grown from an old town over the terrain, so its edges follow rivers and ridges ([docs/REGIONS.md](docs/REGIONS.md)). A border is a list of pieces, and all 1,947 years use the same ones: when a king wins a town, its piece moves from one list to another. So neighbours always share the same edge, two states can never hold the same land unnoticed, a change is one readable line, and moving to another year only recolours the pieces.
+The trick is that borders are not drawings. The land is cut once, like a jigsaw, into **880 pieces**. Each piece, a *historical district*, is grown from an old town over the terrain, so its edges follow rivers and ridges ([docs/REGIONS.md](docs/REGIONS.md)). A border is a list of pieces, and all 1,947 years use the same ones: when a king wins a town, its piece moves from one list to another. So neighbours always share the same edge, two states can never hold the same land unnoticed, a change is one readable line, and moving to another year only recolours the pieces.
 
 ```
 data/polities/*.json   a file per state: names, colour, capitals, overlords, borders

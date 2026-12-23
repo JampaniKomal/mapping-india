@@ -16,6 +16,16 @@
       "sources": [
         "wikipedia"
       ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1687,
+      "to": 1724,
+      "note": "One of the states that paid tribute to the province of Sira. (Imperial Gazetteer vol. 18 p.177)",
+      "sources": [
+        "igi1909"
+      ]
     }
   ],
   "capitals": [
@@ -35,15 +45,28 @@
   "territories": [
     {
       "from": 1565,
-      "to": 1606,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1605,
+      "date_precision": "exact",
       "begin_change": "independence",
-      "end_change": "conquest",
+      "end_change": "founding",
       "confidence": "medium",
       "note": "Governors of the hills under Vijayanagara since about 1500, the Nayakas grew after 1565. The coast at Barkur was theirs too. (Imperial Gazetteer vol. 22 p.285)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar -honavar barkur"
+    },
+    {
+      "from": 1605,
+      "to": 1606,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The chiefs of Basavapatna make a state of their own east of Shimoga. (Rice 1909 p.162)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -59,14 +82,15 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Venkatappa Nayaka (1582-1629) took the pepper ports of Gersoppa and the chiefs around Mangalore. (Imperial Gazetteer vol. 22 p.285)",
+      "note": "Venkatappa Nayaka (1582-1629) took the pepper ports of Gersoppa and the chiefs around Mangalore. (Imperial Gazetteer vol. 22 p.285) Kalasa and Karkala are taken from their old Jain kings, the Bhairarasa Wodeyars. (Imperial Gazetteer vol. 14 p.299; Sturrock 1894 p.56)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "sturrock1894",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar mangalore barkur"
+      "regions": "banavasi-region -karwar -honnali kalasa tuluva -bekal"
     },
     {
       "from": 1646,
@@ -82,7 +106,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar halebidu chikmagalur mangalore barkur"
+      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere tuluva -bekal"
     },
     {
       "from": 1654,
@@ -98,11 +122,11 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar halebidu chikmagalur tuluva"
+      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere tuluva"
     },
     {
       "from": 1690,
-      "to": 1763,
+      "to": 1724,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
@@ -114,7 +138,23 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar chikmagalur tuluva"
+      "regions": "banavasi-region -karwar -honnali chikmagalur kalasa tuluva"
+    },
+    {
+      "from": 1724,
+      "to": 1763,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Basavapatna, a part of the Mughal province of Sira until then, is shown with Keladi from here; who held it after the Mughals is not clear.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar chikmagalur kalasa tuluva"
     }
   ]
 }

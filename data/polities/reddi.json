@@ -89,7 +89,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "vengi guntur palnad"
+      "regions": "vengi guntur-region -ongole"
     },
     {
       "from": 1395,
@@ -105,7 +105,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "masulipatam bezwada guntur palnad"
+      "regions": "masulipatam bezwada guntur-region -ongole"
     }
   ]
 }

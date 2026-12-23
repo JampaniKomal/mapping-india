@@ -1,0 +1,79 @@
+{
+  "id": "jasrota",
+  "name": "Jasrota State",
+  "short_name": "Jasrota",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jasrota",
+  "wikidata": "Q104151575",
+  "summary": "Hill state between the Ujh and the Ravi, a branch of the Jammu family.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1589,
+      "to": 1752,
+      "note": "(Hutchison and Vogel vol. 2 p.568)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "jammu",
+      "relation": "vassal",
+      "from": 1760,
+      "to": 1781,
+      "note": "More or less under Ranjit Dev. (Hutchison and Vogel vol. 2 p.572)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1808,
+      "to": 1834,
+      "note": "(Hutchison and Vogel vol. 2 p.572)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jasrota",
+      "coordinates": [75.42, 32.48],
+      "from": 1210,
+      "to": 1834
+    }
+  ],
+  "territories": [
+    {
+      "from": 1210,
+      "to": 1589,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Karan Dev, a son of Bhuj Dev of Jammu, settled here about the beginning of the 13th century. Lakhanpur on the Ravi was split off in the 14th. (Hutchison and Vogel vol. 2 p.567-568, 573)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "jasrota"
+    },
+    {
+      "from": 1589,
+      "to": 1834,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Its raja Bhabu Dev joined the hill risings of 1588-89 and 1594-95 against Akbar. Ranjit Singh gave the state to Hira Singh of the Jammu family in 1834. (Hutchison and Vogel vol. 2 p.567-568, 572)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "jasrota"
+    }
+  ]
+}

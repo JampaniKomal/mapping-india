@@ -195,11 +195,12 @@ class Grid:
         return lab
 
 
-def fit_areas(grid, regions, land, rounds=12):
+def fit_areas(grid, regions, land, rounds):
     """Move the edges of districts with a known area (a=) until they have about that area. A small one
     never shrinks so far that a neighbour takes its own town: `floor` holds the least head start it needs.
     Each district finds its own step: in the hills an edge moves little for the same push, so `push` grows
-    while the edge is slow to follow and halves when it goes too far."""
+    while the edge is slow to follow and halves when it goes too far. The last steps are half as big, so that
+    neighbours moving at the same time come to rest."""
     want = [i for i, r in enumerate(regions) if "a" in r]
     floor = {i: -BASE * 0.9 for i in want}
     push, last = dict.fromkeys(want, 1.3), {}
@@ -224,7 +225,8 @@ def fit_areas(grid, regions, land, rounds=12):
                 elif i in last and abs(miss) > 0.6 * abs(last[i]):
                     push[i] = min(9.0, push[i] * 1.6)
                 last[i] = miss
-                r["lead"] = float(np.clip(lead + push[i] * miss, floor[i], BASE * 0.9))
+                step = push[i] * miss * (0.5 if k >= rounds - 5 else 1)
+                r["lead"] = float(np.clip(lead + step, floor[i], BASE * 0.9))
     return lab
 
 
@@ -471,7 +473,7 @@ def main():
     slow = slowness(land)
     grid = Grid(land, slow, river)
     print(f"  terrain ready, {grid.n:,} cells, {time.time() - t0:.0f} s")
-    lab = fit_areas(grid, regions, land, 4 if PREVIEW else 8)
+    lab = fit_areas(grid, regions, land, 4 if PREVIEW else 10)
     lab = tidy(lab, regions)
     print(f"  districts grown, {time.time() - t0:.0f} s")
     (ROOT / "out").mkdir(exist_ok=True)

@@ -42,7 +42,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor bhinmal mallani godwar sirohi palanpur ujjain indore dewas dhar ratlam sailana jaora shajapur"
+      "regions": "marwar-region -jodhpur -phalodi -nagaur -merta -didwana palanpur ujjain indore dewas dhar ratlam sailana jaora shajapur"
     },
     {
       "from": 775,
@@ -58,7 +58,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar bhilwara shahpura hadoti palanpur malwa"
+      "regions": "marwar-region -jodhpur -phalodi -nagaur -merta -didwana dhundhar -jhunjhunu -sikar bhilwara shahpura hadoti palanpur malwa"
     },
     {
       "from": 800,
@@ -75,7 +75,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar bhilwara shahpura hadoti palanpur"
+      "regions": "marwar-region -jodhpur -phalodi -nagaur -merta -didwana dhundhar -jhunjhunu -sikar bhilwara shahpura hadoti palanpur"
     },
     {
       "from": 816,
@@ -93,7 +93,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar mewat bhilwara shahpura hadoti palanpur malwa gird upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+      "regions": "marwar-region -jodhpur -phalodi -nagaur -merta -didwana jaipur ranthambore bairat dausa mewat bhilwara shahpura hadoti palanpur malwa gird upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
     },
     {
       "from": 836,
@@ -110,7 +110,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor bhinmal mallani godwar sirohi dhundhar -jhunjhunu -sikar mewat bhilwara shahpura partabgarh hadoti palanpur danta idar malpur malwa bhopal-region gird bundelkhand -mahoba -charkhari -khajuraho -bijawar -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+      "regions": "marwar-region -jodhpur -phalodi -nagaur -merta -didwana jaipur ranthambore bairat dausa mewat bhilwara shahpura partabgarh hadoti palanpur danta idar malpur malwa bhopal-region gird bundelkhand -mahoba -charkhari -khajuraho -bijawar -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
     },
     {
       "from": 865,
@@ -128,14 +128,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar mewat bhilwara shahpura partabgarh hadoti kathiawar -okhamandal -nawanagar -porbandar -junagadh -dhandhuka -morvi -rajkot -dhrol -gondal palanpur danta idar malpur malwa bhopal-region gird bundelkhand -mahoba -charkhari -khajuraho -bijawar -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+      "regions": "sirhind-region haryana bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar -tonk -chatsu mewat bhilwara shahpura partabgarh hadoti kathiawar -okhamandal -nawanagar -porbandar -junagadh -dhandhuka -morvi -rajkot -dhrol -gondal palanpur danta idar malpur malwa bhopal-region gird bundelkhand -mahoba -charkhari -khajuraho -bijawar -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
     },
     {
       "from": 885,
-      "to": 925,
+      "to": 916,
       "date_precision": "circa",
       "begin_change": "succession",
-      "end_change": "collapse",
+      "end_change": "succession",
       "confidence": "medium",
       "note": "Mahendrapala and Mahipala keep the empire; a vassal at Wadhwan dates by Mahipala in 914. In 916 the Rashtrakutas sack Kannauj but do not stay. (Oxford History 1923 p.183, 189; Smith 1914 p.380)",
       "method": "drawn from the sources' descriptions",
@@ -145,7 +145,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana -rohtak -gurgaon -delhi bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar mewat bhilwara shahpura partabgarh hadoti kathiawar -okhamandal -nawanagar -porbandar -junagadh -dhandhuka -morvi -rajkot -dhrol -gondal palanpur danta idar malpur malwa bhopal-region gird bundelkhand -mahoba -charkhari -khajuraho -bijawar -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+      "regions": "sirhind-region haryana -rohtak -gurgaon -delhi bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar -tonk -chatsu mewat bhilwara shahpura partabgarh hadoti kathiawar -okhamandal -nawanagar -porbandar -junagadh -dhandhuka -morvi -rajkot -dhrol -gondal palanpur danta idar malpur malwa bhopal-region gird bundelkhand -mahoba -charkhari -khajuraho -bijawar -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 916,
+      "to": 925,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "A small Rashtrakuta line holds Hathundi and the country around it. (Ray vol. 1 p.560-562)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sirhind-region haryana -rohtak -gurgaon -delhi bikaner-region marwar-region -nagaur -merta -didwana -bali dhundhar -sikar -tonk -chatsu mewat bhilwara shahpura partabgarh hadoti kathiawar -okhamandal -nawanagar -porbandar -junagadh -dhandhuka -morvi -rajkot -dhrol -gondal palanpur danta idar malpur malwa bhopal-region gird bundelkhand -mahoba -charkhari -khajuraho -bijawar -panna upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
     },
     {
       "from": 925,
@@ -165,7 +182,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "sirhind-region haryana -rohtak -gurgaon -delhi bikaner-region marwar-region -nagaur -merta -didwana dhundhar -sikar mewat bhilwara shahpura partabgarh hadoti malwa -indore -dhar -jhabua -ali-rajpur bhopal-region gird datia jhansi samthar orchha lalitpur kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+      "regions": "sirhind-region haryana -rohtak -gurgaon -delhi bikaner-region marwar-region -nagaur -merta -didwana -bali dhundhar -sikar -tonk -chatsu mewat bhilwara shahpura partabgarh hadoti malwa -indore -dhar -jhabua -ali-rajpur bhopal-region gird datia jhansi samthar orchha lalitpur kalpi baoni upper-doab -dehra-dun braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
     },
     {
       "from": 950,

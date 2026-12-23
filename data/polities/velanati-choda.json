@@ -49,15 +49,28 @@
   "territories": [
     {
       "from": 1070,
+      "to": 1100,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Gonka I, known from 1076, and his successors at Chandavolu. (Sewell 1932 p.86, 90)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "guntur amaravati"
+    },
+    {
+      "from": 1100,
       "to": 1133,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
+      "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gonka I, known from 1076, and his successors at Chandavolu. (Sewell 1932 p.86, 90)",
+      "note": "The Kota chiefs rule the country around Amaravati as vassals. (Sewell 1932 p.363)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sewell1932",
@@ -80,7 +93,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khammam bhadrachalam vengi guntur palnad cumbum"
+      "regions": "khammam bhadrachalam vengi -amalapuram guntur palnad cumbum"
     },
     {
       "from": 1195,
@@ -96,7 +109,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "vengi guntur"
+      "regions": "vengi -amalapuram guntur"
     }
   ]
 }

@@ -65,7 +65,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur gadag badami mudhol jamkhandi"
+      "regions": "south-maratha -kolhapur -sangli -jath -belgaum -bijapur"
     },
     {
       "from": 1756,
@@ -81,7 +81,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "savanur"
+      "regions": "savanur guttal"
     }
   ]
 }

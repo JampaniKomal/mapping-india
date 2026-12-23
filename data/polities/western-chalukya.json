@@ -48,7 +48,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum -savanur -gadag gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum -savanur -guttal -gadag gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region -rayadrug"
     },
     {
       "from": 977,
@@ -64,7 +64,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region banavasi-region chikmagalur"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty bellary-region -rayadrug banavasi-region -bednur chikmagalur tarikere"
     },
     {
       "from": 998,
@@ -80,17 +80,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary-region nolambavadi banavasi-region chikmagalur"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara south-maratha -kolhapur -belgaum gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary-region -rayadrug nolambavadi banavasi-region -bednur chikmagalur tarikere"
     },
     {
       "from": 1026,
-      "to": 1117,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
+      "to": 1076,
+      "date_precision": "decade",
       "begin_change": "succession",
-      "end_change": "conquest",
+      "end_change": "succession",
       "confidence": "medium",
       "note": "From here the main feudatory families are shown separately. Someshvara I made Kalyani the capital in the 1040s; Vikramaditya VI (1076-1126) was the strongest king. (Imperial Gazetteer vol. 2 p.336-338; Smith 1914 p.431-432)",
       "method": "drawn from the sources' descriptions",
@@ -100,14 +97,48 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary-region -rayadrug nolambavadi"
+    },
+    {
+      "from": 1076,
+      "to": 1079,
+      "date_precision": "decade",
+      "begin_change": "succession",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "The Sindas of Yelburga rule the Badami and Koppal country as vassals. (Bombay Gazetteer vol. 1.2 p.572-577)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag bijapur gulbarga-region raichur-doab -koppal telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary-region -rayadrug nolambavadi"
+    },
+    {
+      "from": 1079,
+      "to": 1117,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Pandyas of Uchchangi govern the Nolambavadi country as vassals. (Sewell 1932 p.87)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag bijapur gulbarga-region raichur-doab -koppal telangana -asifabad -ramgir -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty penukonda bellary sandur vijayanagara nolambavadi -chitradurga"
     },
     {
       "from": 1117,
-      "to": 1133,
+      "to": 1128,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "conquest",
+      "end_change": "succession",
       "confidence": "medium",
       "note": "Vengi taken from the Cholas about 1118 and held for some fifteen years. (for Basavakalyan: Imperial Gazetteer vol. 2 p.336; Oxford History 1923 p.202)",
       "method": "drawn from the sources' descriptions",
@@ -117,7 +148,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab telangana -asifabad -elgandal -ramgir -warangal golugonda vengi palnad kurnool banganapalle cumbum adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag bijapur gulbarga-region raichur-doab -koppal telangana -asifabad -elgandal -ramgir -warangal golugonda vengi -amalapuram palnad kurnool banganapalle cumbum adoni gooty penukonda bellary sandur vijayanagara nolambavadi -chitradurga"
+    },
+    {
+      "from": 1128,
+      "to": 1133,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Cholas of Nidugal rule the country around Hemavati and Sira. (Rice 1909 p.162-163)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag bijapur gulbarga-region raichur-doab -koppal telangana -asifabad -elgandal -ramgir -warangal golugonda vengi -amalapuram palnad kurnool banganapalle cumbum adoni gooty penukonda bellary sandur vijayanagara tumkur"
     },
     {
       "from": 1133,
@@ -133,7 +181,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab golconda medak indur adilabad nalgonda panagal nagarkurnool kurnool banganapalle adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "berar nagpur wardha marathwada -devagiri -paithan -jalna desh -nasik -junnar -ahmadnagar -sangamner -satara jath dharwar gadag bijapur gulbarga-region raichur-doab -koppal golconda medak indur adilabad nalgonda panagal nagarkurnool kurnool banganapalle adoni gooty penukonda bellary sandur vijayanagara tumkur"
     },
     {
       "from": 1157,
@@ -149,7 +197,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar gadag adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "dharwar gadag adoni gooty penukonda bellary sandur vijayanagara tumkur"
     },
     {
       "from": 1184,
@@ -166,7 +214,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary-region -harpanahalli"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary sandur vijayanagara"
     }
   ]
 }

@@ -132,7 +132,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "khandesh berar marathwada desh -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary-region -harpanahalli"
+      "regions": "khandesh berar marathwada desh -satara jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary sandur vijayanagara"
     },
     {
       "from": 1192,
@@ -165,7 +165,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -belgaum -savanur -mudhol -jamkhandi ratnagiri rajapur gulbarga-region raichur-doab"
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -belgaum -savanur -guttal -mudhol -jamkhandi ratnagiri rajapur gulbarga-region raichur-doab"
     },
     {
       "from": 1238,
@@ -180,7 +180,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -savanur ratnagiri rajapur savantvadi gulbarga-region raichur-doab"
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -savanur -guttal ratnagiri rajapur savantvadi gulbarga-region raichur-doab"
     },
     {
       "from": 1253,
@@ -196,7 +196,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha ratnagiri rajapur savantvadi gulbarga-region raichur-doab"
+      "regions": "burhanpur khandesh berar nagpur wardha marathwada desh south-maratha -guttal ratnagiri rajapur savantvadi gulbarga-region raichur-doab"
     },
     {
       "from": 1265,

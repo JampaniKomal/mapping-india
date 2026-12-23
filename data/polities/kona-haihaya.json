@@ -1,0 +1,79 @@
+{
+  "id": "kona-haihaya",
+  "name": "Haihayas of Kona",
+  "short_name": "Kona chiefs",
+  "color": "#d0a04b",
+  "summary": "Chiefs of Kona-mandala, the island country between the two arms of the Godavari.",
+  "overlords": [
+    {
+      "overlord": "eastern-chalukya",
+      "relation": "vassal",
+      "from": 1063,
+      "to": 1070,
+      "note": "(Sewell 1932 p.361)",
+      "sources": [
+        "sewell1932"
+      ]
+    },
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1070,
+      "to": 1133,
+      "sources": [
+        "sewell1932"
+      ]
+    },
+    {
+      "overlord": "velanati-choda",
+      "relation": "vassal",
+      "from": 1133,
+      "to": 1216,
+      "note": "The Velanati chiefs governed the coast; both used the Chola king's name. (Sewell 1932 p.109)",
+      "sources": [
+        "sewell1932"
+      ]
+    },
+    {
+      "overlord": "kakatiya",
+      "relation": "vassal",
+      "from": 1240,
+      "to": 1262,
+      "note": "The Godavari delta was under Warangal by about 1240.",
+      "sources": [
+        "sewell1932"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1063,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Mummadi-Bhima I is given the country by the Eastern Chalukya king about 1063. His family is named at Draksharama in 1128, 1135 and 1153. (Sewell 1932 p.100, 102, 109, 361)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "amalapuram"
+    },
+    {
+      "from": 1216,
+      "to": 1300,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The Velanati power is gone, and the Kakatiyas held the delta only at times. Ganapati of Kona is dated to 1262; the family disappears in the 14th century. (Sewell 1932 p.156, 361)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "amalapuram"
+    }
+  ]
+}

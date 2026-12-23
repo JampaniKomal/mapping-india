@@ -1,0 +1,86 @@
+{
+  "id": "yelahanka",
+  "name": "Kempe Gowdas of Yelahanka",
+  "short_name": "Yelahanka",
+  "color": "#f0b27a",
+  "summary": "Chiefs of Yelahanka and Magadi. The first Kempe Gowda founded Bangalore.",
+  "overlords": [
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1510,
+      "to": 1638,
+      "note": "(Rice 1909 p.164-165)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Yelahanka",
+      "coordinates": [77.59, 13.1],
+      "from": 1510,
+      "to": 1537
+    },
+    {
+      "name": "Bangalore",
+      "coordinates": [77.59, 12.97],
+      "from": 1537,
+      "to": 1638
+    },
+    {
+      "name": "Magadi",
+      "coordinates": [77.22, 12.96],
+      "from": 1638,
+      "to": 1728
+    }
+  ],
+  "territories": [
+    {
+      "from": 1510,
+      "to": 1570,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "The inscriptions of the family begin in 1509. Kempe Gowda founds Bangalore in 1537. (Rice 1909 p.165; Imperial Gazetteer vol. 6 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bangalore"
+    },
+    {
+      "from": 1570,
+      "to": 1638,
+      "date_precision": "decade",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "His son, also called Kempe Gowda, gets the Magadi country and the rock fort of Savandurga; the year is not known. (Rice 1909 p.165)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bangalore magadi"
+    },
+    {
+      "from": 1638,
+      "to": 1728,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Bijapur takes Bangalore in 1638. The family holds out at Magadi and Savandurga until Mysore takes both in 1728; the last chief dies a prisoner at Srirangapatna. (Rice 1909 p.165; Imperial Gazetteer vol. 6 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "magadi"
+    }
+  ]
+}

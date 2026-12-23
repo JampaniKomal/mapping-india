@@ -30,7 +30,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath badami bijapur gulbarga-region raichur-doab"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath bijapur gulbarga-region raichur-doab -koppal"
     },
     {
       "from": 1163,
@@ -46,7 +46,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty penukonda bellary-region nolambavadi"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag bijapur gulbarga-region raichur-doab -koppal adoni gooty penukonda bellary sandur vijayanagara tumkur"
     },
     {
       "from": 1177,
@@ -62,7 +62,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag badami bijapur gulbarga-region raichur-doab adoni gooty bellary-region -harpanahalli"
+      "regions": "nander hingoli osmanabad udgir phaltan aundh pandharpur sholapur akalkot jath dharwar gadag bijapur gulbarga-region raichur-doab -koppal adoni gooty bellary sandur vijayanagara"
     }
   ]
 }

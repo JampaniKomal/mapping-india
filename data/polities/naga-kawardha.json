@@ -1,0 +1,57 @@
+{
+  "id": "naga-kawardha",
+  "name": "Nagas of Kawardha",
+  "short_name": "Kawardha Nagas",
+  "color": "#d0a04b",
+  "summary": "Naga kings of the Kawardha country, builders of the Boramdeo temple.",
+  "overlords": [
+    {
+      "overlord": "kalachuri-ratnapura",
+      "relation": "vassal",
+      "from": 1088,
+      "to": 1350,
+      "note": "Gopaladeva is taken to have been a local chief under Ratanpur. (Hira Lal 1916 p.162)",
+      "sources": [
+        "hiralal1916"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Boramdeo",
+      "coordinates": [81.15, 22.11],
+      "from": 1088,
+      "to": 1350
+    }
+  ],
+  "territories": [
+    {
+      "from": 950,
+      "to": 1088,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "An inscription of 1349 lists more than twenty kings, beginning with Ahiraja. Hira Lal puts the first of them in the 9th century; the list, counted back from Gopaladeva, gives a time around 950. (Hira Lal 1916 p.162-164)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hiralal1916"
+      ],
+      "status": "draft",
+      "regions": "kawardha"
+    },
+    {
+      "from": 1088,
+      "to": 1350,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "King Gopaladeva is named in 1088 at the Boramdeo temple, and Ramachandra built a temple at Chaura in 1349. (Hira Lal 1916 p.162-164)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hiralal1916"
+      ],
+      "status": "draft",
+      "regions": "kawardha"
+    }
+  ]
+}

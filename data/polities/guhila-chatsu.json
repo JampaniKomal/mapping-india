@@ -1,0 +1,43 @@
+{
+  "id": "guhila-chatsu",
+  "name": "Guhilas of Chatsu",
+  "short_name": "Guhilas of Chatsu",
+  "color": "#d0a04b",
+  "summary": "Branch of the Guhila family at Chatsu, south of Jaipur, under the Pratihara kings.",
+  "overlords": [
+    {
+      "overlord": "gurjara-pratihara",
+      "relation": "vassal",
+      "from": 816,
+      "to": 950,
+      "note": "Its princes fought in the wars of Nagabhata II and Bhoja. (Ray vol. 2 p.1199)",
+      "sources": [
+        "ray1931"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Chatsu",
+      "coordinates": [75.95, 26.6],
+      "from": 816,
+      "to": 950
+    }
+  ],
+  "territories": [
+    {
+      "from": 816,
+      "to": 950,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Known from an inscription at Chatsu by Baladitya, a prince of the early 10th century, and an older one at Dabok near Jahazpur. Shankaragana served Nagabhata II, and Harsharaja gave horses to Bhoja. The first year is a guess. (Ray vol. 2 p.1155, 1197-1200)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "tonk chatsu"
+    }
+  ]
+}

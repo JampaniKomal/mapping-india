@@ -74,7 +74,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "guntur ongole nellore-region chandragiri chittoor tondaimandalam"
+      "regions": "guntur-region -palnad nellore-region chandragiri chittoor tondaimandalam"
     },
     {
       "from": 440,

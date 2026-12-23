@@ -1,6 +1,6 @@
 # The map of districts
 
-Every border on Mapping India is a list of **historical districts**: pieces of land, like the pieces of a jigsaw. There are 860 of them, in 143 regions. The land is cut once, and all 1,947 years use the same pieces. Only the holder of a piece changes: Peshawar passes from the Mughals to Nadir Shah, the Durranis, the Sikhs and then the British.
+Every border on Mapping India is a list of **historical districts**: pieces of land, like the pieces of a jigsaw. There are 880 of them, in 143 regions. The land is cut once, and all 1,947 years use the same pieces. Only the holder of a piece changes: Peshawar passes from the Mughals to Nadir Shah, the Durranis, the Sikhs and then the British.
 
 They are not the districts of any government, then or now. They are the smallest areas this map can tell apart.
 
@@ -19,7 +19,7 @@ This is every district of the regions Malwa and Nimar, except Burhanpur. (Dhar i
 
 ## Where their edges come from
 
-Each district grows from its historical centre: a town, a fort, a valley. Every spot on the map belongs to the centre that is easiest to reach on foot, where steep ground is slow and a big river costs a crossing. So the edges settle on ridges, rivers and watersheds, as old frontiers often did. For districts that match a princely state or a British district, the 1909 Imperial Gazetteer's area is given (`a=5100`, in km²), and the edge is moved until the size fits. The notes give the 1909 area of 111 princely states; 102 of them are drawn within 12% of it. The worst are Kutch, drawn with its salt desert, and Sangli, whose land lay scattered.
+Each district grows from its historical centre: a town, a fort, a valley. Every spot on the map belongs to the centre that is easiest to reach on foot, where steep ground is slow and a big river costs a crossing. So the edges settle on ridges, rivers and watersheds, as old frontiers often did. For districts that match a princely state or a British district, the 1909 Imperial Gazetteer's area is given (`a=5100`, in km²), and the edge is moved until the size fits. The notes give the 1909 area of 111 princely states; 91 of them are drawn within 5% of it, and 101 within 12%. The worst are Kutch, drawn with its salt desert, and Sangli, whose land lay scattered.
 
 **No modern boundary is used anywhere**, neither as a source nor as a check. An edge that runs near one follows the same river or ridge.
 

@@ -1,0 +1,53 @@
+{
+  "id": "lohara",
+  "name": "Lohara",
+  "short_name": "Lohara",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lohara_dynasty",
+  "wikidata": "Q1315339",
+  "summary": "Hill state south of Kashmir, around the castle of Lohara; its family gave Kashmir a line of kings.",
+  "capitals": [
+    {
+      "name": "Loharakotta (Loran)",
+      "coordinates": [74.31, 33.85],
+      "from": 950,
+      "to": 1089
+    },
+    {
+      "name": "Loharakotta (Loran)",
+      "coordinates": [74.31, 33.85],
+      "from": 1286,
+      "to": 1450
+    }
+  ],
+  "territories": [
+    {
+      "from": 950,
+      "to": 1089,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Simharaja of Lohara was the father of Didda, who ruled Kashmir until 1003. His grandson Vigraharaja was killed in 1028 when he tried to seize Kashmir. In 1089 king Utkarsha of Lohara got Kashmir too, and the two were joined. (Stein vol. 2 p.293-296)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "stein1900"
+      ],
+      "status": "draft",
+      "regions": "punch"
+    },
+    {
+      "from": 1286,
+      "to": 1450,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "A branch of the old family seems to have kept Lohara after its line in Kashmir ended in 1171. Its lord beat back the army of Sultan Qutb ud-Din (1373-89). Haji Khan, a prince of Kashmir, conquered the country about 1450. (Hutchison and Vogel vol. 2 p.719-720)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "punch"
+    }
+  ]
+}

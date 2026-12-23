@@ -65,7 +65,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bastar jeypore umerkote"
+      "regions": "bastar -kanker jeypore umerkote"
     },
     {
       "from": 1541,
@@ -74,14 +74,14 @@
       "begin_change": "unknown",
       "end_change": "treaty",
       "confidence": "low",
-      "note": "The Jeypore plateau had its own kings at Nandapur. No clear change of limits is known after this. One of the largest and least known states of the time, with Kanker on its northern edge.",
+      "note": "The Jeypore plateau had its own kings at Nandapur. No clear change of limits is known after this. One of the largest and least known states of the time.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "bastar"
+      "regions": "bastar -kanker"
     },
     {
       "from": 1818,
@@ -92,7 +92,7 @@
       },
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "Kanker is a separate tributary of Nagpur from here. Area in 1909: 13,062 square miles (Imperial Gazetteer vol. 4 p.102).",
+      "note": "Under the British Resident at Nagpur from here. Area in 1909: 13,062 square miles (Imperial Gazetteer vol. 4 p.102).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

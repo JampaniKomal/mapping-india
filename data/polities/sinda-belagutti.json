@@ -1,0 +1,74 @@
+{
+  "id": "sinda-belagutti",
+  "name": "Sindas of Belagutti",
+  "short_name": "Belagutti Sindas",
+  "color": "#f0b27a",
+  "summary": "Vassal family of the Honnali country on the Tungabhadra.",
+  "overlords": [
+    {
+      "overlord": "kalachuri-kalyani",
+      "relation": "vassal",
+      "from": 1164,
+      "to": 1184,
+      "note": "(Rice 1909 p.147)",
+      "sources": [
+        "rice1909"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1184,
+      "to": 1190,
+      "note": "(Rice 1909 p.147)",
+      "sources": [
+        "rice1909"
+      ]
+    },
+    {
+      "overlord": "hoysala",
+      "relation": "vassal",
+      "from": 1197,
+      "to": 1215,
+      "note": "After two years of attacks. (Rice 1909 p.147)",
+      "sources": [
+        "rice1909"
+      ]
+    },
+    {
+      "overlord": "seuna",
+      "relation": "vassal",
+      "from": 1215,
+      "to": 1245,
+      "note": "(Rice 1909 p.147)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Belagutti",
+      "coordinates": [75.57, 14.19],
+      "from": 1164,
+      "to": 1247
+    }
+  ],
+  "territories": [
+    {
+      "from": 1164,
+      "to": 1247,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Isvara-Deva I rules from 1166 to 1180. The family changed overlords with every war. In 1245 and 1247 it beat off a Seuna general; nothing is heard of it later. (Rice 1909 p.146-148; Bombay Gazetteer vol. 1.2 p.577)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "bombay1896"
+      ],
+      "status": "draft",
+      "regions": "honnali"
+    }
+  ]
+}

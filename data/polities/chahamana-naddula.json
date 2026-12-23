@@ -45,19 +45,35 @@
     },
     {
       "from": 985,
-      "to": 1181,
+      "to": 998,
       "date_precision": "decade",
       "begin_change": "conquest",
-      "end_change": "succession",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Wars with Munja of Malwa for southern Marwar. Nadol, Pali and the edge of the Aravalli hills. Jalor fort may have been in the hands of a Paramara family for part of this time. (Imperial Gazetteer vol. 18 p.283)",
+      "note": "Wars with Munja of Malwa for southern Marwar. Nadol, Pali and the edge of the Aravalli hills. Jalor fort was in the hands of a Paramara family. (Imperial Gazetteer vol. 18 p.283)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pali jalor godwar"
+      "regions": "pali godwar"
+    },
+    {
+      "from": 998,
+      "to": 1181,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "succession",
+      "confidence": "medium",
+      "note": "Nothing more is heard of the small state of Hathundi, and its land is drawn with Nadol. (Ray vol. 1 p.560-562)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pali godwar bali"
     },
     {
       "from": 1181,
@@ -73,7 +89,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jodhpur pali godwar"
+      "regions": "jodhpur pali godwar bali"
     }
   ]
 }

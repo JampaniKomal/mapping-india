@@ -1,0 +1,139 @@
+{
+  "id": "santara",
+  "name": "Santaras of Humcha and Kalasa",
+  "short_name": "Santaras",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santara_dynasty",
+  "wikidata": "Q55632541",
+  "summary": "Jain kings of the hills around Humcha, later of Kalasa and Karkala, always under a greater king.",
+  "overlords": [
+    {
+      "overlord": "rashtrakuta",
+      "relation": "vassal",
+      "from": 850,
+      "to": 973,
+      "note": "(Rice 1909 p.138)",
+      "sources": [
+        "rice1909"
+      ]
+    },
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 973,
+      "to": 1157,
+      "note": "Vassal of the Chalukyas; claimed freedom at times. (Rice 1909 p.139)",
+      "sources": [
+        "rice1909"
+      ]
+    },
+    {
+      "overlord": "hoysala",
+      "relation": "vassal",
+      "from": 1190,
+      "to": 1343,
+      "note": "Jagadeva attacked the Hoysala capital in 1104; the family was under the Hoysalas later. (Imperial Gazetteer vol. 22 p.284)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1343,
+      "to": 1565,
+      "note": "(Imperial Gazetteer vol. 22 p.284; Sturrock 1894 p.55)",
+      "sources": [
+        "igi1909",
+        "sturrock1894"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Humcha",
+      "coordinates": [75.2, 13.86],
+      "from": 850,
+      "to": 1209
+    },
+    {
+      "name": "Kalasa",
+      "coordinates": [75.36, 13.23],
+      "from": 1209,
+      "to": 1432
+    },
+    {
+      "name": "Karkala",
+      "coordinates": [74.99, 13.21],
+      "from": 1432,
+      "to": 1606
+    }
+  ],
+  "territories": [
+    {
+      "from": 850,
+      "to": 1066,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Jagesi rules the Santalige Thousand, the hills around Tirthahalli, for the Rashtrakutas in the 9th century; Vikrama-Santara makes it a kingdom with its seat at Humcha. Chalukya princes held it for some years about 1042. (Rice 1909 p.138-140; Sewell 1932 p.389)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "sewell1932",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bednur"
+    },
+    {
+      "from": 1066,
+      "to": 1209,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Vira-Santara and his son win back the Santalige Thousand by 1066, and the family spreads south to Kalasa. King Jayakesi is known in 1159. (Rice 1909 p.139-140; Sewell 1932 p.76, 80; Imperial Gazetteer vol. 14 p.264)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "sewell1932",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bednur kalasa"
+    },
+    {
+      "from": 1209,
+      "to": 1432,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "name": "Kalasa kingdom",
+      "confidence": "medium",
+      "note": "The seat moves south to Kalasa, and the inscriptions speak of the Kalasa kingdom. Two queens rule from 1246 to 1281. No record is known from the 14th century. (Rice 1909 p.140)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kalasa"
+    },
+    {
+      "from": 1432,
+      "to": 1606,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "name": "Kalasa-Karkala kingdom",
+      "confidence": "medium",
+      "note": "The kingdom now reaches below the hills: its king Vira-Pandya set up the great Jain statue of Karkala in 1432. The last grant is of 1598; the Nayaks of Ikkeri then take the land. (Rice 1909 p.140-141; Sturrock 1894 p.55-56)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "sturrock1894",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kalasa karkala"
+    }
+  ]
+}

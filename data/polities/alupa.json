@@ -129,12 +129,28 @@
     },
     {
       "from": 930,
+      "to": 1432,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The coast south of the Chandragiri river goes to the Mushika kings. Tuluva, the coast around Mangalore and Barakur. The last king known by name left an inscription at Mudabidri in 1444. (Rice 1909 p.137)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tuluva -bekal"
+    },
+    {
+      "from": 1432,
       "to": 1454,
       "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "The coast south of the Chandragiri river goes to the Mushika kings. Tuluva, the coast around Mangalore and Barakur. The last king known by name left an inscription at Mudabidri in 1444. (Rice 1909 p.137)",
+      "note": "Karkala is held by the kings of Kalasa. (Rice 1909 p.140)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "rice1909",

@@ -1,0 +1,79 @@
+{
+  "id": "bhimber",
+  "name": "Bhimber State",
+  "short_name": "Bhimber",
+  "color": "#c08552",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chibhal",
+  "wikidata": "Q25043854",
+  "summary": "Hill state of the Chibh clan where the old road to Kashmir leaves the plains.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1586,
+      "to": 1752,
+      "note": "(Hutchison and Vogel vol. 2 p.726)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "durrani",
+      "relation": "vassal",
+      "from": 1752,
+      "to": 1810,
+      "note": "(Hutchison and Vogel vol. 2 p.726)",
+      "sources": [
+        "hutchison1933"
+      ]
+    },
+    {
+      "overlord": "sikh-empire",
+      "relation": "tributary",
+      "from": 1810,
+      "to": 1812,
+      "note": "(Hutchison and Vogel vol. 2 p.727)",
+      "sources": [
+        "hutchison1933"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bhimber",
+      "coordinates": [74.07, 32.98],
+      "from": 1400,
+      "to": 1812
+    }
+  ],
+  "territories": [
+    {
+      "from": 1400,
+      "to": 1586,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Partap Chand, a prince of the Kangra family, is said to have founded it about 1400. A raja of Bhimber beat an army from the Punjab in 1486. (Hutchison and Vogel vol. 2 p.725-726)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "bhimber"
+    },
+    {
+      "from": 1586,
+      "to": 1812,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The emperors camped at Bhimber on the way to Kashmir, and its Muslim rajas stayed loyal. Raja Sultan Khan fought the Sikhs in 1810 and 1812; he was then held at Lahore and his land was given to a Sikh prince. (Hutchison and Vogel vol. 2 p.726-727)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hutchison1933"
+      ],
+      "status": "draft",
+      "regions": "bhimber"
+    }
+  ]
+}

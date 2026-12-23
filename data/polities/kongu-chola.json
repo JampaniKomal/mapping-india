@@ -1,0 +1,60 @@
+{
+  "id": "kongu-chola",
+  "name": "Kongu Cholas",
+  "short_name": "Kongu Cholas",
+  "color": "#d0a04b",
+  "summary": "Kings with Chola names who ruled the Coimbatore and Salem country, perhaps as viceroys at first.",
+  "overlords": [
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1004,
+      "to": 1216,
+      "note": "Taken to be under the Cholas of Thanjavur; the inscriptions do not say so outright. (Sewell 1932 p.362)",
+      "sources": [
+        "sewell1932"
+      ]
+    },
+    {
+      "overlord": "pandya",
+      "relation": "vassal",
+      "from": 1265,
+      "to": 1281,
+      "note": "The king was of Pandya birth. (Sewell 1932 p.362)",
+      "sources": [
+        "sewell1932"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1004,
+      "to": 1216,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Vikrama-Chola, whose reign began in 1004-05, and later kings with Chola names are known from many temple inscriptions. How they were related, and whether they began as Chola viceroys, is not known. (Sewell 1932 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "erode coimbatore dharapuram karur"
+    },
+    {
+      "from": 1216,
+      "to": 1281,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Vira-Rajendra-Chola reigned from 1207 to at least 1251. A Vira-Pandya, of Pandya birth, ruled Kongu with Chola titles from 1265-66 to 1280-81. (Sewell 1932 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "erode coimbatore dharapuram karur"
+    }
+  ]
+}

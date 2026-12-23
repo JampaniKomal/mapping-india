@@ -1,0 +1,39 @@
+{
+  "id": "kongalva",
+  "name": "Kongalvas",
+  "short_name": "Kongalvas",
+  "color": "#d0a04b",
+  "summary": "Small Jain kingdom in Arkalgud and northern Coorg, set up under the Cholas.",
+  "overlords": [
+    {
+      "overlord": "chola",
+      "relation": "vassal",
+      "from": 1004,
+      "to": 1117,
+      "note": "(Rice 1909 p.144; Imperial Gazetteer vol. 11 p.9)",
+      "sources": [
+        "rice1909",
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1004,
+      "to": 1117,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Set up by the Cholas in Arkalgud and the Yelusavira country in northern Coorg. King Rajendra-Chola Kongalva fought the first Hoysalas in 1022 and 1026; Adataraditya ruled from 1066 to 1100. Gone when the Hoysalas drove out the Cholas. (Rice 1909 p.144-145; Imperial Gazetteer vol. 11 p.9; Sewell 1932 p.362)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "igi1909",
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "arkalgud"
+    }
+  ]
+}

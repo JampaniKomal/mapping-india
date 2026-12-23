@@ -144,14 +144,14 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "telangana ellore masulipatam bezwada guntur-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+      "regions": "telangana ellore masulipatam bezwada guntur-region -amaravati rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
     },
     {
       "from": 1240,
-      "to": 1262,
+      "to": 1255,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "collapse",
+      "end_change": "succession",
       "confidence": "medium",
       "note": "The Godavari delta added in the 1230s, by about 1240. Ganapati marries his daughter Rudrama to a Chalukya prince of the delta. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
@@ -161,11 +161,28 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "telangana vengi guntur-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+      "regions": "telangana vengi -amalapuram guntur-region -amaravati rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    },
+    {
+      "from": 1255,
+      "to": 1262,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "collapse",
+      "confidence": "medium",
+      "note": "The general Gangaya-Sahini and his family govern the Cuddapah country for Warangal. (Sewell 1932 p.359)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana vengi -amalapuram guntur-region -amaravati kurnool banganapalle cumbum adoni gooty"
     },
     {
       "from": 1262,
-      "to": 1278,
+      "to": 1276,
       "date_precision": "circa",
       "begin_change": "collapse",
       "end_change": "conquest",
@@ -178,7 +195,24 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "telangana guntur-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+      "regions": "telangana guntur-region -amaravati kurnool banganapalle cumbum adoni gooty"
+    },
+    {
+      "from": 1276,
+      "to": 1278,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Kota chiefs of Amaravati are not named after this. (Sewell 1932 p.363)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "telangana guntur-region kurnool banganapalle cumbum adoni gooty"
     },
     {
       "from": 1278,
@@ -195,7 +229,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "telangana vengi guntur-region kurnool banganapalle cumbum adoni gooty"
+      "regions": "telangana vengi -amalapuram guntur-region kurnool banganapalle cumbum adoni gooty"
     },
     {
       "from": 1291,
@@ -213,16 +247,34 @@
         "igihyd1909"
       ],
       "status": "draft",
-      "regions": "telangana vengi guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+      "regions": "telangana vengi -amalapuram guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
     },
     {
       "from": 1294,
-      "to": 1313,
+      "to": 1300,
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
       "note": "Raichur is reached in 1294, the year its great fort was built for them. (Haig 1907 p.67)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "haig1907",
+        "wikipedia",
+        "igi1909",
+        "igihyd1909"
+      ],
+      "status": "draft",
+      "regions": "raichur telangana vengi -amalapuram guntur-region nellore-region rayalaseema -penukonda -madanapalle -chandragiri -chittoor"
+    },
+    {
+      "from": 1300,
+      "to": 1313,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Haihaya chiefs of Kona fade from the records. (Sewell 1932 p.361)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1907",

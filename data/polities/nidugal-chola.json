@@ -1,0 +1,63 @@
+{
+  "id": "nidugal-chola",
+  "name": "Cholas of Nidugal",
+  "short_name": "Nidugal Cholas",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/List_of_Nidugal_cholas",
+  "wikidata": "Q60791767",
+  "summary": "Kannada family that claimed Chola descent, at Hemavati and the hill fort of Nidugal.",
+  "overlords": [
+    {
+      "overlord": "western-chalukya",
+      "relation": "vassal",
+      "from": 1128,
+      "to": 1163,
+      "note": "(Imperial Gazetteer vol. 19 p.84)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "hoysala",
+      "relation": "vassal",
+      "from": 1285,
+      "to": 1292,
+      "note": "(Rice 1909 p.163)",
+      "sources": [
+        "rice1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Hemavati",
+      "coordinates": [77, 14.02],
+      "from": 1128,
+      "to": 1218
+    },
+    {
+      "name": "Nidugal",
+      "coordinates": [77.08, 14.15],
+      "from": 1218,
+      "to": 1292
+    }
+  ],
+  "territories": [
+    {
+      "from": 1128,
+      "to": 1292,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Irungola I, ruling in 1128, held Rodda, Sire and Harave. His family was often at war with the Hoysalas: Ballala II camped at Nidugal in 1218 and Narasimha III reduced it in 1285. A Ganesvara was still ruling there in 1292. (Rice 1909 p.162-163; Sewell 1932 p.100, 169)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "rice1909",
+        "sewell1932",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sira nidugal"
+    }
+  ]
+}

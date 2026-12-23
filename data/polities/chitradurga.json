@@ -10,10 +10,11 @@
     {
       "overlord": "mughal",
       "relation": "tributary",
-      "from": 1707,
+      "from": 1687,
       "to": 1724,
+      "note": "One of the states that paid tribute to the province of Sira. (Imperial Gazetteer vol. 18 p.177)",
       "sources": [
-        "wikipedia"
+        "igi1909"
       ]
     }
   ],

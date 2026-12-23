@@ -1,0 +1,57 @@
+{
+  "id": "rashtrakuta-badaun",
+  "name": "Rashtrakutas of Badaun",
+  "short_name": "Badaun Rashtrakutas",
+  "color": "#d0a04b",
+  "summary": "Local line at Badaun, which held Kannauj too for a time before the Gahadavalas.",
+  "overlords": [
+    {
+      "overlord": "gahadavala",
+      "relation": "vassal",
+      "from": 1089,
+      "to": 1198,
+      "note": "(Ray vol. 1 p.554)",
+      "sources": [
+        "ray1931"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Vodamayuta (Badaun)",
+      "coordinates": [79.13, 28.03],
+      "from": 1050,
+      "to": 1198
+    }
+  ],
+  "territories": [
+    {
+      "from": 1050,
+      "to": 1089,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "An inscription at Badaun lists eleven princes from Chandra to Lakhanapala; the line began about the middle of the 11th century. Gopala, the fourth, is called lord of Kannauj in an inscription of 1119-20. How free they were, and how far their land reached, is not known. (Ray vol. 1 p.505, 552-555)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "farrukhabad kannauj budaun shahjahanpur"
+    },
+    {
+      "from": 1089,
+      "to": 1198,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Kannauj goes to the Gahadavala Chandradeva, and the family stays on at Badaun as his vassals. Madanapala, the sixth prince, is said to have kept raiders away from the Ganga. Ray puts the fall of the town to Qutb ud-Din Aibak in 1202. (Ray vol. 1 p.505, 553-555)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "budaun"
+    }
+  ]
+}

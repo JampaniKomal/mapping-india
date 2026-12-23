@@ -70,7 +70,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda sira"
+      "regions": "penukonda sira nidugal"
     },
     {
       "from": 816,
@@ -86,7 +86,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda chitradurga sira"
+      "regions": "penukonda nolambavadi -tumkur"
     },
     {
       "from": 874,
@@ -102,7 +102,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda chitradurga sira dharmapuri krishnagiri"
+      "regions": "penukonda nolambavadi -tumkur dharmapuri krishnagiri"
     },
     {
       "from": 977,
@@ -118,7 +118,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "penukonda chitradurga sira dharmapuri krishnagiri"
+      "regions": "penukonda nolambavadi -tumkur dharmapuri krishnagiri"
     }
   ]
 }

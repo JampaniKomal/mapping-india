@@ -1,0 +1,43 @@
+{
+  "id": "paramara-jalor",
+  "name": "Paramaras of Jalor",
+  "short_name": "Jalor Paramaras",
+  "color": "#b8a12e",
+  "summary": "Branch of the Paramaras at the fort of Jalor in southern Marwar.",
+  "overlords": [
+    {
+      "overlord": "paramara",
+      "relation": "vassal",
+      "from": 985,
+      "to": 1055,
+      "note": "The line seems to have gone its own way after the defeat of Bhoja. (Ray vol. 2 p.925)",
+      "sources": [
+        "ray1931"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jalor",
+      "coordinates": [72.62, 25.35],
+      "from": 985,
+      "to": 1181
+    }
+  ],
+  "territories": [
+    {
+      "from": 985,
+      "to": 1181,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "An inscription of 1118 names seven princes in line, from Vakpati-raja to Visala. Ray thinks that Munja of Malwa set the first of them here. Kirtipala, a prince of the Nadol Chahamanas, took Jalor from the family. (Ray vol. 2 p.924-925)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "jalor"
+    }
+  ]
+}
