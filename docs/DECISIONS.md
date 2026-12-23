@@ -6,6 +6,42 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 23 Dec 2026, ninth part: the Ganga plain after 1019, Kutch and Assam (Claude's calls, delegated)
+
+Komal: no phone test before the map is public, "I will do it once it goes public"; and "what all left, and continue". So these are the three thinnest spots from the list of weak spots. Now **595 states, 2,160 borders and 210 events on 951 pieces of land.** One new source: the *Bombay Gazetteer*, vol. 5 (1880), read online.
+
+### What was added
+
+- **The Ganga plain, 1019-1124.** The Kalachuris of Gorakhpur now hold the country from Azamgarh to Saran between 1041 and 1089, and stay on as vassals of the Gahadavalas until 1198 (Ray). The Jadons of Bayana hold Mathura and Agra from 1058 to 1124 (Imperial Gazetteer). The **Chhindas of Dewal**, near Pilibhit, are new: one inscription of 992 names them.
+- **Kutch before 1548.** It was one state from 1150. Now:
+  - **Laksha's Kutch**, 950-987, the king whom Mularaja of Gujarat killed.
+  - Gujarat holds all of Kutch until Samma chiefs from Sind take the west, about 1270.
+  - From 1385 three branches of the Jadejas: the later Raos in the middle, **Kanthkot** in the east, **Bara** in the west.
+  - Khengar gets Morvi in 1537 and joins all of Kutch into one state in 1548. Morvi stays with Kutch until 1573 and again from 1592 to 1698, when it becomes a state of its own.
+- **Assam.** The Bhuyan chiefs were one state. Gait describes different groups of them and says that those of the west had no tie to the others, so they are now three: the **north bank** (1228-1623), **Bardowa** (1360-1517) and **Kamrup** (1365-1480, 1505-1515). Two states under the Ahoms are new: **Darrang**, with its Koch Rajas (1616-1821), and **Dimarua** (1563-1821).
+
+### Calls made on the way
+
+- **Awadh stays empty from 1041 to 1089.** The Gazetteer has only stories of Bhar chiefs, with no names and no years. A state needs at least a name or a date.
+- **Two Lakhas.** Chronicles of Gujarat put a king Lakha of Kutch in the 10th century; the tradition of Kutch puts its hero Lakha Phulani about 1320. They may be one man. The map follows each book in its own time, and both borders are marked low.
+- **1270 for the Sammas in Kutch**, not 1150. The old date came from Wikipedia. Two stones of 1272 and 1275 show that the kings of Gujarat still held the east and the south coast.
+- **Kutch under Gujarat, 1472-1573, and under the Mughals, 1592-1730**, are new overlord periods. Before, only 1707-1730 was drawn.
+- **Smaller chiefs of Assam** (Beltola, Rani, Barduar, Hojai) stay inside the larger states: the books name them and nothing more.
+
+### The pieces of land and the names on the map
+
+- **Four new pieces:** the south coast of Kutch (Mandvi), and in Assam the north bank east of the Bharali (Bishnath), the plain of Bardowa, and Dimarua. A few towns moved, so that the Bharali river is a border.
+- **Sizes.** Varahi (it was 40% too big) and Bhajji (36%) are now within 2% and 9%. Of the 144 princely states with a known area, 118 are within 5% of it and 134 within 12%.
+- **Names on small phones.** On a phone 360 px wide, Bijapur in 1674-75, Delhi in 1372-89 and the East India Company in 1849-52 had no name at the first zoom. A state with room for two names may now shift its name by up to a quarter of its width. No big state is without a name in any year, on four sizes of screen.
+
+### Checks
+
+- 99 tests, the format check, the data check and the type check pass.
+- The built site was checked at all 767 different maps, on a desktop and on three sizes of phone screen in Chrome: no errors and no names on top of each other.
+- The seven test pictures were compared with the old ones.
+
+---
+
 ## 23 Dec 2026, eighth part: the small states of Kathiawar, Palanpur, Mahi Kantha and the Simla hills (Claude's calls, delegated)
 
 Komal: "continue". Now **587 states, 2,132 borders and 208 events on 947 pieces of land.**

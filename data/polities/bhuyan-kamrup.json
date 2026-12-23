@@ -1,0 +1,42 @@
+{
+  "id": "bhuyan-kamrup",
+  "name": "Bhuyans of Kamrup",
+  "short_name": "Kamrup Bhuyans",
+  "color": "#d4c04a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baro-Bhuyan",
+  "wikidata": "Q4862041",
+  "summary": "Landowning chiefs around Gauhati and, for ten years, of all Kamata.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1365,
+      "to": 1480,
+      "date_precision": "decade",
+      "begin_change": "collapse",
+      "confidence": "low",
+      "note": "Chiefs around Gauhati and on the north bank. A strong king brought many of them under his rule, and they became free again under a weak one. (Gait 1906 p.36)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gauhati dimarua darrang"
+    },
+    {
+      "from": 1505,
+      "to": 1515,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "The chiefs push Bengal's garrison out of Kamata and share the country until Biswa Singha of the Koch overcomes them. They had no tie with the Bhuyans further east. (Gait 1906 p.38, 46-47)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "cooch-behar jalpaiguri goalpara gauhati dimarua darrang"
+    }
+  ]
+}

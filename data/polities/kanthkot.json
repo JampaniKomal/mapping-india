@@ -1,0 +1,49 @@
+{
+  "id": "kanthkot",
+  "name": "Kanthkot (Deda Jadejas)",
+  "short_name": "Kanthkot",
+  "color": "#76c7cf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kanthkot_Fort",
+  "wikidata": "Q13218267",
+  "summary": "Eastern branch of the Jadeja chiefs of Kutch, at the hill fort of Kanthkot.",
+  "overlords": [
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "vassal",
+      "from": 1472,
+      "to": 1548,
+      "note": "Mahmud Begada beat the chiefs of Kutch in 1472, and they submitted. (Bombay Gazetteer vol. 5 p.135)",
+      "sources": [
+        "bombay1880"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kanthkot",
+      "coordinates": [70.462, 23.484],
+      "from": 1385,
+      "to": 1548
+    }
+  ],
+  "territories": [
+    {
+      "from": 1385,
+      "to": 1548,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "The sons of Rata Rayadhan share Kutch, and Dadarji gets the east. Muzaffar Shah of Gujarat beat the chief of Kanthkot about 1410. The first year is approximate. (Bombay Gazetteer vol. 5 p.134-135; Duff 1899 p.290)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "duff1899"
+      ],
+      "status": "draft",
+      "regions": "wagad"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "darrang",
+  "name": "Darrang (Koch Rajas)",
+  "short_name": "Darrang",
+  "color": "#85c1e9",
+  "summary": "Branch of the Koch kings on the north bank of the Brahmaputra, under the Ahoms.",
+  "overlords": [
+    {
+      "overlord": "ahom",
+      "relation": "vassal",
+      "from": 1616,
+      "to": 1662,
+      "note": "Set up by the Ahom king as a tributary Raja. (Gait 1906 p.105)",
+      "sources": [
+        "gait1906"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1662,
+      "to": 1667,
+      "note": "The Raja went over to Mir Jumla at Gauhati in 1662. (Gait 1906 p.129)",
+      "sources": [
+        "gait1906"
+      ]
+    },
+    {
+      "overlord": "ahom",
+      "relation": "vassal",
+      "from": 1667,
+      "to": 1821,
+      "note": "Friendly relations were restored under the next Ahom king, and about 1671 he installed the Raja of Darrang again. (Gait 1906 p.144, 150)",
+      "sources": [
+        "gait1906"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1616,
+      "to": 1638,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "The Ahoms beat a Mughal army at the Bharali and make Bali Narayan, brother of the last Koch king of Kamrup, Raja of Darrang. He was killed in 1637. (Gait 1906 p.105; Imperial Gazetteer vol. 11 p.183)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "darrang tezpur"
+    },
+    {
+      "from": 1638,
+      "to": 1821,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "His family rules on as chiefs under the Ahoms, with less and less land; by 1725 only a part of the Mangaldai country was left. A Raja who rose against the Ahoms was beaten by a British force in 1792. (Imperial Gazetteer vol. 11 p.183)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "gait1906"
+      ],
+      "status": "draft",
+      "regions": "darrang"
+    }
+  ]
+}

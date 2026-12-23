@@ -135,26 +135,74 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "nowgong upper-assam mikir-hills"
+      "regions": "bardowa nowgong upper-assam mikir-hills"
     },
     {
       "from": 1612,
-      "to": 1658,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1616,
+      "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Darrang came under the Ahoms, with a Koch prince as their vassal, when Koch Hajo fell. Wars with the Mughals ended in 1639 with a border on the Barnadi river. (Imperial Gazetteer vol. 6)",
+      "note": "Darrang came under the Ahoms, with a Koch prince as their vassal, when Koch Hajo fell. (Imperial Gazetteer vol. 6)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "lower-assam -gauhati upper-assam mikir-hills"
+      "regions": "darrang tezpur bardowa nowgong upper-assam mikir-hills"
+    },
+    {
+      "from": 1616,
+      "to": 1623,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Bali Narayan, a Koch prince, is made Raja of Darrang under the Ahoms. (Gait 1906 p.105)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bardowa nowgong upper-assam mikir-hills"
+    },
+    {
+      "from": 1623,
+      "to": 1638,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Bhuyan chiefs between the Bharali and the Subansiri are broken, and their land comes under the king. (Gait 1906 p.116)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bishnath bardowa nowgong upper-assam mikir-hills"
+    },
+    {
+      "from": 1638,
+      "to": 1658,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "After the death of Bali Narayan the Ahoms hold Tezpur themselves. A peace in 1639 makes the Barnadi river the border with the Mughals. (Imperial Gazetteer vol. 11 p.183; Gait 1906 p.115)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tezpur bishnath bardowa nowgong upper-assam mikir-hills"
     },
     {
       "from": 1658,
@@ -170,7 +218,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "lower-assam upper-assam mikir-hills"
+      "regions": "lower-assam -dimarua -darrang upper-assam mikir-hills"
     },
     {
       "from": 1662,
@@ -186,7 +234,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "tezpur nowgong upper-assam mikir-hills"
+      "regions": "tezpur bishnath bardowa nowgong upper-assam mikir-hills"
     },
     {
       "from": 1667,
@@ -202,7 +250,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lower-assam upper-assam mikir-hills"
+      "regions": "lower-assam -dimarua -darrang upper-assam mikir-hills"
     },
     {
       "from": 1679,
@@ -218,7 +266,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lower-assam -gauhati upper-assam mikir-hills"
+      "regions": "tezpur bishnath bardowa nowgong upper-assam mikir-hills"
     },
     {
       "from": 1682,
@@ -237,7 +285,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "lower-assam upper-assam mikir-hills"
+      "regions": "lower-assam -dimarua -darrang upper-assam mikir-hills"
     },
     {
       "from": 1805,
@@ -253,7 +301,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "lower-assam upper-assam -dibrugarh mikir-hills"
+      "regions": "lower-assam -dimarua -darrang upper-assam -dibrugarh mikir-hills"
     },
     {
       "from": 1833,

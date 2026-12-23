@@ -1050,11 +1050,28 @@
     ]
   },
   {
+    "year": 1548,
+    "text": "Khengar I drives out his rival and joins the three parts of Kutch into one state",
+    "polities": [
+      "kutch",
+      "bara",
+      "kanthkot"
+    ]
+  },
+  {
     "year": 1556,
     "text": "Akbar becomes emperor and defeats Hemu at the second battle of Panipat",
     "polities": [
       "mughal",
       "sur"
+    ]
+  },
+  {
+    "year": 1563,
+    "text": "The Koch army takes Garhgaon, the Ahom capital, and goes home with tribute",
+    "polities": [
+      "koch",
+      "ahom"
     ]
   },
   {

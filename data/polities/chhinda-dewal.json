@@ -1,0 +1,31 @@
+{
+  "id": "chhinda-dewal",
+  "name": "Chhindas of Dewal",
+  "short_name": "Chhindas",
+  "color": "#897cdc",
+  "summary": "Small line of princes north of Pilibhit, known from one inscription of 992.",
+  "capitals": [
+    {
+      "name": "Dewal",
+      "coordinates": [79.93, 28.42],
+      "from": 970,
+      "to": 1019
+    }
+  ],
+  "territories": [
+    {
+      "from": 970,
+      "to": 1019,
+      "date_precision": "decade",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Prince Lalla built temples here in 992 and probably dug the Katni canal. Nothing else is known of his family but their names; the first and last years are round ones. (Imperial Gazetteer vol. 11 p.277; vol. 20 p.137)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pilibhit"
+    }
+  ]
+}

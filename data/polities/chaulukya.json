@@ -136,14 +136,15 @@
       "begin_change": "annexation",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Kumarapala's kingdom at its widest: Gujarat, Malwa and Chittor, with the rulers of Abu, Nadol and Mewar as dependants. (for Patan: Smith 1914 p.389)",
+      "note": "Kumarapala's kingdom at its widest: Gujarat, Malwa and Chittor, with the rulers of Abu, Nadol and Mewar as dependants. (for Patan: Smith 1914 p.389) Kutch stays with the kingdom until Samma chiefs from Sind take the west of it, more than a century later. (Bombay Gazetteer vol. 5 p.131-133)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1880",
         "smith1914",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chittor vagad hadoti -bundi wagad kathiawar north-gujarat central-gujarat rewa-kantha lata malwa bhilsa sironj"
+      "regions": "chittor vagad hadoti -bundi kutch kathiawar north-gujarat central-gujarat rewa-kantha lata malwa bhilsa sironj"
     },
     {
       "from": 1178,
@@ -159,7 +160,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chittor partabgarh hadoti -bundi wagad kathiawar north-gujarat central-gujarat rewa-kantha lata malwa bhilsa sironj"
+      "regions": "chittor partabgarh hadoti -bundi kutch kathiawar north-gujarat central-gujarat rewa-kantha lata malwa bhilsa sironj"
     },
     {
       "from": 1190,
@@ -175,7 +176,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "chittor wagad kathiawar north-gujarat central-gujarat rewa-kantha lata"
+      "regions": "chittor kutch kathiawar north-gujarat central-gujarat rewa-kantha lata"
     },
     {
       "from": 1213,
@@ -192,7 +193,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "wagad kathiawar north-gujarat central-gujarat rewa-kantha lata"
+      "regions": "kutch kathiawar north-gujarat central-gujarat rewa-kantha lata"
     }
   ]
 }

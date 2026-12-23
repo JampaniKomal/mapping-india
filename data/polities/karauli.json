@@ -74,16 +74,50 @@
   "territories": [
     {
       "from": 1040,
+      "to": 1058,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "name": "Yadavas of Bayana",
+      "confidence": "medium",
+      "note": "Bijayapala settles at the hill fort of Bayana. (Imperial Gazetteer vol. 15 p.26)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mewat -alwar"
+    },
+    {
+      "from": 1058,
+      "to": 1124,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "name": "Yadavas of Bayana",
+      "confidence": "low",
+      "note": "Tahan Pal builds Tahangarh about 1058. The Jadons are said to have held Mathura and most of Agra west of the Jumna at one time; it is drawn here, before the Gahadavalas came. (Imperial Gazetteer vol. 15 p.26)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mewat -alwar mathura agra"
+    },
+    {
+      "from": 1124,
       "to": 1196,
       "date_precision": {
         "from": "circa",
         "to": "exact"
       },
-      "begin_change": "founding",
+      "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Yadavas of Bayana",
       "confidence": "medium",
-      "note": "Bijayapala and his successors at the forts of Bayana and Tahangarh, until the Ghurids took them in 1196. (Imperial Gazetteer vol. 15 p.26)",
+      "note": "Mathura and Agra pass to the Gahadavalas. The Jadons keep the forts of Bayana and Tahangarh until the Ghurids take both in 1196. (Imperial Gazetteer vol. 15 p.26)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

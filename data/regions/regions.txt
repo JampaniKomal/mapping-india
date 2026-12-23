@@ -192,7 +192,7 @@ Guler 31.95 76.13
 Jaswan 31.68 76.10
 Kullu 31.90 77.15
 Mandi 31.76 76.97 a=3110
-Suket 31.52 76.90 a=1090
+Suket 31.52 76.90 31.31 77.08 31.33 77.25 a=1090
 Lahaul 32.60 77.05
 Spiti 32.20 78.07
 == simla-hills | Simla hills
@@ -324,9 +324,10 @@ Jhalawar 24.53 76.19 a=2100
 Baran 25.05 76.70
 
 == kutch | Kutch
-Bhuj 23.20 69.67
+Bhuj 23.35 69.62
+Mandvi 22.95 69.55 23.08 70.10
 Lakhpat 23.60 68.80
-Wagad 23.50 70.64
+Wagad 23.50 70.64 23.55 71.12
 Rann 24.05 70.00
 == kathiawar | Kathiawar (Saurashtra)
 Okhamandal 22.30 69.05 a=700
@@ -965,13 +966,16 @@ Western Duars 26.75 89.20
 Eastern Duars 26.70 90.45
 == lower-assam | Lower Assam (Kamrup)
 Gauhati 26.20 91.55
+Dimarua 26.12 92.02 r=11
 Darrang 26.60 92.00
-Tezpur 26.75 92.80
-Nowgong 26.25 92.70
+Tezpur 26.75 92.50
+Bishnath 26.85 93.25 26.97 93.80 a=6500
+Bardowa 26.42 92.58 a=2400
+Nowgong 26.08 92.75 26.08 92.35
 == upper-assam | Upper Assam
 Garhgaon 26.90 94.70
-Jorhat 26.65 94.10
-Lakhimpur 27.20 94.10
+Jorhat 26.65 94.10 26.60 93.60
+Lakhimpur 27.27 94.20
 Dibrugarh 27.40 95.00
 Sadiya 27.80 95.70
 == cachar | Cachar and the Kachari hills

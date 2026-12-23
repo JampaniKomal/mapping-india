@@ -1,0 +1,62 @@
+{
+  "id": "bara",
+  "name": "Bara (Hala Jadejas)",
+  "short_name": "Bara",
+  "color": "#cc81d3",
+  "summary": "Western branch of the Jadeja chiefs of Kutch, from whom the rulers of Nawanagar come.",
+  "overlords": [
+    {
+      "overlord": "gujarat-sultanate",
+      "relation": "vassal",
+      "from": 1472,
+      "to": 1548,
+      "note": "Mahmud Begada beat the chiefs of Kutch in 1472, and they submitted. (Bombay Gazetteer vol. 5 p.135)",
+      "sources": [
+        "bombay1880"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bara (near Tera)",
+      "coordinates": [68.94, 23.29],
+      "from": 1385,
+      "to": 1548
+    }
+  ],
+  "territories": [
+    {
+      "from": 1385,
+      "to": 1537,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The sons of Rata Rayadhan share Kutch, and Gajanji gets the west. His grandson Hala subdued the villages of the south, middle and west. The first year is approximate. (Bombay Gazetteer vol. 5 p.66, 135; Duff 1899 p.290)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "duff1899"
+      ],
+      "status": "draft",
+      "regions": "mandvi lakhpat"
+    },
+    {
+      "from": 1537,
+      "to": 1548,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Jam Raval of Bara kills his neighbour Jam Hamir and holds the middle of Kutch too, until Hamir's son Khengar drives him over the gulf to Nawanagar. (Bombay Gazetteer vol. 5 p.135-136)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880"
+      ],
+      "status": "draft",
+      "regions": "kutch -wagad"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "dimarua",
+  "name": "Dimarua",
+  "short_name": "Dimarua",
+  "color": "#a569bd",
+  "summary": "Small state east of Gauhati, on the old border with Jaintia.",
+  "overlords": [
+    {
+      "overlord": "koch",
+      "relation": "vassal",
+      "from": 1563,
+      "to": 1581,
+      "note": "Its chiefs paid tribute to the Koch kings. (Gait 1906 p.106)",
+      "sources": [
+        "gait1906"
+      ]
+    },
+    {
+      "overlord": "koch-hajo",
+      "relation": "vassal",
+      "from": 1581,
+      "to": 1612,
+      "note": "Its chiefs paid tribute to the eastern Koch kings. (Gait 1906 p.106)",
+      "sources": [
+        "gait1906"
+      ]
+    },
+    {
+      "overlord": "ahom",
+      "relation": "vassal",
+      "from": 1612,
+      "to": 1662,
+      "note": "Its chief sought the protection of the Ahoms by 1617. (Gait 1906 p.106)",
+      "sources": [
+        "gait1906"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1662,
+      "to": 1667,
+      "note": "The chief sent his nephew to wait on Mir Jumla in 1662. (Gait 1906 p.129)",
+      "sources": [
+        "gait1906"
+      ]
+    },
+    {
+      "overlord": "ahom",
+      "relation": "vassal",
+      "from": 1667,
+      "to": 1821,
+      "sources": [
+        "gait1906"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1563,
+      "to": 1821,
+      "date_precision": {
+        "from": "decade",
+        "to": "circa"
+      },
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Panthesvar, a chief who had fled from the Kacharis, is settled by the Koch king on the border with Jaintia, over about 18,000 people. The years are approximate. (Gait 1906 p.52, 106)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906"
+      ],
+      "status": "draft",
+      "regions": "dimarua"
+    }
+  ]
+}

@@ -277,7 +277,9 @@ test("web: a big state's label moves a little when none of its spots is free", (
   // cut by the edge of the screen: it moves in from the edge, no further than it must
   const edge = one([[775, 300]]);
   assert.ok(edge.dx <= -7 && edge.dx >= -8 && edge.dy === 0, `moved ${edge.dx}, ${edge.dy}`);
-  // a small state's name does not wander, and a big one's not far
+  // a middle-sized state's name may move too, up to a quarter of the state's width; a small one's stays put
+  assert.deepEqual([one([[775, 300]], [], 3000).dx, one([[775, 300]], [], 1500).dx], [-8, 0]);
+  // no name wanders far
   assert.equal(one([[200, 85]], [], 3000), null);
   assert.equal(one([[200, 40]]), null);
 });

@@ -1,0 +1,56 @@
+{
+  "id": "bhuyan-north-bank",
+  "name": "Bhuyans of the North Bank",
+  "short_name": "North Bank Bhuyans",
+  "color": "#3949ab",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baro-Bhuyan",
+  "wikidata": "Q4862041",
+  "summary": "Landowning chiefs on the north bank of the Brahmaputra, west of the Chutia kingdom.",
+  "overlords": [
+    {
+      "overlord": "ahom",
+      "relation": "tributary",
+      "from": 1515,
+      "to": 1563,
+      "note": "They paid tribute to the Ahom king until the Koch invasion. The first year is approximate. (Gait 1906 p.116)",
+      "sources": [
+        "gait1906",
+        "wikipedia"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1228,
+      "to": 1563,
+      "date_precision": {
+        "from": "century",
+        "to": "exact"
+      },
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "When the Ahoms came to Assam, many small chiefs called Bhuyans held the land west of the Chutia kingdom. Each ruled his own estate, but they joined forces against a common enemy. (Gait 1906 p.36)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906"
+      ],
+      "status": "draft",
+      "regions": "tezpur bishnath"
+    },
+    {
+      "from": 1563,
+      "to": 1623,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "After the Koch army had marched through, the chiefs between the Bharali and the Subansiri paid the Ahoms no more tribute. In 1623 one of them called himself independent; the Ahom king broke their power and moved them over the river. (Gait 1906 p.116)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906"
+      ],
+      "status": "draft",
+      "regions": "bishnath"
+    }
+  ]
+}

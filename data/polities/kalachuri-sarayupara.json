@@ -16,25 +16,75 @@
       "sources": [
         "wikipedia"
       ]
+    },
+    {
+      "overlord": "gahadavala",
+      "relation": "vassal",
+      "from": 1089,
+      "to": 1198,
+      "note": "A guess: this small line was probably left in place, as vassals, when the Gahadavalas ended the older one. (Ray vol. 2 p.751)",
+      "sources": [
+        "ray1931"
+      ]
     }
   ],
   "capitals": [],
   "territories": [
     {
       "from": 800,
-      "to": 1079,
-      "date_precision": {
-        "from": "century",
-        "to": "circa"
-      },
+      "to": 1041,
+      "date_precision": "century",
       "begin_change": "founding",
-      "end_change": "unknown",
+      "end_change": "independence",
       "confidence": "low",
-      "note": "The family may go back to the 7th century. Only the Gorakhpur country, where no other state is known, is drawn. The last known king, Sodhadeva, was ruling in 1079. (Ray vol. 2 p.741)",
+      "note": "The family may go back to the 7th century. Only the Gorakhpur country, where no other state is known, is drawn. (Ray vol. 2 p.741)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "ray1931",
         "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "gorakhpur"
+    },
+    {
+      "from": 1041,
+      "to": 1089,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Vyasa was crowned in 1031. His son Sodhadeva, no longer anyone's vassal, bathed in the Gandak and gave land away in a grant of 1079. The old Gorakhpur division and Saran were probably his; Ballia, between them, is drawn with them. (Ray vol. 2 p.744-747)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "basti gorakhpur azamgarh ballia saran"
+    },
+    {
+      "from": 1089,
+      "to": 1097,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "The Gahadavalas, who made a grant at Ayodhya in 1093, probably ended the old line. (Ray vol. 2 p.747)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "gorakhpur saran"
+    },
+    {
+      "from": 1097,
+      "to": 1198,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "A second Kalachuri family is known from an inscription at Kasia, east of Gorakhpur, in letters of the 12th century: ten generations that never became very powerful. (Ray vol. 2 p.748-751)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
       ],
       "status": "draft",
       "regions": "gorakhpur"

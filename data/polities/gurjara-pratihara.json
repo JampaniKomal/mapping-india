@@ -187,10 +187,10 @@
     },
     {
       "from": 950,
-      "to": 977,
+      "to": 970,
       "date_precision": "circa",
       "begin_change": "independence",
-      "end_change": "conquest",
+      "end_change": "unknown",
       "confidence": "medium",
       "note": "Chandelas, Paramaras, Chahamanas and Guhilas now act as kings of their own. (Smith 1914 p.381; Oxford History 1923 p.189-190)",
       "method": "drawn from the sources' descriptions",
@@ -202,6 +202,24 @@
       ],
       "status": "draft",
       "regions": "ranthambore bairat dausa mewat gird -bhind saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+    },
+    {
+      "from": 970,
+      "to": 977,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Chhindas, a small family, are known north of Pilibhit. (Imperial Gazetteer vol. 20 p.137)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "smith1914",
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ranthambore bairat dausa mewat gird -bhind saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand -pilibhit awadh purvanchal -gorakhpur"
     },
     {
       "from": 977,
@@ -221,7 +239,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ranthambore bairat dausa mewat saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand awadh purvanchal -gorakhpur"
+      "regions": "ranthambore bairat dausa mewat saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand -pilibhit awadh purvanchal -gorakhpur"
     },
     {
       "from": 988,
@@ -238,7 +256,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bairat dausa alwar saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand awadh basti azamgarh jaunpur benares bhadohi"
+      "regions": "bairat dausa alwar saharanpur muzaffarnagar bulandshahr braj kannauj-region rohilkhand -pilibhit awadh basti azamgarh jaunpur benares bhadohi"
     },
     {
       "from": 1019,

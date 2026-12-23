@@ -50,12 +50,9 @@
   "territories": [
     {
       "from": 1228,
-      "to": 1536,
-      "date_precision": {
-        "from": "century",
-        "to": "exact"
-      },
-      "end_change": "conquest",
+      "to": 1360,
+      "date_precision": "century",
+      "end_change": "founding",
       "confidence": "low",
       "note": "Ahom chronicles find the Kacharis south of the Brahmaputra in the 13th century; written records of their own are few. The ruins at Dimapur show a large town. They held the Dhansiri valley and the land up to the Kolong river. (Gait 1906 p.36)",
       "method": "drawn from the sources' descriptions",
@@ -64,7 +61,39 @@
         "wikipedia"
       ],
       "status": "draft",
+      "regions": "bardowa nowgong cachar -khaspur"
+    },
+    {
+      "from": 1360,
+      "to": 1517,
+      "date_precision": "exact",
+      "begin_change": "founding",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Bhuyan chiefs hold the plain around Bardowa, on the Brahmaputra. (Gait 1906 p.38)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia"
+      ],
+      "status": "draft",
       "regions": "nowgong cachar -khaspur"
+    },
+    {
+      "from": 1517,
+      "to": 1536,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "The Bhuyans leave Bardowa after a Kachari attack.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bardowa nowgong cachar -khaspur"
     },
     {
       "from": 1536,

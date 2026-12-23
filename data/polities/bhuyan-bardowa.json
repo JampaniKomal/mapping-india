@@ -1,0 +1,34 @@
+{
+  "id": "bhuyan-bardowa",
+  "name": "Bhuyans of Bardowa",
+  "short_name": "Bardowa",
+  "color": "#58d68d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baro-Bhuyan",
+  "wikidata": "Q4862041",
+  "summary": "Family of chiefs in the Nowgong plain, from which the reformer Sankardev came.",
+  "capitals": [
+    {
+      "name": "Bardowa",
+      "coordinates": [92.55, 26.4],
+      "from": 1360,
+      "to": 1517
+    }
+  ],
+  "territories": [
+    {
+      "from": 1360,
+      "to": 1517,
+      "date_precision": "decade",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Chandibar, leader of a group of settlers from Kamata, makes his seat at Bardowa. His great-grandson, the reformer Sankardev, was born there; the family left about 1517 after a Kachari attack. The first year is a round one. (for Chandibar: Gait 1906 p.38)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "gait1906",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bardowa"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "kutch-laksha",
+  "name": "Laksha's Kutch",
+  "short_name": "Laksha's Kutch",
+  "color": "#e9b44c",
+  "summary": "Kingdom of Laksha (Lakha), a king of Kutch in the wars of Mularaja of Gujarat.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 950,
+      "to": 987,
+      "date_precision": "decade",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "Chronicles tell that Laksha, king of Kutch, beat off Mularaja of Gujarat eleven times and was killed by him at Kapilakoti in the twelfth war. Mularaja already held eastern Kutch. The years are approximate. (Ray vol. 2 p.940-941)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "kutch -wagad"
+    }
+  ]
+}

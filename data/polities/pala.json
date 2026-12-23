@@ -155,10 +155,10 @@
     },
     {
       "from": 1034,
-      "to": 1071,
+      "to": 1041,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "collapse",
+      "end_change": "independence",
       "confidence": "low",
       "note": "Nayapala and Vigrahapala III; war and then peace with Karna of Tripuri. (Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
@@ -168,6 +168,23 @@
       ],
       "status": "draft",
       "regions": "magadha tirhut anga varendra -rangpur radha"
+    },
+    {
+      "from": 1041,
+      "to": 1071,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "end_change": "collapse",
+      "confidence": "low",
+      "note": "Saran is drawn with the Kalachuris of Gorakhpur from about now. (Ray vol. 2 p.747)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931",
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "magadha tirhut -saran anga varendra -rangpur radha"
     },
     {
       "from": 1071,
@@ -183,7 +200,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "magadha tirhut anga radha"
+      "regions": "magadha tirhut -saran anga radha"
     },
     {
       "from": 1082,
@@ -199,7 +216,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "magadha tirhut anga varendra -rangpur radha"
+      "regions": "magadha tirhut -saran anga varendra -rangpur radha"
     },
     {
       "from": 1097,

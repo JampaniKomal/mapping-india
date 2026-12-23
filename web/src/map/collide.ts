@@ -41,7 +41,7 @@ export function place(
     const L = labels[i]!;
     if (L.areaPx < L.w * L.h * 0.5) continue; // the label would be far bigger than its state
     const shift = L.h / 2 + dotRadius + 2;
-    const big = L.areaPx > L.w * L.h * 8;
+    const big = L.areaPx > L.w * L.h * 8, roomy = L.areaPx > L.w * L.h * 2, side = Math.sqrt(L.areaPx);
     const shifts = big ? [0, -shift, shift, -2 * shift, 2 * shift] : [0, -shift, shift];
     const free = (box: Box) => !panels.some((p) => overlaps(box, p));
     const seen = (box: Box) => inside(box, screen) && free(box);
@@ -54,10 +54,11 @@ export function place(
       return true;
     };
     const spots = [...L.spots.keys()];
-    // Fully on screen somewhere? Else, for a big state, a little beside or below one of its spots. Else the
-    // first spot, even off screen: it comes into view with a drag.
+    // Fully on screen somewhere? Else a little beside or below one of its spots: up to a quarter of the
+    // state's width if the state has room for two names, further if it is big. Else the first spot, even
+    // off screen: it comes into view with a drag.
     spots.some((s) => shifts.some((dy) => settle(s, 0, dy, seen))) ||
-      (big && nudges(L.w / 4, 4 * shift).some(([dx, dy]) => spots.some((s) => settle(s, dx, dy, seen)))) ||
+      (roomy && nudges(...(big ? [L.w / 4, 4 * shift] : [side / 4, side / 4]) as [number, number]).some(([dx, dy]) => spots.some((s) => settle(s, dx, dy, seen)))) ||
       shifts.some((dy) => settle(0, 0, dy, free));
   }
   return out;

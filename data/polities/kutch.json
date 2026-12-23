@@ -2,18 +2,29 @@
   "id": "kutch",
   "name": "Kutch (Cutch State)",
   "short_name": "Kutch",
-  "color": "#d8b48c",
+  "color": "#c4a383",
   "wikipedia": "https://en.wikipedia.org/wiki/Cutch_State",
   "wikidata": "Q1720882",
   "summary": "Samma and Jadeja chiefs of Kutch.",
   "overlords": [
     {
+      "overlord": "gujarat-sultanate",
+      "relation": "vassal",
+      "from": 1472,
+      "to": 1573,
+      "note": "Mahmud Begada beat the chiefs of Kutch in 1472. They paid no regular tribute but had to serve with 5,000 horse. (Bombay Gazetteer vol. 5 p.135-136)",
+      "sources": [
+        "bombay1880"
+      ]
+    },
+    {
       "overlord": "mughal",
       "relation": "vassal",
-      "from": 1707,
+      "from": 1592,
       "to": 1730,
+      "note": "Tribute was asked only now and then. An army sent from Gujarat to collect it was beaten back from Bhuj in 1730. (Bombay Gazetteer vol. 5 p.136, 139)",
       "sources": [
-        "wikipedia"
+        "bombay1880"
       ]
     },
     {
@@ -39,10 +50,16 @@
   ],
   "capitals": [
     {
+      "name": "Kera",
+      "coordinates": [69.6, 23.08],
+      "from": 1320,
+      "to": 1344
+    },
+    {
       "name": "Lakhiarviro",
       "coordinates": [69.3, 23.35],
       "from": 1526,
-      "to": 1549
+      "to": 1537
     },
     {
       "name": "Bhuj",
@@ -53,36 +70,35 @@
   ],
   "territories": [
     {
-      "from": 1150,
-      "to": 1299,
+      "from": 1270,
+      "to": 1320,
       "date_precision": "decade",
-      "begin_change": "founding",
+      "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Jadejas of Kutch",
       "confidence": "low",
-      "note": "Samma chiefs from Sindh, later called Jadeja, settle in western Kutch, by tradition from 1147. Eastern Kutch stayed with Gujarat. The Gazetteer puts their rule only about 1320. (Imperial Gazetteer vol. 11 p.78)",
+      "note": "Mod and Manai, Samma chiefs from Sind, kill a Chavda chief at Patgad, take Gunthli from his Vaghela overlord, and Mod rules the west. Kathis held the south and small chiefs the east. The years follow local tradition. (Bombay Gazetteer vol. 5 p.131-133; Duff 1899 p.290)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
+        "bombay1880",
+        "duff1899",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kutch -wagad"
+      "regions": "bhuj lakhpat rann"
     },
     {
-      "from": 1299,
-      "to": 1510,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
+      "from": 1320,
+      "to": 1385,
+      "date_precision": "decade",
       "begin_change": "conquest",
       "end_change": "succession",
       "name": "Jadejas of Kutch",
-      "confidence": "medium",
-      "note": "Eastern Kutch passes to local chiefs when the Vaghela kingdom falls. Three or more branches of one clan, related to the Sammas of Sind, divide the country. (Imperial Gazetteer vol. 11 p.78)",
+      "confidence": "low",
+      "note": "Lakha Phulani, who ruled at Kera, completes the conquest of Kutch and subdues the Kathis. After him Lakha, son of Jada, gives the family its name, Jadeja. The years follow local tradition. (Bombay Gazetteer vol. 5 p.133-134)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1880",
         "igi1909",
         "wikipedia"
       ],
@@ -90,7 +106,97 @@
       "regions": "kutch"
     },
     {
-      "from": 1510,
+      "from": 1385,
+      "to": 1537,
+      "date_precision": {
+        "from": "decade",
+        "to": "exact"
+      },
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "name": "Jadejas of Kutch",
+      "confidence": "low",
+      "note": "The sons of Rata Rayadhan share Kutch. Othaji, forefather of the later Raos, gets the middle; he sat north-east of Bhuj, near the Haba hills. The first year is approximate. (Bombay Gazetteer vol. 5 p.134-135; Duff 1899 p.290)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "duff1899",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bhuj rann"
+    },
+    {
+      "from": 1537,
+      "to": 1548,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Khengar, son of the murdered Jam Hamir, gets Morvi from the king of Gujarat with the title of Rao, and fights his way back into Kutch from there. (Bombay Gazetteer vol. 5 p.135)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880"
+      ],
+      "status": "draft",
+      "regions": "morvi malia"
+    },
+    {
+      "from": 1548,
+      "to": 1573,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Khengar drives Jam Raval out, joins the three branches into one state and makes Bhuj his capital. (Bombay Gazetteer vol. 5 p.136)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kutch morvi malia"
+    },
+    {
+      "from": 1573,
+      "to": 1592,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Akbar takes Gujarat, and Rao Bharmal tries to make himself independent of the new rulers. (Bombay Gazetteer vol. 5 p.136)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kutch"
+    },
+    {
+      "from": 1592,
+      "to": 1698,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "After two defeats, in 1590 and 1591, the Rao admits the emperor's rule and keeps his state. He had been promised Morvi for giving up the last king of Gujarat; it was still a dependency of Kutch in the late 17th century. (Bombay Gazetteer vol. 5 p.136; Imperial Gazetteer vol. 18 p.3)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kutch morvi malia"
+    },
+    {
+      "from": 1698,
       "to": 1948,
       "date_precision": {
         "from": "circa",
@@ -98,9 +204,10 @@
       },
       "begin_change": "succession",
       "confidence": "medium",
-      "note": "Jadeja chiefs held Kutch in several branches until Khengar I joined them into one state by 1549, ruled from Bhuj. The Rann and the sea kept its limits steady, though armies from Sindh raided it in the 1760s. Area in 1909: 7,616 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "note": "Morvi goes to an elder branch of the family. The Rann and the sea kept the limits of Kutch steady, though armies from Sind raided it in the 1760s. Area in 1909: 7,616 square miles (Imperial Gazetteer vol. 4 p.97).",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1880",
         "wikipedia",
         "igi1909"
       ],

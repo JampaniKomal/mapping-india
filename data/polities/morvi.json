@@ -8,6 +8,16 @@
   "summary": "Jadeja Rajput state at the head of the Gulf of Cutch.",
   "overlords": [
     {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1698,
+      "to": 1730,
+      "note": "In 1730 its chief marched with the Mughal governor of Gujarat against Kutch. (Bombay Gazetteer vol. 5 p.139)",
+      "sources": [
+        "bombay1880"
+      ]
+    },
+    {
       "overlord": "baroda",
       "relation": "tributary",
       "from": 1761,
@@ -41,22 +51,22 @@
     {
       "name": "Morvi",
       "coordinates": [70.83, 22.82],
-      "from": 1730,
+      "from": 1698,
       "to": 1948
     }
   ],
   "territories": [
     {
-      "from": 1730,
+      "from": 1698,
       "to": 1761,
-      "date_precision": "decade",
-      "begin_change": "independence",
+      "date_precision": "circa",
+      "begin_change": "succession",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Founded about 1698 by a prince of Cutch. One of the smaller states; its land is approximate.",
+      "note": "A grandson of the Rao of Kutch, whose father had been killed by a younger brother, keeps Morvi as a state of his own. The year is approximate. (Bombay Gazetteer vol. 5 p.137; Imperial Gazetteer vol. 18 p.3)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "wikipedia",
+        "bombay1880",
         "igi1909"
       ],
       "status": "draft",

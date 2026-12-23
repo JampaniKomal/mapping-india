@@ -23,19 +23,38 @@
   "territories": [
     {
       "from": 1244,
-      "to": 1294,
+      "to": 1270,
       "date_precision": "circa",
       "begin_change": "succession",
-      "end_change": "independence",
+      "end_change": "conquest",
       "confidence": "medium",
-      "note": "Visaladeva takes the throne from the last Chaulukya king. Inscriptions reach from Abu to Saurashtra and eastern Kutch. (Cambridge History vol. 3 p.517)",
+      "note": "Visaladeva takes the throne from the last Chaulukya king. Inscriptions reach from Abu to Saurashtra and eastern Kutch. (Cambridge History vol. 3 p.517) In western Kutch a Vaghela sat at Gunthli, with Chavda chiefs under him. (Bombay Gazetteer vol. 5 p.132)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1880",
         "haig1928",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "wagad kathiawar north-gujarat central-gujarat rewa-kantha lata"
+      "regions": "kutch kathiawar north-gujarat central-gujarat rewa-kantha lata"
+    },
+    {
+      "from": 1270,
+      "to": 1294,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "Samma chiefs from Sind take western Kutch about now. Stones of 1272 at Rav and of 1275 from Bhadreswar show that the Vaghela kings still held the east and the south coast. (Bombay Gazetteer vol. 5 p.132-133; Ray vol. 2 p.1039-1040)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "ray1931",
+        "bombay1880",
+        "haig1928",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "mandvi wagad kathiawar north-gujarat central-gujarat rewa-kantha lata"
     },
     {
       "from": 1294,
@@ -54,7 +73,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "wagad somnath dhandhuka wadhwan lakhtar bajana muli sayla chuda dasada chotila dhrangadhra limbdi wankaner diu north-gujarat central-gujarat rewa-kantha lata"
+      "regions": "mandvi wagad somnath dhandhuka wadhwan lakhtar bajana muli sayla chuda dasada chotila dhrangadhra limbdi wankaner diu north-gujarat central-gujarat rewa-kantha lata"
     }
   ]
 }

@@ -207,13 +207,10 @@
     },
     {
       "from": 1536,
-      "to": 1540,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1537,
+      "date_precision": "exact",
       "begin_change": "independence",
-      "end_change": "independence",
+      "end_change": "conquest",
       "confidence": "medium",
       "note": "Bahadur Shah recovered Gujarat in 1536 but not Malwa. He was killed off Diu in 1537. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
@@ -223,6 +220,23 @@
       ],
       "status": "draft",
       "regions": "kathiawar -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda"
+    },
+    {
+      "from": 1537,
+      "to": 1540,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "independence",
+      "confidence": "medium",
+      "note": "The next king gives Morvi to Khengar of Kutch, who had fled to Ahmedabad after the murder of his father. (Bombay Gazetteer vol. 5 p.135)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kathiawar -morvi -malia -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda"
     },
     {
       "from": 1540,
@@ -241,7 +255,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kathiawar -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda"
+      "regions": "kathiawar -nawanagar -morvi -dhrol -malia -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda"
     },
     {
       "from": 1559,
@@ -257,7 +271,7 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kathiawar -nawanagar -dhrol -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda -daman"
+      "regions": "kathiawar -nawanagar -morvi -dhrol -malia -diu north-gujarat central-gujarat rewa-kantha -sunth lata -dharampur -bansda -daman"
     },
     {
       "from": 1573,
