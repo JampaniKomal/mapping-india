@@ -1,0 +1,34 @@
+{
+  "id": "tanahun",
+  "name": "Kingdom of Tanahun",
+  "short_name": "Tanahun",
+  "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Tanahun",
+  "wikidata": "Q65396248",
+  "summary": "Hill kingdom of a branch of the Sen family of Palpa, one of the twenty-four (Chaubisi) states.",
+  "capitals": [
+    {
+      "name": "Tanahunsur",
+      "coordinates": [84.2, 27.95],
+      "from": 1553,
+      "to": 1782
+    }
+  ],
+  "territories": [
+    {
+      "from": 1553,
+      "to": 1782,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "The share of one of Mukunda Sen's sons: the hills west and south of Gorkha and the Chitwan valley. It beat Prithvi Narayan Shah of Gorkha in battle. (Hamilton 1819 p.131-132, 182)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819",
+        "wright1877"
+      ],
+      "status": "draft",
+      "regions": "tanahun chitwan"
+    }
+  ]
+}

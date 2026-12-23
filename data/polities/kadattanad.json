@@ -1,0 +1,68 @@
+{
+  "id": "kadattanad",
+  "name": "Kadattanad",
+  "short_name": "Kadattanad",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kadathanadu",
+  "wikidata": "Q262562",
+  "summary": "Small kingdom on the coast between the Mahe and Kotta rivers.",
+  "capitals": [
+    {
+      "name": "Kuttippuram",
+      "coordinates": [75.65, 11.66],
+      "from": 1694,
+      "to": 1766
+    },
+    {
+      "name": "Kuttippuram",
+      "coordinates": [75.65, 11.66],
+      "from": 1768,
+      "to": 1774
+    }
+  ],
+  "territories": [
+    {
+      "from": 1694,
+      "to": 1725,
+      "date_precision": "decade",
+      "begin_change": "independence",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "A branch of the Kolathiri family, by 1694 ruling almost on its own between the Mahe and Kotta rivers. The English called its chief the Boyanore of Badagara. (Logan 1887 p.345)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "kadattanad mahe"
+    },
+    {
+      "from": 1725,
+      "to": 1766,
+      "date_precision": "decade",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "The French take Mahe. (Logan 1887 p.357)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "kadattanad"
+    },
+    {
+      "from": 1768,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Haidar Ali gives most chiefs of Malabar their land back for money; this raja paid 80,000 rupees. (Logan 1887 p.420)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "kadattanad"
+    }
+  ]
+}

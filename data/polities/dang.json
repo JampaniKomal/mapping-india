@@ -1,0 +1,24 @@
+{
+  "id": "dang",
+  "name": "Dang (Phalabang)",
+  "short_name": "Dang",
+  "color": "#c08552",
+  "summary": "Hill state above the plain of Tulsipur, held by a branch of the Parbat family.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "The rajas lived on the hill of Dang and later at Phalabang. The last was counted as the fortieth of his line. After Nepal took the hills they kept Tulsipur in the plain. (Hamilton 1819 p.278-279)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "dang"
+    }
+  ]
+}

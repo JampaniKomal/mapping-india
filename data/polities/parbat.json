@@ -1,0 +1,33 @@
+{
+  "id": "parbat",
+  "name": "Kingdom of Parbat",
+  "short_name": "Parbat",
+  "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Parbat",
+  "wikidata": "Q97261941",
+  "summary": "Mountain kingdom on the Kali Gandaki, also called Malebum, on the trade road to Tibet.",
+  "capitals": [
+    {
+      "name": "Beni",
+      "coordinates": [83.57, 28.35],
+      "from": 1500,
+      "to": 1786
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Also called Malebum. It had copper mines and the trade road to Tibet, and once fought a long war with its overlord, the king of Jumla. Small Galkot, of the same family, is drawn with it. (Hamilton 1819 p.270-275)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "parbat"
+    }
+  ]
+}

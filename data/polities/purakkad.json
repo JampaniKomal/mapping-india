@@ -1,0 +1,32 @@
+{
+  "id": "purakkad",
+  "name": "Ambalapuzha (Purakkad)",
+  "short_name": "Ambalapuzha",
+  "color": "#d0a04b",
+  "summary": "Small coast kingdom of a line of Brahman rajas, the Porca of the Portuguese and Dutch.",
+  "capitals": [
+    {
+      "name": "Ambalapuzha",
+      "coordinates": [76.36, 9.38],
+      "from": 1500,
+      "to": 1748
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1748,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The Chempakasseri rajas were Nambudri Brahmans. The Portuguese plundered Purakkad, their port, in 1528. Travancore took the kingdom in 1748. (Imperial Gazetteer vol. 5 p.288; Logan 1887 p.329)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "alleppey"
+    }
+  ]
+}

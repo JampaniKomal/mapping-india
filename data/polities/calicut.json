@@ -28,49 +28,31 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Chiefs of Eranad take Calicut after the Chera kingdom breaks up. Dates for their growth rest on later tradition. (Logan 1887 p.265)",
+      "note": "Chiefs of Eranad, the country round Malappuram, take Calicut after the Chera kingdom breaks up. By tradition they fought its old ruler, the Porlattiri raja, for forty-eight years. (Logan 1887 p.277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "logan1887",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "calicut"
+      "regions": "calicut malappuram"
     },
     {
       "from": 1280,
-      "to": 1654,
+      "to": 1766,
       "date_precision": "decade",
       "begin_change": "conquest",
-      "end_change": "unknown",
-      "confidence": "medium",
-      "note": "The Zamorins take the Ponnani valley and become the strongest power of the coast. Zheng He's fleets called here between 1406 and 1433 and Vasco da Gama in 1498; the Zamorins then fought the Portuguese for a century. (Imperial Gazetteer vol. 17 Malabar)",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
-        "wikipedia",
-        "igi1909"
-      ],
-      "status": "draft",
-      "regions": "calicut malappuram ponnani palghat"
-    },
-    {
-      "from": 1654,
-      "to": 1766,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
-      "begin_change": "unknown",
       "end_change": "conquest",
-      "confidence": "high",
-      "note": "The Zamorin and the smaller chiefs who followed him, such as those of Palghat and Kottayam in Malabar. When Wynad came to them is not known. Haidar Ali conquers them in 1766.",
+      "confidence": "medium",
+      "note": "The Zamorins take the Ponnani valley and become the strongest power of the coast. Zheng He's fleets called here between 1406 and 1433 and Vasco da Gama in 1498; the Zamorins then fought the Portuguese for a century. (Imperial Gazetteer vol. 17 Malabar) Smaller chiefs, such as those of Parappanad, Vettattunad and Beypore, followed them. Haidar Ali conquers all in 1766. (Logan 1887 p.477)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "logan1887",
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "malabar -cannanore -mahe"
+      "regions": "calicut malappuram ponnani"
     },
     {
       "from": 1768,

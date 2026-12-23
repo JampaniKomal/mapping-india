@@ -109,6 +109,7 @@
       "note": "The Sindas of Yelburga rule the Badami and Koppal country as vassals. (Bombay Gazetteer vol. 1.2 p.572-577)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "igi1909",
         "smith1914",
         "wikipedia"
@@ -126,6 +127,7 @@
       "note": "The Pandyas of Uchchangi govern the Nolambavadi country as vassals. (Sewell 1932 p.87)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "smith1914",
         "wikipedia"
@@ -160,6 +162,7 @@
       "note": "The Cholas of Nidugal rule the country around Hemavati and Sira. (Rice 1909 p.162-163)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "oxford1923",
         "wikipedia"

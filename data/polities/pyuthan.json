@@ -1,0 +1,33 @@
+{
+  "id": "pyuthan",
+  "name": "Kingdom of Pyuthan",
+  "short_name": "Pyuthan",
+  "color": "#f5b041",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Pyuthan",
+  "wikidata": "Q104881798",
+  "summary": "Hill kingdom north-west of Palpa, one of the twenty-four (Chaubisi) states.",
+  "capitals": [
+    {
+      "name": "Pyuthan",
+      "coordinates": [82.87, 28.1],
+      "from": 1500,
+      "to": 1786
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Its raja led four small neighbours in war and held some of the plain below. The last of them was counted as the twenty-fifth of his line. (Hamilton 1819 p.239, 268-269)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "pyuthan"
+    }
+  ]
+}

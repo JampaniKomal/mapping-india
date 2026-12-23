@@ -1,0 +1,44 @@
+{
+  "id": "palghat",
+  "name": "Palghat (the Achans)",
+  "short_name": "Palghat",
+  "color": "#d0a04b",
+  "summary": "Small kingdom in the great gap of the Western Ghats.",
+  "overlords": [
+    {
+      "overlord": "calicut",
+      "relation": "tributary",
+      "from": 1280,
+      "to": 1700,
+      "note": "At first tributary to the Zamorin, but free again before 1700. (Imperial Gazetteer vol. 19 p.358)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Palghat",
+      "coordinates": [76.65, 10.77],
+      "from": 1124,
+      "to": 1766
+    }
+  ],
+  "territories": [
+    {
+      "from": 1124,
+      "to": 1766,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Its rajas are named in the old deeds of the Jews and Syrians of Kerala. In 1757 they called in Haidar Ali against the Zamorin, who had driven a wedge through their land. (Logan 1887 p.240, 404-405)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "palghat"
+    }
+  ]
+}

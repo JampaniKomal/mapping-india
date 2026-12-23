@@ -66,7 +66,7 @@ Mapping India shows, year by year from 1 to 1947 CE, which states held which lan
 | `medium` | the core and the rough limits are known from inscriptions, chronicles or coins |
 | `low` | sparse evidence, competing reconstructions, or a frontier that moved a lot within the span |
 
-Lower confidence is drawn paler. If good sources disagree, say what each says in the note. A border that rests on Wikipedia alone is always `low`; the data check enforces it.
+Lower confidence is drawn paler. If good sources disagree, say what each says in the note. A border that rests on Wikipedia alone is always `low`, and a book named in the note must also be in `sources`; the data check enforces both.
 
 ## Sources
 

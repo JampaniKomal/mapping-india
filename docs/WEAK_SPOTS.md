@@ -2,15 +2,15 @@
 
 This is a list of what we are least sure of, so nobody has to guess, and so anyone who knows better can see where help counts most. If you have a good source for one of these, open the map, go to the year, select the state, and choose **Suggest a border change** or **Report a mistake**. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how.
 
-As of 23 December 2026: 508 states, 1,973 borders. **All of them are drafts**: no person has yet checked them against their sources.
+As of 23 December 2026: 529 states, 2,004 borders. **All of them are drafts**: no person has yet checked them against their sources.
 
 ## True of the whole map
 
-- **The books are old.** 1,966 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
+- **The books are old.** 1,997 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
 - **7 borders rest on English Wikipedia alone:** the kings of Parata, the Kongu Cheras, the first Kalachuris of Tripuri, the Devas of Samatata and the last Khasa kings. No old book we searched knows them. They stay `low` until someone adds a better source; the data check insists on it.
 - **A book named for a border often supports only a part of it:** one town, one year. The note says which place it was read for.
 - **Page numbers** were read from scans and checked against the page heads by a program. A few may be one page off.
-- **Confidence is a judgement.** 442 borders are `low`, 1,201 `medium` and 330 `high`. Paler land on the map means `low`.
+- **Confidence is a judgement.** 464 borders are `low`, 1,209 `medium` and 331 `high`. Paler land on the map means `low`.
 - **A border is made of whole districts** ([REGIONS.md](REGIONS.md)), so a state smaller than a district cannot be drawn, and a line can be off by half a district.
 - **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason.
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
@@ -81,7 +81,7 @@ As of 23 December 2026: 508 states, 1,973 borders. **All of them are drafts**: n
 3. **Delhi.** Up to 1347 the whole country between its forts is drawn as Delhi's, although many chiefs only paid now and then. Which districts still obeyed between 1394 and 1414 is a guess.
 4. **Telangana and coastal Andhra, 1330-1435.** The Musunuri, Recherla and Reddi rulers led groups of chiefs, and the sources' dates differ. The lines between them are approximate.
 5. **The hills and the north-east.** Swat, Gilgit, Baltistan, Kishtwar, Mandi, Kullu, Kahlur, Nalagarh, Sirmur, Dharampur, Chotanagpur, Kachari and Manipur rest mostly on family rolls or later chronicles.
-6. **Groups drawn as one state:** the branches in Kutch before 1510, the Bhuyan chiefs of Assam, the small kingdoms around Jumla and Palpa. Siba and Datarpur are with Kangra, and Lakhanpur, Samba and Mankot with Jammu.
+6. **Groups drawn as one state:** the branches in Kutch before 1510, the Bhuyan chiefs of Assam. Siba and Datarpur are with Kangra, and Lakhanpur, Samba and Mankot with Jammu.
 7. **The hill states of the Punjab before about 1550**, such as Jaswan, Jasrota, Guler and Bhimber, begin in a year that stands for a family tradition. Their land is one piece around the old capital.
 
 <details><summary>Where the sources differ, and what the map uses</summary>
@@ -106,12 +106,14 @@ As of 23 December 2026: 508 states, 1,973 borders. **All of them are drafts**: n
 
 ## 1526 to 1707
 
-1. **Years that stand for "some time around then".** Nothing we read gives the year, at best a reign: Pokaran back to Jaisalmer (1576), the lowlands of Kumaon (1588), Kayamkulam apart from Venad (1600), the Dun valley to Garhwal (1622), Kurnool to Bijapur (1638), the Baramahal lost by the Channapatna chiefs (1646), Wynad to Calicut (1654), the Duars to Bhutan (1656, 1680), Coimbatore to Mysore (1673), Lahaul to Kullu (1684), Quetta to Makran to Kalat (1698), the Wainganga country to Deogarh (1700).
+1. **Years that stand for "some time around then".** Nothing we read gives the year, at best a reign: Pokaran back to Jaisalmer (1576), the lowlands of Kumaon (1588), the Dun valley to Garhwal (1622), Kurnool to Bijapur (1638), the Baramahal lost by the Channapatna chiefs (1646), the Duars to Bhutan (1656, 1680), Coimbatore to Mysore (1673), Lahaul to Kullu (1684), Quetta to Makran to Kalat (1698), the Wainganga country to Deogarh (1700).
 2. **The wars of 1679-1707.** In the Deccan, forts changed hands from year to year; a district goes to whoever held most of it. Marwar is cut down to one desert district to show that its war went on, which is a device, not a known limit.
 3. **Chittagong before about 1570.** Bengal, Tripura and Arakan all held it for some years. The map gives it to Bengal until 1532 and to Arakan after that; other accounts keep Bengal there until 1538.
-4. **Groups drawn as one state:** the Bara-Bhuyans of Dacca, Mymensingh, Bhulua and Sylhet, the smallest hill states of Orissa, the Baisi and Chaubisi states of Nepal, the small kingdoms of central Kerala, Tulu Nadu, Baltistan, Gilgit.
+4. **Groups drawn as one state:** the Bara-Bhuyans of Dacca, Mymensingh, Bhulua and Sylhet, the smallest hill states of Orissa, Tulu Nadu, Baltistan, Gilgit.
 5. **The chiefs (Nayakas, palegars) of the Kannada and Telugu country** were many more than the ten families drawn. Still inside their larger neighbours: Dod-Ballapur, Devanhalli, Hagalvadi, Koratagere, Nayakanhatti, Anegundi and Hadinad, and nearly all those of Cuddapah, Kurnool and Anantapur.
 6. **The hill states of Orissa, 1568-1803,** such as Mayurbhanj, Keonjhar and Gangpur, are drawn with the land they had when the British came. Their own histories are mostly legend, and nothing we read says how their limits moved.
+7. **The small kingdoms of Nepal, 1404-1790.** The books have long lists of their kings and almost no dates. Those around Jumla begin in 1404, when the Khasa kingdom ended, and those around Palpa in the round year 1500. Their land is what Francis Hamilton was told soon after Nepal had taken them. The smallest are drawn with a neighbour: Satahun, Garahun, Paiyun, Nuwakot and Dhor with Bhirkot; Argha, Khanchi, Dhurkot, Musikot and Isma with Gulmi; Rising and Ghiring with Tanahun; Galkot with Parbat.
+8. **The small kingdoms of Kerala, 1124-1766.** It is certain that the Chera kingdom broke up into many of them, and when Travancore (1746-1754) and Haidar Ali (1766) took them. When each one began is not: they start in 1124, the end of the Cheras, or in 1500, when the Portuguese begin to name them. Chiefs such as those of Vettattunad, Parappanad and Beypore are drawn with Calicut. The high hills behind Tekkumkur are drawn with it, and nobody says who held them.
 
 <details><summary>Where the sources differ, and what the map uses</summary>
 

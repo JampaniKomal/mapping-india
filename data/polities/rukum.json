@@ -1,0 +1,43 @@
+{
+  "id": "rukum",
+  "name": "Rukum and Musikot",
+  "short_name": "Rukum",
+  "color": "#b8a12e",
+  "summary": "Two small hill states west of Parbat, among the twenty-two (Baisi) states.",
+  "overlords": [
+    {
+      "overlord": "jumla",
+      "relation": "tributary",
+      "from": 1404,
+      "to": 1790,
+      "note": "Sent a present each year, and each new raja got his mark of office from Jumla. (Hamilton 1819 p.283)",
+      "sources": [
+        "hamilton1819"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rukumkot",
+      "coordinates": [82.63, 28.6],
+      "from": 1404,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1404,
+      "to": 1790,
+      "date_precision": "century",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Two of the twenty-two (Baisi) states, drawn as one. The books give their place and hardly anything else. (Hamilton 1819 p.276)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "rukum"
+    }
+  ]
+}

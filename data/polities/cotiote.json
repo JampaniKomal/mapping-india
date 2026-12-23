@@ -1,0 +1,54 @@
+{
+  "id": "cotiote",
+  "name": "Kottayam in Malabar (Cotiote)",
+  "short_name": "Cotiote",
+  "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Kottayam",
+  "wikidata": "Q6434313",
+  "summary": "Kingdom of the Puranatt rajas in the pepper hills behind Tellicherry.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1694,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "The rajas got their land from the Kolathiris. They are first named in 1504, on the Zamorin's side against Cochin. When they won Wynad is not known. (Logan 1887 p.311, 642)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "cotiote wynad"
+    },
+    {
+      "from": 1694,
+      "to": 1766,
+      "date_precision": "decade",
+      "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The English at Tellicherry buy their pepper here. The land runs from the coast plain up into the Ghats and Wynad, where a new raja was crowned in 1759. (Logan 1887 p.345, 389-390, 398)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "cotiote wynad"
+    },
+    {
+      "from": 1768,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "The hill men drive out Haidar Ali's troops in 1768. (Logan 1887 p.418, 420)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "cotiote"
+    }
+  ]
+}

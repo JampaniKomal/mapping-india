@@ -1,11 +1,11 @@
 {
   "id": "palpa",
-  "name": "Palpa and the Chaubisi states",
+  "name": "Kingdom of Palpa",
   "short_name": "Palpa",
   "color": "#c8741d",
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Palpa",
   "wikidata": "Q97693171",
-  "summary": "Hill kingdoms of the Gandaki basin, with Palpa the strongest.",
+  "summary": "Kingdom of the Sen family in the lower Gandaki hills, with the plain at their foot.",
   "capitals": [
     {
       "name": "Tansen",
@@ -24,14 +24,14 @@
       },
       "end_change": "succession",
       "confidence": "medium",
-      "note": "The first ruler with firm dates is Mukunda Sen (1518-53), who led the hill states of the Gandaki country and raided the Kathmandu valley in 1524. Those smaller states are drawn with it. (Hamilton 1819 p.170)",
+      "note": "Its greatest king, Mukunda Sen (about 1518-53), held Palpa, Tanahun and Makwanpur with the plain below them, and raided the Kathmandu valley in 1524. (Hamilton 1819 p.130-132)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "palpa parbat pyuthan dang lumbini"
+      "regions": "makwanpur tanahun palpa lumbini chitwan simraungadh"
     },
     {
       "from": 1553,
@@ -40,14 +40,14 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "After Mukunda Sen the country broke into about two dozen small states, drawn as one. Kaski was among them. Palpa, Kaski, Parbat, Pyuthan and others, each a few valleys wide, drawn together. (Hamilton 1819 p.239)",
+      "note": "Mukunda Sen's sons divide his kingdom. Palpa keeps its own hills and the plain of Butwal. The other hill states go their own way. (Hamilton 1819 p.131-132, 170)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kaski palpa parbat pyuthan dang lumbini"
+      "regions": "palpa lumbini"
     },
     {
       "from": 1786,
@@ -56,14 +56,14 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The other kingdoms are annexed by Nepal; Palpa stays its ally for some years, then is absorbed. (Hamilton 1819 p.174)",
+      "note": "Its raja helps Nepal against his neighbours and gets Gulmi, Argha and Khanchi as his share. Later he has to give Gulmi back to its own raja, and in 1804 Nepal takes it all. (Hamilton 1819 p.173-177)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "hamilton1819",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "palpa lumbini"
+      "regions": "gulmi palpa lumbini"
     }
   ]
 }

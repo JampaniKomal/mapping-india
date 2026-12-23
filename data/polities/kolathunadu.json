@@ -24,24 +24,15 @@
       "coordinates": [75.37, 11.87],
       "from": 1707,
       "to": 1766
-    },
-    {
-      "name": "Cannanore",
-      "coordinates": [75.37, 11.87],
-      "from": 1768,
-      "to": 1774
     }
   ],
   "territories": [
     {
       "from": 1124,
-      "to": 1654,
-      "date_precision": {
-        "from": "decade",
-        "to": "circa"
-      },
+      "to": 1500,
+      "date_precision": "decade",
       "begin_change": "succession",
-      "end_change": "conquest",
+      "end_change": "succession",
       "confidence": "medium",
       "note": "The Mushika kings, now called Kolathiris; how and when the name changed is not recorded. They lived at Ezhimala and Valapattanam. The Portuguese fort at Cannanore, built in 1505, is not drawn. (Imperial Gazetteer vol. 17 p.56)",
       "method": "drawn from the sources' descriptions",
@@ -50,14 +41,31 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "bekal cannanore wynad"
+      "regions": "bekal nileshwar cannanore cotiote kadattanad wynad mahe"
+    },
+    {
+      "from": 1500,
+      "to": 1654,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The rajas of Kottayam have their own land. (Logan 1887 p.311)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bekal nileshwar cannanore kadattanad mahe"
     },
     {
       "from": 1654,
-      "to": 1725,
+      "to": 1694,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "treaty",
+      "end_change": "conquest",
       "confidence": "medium",
       "note": "Keladi took the coast down to Bekal, and the Dutch held the fort of Cannanore from 1663. The Kolathiri kings grew weak; the Ali Rajas held the town of Cannanore, and later the British a fort at Tellicherry.",
       "method": "drawn from the sources' descriptions",
@@ -66,34 +74,20 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "cannanore mahe"
+      "regions": "cannanore kadattanad mahe"
     },
     {
-      "from": 1725,
+      "from": 1694,
       "to": 1766,
       "date_precision": "circa",
-      "begin_change": "treaty",
+      "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The French settle at Mahe. Haidar Ali conquers the country in 1766 with the help of the Ali Raja.",
+      "note": "The family gives land to the children of its princes, and one part after another goes its own way. Little is left under the prince himself. Haidar Ali conquers it in 1766 with the help of the Ali Raja. (Logan 1887 p.345-346, 413)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
-        "wikipedia"
-      ],
-      "status": "draft",
-      "regions": "cannanore"
-    },
-    {
-      "from": 1768,
-      "to": 1774,
-      "date_precision": "circa",
-      "begin_change": "independence",
-      "end_change": "conquest",
-      "confidence": "medium",
-      "note": "Free again until 1774. (Imperial Gazetteer vol. 17 on Malabar)",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
+        "logan1887",
+        "wikipedia",
         "igi1909"
       ],
       "status": "draft",

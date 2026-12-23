@@ -209,6 +209,7 @@
       "note": "The Cholas of Nidugal are not named after this, and their land is drawn with the kingdom. (Sewell 1932 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "oxford1923",
         "wikipedia"
       ],
@@ -241,6 +242,7 @@
       "note": "No Changalva king is named for more than a century, and their land is drawn with the kingdom. (Sewell 1932 p.339)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "wikipedia",
         "igi1909"
       ],

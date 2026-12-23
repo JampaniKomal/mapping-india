@@ -1,0 +1,43 @@
+{
+  "id": "jajarkot",
+  "name": "Jajarkot",
+  "short_name": "Jajarkot",
+  "color": "#f5b041",
+  "summary": "Hill state on the road to Jumla, one of the twenty-two (Baisi) states.",
+  "overlords": [
+    {
+      "overlord": "jumla",
+      "relation": "tributary",
+      "from": 1404,
+      "to": 1790,
+      "note": "Sent a present each year, and each new raja got his mark of office from Jumla. (Hamilton 1819 p.283)",
+      "sources": [
+        "hamilton1819"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Jajarkot",
+      "coordinates": [82.19, 28.7],
+      "from": 1404,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1404,
+      "to": 1790,
+      "date_precision": "century",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "One of the twenty-two (Baisi) states. Its land reached far to the north, close to Jumla. (Hamilton 1819 p.276, 283-284)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "jajarkot"
+    }
+  ]
+}

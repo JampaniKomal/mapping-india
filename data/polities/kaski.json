@@ -1,0 +1,34 @@
+{
+  "id": "kaski",
+  "name": "Kingdom of Kaski",
+  "short_name": "Kaski",
+  "color": "#b8a12e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Kaski",
+  "wikidata": "Q104881492",
+  "summary": "Hill kingdom around Pokhara, one of the twenty-four (Chaubisi) states.",
+  "capitals": [
+    {
+      "name": "Kaski",
+      "coordinates": [83.95, 28.25],
+      "from": 1500,
+      "to": 1786
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Its first known king, Kulmandan Shah, came from the chiefs of Nuwakot to the south. Pokhara was its market town. Satahun followed it in war. Nepal took it soon after Lamjung. (Wright 1877 p.276-278, 282; Hamilton 1819 p.242)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wright1877",
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "kaski"
+    }
+  ]
+}

@@ -242,6 +242,7 @@
       "note": "The Nayakas of Belur keep the hill country of Manjarabad. (Rice 1909 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -377,7 +378,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -mahe"
+      "regions": "tumkur banavasi-region hoysala-nad -coorg -manjarabad gangavadi tuluva kongu dindigul malabar -cannanore -mahe"
     },
     {
       "from": 1768,

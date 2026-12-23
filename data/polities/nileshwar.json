@@ -1,0 +1,32 @@
+{
+  "id": "nileshwar",
+  "name": "Nileshwar",
+  "short_name": "Nileshwar",
+  "color": "#d0a04b",
+  "summary": "Small kingdom at the northern end of the Malayalam country.",
+  "capitals": [
+    {
+      "name": "Nileshwar",
+      "coordinates": [75.13, 12.26],
+      "from": 1654,
+      "to": 1737
+    }
+  ],
+  "territories": [
+    {
+      "from": 1654,
+      "to": 1737,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "A branch of the Kolathiri family, joined by marriage to the Zamorins. Keladi took its land in 1737 after a struggle of twelve years. (Sturrock 1894 p.73-74; Logan 1887 p.235, 345)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894",
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "nileshwar"
+    }
+  ]
+}

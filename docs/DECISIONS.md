@@ -6,6 +6,32 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 23 Dec 2026, last part: the small kingdoms of Nepal and Kerala (Claude's calls, delegated)
+
+Komal: "Keep going". Now **529 states, 2,004 borders and 208 events on 892 pieces of land.**
+
+### What was added
+
+- **Nepal before 1790: 12 states.** The map had two groups, one around Palpa and one around Jumla. Now Tanahun, Lamjung, Kaski, Bhirkot, Gulmi, Parbat, Pyuthan, Dang, Salyan, Rukum, Jajarkot and Dullu have their own land beside them. The facts come mostly from Francis Hamilton, who asked people who had known these kingdoms (1819), and from Wright's chronicle (1877).
+- **Kerala before 1766: 9 states.** Kottayam in Malabar (Cotiote), Kadattanad, Nileshwar, the Ali Rajas of Cannanore, Palghat, Vadakkumkur, Tekkumkur, Ambalapuzha and Quilon. Kayamkulam is now drawn alone. The main source is Logan's Malabar (1887).
+
+### Calls made on the way
+
+- **Jumla is shown as overlord of four states only:** Salyan, Rukum, Jajarkot and Dullu. Hamilton was told that all the hill chiefs sent it a present each year, but the man he trusted most on the eastern ones denied it for those (1819 p.283).
+- **Chitwan belongs to Tanahun from 1553 to 1782,** not to Makwanpur and Gorkha (Hamilton 1819 p.182).
+- **Salyan lives on under Nepal until 1804,** with the hills of Dang, because its raja had married into the royal family.
+- **Valluvanad lasts until Haidar Ali comes in 1766.** The map had ended it in 1280. It lost the lower river and the great festival then, but kept its hills (Logan 1887 p.164, 404).
+- **Cannanore from 1766 to 1774 is the Ali Raja's, under Mysore.** The map had shown the old Kolathiri prince free again from 1768; Logan says he got his land back only when the Ali Raja could not pay (p.420, 426).
+- **Wynad goes with Cotiote,** not with Calicut.
+- **A start nobody knows** is 1124, the end of the Cheras, if the state is said to have come out of their kingdom; otherwise the round year 1500. Both are marked `low`.
+
+### Checks and tools
+
+- **A new rule in the data check:** a book that a note names must also be in the sources of that border. It found 42 places, most of them from earlier today, where the book was missing. All are corrected.
+- 96 tests, the format check, the data check and the type check pass. The built site was checked at all 758 different maps, on a desktop and a phone: no errors, no names on top of each other, and no big state without a name.
+
+---
+
 ## 23 Dec 2026, later: small ruling families get their own land (Claude's calls, delegated)
 
 The same run went on: the books fetched in the morning also describe many small families that the map had kept inside a larger state. Now **508 states, 1,973 borders and 208 events on 880 pieces of land.**

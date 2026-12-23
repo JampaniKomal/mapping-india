@@ -1,0 +1,32 @@
+{
+  "id": "quilon",
+  "name": "Quilon (Desinganad)",
+  "short_name": "Quilon",
+  "color": "#d0a04b",
+  "summary": "Old port kingdom south of the backwaters, known to the Portuguese for its queens.",
+  "capitals": [
+    {
+      "name": "Quilon",
+      "coordinates": [76.6, 8.89],
+      "from": 1500,
+      "to": 1746
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1746,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Vasco da Gama made a treaty with the queen of Quilon on his second voyage. Travancore annexed the state towards the middle of the 18th century; the exact year is not given. (Logan 1887 p.308, 322; Imperial Gazetteer vol. 21 p.21)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "quilon"
+    }
+  ]
+}

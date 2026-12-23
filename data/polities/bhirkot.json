@@ -1,0 +1,34 @@
+{
+  "id": "bhirkot",
+  "name": "Bhirkot and its allies",
+  "short_name": "Bhirkot",
+  "color": "#f5b041",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Bhirkot",
+  "wikidata": "Q104881044",
+  "summary": "League of very small hill states between Kaski and Palpa, among the twenty-four (Chaubisi) states.",
+  "capitals": [
+    {
+      "name": "Bhirkot",
+      "coordinates": [83.8, 28.05],
+      "from": 1500,
+      "to": 1786
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Bhirkot led Garahun, Paiyun and Nuwakot in war; most of them were ruled by one family. Drawn as one, with Satahun and Dhor. (Hamilton 1819 p.239-241, 269; Wright 1877 p.276)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819",
+        "wright1877"
+      ],
+      "status": "draft",
+      "regions": "bhirkot"
+    }
+  ]
+}

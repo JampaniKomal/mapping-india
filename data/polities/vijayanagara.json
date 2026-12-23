@@ -157,6 +157,7 @@
       "note": "Kings of the Changalva family are named again at Piriyapatna and in northern Coorg. (Sewell 1932 p.339)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],
@@ -191,6 +192,7 @@
       "note": "The chiefs of Sugatur rule the Kolar country as vassals. (Rice 1909 p.165-166)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -313,6 +315,7 @@
       "note": "The chiefs of Ummattur in the south take royal titles of their own. (Rice 1909 p.155)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -493,6 +496,7 @@
       "note": "Magadi and Savandurga go to the Kempe Gowdas of Bangalore. (Rice 1909 p.165)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "wikipedia",
         "igi1909"
       ],
@@ -525,6 +529,7 @@
       "note": "Jagadeva Raya gets Channapatna and the Baramahal to rule as a vassal. (Rice 1909 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -576,6 +581,7 @@
       "note": "The chiefs of Basavapatna make a state of their own east of Shimoga. (Rice 1909 p.162)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],

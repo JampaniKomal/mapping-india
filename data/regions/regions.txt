@@ -651,6 +651,7 @@ Chik-Ballapur 13.43 77.73 13.25 77.71 a=1256
 Mangalore 12.90 74.95
 Barkur 13.45 74.80
 Bekal 12.45 75.10
+Nileshwar 12.23 75.20
 Karkala 13.21 74.99
 
 == tondaimandalam | Tondaimandalam
@@ -694,19 +695,24 @@ Tinnevelly 8.70 77.65
 Korkai 8.75 78.05
 Tenkasi 9.00 77.40
 == malabar | Malabar
-Cannanore 11.95 75.45
-Wynad 11.70 76.10
+Cannanore 11.95 75.45 12.08 75.42 a=1750
+Cotiote 11.83 75.60 11.88 75.75 a=1250
+Kadattanad 11.63 75.65
+Wynad 11.70 76.10 a=2130
 Mahe 11.70 75.54 r=3
 Calicut 11.30 75.90
-Malappuram 11.05 76.25
-Ponnani 10.80 76.00
-Palghat 10.75 76.60
+Malappuram 11.10 76.08 11.27 76.27 a=2540
+Valluvanad 10.96 76.22 10.97 76.45 a=2280
+Ponnani 10.80 75.98 a=1100
+Palghat 10.72 76.65 a=1670
 == cochin-region | Cochin
 Cochin 10.00 76.32 a=2000
 Trichur 10.50 76.30 a=1530
 == travancore-region | Travancore
-Kottayam 9.60 76.60 a=4400
-Alleppey 9.40 76.42 9.18 76.51
+Kottayam 9.50 76.68 9.47 76.58 a=2200
+Vadakkumkur 9.74 76.45 9.92 76.65 a=2200
+Alleppey 9.42 76.36
+Kayamkulam 9.18 76.52
 High Range 9.95 77.05 a=3900
 Quilon 8.95 76.75 a=4600
 Trivandrum 8.55 76.98
@@ -946,6 +952,10 @@ Dolakha 27.70 86.00
 Makwanpur 27.42 85.10
 == gandaki | Gandaki hills
 Gorkha 28.10 84.65
+Lamjung 28.28 84.38
+Tanahun 27.95 84.20
+Bhirkot 28.05 83.82
+Gulmi 28.05 83.27 27.95 83.10
 Kaski 28.30 84.00
 Palpa 27.90 83.60
 Parbat 28.35 83.45
@@ -953,6 +963,8 @@ Mustang 29.05 83.90
 == karnali | Karnali hills
 Pyuthan 28.20 82.85
 Salyan 28.40 82.20
+Rukum 28.63 82.60
+Jajarkot 28.75 82.13
 Dailekh 28.85 81.70
 Jumla 29.28 82.18
 Dolpo 29.05 82.95

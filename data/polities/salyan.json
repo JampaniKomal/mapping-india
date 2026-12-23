@@ -1,0 +1,67 @@
+{
+  "id": "salyan",
+  "name": "Salyan",
+  "short_name": "Salyan",
+  "color": "#f0b27a",
+  "summary": "Small hill state, one of the twenty-two (Baisi) states, left to its raja for some years under Nepal.",
+  "overlords": [
+    {
+      "overlord": "jumla",
+      "relation": "tributary",
+      "from": 1404,
+      "to": 1786,
+      "note": "Sent a present each year, and each new raja got his mark of office from Jumla. (Hamilton 1819 p.283)",
+      "sources": [
+        "hamilton1819"
+      ]
+    },
+    {
+      "overlord": "nepal",
+      "relation": "vassal",
+      "from": 1786,
+      "to": 1804,
+      "note": "(Hamilton 1819 p.277)",
+      "sources": [
+        "hamilton1819"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Salyan",
+      "coordinates": [82.17, 28.37],
+      "from": 1404,
+      "to": 1804
+    }
+  ],
+  "territories": [
+    {
+      "from": 1404,
+      "to": 1786,
+      "date_precision": "century",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "One of the twenty-two (Baisi) states, held by a branch of the Parbat family. Its small ally Malneta is drawn with it. (Hamilton 1819 p.276-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "salyan"
+    },
+    {
+      "from": 1786,
+      "to": 1804,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "confidence": "low",
+      "note": "The raja had married a daughter of Prithvi Narayan Shah. Nepal leaves him his land and gives him the hills of Dang, but takes it all when it seizes Palpa. (Hamilton 1819 p.277-278)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "salyan dang"
+    }
+  ]
+}

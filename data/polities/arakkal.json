@@ -1,0 +1,45 @@
+{
+  "id": "arakkal",
+  "name": "Ali Rajas of Cannanore",
+  "short_name": "Ali Raja",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arakkal_kingdom",
+  "wikidata": "Q4783847",
+  "summary": "Muslim sea lords of the town of Cannanore, for a few years masters of the country around it.",
+  "overlords": [
+    {
+      "overlord": "mysore",
+      "relation": "vassal",
+      "from": 1766,
+      "to": 1774,
+      "note": "(Logan 1887 p.413)",
+      "sources": [
+        "logan1887"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Cannanore",
+      "coordinates": [75.37, 11.87],
+      "from": 1766,
+      "to": 1774
+    }
+  ],
+  "territories": [
+    {
+      "from": 1766,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Haidar Ali puts his ally, the Ali Raja, over the land of the Kolathiris. He could not pay the tribute, and the prince was put back under a Mysore officer. Before and after, the family held only the town and some islands. (Logan 1887 p.345, 413, 426)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "cannanore"
+    }
+  ]
+}

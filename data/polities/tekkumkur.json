@@ -1,0 +1,34 @@
+{
+  "id": "tekkumkur",
+  "name": "Tekkumkur",
+  "short_name": "Tekkumkur",
+  "color": "#f5b041",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thekkumkur",
+  "wikidata": "Q7780989",
+  "summary": "Small kingdom between the backwaters and the hills, around Kottayam and Changanacherry.",
+  "capitals": [
+    {
+      "name": "Changanacherry",
+      "coordinates": [76.54, 9.45],
+      "from": 1500,
+      "to": 1750
+    }
+  ],
+  "territories": [
+    {
+      "from": 1124,
+      "to": 1750,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The southern of two kingdoms that came out of old Vempolinad after the Chera kingdom broke up. The high hills behind are drawn with it; who held them is not known. (Imperial Gazetteer vol. 10 p.170)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kottayam high-range"
+    }
+  ]
+}

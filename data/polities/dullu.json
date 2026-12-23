@@ -1,0 +1,44 @@
+{
+  "id": "dullu",
+  "name": "Dullu (Dailekh)",
+  "short_name": "Dullu",
+  "color": "#d0a04b",
+  "summary": "Small hill state around an old seat of the Khasa kings, one of the twenty-two (Baisi) states.",
+  "overlords": [
+    {
+      "overlord": "jumla",
+      "relation": "tributary",
+      "from": 1404,
+      "to": 1790,
+      "note": "Sent a present each year, and each new raja got his mark of office from Jumla. (Hamilton 1819 p.283)",
+      "sources": [
+        "hamilton1819"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Dullu",
+      "coordinates": [81.61, 28.86],
+      "from": 1404,
+      "to": 1790
+    }
+  ],
+  "territories": [
+    {
+      "from": 1404,
+      "to": 1790,
+      "date_precision": "century",
+      "begin_change": "succession",
+      "confidence": "low",
+      "note": "Dullu, where a Khasa king set up a pillar in 1357, stays as a small state. Its last chief fled when Nepal attacked. (Hamilton 1819 p.281; Ray vol. 1 p.215)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819",
+        "ray1931"
+      ],
+      "status": "draft",
+      "regions": "dailekh"
+    }
+  ]
+}

@@ -110,13 +110,10 @@
     },
     {
       "from": 1482,
-      "to": 1553,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1500,
+      "date_precision": "circa",
       "begin_change": "succession",
-      "end_change": "unknown",
+      "end_change": "conquest",
       "name": "Malla kingdoms of the Nepal valley",
       "confidence": "medium",
       "note": "After Yaksha Malla's death in 1482 his sons divide the valley into Bhaktapur, Kathmandu and Patan (and, for a time, Banepa). The kingdoms are drawn as one; their limits on the trade roads shifted often. (Imperial Gazetteer vol. 19 p.32)",
@@ -129,19 +126,17 @@
       "regions": "nepal-valley"
     },
     {
-      "from": 1553,
+      "from": 1500,
       "to": 1744,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
-      "begin_change": "unknown",
+      "date_precision": "exact",
+      "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Malla kingdoms of the Nepal valley",
       "confidence": "medium",
-      "note": "Three rival Malla kingdoms, Kathmandu, Patan and Bhaktapur, share the valley and the trade with Tibet. They are drawn as one; their limits on the trade roads shifted often. (Imperial Gazetteer vol. 19 p.32)",
+      "note": "Three rival Malla kingdoms, Kathmandu, Patan and Bhaktapur, share the valley and the trade with Tibet; they are drawn as one. The hills and the plain round Makwanpur are with the Sen kings. (Imperial Gazetteer vol. 19 p.32; Hamilton 1819 p.130-132)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hamilton1819",
         "igi1909",
         "wikipedia"
       ],
@@ -180,11 +175,11 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nepal-valley gorkha chitwan simraungadh"
+      "regions": "nepal-valley gorkha simraungadh"
     },
     {
       "from": 1774,
-      "to": 1786,
+      "to": 1782,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
@@ -197,7 +192,25 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nepal-valley gorkha kirat chitwan simraungadh janakpur saptari"
+      "regions": "nepal-valley gorkha kirat simraungadh janakpur saptari"
+    },
+    {
+      "from": 1782,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Kingdom of Nepal (Shah dynasty)",
+      "confidence": "medium",
+      "note": "The regent Rajendra Lakshmi, who ruled for nine years from 1777, takes Tanahun and Lamjung, and then Kaski. The years are approximate. (Wright 1877 p.282)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wright1877",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "nepal-valley gorkha lamjung tanahun kirat chitwan simraungadh janakpur saptari"
     },
     {
       "from": 1786,
@@ -214,7 +227,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nepal-valley gorkha kaski parbat pyuthan kirat nepal-tarai -naya-muluk -lumbini"
+      "regions": "nepal-valley gandaki -gulmi -palpa -mustang pyuthan kirat chitwan simraungadh janakpur saptari"
     },
     {
       "from": 1788,
@@ -231,7 +244,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "nepal-valley gorkha kaski parbat pyuthan kirat nepal-tarai -naya-muluk -lumbini sikkim darjeeling"
+      "regions": "nepal-valley gandaki -gulmi -palpa -mustang pyuthan kirat chitwan simraungadh janakpur saptari sikkim darjeeling"
     },
     {
       "from": 1790,
@@ -248,7 +261,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kumaon -darma nepal-valley gandaki -palpa karnali kirat nepal-tarai -lumbini sikkim darjeeling"
+      "regions": "kumaon -darma nepal-valley gandaki -gulmi -palpa karnali -salyan kirat nepal-tarai -dang -lumbini sikkim darjeeling"
     },
     {
       "from": 1793,
@@ -265,7 +278,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kumaon -darma nepal-valley gandaki -palpa karnali kirat nepal-tarai -lumbini darjeeling"
+      "regions": "kumaon -darma nepal-valley gandaki -gulmi -palpa karnali -salyan kirat nepal-tarai -dang -lumbini darjeeling"
     },
     {
       "from": 1804,

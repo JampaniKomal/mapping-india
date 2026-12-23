@@ -6,7 +6,20 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Valluvanad",
   "wikidata": "Q3595848",
   "summary": "Kingdom of inland Malabar, south-east of Calicut.",
-  "capitals": [],
+  "capitals": [
+    {
+      "name": "Angadipuram",
+      "coordinates": [76.21, 10.98],
+      "from": 1124,
+      "to": 1766
+    },
+    {
+      "name": "Angadipuram",
+      "coordinates": [76.21, 10.98],
+      "from": 1768,
+      "to": 1774
+    }
+  ],
   "territories": [
     {
       "from": 1124,
@@ -15,14 +28,43 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Valluvakonatiri chiefs in the hills and on the Ponnani river after the Chera kingdom breaks up. The date of their loss to Calicut is uncertain. (Logan 1887 p.164)",
+      "note": "The Valluvakonatiri chiefs in the hills and on the Ponnani river after the Chera kingdom breaks up. They took over the great festival at Tirunavaya. (Logan 1887 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "logan1887",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "malappuram palghat"
+      "regions": "valluvanad"
+    },
+    {
+      "from": 1280,
+      "to": 1766,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "The Zamorins take the lower river and the great festival at Tirunavaya. At each festival until 1743 men of Valluvanad died trying to cut their way to the Zamorin's throne. He later cut their land in two. (Logan 1887 p.164, 404)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "valluvanad"
+    },
+    {
+      "from": 1768,
+      "to": 1774,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "low",
+      "note": "Haidar Ali gives most chiefs of Malabar their land back for money. (Logan 1887 p.420)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887"
+      ],
+      "status": "draft",
+      "regions": "valluvanad"
     }
   ]
 }

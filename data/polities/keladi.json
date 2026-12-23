@@ -69,6 +69,7 @@
       "note": "The chiefs of Basavapatna make a state of their own east of Shimoga. (Rice 1909 p.162)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -90,7 +91,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar -honnali kalasa tuluva -bekal"
+      "regions": "banavasi-region -karwar -honnali kalasa mangalore barkur karkala"
     },
     {
       "from": 1646,
@@ -106,7 +107,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere tuluva -bekal"
+      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere mangalore barkur karkala"
     },
     {
       "from": 1654,
@@ -122,7 +123,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere tuluva"
+      "regions": "banavasi-region -karwar -honnali hoysala-nad -coorg -tarikere tuluva -nileshwar"
     },
     {
       "from": 1690,
@@ -138,11 +139,11 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "banavasi-region -karwar -honnali chikmagalur kalasa tuluva"
+      "regions": "banavasi-region -karwar -honnali chikmagalur kalasa tuluva -nileshwar"
     },
     {
       "from": 1724,
-      "to": 1763,
+      "to": 1737,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
@@ -150,6 +151,23 @@
       "note": "Basavapatna, a part of the Mughal province of Sira until then, is shown with Keladi from here; who held it after the Mughals is not clear.",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "banavasi-region -karwar chikmagalur kalasa tuluva -nileshwar"
+    },
+    {
+      "from": 1737,
+      "to": 1763,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "high",
+      "note": "Nileshwar gives in after a struggle of twelve years. (Sturrock 1894 p.73)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sturrock1894",
         "wikipedia",
         "igi1909"
       ],

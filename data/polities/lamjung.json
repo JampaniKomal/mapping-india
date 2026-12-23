@@ -1,0 +1,34 @@
+{
+  "id": "lamjung",
+  "name": "Kingdom of Lamjung",
+  "short_name": "Lamjung",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Lamjung",
+  "wikidata": "Q65396513",
+  "summary": "Hill kingdom below the snows, one of the twenty-four (Chaubisi) states and the parent of Gorkha.",
+  "capitals": [
+    {
+      "name": "Lamjung",
+      "coordinates": [84.38, 28.23],
+      "from": 1500,
+      "to": 1782
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1782,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "The people of Lamjung asked the raja of Kaski for one of his sons as their king. A younger son of this line took Gorkha in 1559. The years before that are not certain. (Wright 1877 p.276-278; Hamilton 1819 p.239, 243)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wright1877",
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "lamjung"
+    }
+  ]
+}

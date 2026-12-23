@@ -24,6 +24,19 @@ test("from must be before to", () => {
   assert.match(run([polity({}, { from: 300, to: 200 })]).errors.join(), /must be before/);
 });
 
+test("a book named in a note must be in the sources", () => {
+  const books = Object.fromEntries(["s1", "logan1887", "wilberforce1916", "igi1909", "hutchison1933", "stein1900", "stein1907"].map((k) => [k, { citation: k }]));
+  const errs = (note, ...list) => validate({ polities: [polity({}, { note, sources: list })], sources: books, events: [], regions }).errors.join();
+  assert.equal(errs("x. (Logan 1887 p.4; Imperial Gazetteer vol. 2 p.3)", "logan1887", "igi1909"), "");
+  assert.match(errs("x. (Logan 1887 p.4)", "s1"), /names Logan, so "sources" must list "logan1887"/);
+  assert.match(errs("x. (Wilberforce-Bell 1916 p.4)", "s1"), /must list "wilberforce1916"/);
+  assert.match(errs("x. (for y: Imperial Gazetteer vol. 2 p.3)", "s1"), /must list "igi1909"/);
+  assert.match(errs("x. (Hutchison and Vogel vol. 1 p.50)", "s1"), /must list "hutchison1933"/);
+  assert.match(errs("x. (Stein vol. 2 p.433)", "s1"), /must list "stein1900" or "stein1907"/);
+  assert.equal(errs("x. (Stein vol. 2 p.433)", "stein1900"), "");
+  assert.equal(errs("Taken in 1887. (Unknown 1900 p.4)", "s1"), "", "a year or an unknown book names no source");
+});
+
 test("the list of districts must make sense", () => {
   const errs = (regions) => run([polity({}, { regions })]).errors.join();
   assert.equal(errs("north -n2 s1"), "");

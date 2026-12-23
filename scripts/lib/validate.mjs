@@ -84,6 +84,21 @@ function checkSources(list, sources, w, missing, errors) {
   list.forEach((s) => { if (!sources[s]) errors.push(`${w}: unknown source "${s}" (add it to data/sources.json)`); });
 }
 
+/** A book that a note names ("Logan 1887 p.404", "Ray vol. 1 p.3") must stand in the sources next to it ("logan1887"). */
+function checkNamedBooks(note, list, sources, w, errors) {
+  if (!isStr(note) || !Array.isArray(list)) return;
+  for (const [, book, year = ""] of note.matchAll(/([A-Z][A-Za-z-]+(?: (?:and )?[A-Z][A-Za-z-]+)*)(?: (\d{4}))? (?:vol\. ?|p\.)\d/g)) {
+    const name = book.toLowerCase().replace(/[^a-z]/g, "");
+    const isIt = (key) => {
+      if (book === "Imperial Gazetteer") return key === "igi1909";
+      const author = key.match(/^([a-z]+)\d{4}$/)?.[1];
+      return author && key.endsWith(year) && (name.startsWith(author) || name.endsWith(author));
+    };
+    const keys = Object.keys(sources).filter(isIt);
+    if (keys.length && !keys.some((k) => list.includes(k))) errors.push(`${w}: the note names ${book}, so "sources" must list "${keys.join('" or "')}"`);
+  }
+}
+
 function checkPrecision(v, w, errors) {
   if (v == null) return;
   const bad = `${w}: "date_precision" must be one of ${PRECISION.join(", ")}, or { "from": ..., "to": ... } when they differ`;
@@ -176,6 +191,7 @@ export function validate({ polities, sources, events, regions: R }) {
           if (!RELATION.includes(o.relation)) errors.push(`${w}: "relation" must be one of ${RELATION.join(", ")}`);
           if (o.note != null && !isStr(o.note)) errors.push(`${w}: "note" must be text`);
           checkSources(o.sources, sources, w, "every overlord period needs at least one source", errors);
+          checkNamedBooks(o.note, o.sources, sources, w, errors);
           if (checkYears(o, w, errors)) {
             periods.push([o.from, o.to, k]);
             if (isStr(o.overlord)) overlordLinks.push({ w, id: o.overlord, from: o.from, to: o.to });
@@ -218,6 +234,7 @@ export function validate({ polities, sources, events, regions: R }) {
         if (t[key] != null && !CHANGE.includes(t[key])) errors.push(`${w}: "${key}" must be one of ${CHANGE.join(", ")}`);
       }
       checkSources(t.sources, sources, w, "every border needs at least one source", errors);
+      checkNamedBooks(t.note, t.sources, sources, w, errors);
       if (t.sources?.length && t.confidence !== "low" && t.sources.every((s) => s === "wikipedia")) {
         errors.push(`${w}: a border that rests on Wikipedia alone is "low" confidence until a better source is added (CONTENT_POLICY.md)`);
       }

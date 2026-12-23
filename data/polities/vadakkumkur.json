@@ -1,0 +1,27 @@
+{
+  "id": "vadakkumkur",
+  "name": "Vadakkumkur",
+  "short_name": "Vadakkumkur",
+  "color": "#b8a12e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vadakkumkur",
+  "wikidata": "Q13114486",
+  "summary": "Small kingdom south-east of Cochin, its ally or vassal, around Vaikom.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1124,
+      "to": 1754,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The northern of two kingdoms that came out of old Vempolinad after the Chera kingdom broke up. An ally or vassal of Cochin, until Travancore overran it in the 1750s. (Logan 1887 p.403)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "vadakkumkur"
+    }
+  ]
+}

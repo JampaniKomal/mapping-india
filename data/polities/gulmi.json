@@ -1,0 +1,33 @@
+{
+  "id": "gulmi",
+  "name": "Gulmi, Argha and Khanchi",
+  "short_name": "Gulmi",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Gulmi",
+  "wikidata": "Q104881377",
+  "summary": "Small hill states of one family west of Palpa, among the twenty-four (Chaubisi) states.",
+  "capitals": [
+    {
+      "name": "Gulmi",
+      "coordinates": [83.25, 28.07],
+      "from": 1500,
+      "to": 1786
+    }
+  ],
+  "territories": [
+    {
+      "from": 1500,
+      "to": 1786,
+      "date_precision": "circa",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Gulmi, Argha, Khanchi, Dhurkot, Musikot and Isma, held by one family and drawn as one. The last raja of Gulmi was counted as about the thirtieth of his line. (Hamilton 1819 p.237, 264-268)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "hamilton1819"
+      ],
+      "status": "draft",
+      "regions": "gulmi"
+    }
+  ]
+}

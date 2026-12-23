@@ -1,54 +1,50 @@
 {
   "id": "kayamkulam",
-  "name": "Kayamkulam and its neighbours",
+  "name": "Kayamkulam (Odanad)",
   "short_name": "Kayamkulam",
   "color": "#90a955",
   "wikipedia": "https://en.wikipedia.org/wiki/Onattukara",
   "wikidata": "Q7091720",
-  "summary": "Small kingdoms of central Kerala between Venad and Cochin, with Kayamkulam the best known.",
+  "summary": "Small kingdom on the backwaters north of Quilon.",
   "capitals": [
     {
       "name": "Kayamkulam",
       "coordinates": [76.5, 9.18],
-      "from": 1707,
+      "from": 1500,
       "to": 1746
     }
   ],
   "territories": [
     {
-      "from": 1600,
-      "to": 1746,
-      "date_precision": {
-        "from": "century",
-        "to": "circa"
-      },
+      "from": 1124,
+      "to": 1500,
+      "date_precision": "circa",
       "begin_change": "independence",
-      "end_change": "conquest",
       "confidence": "low",
-      "note": "Kayamkulam (Odanad), Thekkumkur and other small kingdoms, older than this, are drawn as one. Each had its own prince, some allied with the Dutch. Travancore conquered them between 1746 and 1750.",
+      "note": "Odanad, one of the small kingdoms left when the Chera kingdom broke up. Little is known before about 1500. (Imperial Gazetteer vol. 15 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kottayam alleppey high-range"
+      "regions": "alleppey kayamkulam"
     },
     {
-      "from": 1746,
-      "to": 1750,
+      "from": 1500,
+      "to": 1746,
       "date_precision": "circa",
-      "begin_change": "conquest",
+      "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "high",
-      "note": "Kayamkulam falls to Travancore in 1746 and Tekkumkur in 1750. (Imperial Gazetteer vol. 15 on Kayamkulam; vol. 10 on Changanacheri)",
+      "confidence": "low",
+      "note": "It stood on an equal footing with Venad, as Travancore was then called. The Portuguese had a factory here, and its raja was the first ally of the Dutch on this coast. (Imperial Gazetteer vol. 15 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "kottayam high-range"
+      "regions": "kayamkulam"
     }
   ]
 }
