@@ -1,0 +1,109 @@
+{
+  "id": "ranpur",
+  "name": "Ranpur State",
+  "short_name": "Ranpur",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ranpur_State",
+  "wikidata": "Q17399594",
+  "summary": "Hill state of Orissa west of the Chilka lake.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1717,
+      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
+      "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1858,
+      "note": "Among the states that came under the Company in 1803 and 1804. (Cobden-Ramsay 1910 p.24)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Ranpur",
+      "coordinates": [85.34, 20.07],
+      "from": 1803,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Claims to be the oldest hill state of Orissa, with a list of chiefs that goes back more than 3,600 years. (Cobden-Ramsay 1910 p.23, 313)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "ranpur"
+    },
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1803. Area in 1908: 203 square miles. (Cobden-Ramsay 1910 p.24, 313)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "ranpur"
+    }
+  ]
+}

@@ -22,7 +22,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "midnapore tamluk vanga -mymensingh samatata"
+      "regions": "midnapore tamluk vanga -mymensingh -netrakona samatata"
     },
     {
       "from": 590,
@@ -38,7 +38,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "vanga -mymensingh samatata"
+      "regions": "vanga -mymensingh -netrakona samatata"
     }
   ]
 }

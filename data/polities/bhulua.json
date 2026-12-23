@@ -1,0 +1,34 @@
+{
+  "id": "bhulua",
+  "name": "Bhulua",
+  "short_name": "Bhulua",
+  "color": "#58d68d",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhulua_Kingdom",
+  "wikidata": "Q111951299",
+  "summary": "Old kingdom at the mouth of the Meghna, whose rajas were among the \"twelve chiefs\" of Bengal.",
+  "capitals": [
+    {
+      "name": "Bhulua",
+      "coordinates": [91.1, 22.88],
+      "from": 1576,
+      "to": 1612
+    }
+  ],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1612,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "By tradition the kingdom goes back to 1203, and Tripura was its overlord for a time. Its last raja, Ananta Manikya, fled from the Mughals to Arakan. Bhulua is the old name of Noakhali. (for the name: Imperial Gazetteer vol. 8 p.152)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "noakhali"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # The map of districts
 
-Every border on Mapping India is a list of **historical districts**: pieces of land, like the pieces of a jigsaw. There are 902 of them, in 143 regions. The land is cut once, and all 1,947 years use the same pieces. Only the holder of a piece changes: Peshawar passes from the Mughals to Nadir Shah, the Durranis, the Sikhs and then the British.
+Every border on Mapping India is a list of **historical districts**: pieces of land, like the pieces of a jigsaw. There are 914 of them, in 143 regions. The land is cut once, and all 1,947 years use the same pieces. Only the holder of a piece changes: Peshawar passes from the Mughals to Nadir Shah, the Durranis, the Sikhs and then the British.
 
 They are not the districts of any government, then or now. They are the smallest areas this map can tell apart.
 

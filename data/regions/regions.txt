@@ -844,20 +844,29 @@ Singhbhum 22.50 85.70
 Balasore 21.40 86.85
 Jajpur 20.90 86.35
 Cuttack 20.40 86.05
+Athgarh 20.54 85.66 a=435
+Banki 20.36 85.53 a=300
+Nilgiri = nilgiri-state 21.44 86.68 a=720
 Khurda 20.15 85.65
 Puri 19.90 85.90
 == orissa-hills | Orissa hills
 Mayurbhanj 21.90 86.50 a=10980
 Keonjhar 21.55 85.60 a=8020
 Dhenkanal 20.75 85.50 a=3790
-Talcher 20.97 85.22 21.42 85.18 20.62 85.20 a=3010
+Talcher 20.98 85.12 a=1033
+Pal Lahara 21.42 85.18 a=1171
+Hindol 20.63 85.24 a=808
 Angul 20.90 85.00
 Baudh 20.72 84.33 a=3270
 Rairakhol 21.08 84.33 a=2157
 Athmallik 20.86 84.53 a=1890
 Khondmals 20.35 84.20
 Nayagarh 20.13 85.09 a=1523
-Khandpara 20.27 85.17 20.08 85.34 20.45 85.10 20.42 85.35 a=2020
+Khandpara 20.27 85.17 a=632
+Ranpur 20.06 85.33 a=526
+Narsinghpur = narsinghpur-state 20.48 85.08 a=515
+Baramba 20.43 85.34 a=347
+Tigiria 20.47 85.51 a=119
 Daspalla 20.32 84.85 a=1470
 Bamra 21.50 84.70 a=5150
 Bonai 21.83 84.97 a=3357
@@ -898,13 +907,16 @@ Khulna 22.50 89.50 22.31 89.11
 Faridpur 23.45 89.80
 Bakarganj 22.55 90.30
 Dacca 23.75 90.40
-Mymensingh 24.70 90.40
+Bhawal 24.08 90.45 a=1900
+Mymensingh 24.68 90.12 24.42 90.80
+Netrakona 24.76 90.62 24.92 90.82
 == samatata | Samatata
 Comilla 23.50 91.00
 Noakhali 22.85 91.05
 == sylhet-region | Sylhet
-Sylhet 24.85 91.85
-Habiganj 24.45 91.35
+Sylhet 24.85 91.92 24.48 91.95
+Laur 25.10 91.28 24.62 91.32
+Habiganj 24.24 91.45
 == chittagong-region | Chittagong
 Chittagong 22.45 91.85
 Ramu 21.45 92.10

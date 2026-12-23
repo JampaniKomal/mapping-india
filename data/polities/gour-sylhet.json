@@ -17,12 +17,9 @@
   "territories": [
     {
       "from": 1050,
-      "to": 1303,
-      "date_precision": {
-        "from": "century",
-        "to": "exact"
-      },
-      "end_change": "conquest",
+      "to": 1250,
+      "date_precision": "century",
+      "end_change": "unknown",
       "confidence": "low",
       "note": "Kings known from the Bhatera copper plates and later tradition. The kingdom was split in two for part of the 12th and 13th centuries. Raja Gour Govinda is remembered in the stories about the conquest of Sylhet. (Ray vol. 1 p.266)",
       "method": "drawn from the sources' descriptions",
@@ -32,6 +29,23 @@
       ],
       "status": "draft",
       "regions": "sylhet-region"
+    },
+    {
+      "from": 1250,
+      "to": 1303,
+      "date_precision": "exact",
+      "begin_change": "unknown",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Laur, in the west, has a raja of its own. (Imperial Gazetteer vol. 23 p.191)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "ray1931",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sylhet habiganj"
     }
   ]
 }

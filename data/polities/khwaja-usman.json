@@ -1,0 +1,34 @@
+{
+  "id": "khwaja-usman",
+  "name": "Khwaja Usman",
+  "short_name": "Khwaja Usman",
+  "color": "#897cdc",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khwaja_Usman",
+  "wikidata": "Q66686262",
+  "summary": "The last Afghan chief in Bengal, who fought the Mughals from Orissa to Sylhet.",
+  "capitals": [
+    {
+      "name": "Bokainagar",
+      "coordinates": [90.58, 24.74],
+      "from": 1594,
+      "to": 1612
+    }
+  ],
+  "territories": [
+    {
+      "from": 1594,
+      "to": 1612,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Driven out of Orissa, Usman settles east of the old Brahmaputra as an ally of Isa Khan. The Mughals take his fort at Bokainagar in 1611, and he falls in battle in Sylhet in March 1612. (for his wars: Beni Prasad 1922 p.207-214)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "beniprasad1922",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "netrakona habiganj"
+    }
+  ]
+}

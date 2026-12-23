@@ -1,0 +1,63 @@
+{
+  "id": "khallikot",
+  "name": "Khallikot and the chiefs of Ganjam",
+  "short_name": "Khallikot",
+  "color": "#eea0b7",
+  "summary": "Small chiefs of the Ganjam coast, between Orissa and the Telugu country.",
+  "overlords": [
+    {
+      "overlord": "golconda",
+      "relation": "tributary",
+      "from": 1572,
+      "to": 1687,
+      "note": "Golconda ruled the country from Chicacole. (Imperial Gazetteer vol. 12 p.145)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1687,
+      "to": 1724,
+      "note": "Aurangzeb made Golconda bow to him in 1687. (Imperial Gazetteer vol. 12 p.145)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "hyderabad",
+      "relation": "tributary",
+      "from": 1724,
+      "to": 1753,
+      "note": "The governors at Chicacole were appointed from the Deccan. (Imperial Gazetteer vol. 12 p.145)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Khallikot",
+      "coordinates": [85.08, 19.61],
+      "from": 1568,
+      "to": 1753
+    }
+  ],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1753,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The family of Khallikot was set up by a Gajapati king of Orissa. It stands here for all the small chiefs of this coast. (Imperial Gazetteer vol. 14 p.315; vol. 12 p.146)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ganjam"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "id": "baro-bhuyan",
-  "name": "Bara-Bhuyans of Bengal",
+  "name": "Bara-Bhuyans (Isa Khan and Musa Khan)",
   "short_name": "Bara-Bhuyans",
   "color": "#922b21",
   "wikipedia": "https://en.wikipedia.org/wiki/Baro-Bhuyan",
   "wikidata": "Q4862041",
-  "summary": "Chiefs of the eastern delta, led by Isa Khan and then Musa Khan, who held out against the Mughals.",
+  "summary": "Isa Khan and his son Musa Khan, who led the \"twelve chiefs\" of eastern Bengal against the Mughals.",
   "capitals": [
     {
       "name": "Sonargaon",
@@ -17,22 +17,35 @@
   "territories": [
     {
       "from": 1576,
-      "to": 1612,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1594,
+      "date_precision": "exact",
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "A league of landholders held the delta and Sylhet. Isa Khan died in 1599; Musa Khan gave in in 1611 and Usman was killed in Sylhet in 1612. The lands of Jessore, Bakla and Kedar Rai are drawn apart; the others are drawn as one. (Imperial Gazetteer vol. 18 p.152)",
+      "note": "Isa Khan of Sonargaon led the landholders known as the twelve chiefs, and held Dacca, most of Mymensingh and the land east of the Meghna. Eight other chiefs are drawn apart. (Imperial Gazetteer vol. 18 p.152)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "pabna dacca mymensingh samatata sylhet-region"
+      "regions": "pabna dacca mymensingh netrakona comilla habiganj"
+    },
+    {
+      "from": 1594,
+      "to": 1612,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Khwaja Usman and his Afghans settle in the east of Mymensingh. Isa Khan dies in 1598 or 1599. His son Musa Khan gives in to the Mughals in 1611. (for Isa Khan: Imperial Gazetteer vol. 18 p.152)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "pabna dacca mymensingh comilla"
     }
   ]
 }

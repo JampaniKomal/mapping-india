@@ -1,0 +1,40 @@
+{
+  "id": "laur",
+  "name": "Laur and Baniachong",
+  "short_name": "Laur",
+  "color": "#b7c44a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laur_kingdom",
+  "wikidata": "Q13059680",
+  "summary": "Small kingdom at the foot of the Khasi hills, in the west of the Sylhet country.",
+  "capitals": [
+    {
+      "name": "Laur",
+      "coordinates": [91.2, 25.18],
+      "from": 1250,
+      "to": 1576
+    },
+    {
+      "name": "Baniachong",
+      "coordinates": [91.36, 24.52],
+      "from": 1576,
+      "to": 1612
+    }
+  ],
+  "territories": [
+    {
+      "from": 1250,
+      "to": 1612,
+      "date_precision": "century",
+      "begin_change": "unknown",
+      "confidence": "low",
+      "note": "The Sylhet country once had at least three small kingdoms: Gour, Laur and Jaintia. When Laur began is not known; the year is a round one. It fell in Akbar's time, and its rajas then guarded the frontier for the Mughals. (Imperial Gazetteer vol. 23 p.191)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "laur"
+    }
+  ]
+}

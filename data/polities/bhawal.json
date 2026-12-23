@@ -1,0 +1,24 @@
+{
+  "id": "bhawal",
+  "name": "Ghazis of Bhawal",
+  "short_name": "Bhawal",
+  "color": "#58d68d",
+  "summary": "Family of landholders north of Dacca, among the \"twelve chiefs\" of Bengal.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1612,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The Ghazis held Bhawal in Dacca and the land next to it in Mymensingh. The founder of the family was an adventurer of the early 14th century. (Imperial Gazetteer vol. 18 p.152)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bhawal"
+    }
+  ]
+}

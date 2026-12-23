@@ -1,0 +1,86 @@
+{
+  "id": "ghumsur",
+  "name": "Rajas of Ghumsur",
+  "short_name": "Ghumsur",
+  "color": "#5dade2",
+  "summary": "Forest state in the hills behind Ganjam, taken over by the British in 1836.",
+  "overlords": [
+    {
+      "overlord": "golconda",
+      "relation": "tributary",
+      "from": 1572,
+      "to": 1687,
+      "note": "Golconda ruled the country from Chicacole. (Imperial Gazetteer vol. 12 p.145)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1687,
+      "to": 1724,
+      "note": "Aurangzeb made Golconda bow to him in 1687. (Imperial Gazetteer vol. 12 p.145)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "hyderabad",
+      "relation": "tributary",
+      "from": 1724,
+      "to": 1753,
+      "note": "The governors at Chicacole were appointed from the Deccan. (Imperial Gazetteer vol. 12 p.145)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "french-india",
+      "relation": "tributary",
+      "from": 1753,
+      "to": 1759,
+      "note": "With the Northern Circars, given to the French in 1753. (Imperial Gazetteer vol. 12 p.145)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "hyderabad",
+      "relation": "tributary",
+      "from": 1759,
+      "to": 1766,
+      "note": "(Imperial Gazetteer vol. 12 p.146)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "tributary",
+      "from": 1766,
+      "to": 1836,
+      "note": "The Company gets the Northern Circars by the treaty of 1766. (Imperial Gazetteer vol. 12 p.146)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1836,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The largest of the hill states behind Ganjam (written Goomsur in the books). They were hard to rule: troops went out against fifteen of the chiefs at one time or another. (Imperial Gazetteer vol. 12 p.146, 326)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ghumsur"
+    }
+  ]
+}

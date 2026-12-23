@@ -1,0 +1,109 @@
+{
+  "id": "talcher",
+  "name": "Talcher State",
+  "short_name": "Talcher",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Talcher_State",
+  "wikidata": "Q17244162",
+  "summary": "Hill state of Orissa on the Brahmani river.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1717,
+      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
+      "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1858,
+      "note": "Among the states that came under the Company in 1803 and 1804. (Cobden-Ramsay 1910 p.24)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Talcher",
+      "coordinates": [85.23, 20.95],
+      "from": 1803,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1803,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "When it was founded is not known. Its story is of brothers who fled from the raja of Puri and built a fort in what is now Dhenkanal. It lost land to Dhenkanal and Bamra. (Cobden-Ramsay 1910 p.329-330)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "talcher"
+    },
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1803. The raja helped the British against Angul in 1847. Area in 1908: 399 square miles. (Cobden-Ramsay 1910 p.24, 329-330)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "talcher"
+    }
+  ]
+}

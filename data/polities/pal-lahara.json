@@ -1,0 +1,109 @@
+{
+  "id": "pal-lahara",
+  "name": "Pal Lahara State",
+  "short_name": "Pal Lahara",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pal_Lahara_State",
+  "wikidata": "Q7126114",
+  "summary": "Hill state of Orissa around the mountain Malayagiri.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1600,
+      "to": 1717,
+      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
+      "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1858,
+      "note": "Among the states that came under the Company in 1803 and 1804. (Cobden-Ramsay 1910 p.24)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Pal Lahara",
+      "coordinates": [85.19, 21.43],
+      "from": 1803,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1600,
+      "to": 1803,
+      "date_precision": "century",
+      "begin_change": "founding",
+      "confidence": "low",
+      "note": "Said to have been founded by Santosh Pal some time before the 18th century; the year here is a round one. It was largest in that century, then lost two thirds of its villages to Keonjhar, Talcher and Dhenkanal. (Cobden-Ramsay 1910 p.276)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "pal-lahara"
+    },
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "British protection from 1803. The raja helped to put down the rising in Keonjhar in 1867-68. Area in 1908: 452 square miles. (Cobden-Ramsay 1910 p.24, 275-276)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "pal-lahara"
+    }
+  ]
+}

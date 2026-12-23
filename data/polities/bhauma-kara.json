@@ -42,7 +42,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "utkala mayurbhanj keonjhar dhenkanal"
+      "regions": "utkala mayurbhanj keonjhar dhenkanal tigiria"
     },
     {
       "from": 756,
@@ -58,7 +58,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ganjam utkala mayurbhanj keonjhar dhenkanal talcher angul nayagarh khandpara daspalla midnapore tamluk"
+      "regions": "ganjam utkala orissa-hills -baudh -rairakhol -athmallik -khondmals -bamra -bonai -gangpur midnapore tamluk"
     },
     {
       "from": 895,
@@ -74,7 +74,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ganjam utkala keonjhar dhenkanal nayagarh khandpara daspalla"
+      "regions": "ganjam utkala keonjhar dhenkanal nayagarh khandpara ranpur narsinghpur-state baramba tigiria daspalla"
     }
   ]
 }

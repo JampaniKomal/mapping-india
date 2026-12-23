@@ -6,7 +6,32 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
-## 23 Dec 2026, last part: Tulu Nadu, Baltistan and the valleys round Gilgit (Claude's calls, delegated)
+## 23 Dec 2026, sixth part: the small states of Orissa and the "twelve chiefs" of Bengal (Claude's calls, delegated)
+
+Komal: "Keep going". Now **556 states, 2,058 borders and 208 events on 914 pieces of land.**
+
+### What was added
+
+- **Orissa: 11 small states.** Talcher, Pal Lahara, Hindol, Khandpara, Ranpur, Narsinghpur, Baramba and Tigiria were one block before. Athgarh, Nilgiri and Banki were hidden inside their neighbours. The source is Cobden-Ramsay (1910), with help from the Imperial Gazetteer.
+- **Ganjam: 2 states.** Ghumsur, and Khallikot, which stands for all the other chiefs of that coast.
+- **Bengal, 1576-1612: 5 more of the "twelve chiefs".** The Ghazis of Bhawal, Bhulua, Khwaja Usman, Bayazid of Sylhet, and Laur. Nine are now drawn, with Isa Khan and his son as the first of them.
+
+### Calls made on the way
+
+- **Dhenkanal is blank from 1568 to 1650.** Before the state was founded, the book knows only a small chief there (Cobden-Ramsay 1910 p.163).
+- **Khandpara belongs to Nayagarh until 1599.** The Gazetteer puts the split about 1700. The family's own year is used, marked low.
+- **Ghumsur and the Ganjam coast are under Golconda from 1572,** then under the Mughals, the Nizam and the French, and Ghumsur last under the Company (Imperial Gazetteer vol. 12 p.145-146). The map had put them under the Mughal governor of Orissa.
+- **Laur stands outside the Bengal sultanate,** from the round year 1250. The Gazetteer counts it as a kingdom of its own until Akbar's time (vol. 23 p.191).
+- **Usman holds the land east of the old Brahmaputra from 1594.** His wars are in Beni Prasad (1922); where his land lay comes from Wikipedia.
+
+### Checks
+
+- The new pieces of land are within about 8% of the sizes in the books.
+- 96 tests, the format check, the data check and the type check pass. The built site was checked at all 761 different maps, on a desktop and a phone: no errors, no names on top of each other, and no big state without a name.
+
+---
+
+## 23 Dec 2026, fifth part: Tulu Nadu, Baltistan and the valleys round Gilgit (Claude's calls, delegated)
 
 Komal: "Keep going". Now **539 states, 2,031 borders and 208 events on 902 pieces of land.**
 

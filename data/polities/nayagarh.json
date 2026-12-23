@@ -2,7 +2,7 @@
   "id": "nayagarh",
   "name": "Nayagarh State",
   "short_name": "Nayagarh",
-  "color": "#bf9a62",
+  "color": "#b7855c",
   "wikipedia": "https://en.wikipedia.org/wiki/Nayagarh_State",
   "wikidata": "Q10797411",
   "summary": "Hill state of Orissa south of the Mahanadi.",
@@ -78,11 +78,27 @@
   "territories": [
     {
       "from": 1568,
-      "to": 1803,
+      "to": 1599,
       "date_precision": "exact",
       "begin_change": "independence",
+      "end_change": "conquest",
       "confidence": "low",
-      "note": "Said to have been founded by a prince from Rewah about 1400; the fourth chief built the fort at Nayagarh. Khandpara was split off for a younger son in 1599. (Cobden-Ramsay 1910 p.232, 262; Imperial Gazetteer vol. 18 p.430)",
+      "note": "Said to have been founded by a prince from Rewah about 1400; the fourth chief built the fort at Nayagarh. (Cobden-Ramsay 1910 p.262; Imperial Gazetteer vol. 18 p.430)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nayagarh khandpara"
+    },
+    {
+      "from": 1599,
+      "to": 1803,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Khandpara is split off for a younger son, who then wins more land of his own. (Cobden-Ramsay 1910 p.232)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "cobdenramsay1910",

@@ -1,0 +1,34 @@
+{
+  "id": "bayazid-sylhet",
+  "name": "Bayazid of Sylhet",
+  "short_name": "Bayazid (Sylhet)",
+  "color": "#4aa3a2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bayazid_of_Sylhet",
+  "wikidata": "Q93384224",
+  "summary": "Afghan chief of the Sylhet valley at the time of the \"twelve chiefs\" of Bengal.",
+  "capitals": [
+    {
+      "name": "Pratapgarh",
+      "coordinates": [92.15, 24.65],
+      "from": 1576,
+      "to": 1612
+    }
+  ],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1612,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Bayazid led the Afghans of Sylhet and gave in to the Mughals in 1612. Who held the valley just after 1576 is not known. The Gazetteer lets Sylhet pass to the Mughals already in Akbar's time. (for the other view: Imperial Gazetteer vol. 23 p.191)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sylhet"
+    }
+  ]
+}
