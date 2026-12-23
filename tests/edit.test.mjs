@@ -41,7 +41,7 @@ test("editor: a draft starts from the border on screen, and says what it changes
 test("editor: a draft can be sent only when it is complete", () => {
   const before = A.borders.find((b) => A.states[b.state].id === "a");
   const d = draftFrom(A, before, 160), says = (x) => missing({ ...d, ...x }, changes(A, { ...d, ...x }, before));
-  assert.match(says({}), /Click a district/);
+  assert.match(says({}), /Click a piece of land/);
   const set = paint(d.set, id("m1"), R, false);
   assert.match(says({ set }), /source/);
   assert.equal(says({ set, source: "Smith 1914, p. 12" }), null);

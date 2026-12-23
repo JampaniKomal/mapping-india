@@ -1,5 +1,5 @@
 <script lang="ts">
-  // The border editor: click districts on the map to add them to a state's land or take them away,
+  // The border editor: click pieces of land on the map to add them to a state or take them away,
   // then send the change as a GitHub issue, already filled in. Nothing is saved on the site itself.
   import type { Atlas } from "./map/atlas.ts";
   import type { Border } from "./map/types.ts";
@@ -11,7 +11,7 @@
     draft: Draft;
     /** the border the draft started from, or null for a new state */
     before: Border | null;
-    /** paint whole regions instead of single districts */
+    /** paint whole regions instead of single pieces */
     whole: boolean;
     canUndo: boolean;
     onundo: () => void;
@@ -32,7 +32,7 @@
   <button class="close" onclick={onclose} aria-label="Leave the editor">×</button>
   <h2 id="edit-title">{s ? `Change ${s.name}` : "Add a state"}</h2>
   <p class="how">
-    Click a district on the map to add it or take it away.
+    Click a piece of land on the map to add it or take it away.
     <label><input type="checkbox" bind:checked={whole} /> Whole regions at once</label>
   </p>
 
@@ -45,7 +45,7 @@
   </div>
 
   <div class="sum" aria-live="polite">
-    <p><b>{fmtArea(c.km2)}</b> in {draft.set.size} districts <button class="link" onclick={onundo} disabled={!canUndo}>Undo</button></p>
+    <p><b>{fmtArea(c.km2)}</b> in {draft.set.size} {draft.set.size === 1 ? "piece" : "pieces"} <button class="link" onclick={onundo} disabled={!canUndo}>Undo</button></p>
     {#if c.added.length}<p class="plus">+ {names(c.added)}</p>{/if}
     {#if c.removed.length}<p class="minus">− {names(c.removed)}</p>{/if}
     {#each c.taken as t (t.state + "-" + t.from)}
@@ -162,16 +162,6 @@
     opacity: 0.4;
     cursor: default;
   }
-  .close {
-    all: unset;
-    float: right;
-    cursor: pointer;
-    color: var(--muted);
-    font-size: 22px;
-    line-height: 1;
-    padding: 0 4px;
-  }
-  .close:focus-visible,
   .link:focus-visible,
   .send:focus-visible,
   .field input:focus-visible,

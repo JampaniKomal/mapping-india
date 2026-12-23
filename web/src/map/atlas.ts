@@ -1,21 +1,20 @@
 // What the map knows, and what it looks like in any year.
 //
-// The shapes never change: 860 historical districts and the edges between them go to the graphics card
-// once, for all years. A year only says which state holds which district. From that follow the colour
-// of every district, and for every edge whether it is a border between two states, the outer edge of
-// one, or hidden inside one. The map shows these as feature-state values, faded from year to year.
+// The shapes never change: some 900 historical districts and the edges between them go to the graphics
+// card once, for all years (mesh.ts, paint.ts). A year only says which state holds which district. From
+// that follow the colour of every district, and for every edge whether it is a border between two
+// states, the outer edge of one, or hidden inside one. That is a year's look: one table of colours,
+// faded from year to year (fade.ts).
 // No browser APIs here, so the tests run it in Node.
 import { feature } from "topojson-client";
-import type { Feature, FeatureCollection, Geometry, LineString } from "geojson";
-import { readRegions, sides, type Regions, type RegionsTopology } from "../../../scripts/lib/regions.mjs";
+import type { Feature, Geometry, LineString, MultiPolygon, Polygon, Position } from "geojson";
+import { contains, readRegions, sides, type Regions, type RegionsTopology } from "../../../scripts/lib/regions.mjs";
 import type { AtlasFile, Border, Capital, Confidence, HistEvent, Overlord, State } from "./types.ts";
 
 export const ALPHA: Record<Confidence, number> = { high: 0.62, medium: 0.5, low: 0.34 };
 
 export type Box = [west: number, south: number, east: number, north: number];
-export type StateValues = Record<string, number>;
 export interface Dot extends Capital {
-  id: number;
   state: number;
   /** the zoom from which it shows: small states' capitals only when you come closer */
   zoom: number;
@@ -42,10 +41,24 @@ export interface Atlas {
   left: Int32Array;
   right: Int32Array;
   dots: Dot[];
-  /** the one source for the map. Ids: districts from 0, then edges, then capitals. */
-  source: FeatureCollection<Geometry, { kind: "district" | "edge" | "capital"; zoom?: number }>;
+  /** every district's land, and every edge as a line */
+  shapes: (Polygon | MultiPolygon)[];
+  lines: Position[][];
+  rows: Rows;
   /** the years in which anything changes */
   cuts: number[];
+}
+
+/** Where each kind of row starts in a look; the districts start at 0. After the look come the marks,
+ * one per edge, which paint.ts adds: how strongly it is lit up, and whether it goes round the place
+ * the reader clicked. */
+export interface Rows {
+  outline: number;
+  left: number;
+  right: number;
+  capital: number;
+  mark: number;
+  end: number;
 }
 
 /** The box around any GeoJSON geometry's coordinates. */
@@ -70,14 +83,11 @@ export function decode(topo: RegionsTopology, file: AtlasFile): Atlas {
   const D = regions.districts.length;
   const E = topo.arcs.length;
   const shape = (g: object): Geometry => (feature(topo as never, g as never) as unknown as Feature).geometry;
-  const districts = topo.objects.regions.geometries.map(shape);
-  const edges = topo.arcs.map((_, k) => shape({ type: "LineString", arcs: [k] }) as LineString);
+  const shapes = topo.objects.regions.geometries.map((g) => shape(g) as Polygon | MultiPolygon);
   const largest = new Array<number>(file.states.length).fill(0);
   for (const b of file.borders) largest[b.state] = Math.max(largest[b.state]!, b.km2);
   const zoomFor = (km2: number) => (km2 > 60_000 ? 0 : km2 > 15_000 ? 4.6 : 5.4);
-  const dots = file.states.flatMap((s, state) => s.capitals.map((c) => ({ ...c, state, id: 0, zoom: zoomFor(largest[state]!) })));
-  dots.forEach((d, i) => (d.id = D + E + i));
-  const make = (kind: "district" | "edge" | "capital", id: number, geometry: Geometry, more = {}) => ({ type: "Feature" as const, id, properties: { kind, ...more }, geometry });
+  const dots = file.states.flatMap((s, state) => s.capitals.map((c) => ({ ...c, state, zoom: zoomFor(largest[state]!) })));
   const cuts = new Set<number>();
   for (const x of [...file.borders, ...dots, ...file.states.flatMap((s) => s.overlords ?? [])]) cuts.add(x.from).add(x.to);
   return {
@@ -88,18 +98,13 @@ export function decode(topo: RegionsTopology, file: AtlasFile): Atlas {
     first: Math.min(...file.borders.map((b) => b.from)),
     last: Math.max(...file.borders.map((b) => b.to)) - 1,
     byId: new Map(file.states.map((s, i) => [s.id, i])),
-    boxes: districts.map(boxOf),
+    boxes: shapes.map(boxOf),
     left,
     right,
     dots,
-    source: {
-      type: "FeatureCollection",
-      features: [
-        ...districts.map((g, i) => make("district", i, g)),
-        ...edges.map((g, k) => make("edge", D + k, g)),
-        ...dots.map((d) => make("capital", d.id, { type: "Point", coordinates: d.coordinates }, { zoom: d.zoom })),
-      ],
-    },
+    shapes,
+    lines: topo.arcs.map((_, k) => (shape({ type: "LineString", arcs: [k] }) as LineString).coordinates),
+    rows: { outline: D, left: D + E, right: D + 2 * E, capital: D + 3 * E, mark: D + 3 * E + dots.length, end: D + 4 * E + dots.length },
     cuts: [...cuts].sort((a, b) => a - b),
   };
 }
@@ -135,55 +140,68 @@ export function rgb(hex: string): [number, number, number] {
   return [n >> 16, (n >> 8) & 255, n & 255];
 }
 
-/** What to fade every feature to, and the overlords' colours for the strips along vassals' edges
- * (`lc` and `rc`: on the edge's left and right side), which do not fade.
- *   districts  r, g, b, a: the colour (only a = 0 when no state holds it: it fades out as it was)
- *   edges      outer / inner = 1 when it is a state's outer edge / a border between two states;
- *              lv, lt (left) and rv, rt (right) = 1 when that side is a vassal / tributary
- *   capitals   o = 1 while the state has this capital */
-export function targets(atlas: Atlas, frame: Frame, year: number): { values: Map<number, StateValues>; strips: Map<number, { lc?: string; rc?: string }> } {
-  const values = new Map<number, StateValues>();
-  const strips = new Map<number, { lc?: string; rc?: string }>();
-  const { holder } = frame;
-  const D = holder.length;
-  const color = atlas.states.map((s) => rgb(s.color));
-  holder.forEach((b, d) => {
-    if (!b) return void values.set(d, { a: 0 });
-    const [r, g, bl] = color[b.state]!;
-    values.set(d, { r, g, b: bl, a: ALPHA[b.confidence] });
-  });
-  // the strip a state gets along its edges: its overlord's colour, if the map knows the overlord
-  const strip = new Map<number, { relation: Overlord["relation"]; color: string } | null>();
+/** How solid an overlord's strip is. */
+const STRIP = 230;
+
+/** What the map looks like in a year: a table of rows of four numbers from 0 to 255 (atlas.rows).
+ *   a district's   r, g, b, a: its state's colour, or a = 0 when no state holds it
+ *   an edge's      outline: it is a state's outer edge; a border between two states; the strip on its
+ *                  left is whole (a vassal's) and not dashed (a tributary's); the same on its right
+ *                  left, right: r, g, b, a of the strip on that side: the overlord's colour, just
+ *                  inside the border of a state that has one
+ *   a capital's    0, 0, 0, a: a = 255 while the state has this capital */
+export function lookAt(atlas: Atlas, frame: Frame, year: number): Float32Array {
+  const { rows } = atlas;
+  const look = new Float32Array(rows.mark * 4);
+  const put = (row: number, r: number, g: number, b: number, a: number) => {
+    look[row * 4] = r;
+    look[row * 4 + 1] = g;
+    look[row * 4 + 2] = b;
+    look[row * 4 + 3] = a;
+  };
+  for (const border of frame.borders) {
+    const [r, g, b] = rgb(atlas.states[border.state]!.color);
+    for (const d of border.districts) put(d, r, g, b, ALPHA[border.confidence] * 255);
+  }
+  // the strip a state gets along its edges, if the map knows its overlord
+  const strips = new Map<number, { r: number; g: number; b: number; whole: number }>();
   for (const { state } of frame.borders) {
     const o = overlordAt(atlas.states[state], year);
     const lord = o ? atlas.byId.get(o.overlord) : undefined;
-    strip.set(state, o && lord !== undefined ? { relation: o.relation, color: atlas.states[lord]!.color } : null);
+    if (!o || lord === undefined) continue;
+    const [r, g, b] = rgb(atlas.states[lord]!.color);
+    strips.set(state, { r, g, b, whole: o.relation === "vassal" ? 255 : 0 });
   }
+  const stateOf = (d: number) => frame.holder[d]?.state ?? -1;
   for (let k = 0; k < atlas.left.length; k++) {
-    const l = holder[atlas.left[k]!] ?? null,
-      r = holder[atlas.right[k]!] ?? null;
-    const split = l?.state !== r?.state;
-    const ls = split && l ? strip.get(l.state) : null,
-      rs = split && r ? strip.get(r.state) : null;
-    values.set(D + k, {
-      outer: split && !(l && r) ? 1 : 0,
-      inner: split && l && r ? 1 : 0,
-      lv: ls?.relation === "vassal" ? 1 : 0,
-      lt: ls?.relation === "tributary" ? 1 : 0,
-      rv: rs?.relation === "vassal" ? 1 : 0,
-      rt: rs?.relation === "tributary" ? 1 : 0,
-    });
-    if (ls || rs) strips.set(D + k, { ...(ls ? { lc: ls.color } : {}), ...(rs ? { rc: rs.color } : {}) });
+    const l = stateOf(atlas.left[k]!),
+      r = stateOf(atlas.right[k]!);
+    if (l === r) continue; // inside one state, or outside all
+    const ls = strips.get(l),
+      rs = strips.get(r);
+    const outer = l < 0 || r < 0;
+    put(rows.outline + k, outer ? 255 : 0, outer ? 0 : 255, ls?.whole ?? 0, rs?.whole ?? 0);
+    if (ls) put(rows.left + k, ls.r, ls.g, ls.b, STRIP);
+    if (rs) put(rows.right + k, rs.r, rs.g, rs.b, STRIP);
   }
-  for (const c of atlas.dots) values.set(c.id, { o: inForce(c, year) && frame.borders.some((b) => b.state === c.state) ? 1 : 0 });
-  return { values, strips };
+  const shown = new Set(frame.borders.map((b) => b.state));
+  atlas.dots.forEach((c, i) => {
+    if (inForce(c, year) && shown.has(c.state)) look[(rows.capital + i) * 4 + 3] = 255;
+  });
+  return look;
 }
 
-/** The edges around one state's land in a frame, as feature ids. */
+/** The district at a place, or null at sea and outside the map. */
+export function districtUnder(atlas: Atlas, lng: number, lat: number): number | null {
+  const i = atlas.boxes.findIndex(([w, s, e, n], d) => lng >= w && lng <= e && lat >= s && lat <= n && contains(atlas.shapes[d]!, [lng, lat]));
+  return i < 0 ? null : i;
+}
+
+/** The edges around one state's land in a frame. */
 export function edgesOf(atlas: Atlas, frame: Frame, state: number): number[] {
   const out: number[] = [];
   const own = (d: number) => frame.holder[d]?.state === state;
-  for (let k = 0; k < atlas.left.length; k++) if (own(atlas.left[k]!) !== own(atlas.right[k]!)) out.push(frame.holder.length + k);
+  for (let k = 0; k < atlas.left.length; k++) if (own(atlas.left[k]!) !== own(atlas.right[k]!)) out.push(k);
   return out;
 }
 

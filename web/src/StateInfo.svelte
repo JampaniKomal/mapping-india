@@ -239,18 +239,17 @@
   .actions button:hover {
     background: var(--paper-2);
   }
-  .close {
-    all: unset;
-    float: right;
-    cursor: pointer;
-    color: var(--muted);
-    font-size: 22px;
-    line-height: 1;
-    padding: 0 4px;
-    margin: -2px -6px 0 0;
-  }
-  .close:focus-visible,
   .link:focus-visible {
     outline: 2px solid var(--accent);
+  }
+  /* room for a finger */
+  @media (pointer: coarse) {
+    .chip {
+      padding: 7px 11px;
+    }
+    .actions a,
+    .actions button {
+      padding: 8px 12px;
+    }
   }
 </style>

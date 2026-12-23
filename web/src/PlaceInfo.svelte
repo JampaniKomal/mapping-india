@@ -88,8 +88,7 @@
     background: var(--paper-2);
     font-weight: 600;
   }
-  li button:focus-visible,
-  .close:focus-visible {
+  li button:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: -2px;
   }
@@ -98,14 +97,13 @@
     font-variant-numeric: tabular-nums;
     color: var(--muted);
   }
-  .close {
-    all: unset;
-    float: right;
-    cursor: pointer;
-    color: var(--muted);
-    font-size: 22px;
-    line-height: 1;
-    padding: 0 4px;
-    margin: -2px 10px 0 0;
+  .place > :global(.close) {
+    margin-right: 2px;
+  }
+  /* room for a finger */
+  @media (pointer: coarse) {
+    li button {
+      padding-block: 8px;
+    }
   }
 </style>

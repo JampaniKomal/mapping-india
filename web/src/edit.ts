@@ -99,8 +99,8 @@ export function missing(draft: Draft, c: Changes, atlas?: Atlas): string | null 
   if (draft.state === null && !draft.name.trim()) return "Give the state a name.";
   if (!Number.isInteger(draft.from) || !Number.isInteger(draft.last) || draft.from < 1 || draft.last > 1947) return "Years run from 1 to 1947.";
   if (draft.from > draft.last) return "The first year must come before the last.";
-  if (!draft.set.size) return "Click the districts the state held.";
-  if (draft.state !== null && !c.added.length && !c.removed.length) return "Click a district to add it or take it away.";
+  if (!draft.set.size) return "Click the land the state held.";
+  if (draft.state !== null && !c.added.length && !c.removed.length) return "Click a piece of land to add it or take it away.";
   const rule = atlas ? frontierProblem(atlas, draft) : null;
   if (rule) return rule;
   if (draft.source.trim().length < 8) return "Name a published source, with the page.";

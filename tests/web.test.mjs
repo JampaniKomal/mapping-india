@@ -5,14 +5,18 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { feature } from "topojson-client";
 import { loadData } from "../scripts/lib/validate.mjs";
 import { buildAtlas } from "../scripts/build.mjs";
-import { ALPHA, boxOf, boxOfBorder, decode, edgesOf, frameAt, historyOf, overlordAt, stage, targets } from "../web/src/map/atlas.ts";
+import { ALPHA, boxOf, boxOfBorder, decode, districtUnder, edgesOf, frameAt, historyOf, lookAt, overlordAt, stage } from "../web/src/map/atlas.ts";
 import { Fader } from "../web/src/map/fade.ts";
+import { dotMesh, edgeMesh, flat, landMesh } from "../web/src/map/mesh.ts";
 import { REPO, changeText, editUrl, fmtArea, fmtSpan, formatView, issueUrl, parseView, recentEvent } from "../web/src/panels.ts";
 import { place } from "../web/src/map/collide.ts";
 import { ticks, keyYear, advance } from "../web/src/timeline.ts";
 import { miniRegions, miniTopology, polity } from "./helpers.mjs";
+
+const root = fileURLToPath(new URL("..", import.meta.url));
 
 // On the twelve squares of tests/helpers.mjs: "a" holds the north from 0 and loses n3 n4 at 20; "b"
 // holds the middle from 10 to 30, and is a's tributary, then its vassal. a's capital moves at 15.
@@ -31,24 +35,26 @@ function atlas() {
   return decode(miniTopology(), JSON.parse(JSON.stringify(atlas))); // what the browser gets: plain JSON
 }
 const id = (A, name) => A.regions.index.get(name);
-/** The edges between two districts (or a district and nothing), as feature ids. */
+/** The numbers of the edges between two districts (or a district and nothing). */
 const between = (A, p, q) => {
   const [x, y] = [p, q].map((n) => (n ? id(A, n) : -1));
   const out = [];
-  A.left.forEach((l, k) => ((l === x && A.right[k] === y) || (l === y && A.right[k] === x)) && out.push(12 + k));
+  A.left.forEach((l, k) => ((l === x && A.right[k] === y) || (l === y && A.right[k] === x)) && out.push(k));
   assert.ok(out.length, `no edge between ${p} and ${q}`);
   return out;
 };
+/** A year's look, row by row (whole numbers). */
+const lookIn = (A, y) => {
+  const look = lookAt(A, frameAt(A, y), y);
+  return (row) => [...look.subarray(row * 4, row * 4 + 4)].map(Math.round);
+};
 
-test("web: districts, edges and capitals become one source, each feature with its own id", () => {
-  const A = atlas();
-  const fs = A.source.features;
-  assert.deepEqual(fs.map((f) => f.id), fs.map((_, i) => i));
-  const count = (k) => fs.filter((f) => f.properties.kind === k).length;
-  assert.equal(count("district"), 12);
-  assert.equal(count("edge"), A.left.length);
-  assert.equal(count("capital"), 2);
-  assert.ok(fs.filter((f) => f.properties.kind === "edge").every((f) => f.geometry.type === "LineString"));
+test("web: every district, edge and capital has its own row in a year's look", () => {
+  const A = atlas(), E = A.left.length;
+  assert.deepEqual([A.shapes.length, A.lines.length, A.dots.length], [12, E, 2]);
+  assert.ok(A.lines.every((l) => l.length > 1 && l[0].length === 2));
+  assert.deepEqual(A.rows, { outline: 12, left: 12 + E, right: 12 + 2 * E, capital: 12 + 3 * E, mark: 14 + 3 * E, end: 14 + 4 * E });
+  assert.equal(lookAt(A, frameAt(A, 5), 5).length, 4 * A.rows.mark);
   assert.deepEqual([A.first, A.last], [0, 29]);
 });
 
@@ -58,18 +64,17 @@ test("web: a year's frame says who holds each district, and what each looks like
   assert.equal(names(5), "aaaa--------");
   assert.equal(names(10), "aaaabbbb----");
   assert.equal(names(20), "aa--bbbb----");
-  const { values } = targets(A, frameAt(A, 20), 20);
-  assert.deepEqual(values.get(id(A, "n1")), { r: 255, g: 0, b: 0, a: ALPHA.high });
-  assert.deepEqual(values.get(id(A, "m3")), { r: 0, g: 0, b: 255, a: ALPHA.low });
-  assert.deepEqual(values.get(id(A, "n3")), { a: 0 }, "land no state holds fades out in the colour it had");
-  assert.equal(values.size, A.source.features.length, "every feature has a target");
+  const row = lookIn(A, 20);
+  assert.deepEqual(row(id(A, "n1")), [255, 0, 0, Math.round(255 * ALPHA.high)]);
+  assert.deepEqual(row(id(A, "m3")), [0, 0, 255, Math.round(255 * ALPHA.low)]);
+  assert.deepEqual(row(id(A, "n3")), [0, 0, 0, 0], "land no state holds");
 });
 
 test("web: an edge is a border between two states, an outer edge, or hidden inside one", () => {
   const A = atlas();
   const kind = (y, p, q) => {
-    const { values } = targets(A, frameAt(A, y), y);
-    return [...new Set(between(A, p, q).map((k) => (values.get(k).inner ? "inner" : values.get(k).outer ? "outer" : "hidden")))].join();
+    const row = lookIn(A, y);
+    return [...new Set(between(A, p, q).map((k) => (([outer, inner]) => (inner ? "inner" : outer ? "outer" : "hidden"))(row(A.rows.outline + k))))].join();
   };
   assert.equal(kind(10, "n1", "m1"), "inner");
   assert.equal(kind(10, "n1", "n2"), "hidden");
@@ -83,32 +88,37 @@ test("web: an edge is a border between two states, an outer edge, or hidden insi
 });
 
 test("web: a vassal or tributary gets its overlord's colour just inside its own border", () => {
-  const A = atlas();
-  const look = (y, p, q) => {
-    const { values, strips } = targets(A, frameAt(A, y), y);
-    return between(A, p, q).map((k) => {
-      const v = values.get(k), bLeft = frameAt(A, y).holder[A.left[k - 12]]?.state === 1;
-      const own = bLeft ? [v.lv, v.lt] : [v.rv, v.rt], other = bLeft ? [v.rv, v.rt] : [v.lv, v.lt];
-      assert.deepEqual(other, [0, 0], "no strip on the other side");
-      return [...own, strips.get(k)?.[bLeft ? "lc" : "rc"] ?? null].join();
-    })[0];
+  const A = atlas(), b = A.states[1];
+  // b's own side of an edge: "whole #ff0000", "dashed #ff0000" or "none"
+  const strip = (y, p, q) => {
+    const row = lookIn(A, y), k = between(A, p, q)[0], own = frameAt(A, y).holder[A.left[k]]?.state === 1 ? 0 : 1;
+    const [left, right] = [row(A.rows.left + k), row(A.rows.right + k)], whole = row(A.rows.outline + k).slice(2);
+    assert.deepEqual([[left, right][1 - own][3], whole[1 - own]], [0, 0], "no strip on the other side");
+    const [r, g, bl, a] = [left, right][own];
+    return a ? `${whole[own] ? "whole" : "dashed"} ${r},${g},${bl}` : "none";
   };
-  const b = A.states[1];
   assert.deepEqual([11, 12, 16, 18, 27].map((y) => overlordAt(b, y)?.relation ?? null), [null, "tributary", null, "vassal", "vassal"]);
-  assert.equal(look(11, "n1", "m1"), "0,0,");
-  assert.equal(look(12, "n1", "m1"), "0,1,#ff0000");
-  assert.equal(look(20, "m1", "s1"), "1,0,#ff0000", "along its outer edge too");
-  assert.equal(look(27, "n1", "m1"), "0,0,", "an overlord the map does not know draws no strip");
-  const { values } = targets(A, frameAt(A, 20), 20);
-  assert.deepEqual(between(A, "m1", "m2").map((k) => values.get(k).lv + values.get(k).rv), [0], "and none inside its land");
+  assert.equal(strip(11, "n1", "m1"), "none");
+  assert.equal(strip(12, "n1", "m1"), "dashed 255,0,0");
+  assert.equal(strip(20, "m1", "s1"), "whole 255,0,0", "along its outer edge too");
+  assert.equal(strip(27, "n1", "m1"), "none", "an overlord the map does not know draws no strip");
+  const row = lookIn(A, 20), [k] = between(A, "m1", "m2");
+  assert.deepEqual([row(A.rows.left + k)[3], row(A.rows.right + k)[3]], [0, 0], "and none inside its land");
 });
 
 test("web: capitals show in their own years, and only while the state is on the map", () => {
   const A = atlas();
-  const on = (y) => A.dots.filter((c) => targets(A, frameAt(A, y), y).values.get(c.id).o).map((c) => c.name);
+  const on = (y) => A.dots.filter((_, i) => lookIn(A, y)(A.rows.capital + i)[3]).map((c) => c.name);
   assert.deepEqual(on(14), ["Old"]);
   assert.deepEqual(on(15), ["New"]);
   assert.deepEqual(on(30), []);
+});
+
+test("web: the district under a finger, or none at sea", () => {
+  const A = atlas();
+  assert.equal(districtUnder(A, 80.5, 24.5), id(A, "n1"));
+  assert.equal(districtUnder(A, 81.5, 24.5), id(A, "n2"));
+  assert.equal(districtUnder(A, 60, 10), null);
 });
 
 test("web: years with nothing new between them share a stage, so a step costs nothing", () => {
@@ -145,14 +155,16 @@ test("web: a border's box, to fly to", () => {
 });
 
 test("web: a colour appears as itself and leaves as itself, never through black", () => {
-  const seen = [];
-  const f = new Fader((k, v) => seen.push([k, { ...v }]));
-  f.to(new Map([[1, { r: 200, g: 100, b: 50, a: 0.5 }]]), false);
-  assert.deepEqual(seen.pop(), [1, { r: 200, g: 100, b: 50, a: 0.5 }]);
-  f.to(new Map([[1, { r: 200, g: 100, b: 50, a: 0.5 }]]), false);
-  assert.equal(seen.length, 0, "nothing to do for a feature that stays the same");
-  f.to(new Map([[1, { a: 0 }]]), false);
-  assert.deepEqual(seen.pop(), [1, { r: 200, g: 100, b: 50, a: 0 }], "the colour stays while it fades out");
+  const look = (...rows) => new Float32Array(rows.flat()), none = [0, 0, 0, 0];
+  let drawn = 0;
+  // two rows: a colour, and four plain numbers
+  const f = new Fader(look(none, none), [1, 2], () => drawn++);
+  f.to(look([200, 100, 50, 128], [255, 0, 0, 0]), false);
+  assert.deepEqual([...f.now], [200, 100, 50, 128, 255, 0, 0, 0]);
+  f.to(look([200, 100, 50, 128], [255, 0, 0, 0]), false);
+  assert.equal(drawn, 1, "nothing to draw when the look stays the same");
+  f.to(look(none, [0, 255, 0, 0]), false);
+  assert.deepEqual([...f.now], [200, 100, 50, 0, 0, 255, 0, 0], "the colour stays while it fades out");
   // halfway through fading in a new colour from nothing, the colour is already the new one
   let now = 0;
   const frames = [];
@@ -160,13 +172,65 @@ test("web: a colour appears as itself and leaves as itself, never through black"
   const real = performance.now.bind(performance);
   performance.now = () => now;
   try {
-    f.to(new Map([[1, { r: 10, g: 20, b: 30, a: 1 }]]));
+    f.to(look([10, 20, 30, 200], [0, 255, 0, 255]));
     frames.shift()((now = 150));
-    assert.deepEqual(seen.pop(), [1, { r: 10, g: 20, b: 30, a: 0.5 }]);
+    assert.deepEqual([...f.now], [10, 20, 30, 100, 0, 255, 0, 127.5]);
+    // a newer look takes over from there, and the older one stops
+    f.to(look([30, 40, 50, 100], none));
+    const [older, newer] = frames.splice(0);
+    older((now = 200));
+    assert.equal(frames.length, 0);
+    newer((now = 300));
+    assert.deepEqual([...f.now], [20, 30, 40, 100, 0, 127.5, 0, 63.75]);
   } finally {
     delete globalThis.requestAnimationFrame;
     performance.now = real;
   }
+});
+
+test("web: a district's triangles cover its land, holes left out, on the test map and the real one", () => {
+  const ring = (points) => Math.abs(points.reduce((sum, [x, y], i) => sum + x * points[(i + 1) % points.length][1] - y * points[(i + 1) % points.length][0], 0)) / 2;
+  const area = (shape) => (shape.type === "Polygon" ? [shape.coordinates] : shape.coordinates).reduce((sum, [outer, ...holes]) => sum + ring(outer.map(flat)) - holes.reduce((s, h) => s + ring(h.map(flat)), 0), 0);
+  const check = (shapes) => {
+    const { corners, triangles } = landMesh(shapes), covered = shapes.map(() => 0);
+    const at = (n) => [corners[3 * n], corners[3 * n + 1]];
+    for (let i = 0; i < triangles.length; i += 3) {
+      const [a, b, c] = triangles.subarray(i, i + 3), d = corners[3 * a + 2];
+      assert.ok(corners[3 * b + 2] === d && corners[3 * c + 2] === d, "a triangle lies in one district");
+      covered[d] += ring([at(a), at(b), at(c)]);
+    }
+    shapes.forEach((s, d) => assert.ok(Math.abs(covered[d] / area(s) - 1) < 0.01, `district ${d}: ${covered[d]} of ${area(s)}`));
+  };
+  const box = (w, s, e, n) => [[w, s], [e, s], [e, n], [w, n], [w, s]];
+  check([...atlas().shapes, { type: "Polygon", coordinates: [box(70, 10, 80, 20), box(72, 12, 74, 14).reverse()] }]);
+  const { topo } = loadData(root).regions;
+  check(topo.objects.regions.geometries.map((g) => feature(topo, g).geometry));
+});
+
+test("web: an edge is a ribbon that keeps its width round a bend and closes up on itself", () => {
+  const corners = (line) => {
+    const { corners: c, triangles } = edgeMesh([line]);
+    assert.equal(triangles.length, 6 * (line.length - 1), "two triangles between two points");
+    return Array.from({ length: c.length / 9 }, (_, i) => { const [x, y, ox, oy, ex, ey, side, along, edge] = c.subarray(9 * i, 9 * i + 9); return { x, y, ox, oy, ex, ey, side, along, edge }; });
+  };
+  const near = (a, b, why) => assert.ok(Math.abs(a - b) < 1e-5, `${why ?? "expected"}: ${a}, not ${b}`);
+  // eastward along the equator, then north: the left is north (up, where y shrinks), then west
+  const bend = corners([[70, 0], [80, 0], [80, 10]]);
+  assert.deepEqual(bend.map((c) => c.side), [1, -1, 1, -1, 1, -1]);
+  near(bend[0].ox, 0); near(bend[0].oy, -1); near(bend[4].ox, -1); near(bend[4].oy, 0);
+  near(Math.hypot(bend[2].ox, bend[2].oy), Math.SQRT2, "the corner of a right angle lies further out");
+  near(bend[2].ox, -1); near(bend[2].oy, -1);
+  // it reaches a little past its two ends, and nowhere else
+  near(bend[0].ex, -1); near(bend[4].ey, -1); near(Math.abs(bend[2].ex) + Math.abs(bend[2].ey), 0);
+  near(bend[2].along, 10 / 360, "how far along");
+  // nearly straight back: the corner does not shoot out
+  assert.ok(corners([[70, 0], [80, 0], [70, 0.1]]).every((c) => Math.hypot(c.ox, c.oy) < 2.001));
+  // a loop has no ends, and its last corner is its first
+  const loop = corners([[70, 0], [80, 0], [80, 10], [70, 0]]);
+  assert.ok(loop.every((c) => Math.abs(c.ex) + Math.abs(c.ey) === 0));
+  near(loop[0].ox, loop[6].ox); near(loop[0].oy, loop[6].oy);
+  // a capital is one point: its place, the zoom it shows from, its number
+  assert.deepEqual([...dotMesh([{ coordinates: [0, 0], zoom: 0 }, { coordinates: [-180, 0], zoom: 4.5 }]).corners], [0.5, 0.5, 0, 0, 0, 0.5, 4.5, 1]);
 });
 
 test("web: labels place largest first, step off capital dots, and hide when they do not fit", () => {
@@ -273,7 +337,6 @@ test("web: 'Edit this border' and 'Report a mistake' open the right page on GitH
   assert.equal(issue.searchParams.get("years"), "335-499");
   assert.match(issue.searchParams.get("whats_wrong"), /Viewed year 400: https:\/\/x\.test\/\?year=400/);
   // the build passes each state's file on; every one must exist, with / separators
-  const root = fileURLToPath(new URL("..", import.meta.url));
   for (const { file } of buildAtlas(loadData(root)).notes.states) {
     assert.ok(existsSync(join(root, file)), file);
     assert.match(file, /^data\/polities\/[a-z0-9-]+\.json$/);

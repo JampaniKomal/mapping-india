@@ -1,8 +1,9 @@
 // The map, without any UI framework. The Svelte app calls createAtlas() once, then setYear() as the
 // year changes and select()/hover() as the reader points at states.
 //
-// The map of districts goes to the graphics card once. Changing the year only fades feature-state
-// values (atlas.ts), so any year is one step away from any other and nothing loads on the way.
+// The states are drawn by our own layers (paint.ts) over MapLibre's land, relief and rivers. Changing
+// the year only fades a table of colours (atlas.ts), so any year is one step away from any other and
+// nothing loads on the way.
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // MapLibre 6 runs its worker from a file of its own, which it looks for next to its main file. The
@@ -10,10 +11,11 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { feature } from "topojson-client";
 import type { RegionsTopology } from "../../../scripts/lib/regions.mjs";
-import { boxOfBorder, decode, edgesOf, frameAt, stage, targets, type Atlas as Data, type Frame, type StateValues } from "./atlas.ts";
+import { boxOfBorder, decode, districtUnder, edgesOf, frameAt, lookAt, stage, type Atlas as Data, type Frame } from "./atlas.ts";
 import { Fader } from "./fade.ts";
 import type { Box as ScreenBox } from "./collide.ts";
 import { Labels } from "./labels.ts";
+import { Painter, type Drafted } from "./paint.ts";
 import type { AtlasFile, Border, Notes } from "./types.ts";
 
 maplibregl.setWorkerUrl(workerUrl);
@@ -32,10 +34,12 @@ export interface Now {
   holder: (Border | null)[];
 }
 
-/** What the reader clicked: a district, and the state that holds it this year. Both null at sea. */
+/** What the reader clicked: a district, and the state that holds it this year (both null at sea), and
+ * where. */
 export interface Pick {
   district: number | null;
   state: number | null;
+  at: maplibregl.LngLat;
 }
 
 /** Room in px the panels cover, from each side of the map's box. */
@@ -57,13 +61,14 @@ export interface Atlas {
   select(state: number | null, district?: number | null): void;
   /** A lighter outline for the state under the pointer, or none. */
   hover(state: number | null): void;
-  /** Edit mode: show every district's edge, this draft land, and as empty the land it gave up (`before`
-   * is the border the draft started from); null leaves it. */
-  edit(draft: { set: Set<number>; before: number[]; color: string } | null): void;
+  /** Edit mode: show every district's edge and this draft land; null leaves it. */
+  edit(draft: Drafted | null): void;
   /** The district under the pointer, for the editor's hint. */
   onHover(fn: (district: number | null) => void): void;
-  /** Bring a state's land in the current year into view (room left for a panel on the right). */
-  fit(state: number, padRight?: number): void;
+  /** Bring a state's land in the current year into the map's box less this padding (the panels). */
+  fit(state: number, padding: Padding, animate?: boolean): void;
+  /** Move the map if this spot is not in its box less this padding. */
+  show(at: { lng: number; lat: number }, padding: Padding): void;
   /** The start view: the subcontinent fitted into the map's box less this padding (the panels). */
   home(padding: Padding, animate?: boolean): void;
   view(): View;
@@ -103,53 +108,24 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
   ]);
   if (!file.borders.length) throw new Error("No borders yet: run `npm run build`.");
   const data = decode(topo, file);
-  const D = data.regions.districts.length;
   const land = feature(landTopo, landTopo.objects.land) as GeoJSON.FeatureCollection;
   // The basemap folder sits beside the data folder (site/basemap/README.md). MapLibre needs the
   // tile template's braces as they are, not escaped by URL.
   const basemap = new URL("../basemap/", dataUrl);
   const reliefTiles = new URL("relief/{z}/{x}/{y}.webp", basemap).href.replace(/%7B/g, "{").replace(/%7D/g, "}");
 
-  type Value = maplibregl.ExpressionSpecification;
-  const value = (name: string): Value => ["coalesce", ["feature-state", name], 0];
-  const edge = (id: string, width: Value, paint: maplibregl.LineLayerSpecification["paint"]): maplibregl.LineLayerSpecification => ({
-    id,
-    type: "line",
-    source: "atlas",
-    filter: ["==", ["get", "kind"], "edge"],
-    layout: { "line-join": "round", "line-cap": "round" },
-    paint: { "line-width": width, ...paint },
-  });
-  // a capital's dot below the zoom it shows from (atlas.ts) has no size
-  const shownFrom = (zoom: number, size: number): Value => ["case", ["<=", ["get", "zoom"], zoom], size, 0];
-  const byZoom = (z3: number, z7: number): Value => ["interpolate", ["linear"], ["zoom"], 3, z3, 7, z7];
-  // A vassal's or tributary's own colour, with a strip of its overlord's colour just inside its border.
-  // An edge has a strip on its left, on its right, or on both sides; tributaries' strips are dashed.
-  const strip = (side: "l" | "r", kind: "v" | "t") => {
-    const s = side === "l" ? -1 : 1;
-    // thin when zoomed out, or it would cover a small state's own colour
-    const width = (k: number): Value => ["interpolate", ["linear"], ["zoom"], 3, 1.3 * k, 4.5, 2.2 * k, 7, 5.2 * k];
-    return edge(`strip-${side}${kind}`, width(1), {
-      "line-color": ["to-color", ["coalesce", ["feature-state", `${side}c`], "#000000"]],
-      "line-offset": width(s / 2),
-      "line-opacity": ["*", 0.9, value(`${side}${kind}`)],
-      ...(kind === "t" ? { "line-dasharray": [2.2, 1.6] } : {}),
-    });
-  };
   const map = new maplibregl.Map({
     container,
     ...(view
       ? // a shared view: the same box, whatever the screen
         { bounds: [[view[0], view[1]], [view[2], view[3]]] as [[number, number], [number, number]] }
       : {
+          // before it draws, the page fits it into the space its panels leave: home()
           bounds: startBounds(container.clientWidth || innerWidth, container.clientHeight || innerHeight),
-          // The timeline and the year on its handle cover about the bottom 90 px; on phones the
-          // title and the folded panel sit across the top (about 140 px).
-          fitBoundsOptions: { padding: { top: (container.clientWidth || innerWidth) < 720 ? 140 : 20, left: 20, right: 20, bottom: 95 } },
         }),
     // The land, rivers and relief stop at this box, so the map never shows past it.
     maxBounds: MAP_BOX,
-    minZoom: 2.5,
+    minZoom: 2, // a phone held sideways; a bigger screen stops where the box above fills it
     maxZoom: 9,
     renderWorldCopies: false,
     // a flat map: no rotating or tilting by accident
@@ -162,28 +138,16 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       version: 8,
       sources: {
         land: { type: "geojson", data: land },
-        // tolerance 0: neighbours keep exactly the same points on their shared edge at every zoom
-        atlas: { type: "geojson", data: data.source, tolerance: 0 },
         // transparent shading tiles, z3-6 (MapLibre stretches z6 when you zoom in further)
         relief: { type: "raster", tiles: [reliefTiles], tileSize: 256, minzoom: 3, maxzoom: 6, bounds: [...MAP_BOX[0], ...MAP_BOX[1]] },
         lakes: { type: "geojson", data: new URL("lakes.json", basemap).href },
         rivers: { type: "geojson", data: new URL("rivers.json", basemap).href },
       },
-      // Bottom to top: sea, land, state fills, relief, lakes, rivers, borders, coast, the
-      // selected outline, capitals. The relief lies over the fills so mountains show through
-      // every state's colour; borders lie over the relief so the shading never dims them.
+      // Bottom to top: sea, land, (states), relief, lakes, rivers, (borders), coast, (the selected
+      // outline and the capitals). paint.ts puts those in brackets between these.
       layers: [
         { id: "sea", type: "background", paint: { "background-color": "#c9d8de" } },
         { id: "land", type: "fill", source: "land", paint: { "fill-color": "#efe8d8" } },
-        {
-          id: "districts",
-          type: "fill",
-          source: "atlas",
-          filter: ["==", ["get", "kind"], "district"],
-          // no antialiasing: it would draw a faint line between two districts of one state. The
-          // border lines cover the jagged edges between states.
-          paint: { "fill-color": ["to-color", ["coalesce", ["feature-state", "c"], "rgba(0,0,0,0)"]], "fill-antialias": false },
-        },
         { id: "relief", type: "raster", source: "relief", paint: { "raster-fade-duration": 0 } },
         { id: "lakes", type: "fill", source: "lakes", paint: { "fill-color": "#b9ccd3", "fill-outline-color": "#93a9b1" } },
         {
@@ -206,70 +170,16 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
             ],
           },
         },
-        strip("l", "v"),
-        strip("r", "v"),
-        strip("l", "t"),
-        strip("r", "t"),
-        edge("outer", byZoom(0.6, 1.4), { "line-color": "#6b5644", "line-opacity": value("outer") }),
-        edge("inner", byZoom(0.9, 2.2), { "line-color": "#3b2c20", "line-opacity": value("inner") }),
         { id: "coast", type: "line", source: "land", paint: { "line-color": "#93a9b1", "line-width": 0.7 } },
-        // the border editor: the land in the draft, and every district's edge
-        {
-          id: "draft",
-          type: "fill",
-          source: "atlas",
-          filter: ["==", ["get", "kind"], "district"],
-          layout: { visibility: "none" },
-          paint: { "fill-color": "#9c3d1c", "fill-opacity": ["*", 0.55, value("in")], "fill-antialias": false },
-        },
-        {
-          id: "given-up",
-          type: "fill",
-          source: "atlas",
-          filter: ["==", ["get", "kind"], "district"],
-          layout: { visibility: "none" },
-          paint: { "fill-color": "#efe8d8", "fill-opacity": ["*", 0.85, value("out")], "fill-antialias": false },
-        },
-        {
-          id: "mesh",
-          type: "line",
-          source: "atlas",
-          filter: ["==", ["get", "kind"], "edge"],
-          layout: { visibility: "none", "line-join": "round" },
-          paint: { "line-color": "#5b4a3a", "line-width": byZoom(0.5, 1), "line-opacity": 0.55 },
-        },
-        // the district the reader clicked (dashed), and the selected state's outline (1) or a lighter
-        // one for the state under the pointer
-        edge("place", byZoom(1, 1.6), { "line-color": "#2b2118", "line-opacity": ["*", 0.75, value("here")], "line-dasharray": [2, 2] }),
-        edge("highlight", byZoom(2.2, 3.4), { "line-color": "#2b2118", "line-opacity": value("hl") }),
-        {
-          id: "capitals",
-          type: "circle",
-          source: "atlas",
-          filter: ["==", ["get", "kind"], "capital"],
-          paint: {
-            "circle-radius": ["step", ["zoom"], shownFrom(0, 3.2), 4.6, shownFrom(4.6, 3.2), 5.4, 3.2],
-            "circle-color": "#2b2118",
-            "circle-stroke-color": "#fffaf0",
-            "circle-stroke-width": ["step", ["zoom"], shownFrom(0, 1.4), 4.6, shownFrom(4.6, 1.4), 5.4, 1.4],
-            "circle-opacity": value("o"),
-            "circle-stroke-opacity": value("o"),
-          },
-        },
       ],
     },
   });
   map.touchZoomRotate.disableRotation();
-  await new Promise<void>((resolve, reject) => {
-    map.once("load", () => resolve());
-    map.once("error", (e) => reject((e as unknown as { error: Error }).error));
-  });
+  // not "load": that waits for the relief to arrive, and the states can show without it
+  await map.once("style.load");
 
-  const setState = (id: number, values: object) => map.setFeatureState({ source: "atlas", id }, values);
-  const byte = (n: number) => Math.round(n);
-  const fader = new Fader((id, v: StateValues) => {
-    setState(id, id < D ? { c: `rgba(${byte(v.r!)},${byte(v.g!)},${byte(v.b!)},${v.a!.toFixed(3)})` } : v);
-  }, FADE_MS);
+  const painter = new Painter(map, data);
+  const fader = new Fader(new Float32Array(data.rows.mark * 4), [data.rows.outline, data.rows.left], () => painter.show(fader.now), FADE_MS);
   const labels = new Labels(map, data.states, FADE_MS);
 
   let frame: Frame = frameAt(data, year);
@@ -279,36 +189,16 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
   let place: number | null = null;
   let hovered: number | null = null;
   let hoveredDistrict: number | null = null;
-  // the outline values set on the edges, so only changes are sent
-  let lit = new Map<number, number>();
-  let around = new Set<number>();
 
-  function paintHighlight() {
-    const want = new Map<number, number>();
-    if (hovered !== null) for (const id of edgesOf(data, frame, hovered)) want.set(id, HOVER);
-    if (selected !== null) for (const id of edgesOf(data, frame, selected)) want.set(id, 1);
-    for (const id of lit.keys()) if (!want.has(id)) setState(id, { hl: 0 });
-    for (const [id, v] of want) if (lit.get(id) !== v) setState(id, { hl: v });
-    lit = want;
-  }
-  function paintPlace() {
-    const want = new Set<number>();
-    if (place !== null) data.left.forEach((l, k) => (l === place) !== (data.right[k] === place) && want.add(D + k));
-    for (const id of around) if (!want.has(id)) setState(id, { here: 0 });
-    for (const id of want) if (!around.has(id)) setState(id, { here: 1 });
-    around = want;
-  }
-
-  let drafted = new Map<number, 1 | 2>(); // 1 in the draft, 2 given up
-  function edit(draft: { set: Set<number>; before: number[]; color: string } | null): void {
-    for (const id of ["draft", "given-up", "mesh"]) map.setLayoutProperty(id, "visibility", draft ? "visible" : "none");
-    if (draft) map.setPaintProperty("draft", "fill-color", draft.color);
-    const want = new Map<number, 1 | 2>();
-    for (const id of draft?.before ?? []) want.set(id, 2);
-    for (const id of draft?.set ?? []) want.set(id, 1);
-    for (const id of drafted.keys()) if (!want.has(id)) setState(id, { in: 0, out: 0 });
-    for (const [id, v] of want) if (drafted.get(id) !== v) setState(id, { in: v === 1 ? 1 : 0, out: v === 2 ? 1 : 0 });
-    drafted = want;
+  /** The outlines: the selected state's, a lighter one for the state under the pointer, and dashes
+   * round the district clicked. */
+  function paintMarks() {
+    const lit = new Map<number, number>();
+    if (hovered !== null) for (const k of edgesOf(data, frame, hovered)) lit.set(k, HOVER);
+    if (selected !== null) for (const k of edgesOf(data, frame, selected)) lit.set(k, 1);
+    const round: number[] = [];
+    if (place !== null) data.left.forEach((l, k) => (l === place) !== (data.right[k] === place) && round.push(k));
+    painter.mark(lit, round);
   }
 
   function setYear(y: number, animate = true): void {
@@ -317,27 +207,22 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     if (at === shownStage) return; // nothing changed between the two years
     shownStage = at;
     frame = frameAt(data, y);
-    const { values, strips } = targets(data, frame, y);
-    for (const [id, colors] of strips) setState(id, colors);
-    fader.to(values, animate);
-    labels.update(frame.borders, data.dots.filter((c) => values.get(c.id)!.o), animate);
-    paintHighlight();
+    const look = lookAt(data, frame, y);
+    fader.to(look, animate);
+    labels.update(frame.borders, data.dots.filter((_, i) => look[(data.rows.capital + i) * 4 + 3]));
+    if (selected !== null || hovered !== null) paintMarks();
   }
 
-  const districtAt = (point: maplibregl.PointLike): number | null => {
-    const f = map.queryRenderedFeatures(point, { layers: ["districts"] })[0];
-    return f ? Number(f.id) : null;
-  };
   const stateIn = (district: number | null): number | null => (district === null ? null : (frame.holder[district]?.state ?? null));
 
   const pickers: ((pick: Pick) => void)[] = [];
   const hoverers: ((district: number | null) => void)[] = [];
   map.on("click", (e) => {
-    const district = districtAt(e.point);
-    for (const fn of pickers) fn({ district, state: stateIn(district) });
+    const district = districtUnder(data, e.lngLat.lng, e.lngLat.lat);
+    for (const fn of pickers) fn({ district, state: stateIn(district), at: e.lngLat });
   });
   map.on("mousemove", (e) => {
-    const d = districtAt(e.point);
+    const d = districtUnder(data, e.lngLat.lng, e.lngLat.lat);
     if (d === hoveredDistrict) return;
     hoveredDistrict = d;
     for (const fn of hoverers) fn(d);
@@ -345,14 +230,28 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     const s = stateIn(d);
     if (s !== hovered) {
       hovered = s;
-      paintHighlight();
+      paintMarks();
     }
   });
   map.on("mouseout", () => {
     hovered = hoveredDistrict = null;
     for (const fn of hoverers) fn(null);
-    paintHighlight();
+    paintMarks();
   });
+
+  /** The map's box in px less the padding: left, top, right, bottom. All of it if the padding leaves
+   * next to nothing (a tiny window), where MapLibre would give up. */
+  function room(p: Padding): { pad: Padding; box: ScreenBox } {
+    const { clientWidth: w, clientHeight: h } = container;
+    const pad = w - p.left - p.right < 60 || h - p.top - p.bottom < 60 ? { top: 0, left: 0, right: 0, bottom: 0 } : p;
+    return { pad, box: [pad.left, pad.top, w - pad.right, h - pad.bottom] };
+  }
+
+  /** Go to this view, unless the map is there already. */
+  function moveTo(center: maplibregl.LngLatLike, zoom: number, duration: number): void {
+    const away = map.project(center).dist(map.project(map.getCenter()));
+    if (away > 0.5 || Math.abs(zoom - map.getZoom()) > 0.001) map.easeTo({ center, zoom, duration });
+  }
 
   setYear(year, false);
   return {
@@ -365,25 +264,23 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     select(state, district = null) {
       selected = state;
       place = district;
-      paintHighlight();
-      paintPlace();
+      paintMarks();
     },
     hover(state) {
       hovered = state;
-      paintHighlight();
+      paintMarks();
     },
-    edit,
+    edit: (draft) => painter.draft(draft),
     onHover: (fn) => void hoverers.push(fn),
-    fit(state, padRight = 0) {
+    fit(state, padding, animate = true) {
       const border = frame.borders.find((b) => b.state === state);
       if (!border) return;
       const [w, so, e, n] = boxOfBorder(data, border);
-      const pad = { top: 70, left: 30, right: 30 + padRight, bottom: 120 };
+      const { pad, box } = room(padding);
       // Already in view: leave the map alone.
-      const { width, height } = map.getCanvas().getBoundingClientRect();
       const a = map.project([w, n]);
       const b = map.project([e, so]);
-      if (a.x >= pad.left && a.y >= pad.top && b.x <= width - pad.right && b.y <= height - pad.bottom) return;
+      if (a.x >= box[0] && a.y >= box[1] && b.x <= box[2] && b.y <= box[3]) return;
       // Otherwise pan to it, zooming out if it does not fit, but never in: the reader keeps the context.
       const cam = map.cameraForBounds(
         [
@@ -392,14 +289,24 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
         ],
         { padding: pad },
       );
-      if (!cam) return;
-      map.easeTo({ center: cam.center, zoom: Math.min(cam.zoom ?? map.getZoom(), map.getZoom()), duration: 600 });
+      if (cam?.center) moveTo(cam.center, Math.min(cam.zoom ?? map.getZoom(), map.getZoom()), animate ? 600 : 0);
+    },
+    show(at, padding) {
+      const { box } = room(padding);
+      const { clientWidth: w, clientHeight: h } = container;
+      const p = map.project(at);
+      const x = p.x < box[0] || p.x > box[2] ? (box[0] + box[2]) / 2 : p.x;
+      const y = p.y < box[1] || p.y > box[3] ? (box[1] + box[3]) / 2 : p.y;
+      if (x === p.x && y === p.y) return;
+      // A small screen may show the whole height of the map, which then cannot move: go closer in.
+      const [a, b] = MAP_BOX.map((corner) => map.project(corner)) as [maplibregl.Point, maplibregl.Point];
+      const closer = Math.max(1, x / (p.x - a.x), (w - x) / (b.x - p.x), y / (p.y - b.y), (h - y) / (a.y - p.y));
+      map.easeTo({ center: at, zoom: map.getZoom() + Math.log2(closer), offset: [x - w / 2, y - h / 2], duration: 400 });
     },
     home(padding, animate = false) {
-      const { clientWidth: w, clientHeight: h } = container;
-      // bounds that do not fit the free space (a tiny window) would make MapLibre give up
-      if (w - padding.left - padding.right < 120 || h - padding.top - padding.bottom < 120) padding = { top: 0, left: 0, right: 0, bottom: 0 };
-      map.fitBounds(startBounds(w - padding.left - padding.right, h - padding.top - padding.bottom), { padding, duration: animate ? 500 : 0 });
+      const { pad, box } = room(padding);
+      const cam = map.cameraForBounds(startBounds(box[2] - box[0], box[3] - box[1]), { padding: pad });
+      if (cam?.center) moveTo(cam.center, cam.zoom ?? map.getZoom(), animate ? 500 : 0);
     },
     view: () => {
       const b = map.getBounds();
@@ -407,6 +314,6 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     },
     cover: (panels) => labels.cover(panels),
     onPick: (fn) => void pickers.push(fn),
-    debug: () => ({ stage: shownStage, labels: labels.shown(), states: frame.borders.length }),
+    debug: () => ({ stage: shownStage, labels: labels.count(), states: frame.borders.length }),
   };
 }

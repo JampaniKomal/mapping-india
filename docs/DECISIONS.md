@@ -6,6 +6,53 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 23 Dec 2026, seventh part: the site on a slow phone (Claude's calls, delegated)
+
+Komal: "continue". No history changed in this part. It is about how the site runs on a cheap phone.
+
+### How it was tested
+
+No real cheap phone was at hand, so Chrome played one: its processor slowed down six times, a small screen, and the network of a weak 4G or 3G connection. A look on a real phone is still to do.
+
+| | before | now |
+|---|---|---|
+| Slow 4G: the map can be used after | 10.9 s | 6.9 s |
+| Good 4G | 7.6 s | 4.0 s |
+| 3G | 18.0 s | 11.6 s |
+| One step to the next year | 1.3-1.6 s | about 0.08 s |
+| Dragging the timeline | 5 pictures a second, stops of 1.2-1.6 s | 35 a second, longest stop 0.12 s |
+
+### What was slow, and what was done
+
+- **Changing the year.** MapLibre was told anew how every piece of land and every border looks, one by one, and then worked through all of them. Three ways out were tried or weighed:
+  1. Tell it only what changes. Tried first: still up to 1.4 s in busy years.
+  2. Draw less on phones. Not chosen: the small states are the point of the map.
+  3. **Draw the states with our own code (chosen).** All shapes go to the graphics card once. A year is then one small table of colours, and any year costs the same. The code is `web/src/map/mesh.ts` and `paint.ts`, about 450 lines. MapLibre still draws the land, the mountains and the rivers, and moves the map.
+- **The price of that choice:** a few hundred lines of graphics code that only somebody who knows WebGL can change, and one more small library, Earcut, which MapLibre uses too. Nine tests cover it, and it was checked that breaking the code on purpose in six ways makes a test fail.
+- **Names.** Only the names that show are in the page now, and they are measured from the font alone.
+- **The list of states** starts with 40 rows and grows as you scroll. All 200 at once took half a second.
+- **The first picture** no longer waits for the mountains to arrive.
+- **A phone can take back the graphics memory** of a page in the background. The states now come back by themselves.
+
+### The layout on a phone
+
+- **Held upright:** the open panel takes less height (40% of the screen, before 52%), the event text gives way to it, and the map moves so that the place just tapped shows below it. Before, the panel covered most of the map.
+- **Held sideways:** the title and the panel sit side by side and the timeline is one row. Before, they covered nearly the whole map.
+- **Room for a finger:** the About button, the arrow of the panel, every ×, the year and the rows of the lists take a tap in a bigger area.
+- **Phones with a notch or a bar at the bottom:** nothing lies under them, and nothing floats too high above them.
+- **"District" is now "piece of land"** in the editor and in About. The word confused readers, and many pieces never were a district.
+
+### Licences
+
+The licence texts of the libraries inside the site (MapLibre, Svelte, TopoJSON, Earcut) now go with it, as they ask, in `site/assets/licences.txt`. About links to them.
+
+### Checks
+
+- 99 tests, the type check and the size limits pass. The built site was checked at all 761 different maps, on a desktop and a phone: no errors, no names on top of each other, and no big state without a name.
+- The seven test pictures were compared with the old ones. Only the lettering moved, by less than a pixel, with the rims of the dots, the coast's soft edge and the panel's arrow. No border moved.
+
+---
+
 ## 23 Dec 2026, sixth part: the small states of Orissa and the "twelve chiefs" of Bengal (Claude's calls, delegated)
 
 Komal: "Keep going". Now **556 states, 2,058 borders and 208 events on 914 pieces of land.**

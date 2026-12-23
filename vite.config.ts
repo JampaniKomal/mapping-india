@@ -99,6 +99,8 @@ export default defineConfig({
     outDir: "../site",
     emptyOutDir: false,
     target: "es2022",
+    // The licence texts of every library in the bundle, which they ask to go with it (About links here).
+    license: { fileName: "assets/licences.txt" },
     // MapLibre (about 280 KB gzip) gets its own file: it changes rarely, so browsers keep it cached
     // while our code changes, and the size budget (PLAN 3.5) counts the rest on its own.
     chunkSizeWarningLimit: 1100,

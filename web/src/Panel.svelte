@@ -31,6 +31,19 @@
   const current = $derived(recentEvent(data.events, now.year));
   const events = $derived([...data.events].sort((a, b) => a.year - b.year));
 
+  // The list draws its first rows, and more as you scroll: all 200 at once took a cheap phone half a
+  // second when the panel opened, and time in every year after.
+  const ROWS = 40;
+  let rows = $state(ROWS);
+  $effect(() => {
+    if (!open) rows = ROWS;
+  });
+  function more(end: HTMLElement) {
+    const near = new IntersectionObserver((seen) => seen.some((s) => s.isIntersecting) && (rows += ROWS), { root: body, rootMargin: "500px" });
+    near.observe(end);
+    return () => near.disconnect();
+  }
+
   // A new selection shows its details from the top.
   $effect(() => {
     if ((selected !== null || place !== null) && body) body.scrollTop = 0;
@@ -66,7 +79,7 @@
         {/if}
         {#if now.borders.length}
           <ul class="list">
-            {#each now.borders as b (b.state)}
+            {#each now.borders.slice(0, rows) as b (b.state)}
               {@const s = data.states[b.state]!}
               {@const ov = overlordAt(s, now.year)}
               {@const lord = ov ? data.states[data.byId.get(ov.overlord) ?? -1] : undefined}
@@ -87,8 +100,11 @@
                 </button>
               </li>
             {/each}
+            {#if rows < now.borders.length}{#key rows}<li {@attach more}></li>{/key}{/if}
           </ul>
-          <p class="empty"><button class="link" onclick={() => onedit(null)}>Add a missing state</button></p>
+          {#if rows >= now.borders.length}
+            <p class="empty"><button class="link" onclick={() => onedit(null)}>Add a missing state</button></p>
+          {/if}
         {:else}
           <p class="empty">
             No state is mapped in this year yet.
@@ -156,7 +172,7 @@
   .fold {
     all: unset;
     cursor: pointer;
-    width: 40px;
+    width: 48px;
     align-self: stretch;
     display: grid;
     place-items: center;
@@ -239,12 +255,27 @@
   .link:focus-visible {
     outline: 2px solid var(--accent);
   }
-  @media (max-width: 719px) {
-    /* half the screen at most, so the state just tapped stays in sight below */
+  /* room for a finger */
+  @media (pointer: coarse) {
+    .list button {
+      min-height: 40px;
+    }
+  }
+  @media (max-height: 430px) {
+    .panel {
+      width: 300px;
+    }
+    .tabs button {
+      margin-left: 6px;
+      font-size: 14px;
+    }
+  }
+  /* a phone held upright: the map shows below, with the state just tapped */
+  @media (max-width: 559px), (max-width: 719px) and (orientation: portrait) {
     .panel {
       width: auto;
       min-height: 0;
-      max-height: min(100%, 52dvh);
+      max-height: min(100%, 40dvh);
     }
   }
 </style>

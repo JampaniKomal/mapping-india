@@ -4,7 +4,8 @@
   // a spot or an event dot to go there, or scroll a wheel or trackpad over it. The tape is only a
   // tape: who held most land is in the panel. Five separate pieces of paper float on the map, with no
   // box around them: ‹, the year (a box you can type in, of fixed width so nothing moves as the
-  // digits change), ›, the tape in its tube, and Play. On phones the tube takes a row of its own.
+  // digits change), ›, the tape in its tube, and Play. On a phone held upright the tube takes a row of
+  // its own.
   // Three other designs were tried and set aside on 21 Dec 2026 (docs/DECISIONS.md says how to get
   // them back from git).
   import YearBox from "./YearBox.svelte";
@@ -202,7 +203,7 @@
     grid-template-areas: "prev year next middle play";
     align-items: center;
     gap: 8px;
-    padding: 0 16px calc(14px + env(safe-area-inset-bottom));
+    padding: 0 calc(16px + env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
     pointer-events: none;
     user-select: none;
   }
@@ -359,16 +360,16 @@
     border-top: 7px solid var(--accent);
     border-bottom: 0;
   }
-  @media (max-width: 719px) {
+  /* a phone held upright, and one held sideways */
+  @media (max-width: 559px), (max-width: 719px) and (orientation: portrait) {
     .dock {
       grid-template-areas: "prev year next . play" "middle middle middle middle middle";
       padding: 0 10px calc(10px + env(safe-area-inset-bottom));
     }
   }
-  @media (max-height: 500px) {
+  @media (max-height: 430px) {
     .dock {
-      padding-top: 2px;
-      padding-bottom: calc(2px + env(safe-area-inset-bottom));
+      padding-bottom: calc(6px + env(safe-area-inset-bottom));
     }
   }
 </style>

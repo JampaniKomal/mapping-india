@@ -30,8 +30,8 @@
   <h3>Borders are approximate</h3>
   <p>
     Before modern surveys, most frontiers were zones, not lines, and much of what we know comes from inscriptions, coins
-    and chronicles. Every shape is a reconstruction. It is made of whole historical districts, 914 in all, so no line here
-    is finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians.
+    and chronicles. Every shape is a reconstruction. It is made of whole pieces of land, 914 in all, so no line here is
+    finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians.
     Empty land means no state is known to have held it, or that the frontier was not defined at the time.
   </p>
   <h3>Historical only. No present-day claim</h3>
@@ -82,8 +82,8 @@
   <p>
     Map data: © Mapping India contributors, CC BY 4.0. Code: MIT. Relief, rivers, lakes and coastline: Natural Earth
     (public domain); the rivers follow their present-day courses, and some have moved since. Fonts: Fraunces and Inter
-    (SIL Open Font License). Map library: MapLibre GL JS (BSD-3-Clause). The data is provided as is, without warranty
-    of any kind.
+    (SIL Open Font License). Map library: MapLibre GL JS (BSD-3-Clause). The licence texts of every library used are
+    <a href="./assets/licences.txt" target="_blank">here</a>. The data is provided as is, without warranty of any kind.
   </p>
 </dialog>
 
@@ -120,20 +120,5 @@
   }
   a {
     color: var(--accent);
-  }
-  form {
-    float: right;
-    margin: -8px -12px 0 0;
-  }
-  .close {
-    all: unset;
-    cursor: pointer;
-    color: var(--muted);
-    font-size: 24px;
-    line-height: 1;
-    padding: 4px 8px;
-  }
-  .close:focus-visible {
-    outline: 2px solid var(--accent);
   }
 </style>

@@ -14,13 +14,16 @@ This file lists the base data, historical sources, fonts, and software that Mapp
 ## Bundled site libraries and fonts
 No external tile server, font CDN, or script CDN is called when a visitor loads the map. Everything below is bundled locally from npm:
 - **MapLibre GL JS** (`maplibre-gl`, BSD-3-Clause)
+- **Svelte** (`svelte`, MIT)
 - **TopoJSON Client** (`topojson-client`, ISC)
+- **Earcut** (`earcut`, ISC), which cuts the shapes into triangles for the graphics card
 - **Fraunces Variable** (`@fontsource-variable/fraunces`, SIL Open Font License 1.1)
 - **Inter Variable** (`@fontsource-variable/inter`, SIL Open Font License 1.1)
 
+The build puts the libraries' licence texts beside the code, in `site/assets/licences.txt`, and the About dialog links to them. The fonts' licence texts are in `site/fonts/`.
+
 ## Build and test tools (not shipped to visitors)
-- **Svelte** (`svelte`, MIT) and `@sveltejs/vite-plugin-svelte` (MIT)
-- **Vite** (`vite`, MIT)
+- **Vite** (`vite`, MIT) and `@sveltejs/vite-plugin-svelte` (MIT)
 - **Turf.js** (`@turf/turf`, MIT)
 - **mapshaper** (`mapshaper`, MPL-2.0)
 - **TopoJSON Server** (`topojson-server`, ISC)

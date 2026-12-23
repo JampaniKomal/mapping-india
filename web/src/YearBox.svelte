@@ -71,22 +71,22 @@
 <style>
   .yearbox {
     position: relative;
-    display: inline-flex;
+    width: 100%;
+    display: flex;
     justify-content: center;
   }
   .year,
   .field {
     all: unset;
     box-sizing: border-box;
-    min-width: 4.2ch;
-    padding: 0 8px;
-    border-radius: 8px;
-    font: 600 30px/40px var(--serif);
+    border-radius: 11px;
+    font: 600 30px/44px var(--serif);
     font-variant-numeric: tabular-nums;
     color: var(--ink);
     text-align: center;
   }
   .year {
+    width: 100%;
     cursor: text;
   }
   .year:hover {
@@ -99,7 +99,7 @@
     background: #fffdf8;
   }
   .field {
-    width: 4.6ch;
+    width: 5.2ch;
   }
   small {
     margin-left: 4px;

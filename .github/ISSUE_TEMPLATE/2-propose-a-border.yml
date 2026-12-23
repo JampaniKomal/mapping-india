@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        The easiest way: open the map, select the state, choose **Suggest a border change** and click the districts it held. That fills in this form for you.
-        Borders before modern surveys were often zones, not lines, so every border here is a list of historical districts, taken from what sources say a state held. Nothing is traced from a copyrighted map.
+        The easiest way: open the map, select the state, choose **Suggest a border change** and click the land it held. That fills in this form for you.
+        Borders before modern surveys were often zones, not lines, so every border here is a list of whole pieces of land (districts), taken from what sources say a state held. Nothing is traced from a copyrighted map.
         Issues are public, so please don't include personal details.
   - type: input
     id: state_id

@@ -17,7 +17,6 @@
   // folder in data/, one an author built with `npm run build -- --out <name>` (AUTHORING_BRIEF).
   const dataUrl = new URL("data/", document.baseURI);
   const folder = /^[\w-]+$/.test(params.get("data") ?? "") ? params.get("data")! : "atlas";
-  const NARROW = 720;
   // `npm run build:share` (PLAN 3.8) writes a page per decade, e.g. 400/ for 400–409 CE, so a shared
   // link previews the right map. Those pages carry their year, and the address moves between them.
   const meta = (name: string) => document.querySelector<HTMLMetaElement>(`meta[name="${name}"]`)?.content;
@@ -57,19 +56,25 @@
   const data = $derived(atlas?.data);
   const eventTicks = $derived(data ? ticks(data.events, data.first, data.last) : []);
   const caption = $derived(data && now ? recentEvent(data.events, now.year) : null);
+  const drawn = $derived(!!atlas && !!now); // changes once: `now` itself changes every year
 
-  /** The map's box less what the title, the panel, the event caption and the timeline cover. */
-  function freePadding() {
-    const W = container.clientWidth,
+  /** A phone held upright: the title and the panel lie one over the other (see the @media below). */
+  const stacked = () => getComputedStyle(document.querySelector(".chrome")!).flexDirection === "column";
+  /** The map's box less what the title, the panel, the event caption and the timeline cover. `folded`:
+   * as if the panel were folded, on an upright phone. */
+  function freePadding(folded = false) {
+    const box = (q: string) => document.querySelector(q)?.getBoundingClientRect();
+    const title = box(".title")!,
+      panel = box(".panel, .editor")!,
       H = container.clientHeight;
-    const pad = { top: 20, left: 20, right: 20, bottom: dockH + 44 };
-    const panel = document.querySelector(".chrome .panel")?.getBoundingClientRect();
-    if (W >= NARROW) {
-      if (panel && panelOpen) pad.right = W - panel.left + 12;
+    const pad = { top: 20, left: 20, right: 20, bottom: H - box(".chrome")!.bottom + 4 };
+    if (stacked()) {
+      pad.top = ((folded && box(".head")) || panel).bottom + 8;
+      if (folded) pad.bottom = dockH + 44; // the event's place, which an open panel takes
     } else {
-      // phones: the title and the folded panel sit across the top
-      const tops = [...document.querySelectorAll(".chrome > *")].map((e) => e.getBoundingClientRect().bottom);
-      pad.top = Math.max(20, ...tops) + 8;
+      if (panelOpen) pad.right = container.clientWidth - panel.left + 12;
+      // no gap between the two for the map to show in: it goes below them
+      if (panel.left - title.right < 280) pad.top = (panelOpen ? title.bottom : Math.min(title.bottom, panel.bottom)) + 8;
     }
     pad.bottom = Math.min(pad.bottom, H * 0.45);
     return pad;
@@ -77,7 +82,12 @@
   async function home(animate = false) {
     if (!atlas || userMoved) return;
     await tick();
-    if (container) atlas.home(freePadding(), animate); // gone when the page is being replaced
+    if (container) atlas.home(freePadding(true), animate); // gone when the page is being replaced
+  }
+  /** The panel that opens may cover the spot just tapped: move the map until it shows again. */
+  async function uncover(at: { lng: number; lat: number }) {
+    await tick();
+    if (userMoved || stacked()) atlas?.show(at, freePadding()); // else home() makes room for the panel
   }
 
   /** Tell the map where the panels lie, so that big states' names keep out from under them. */
@@ -116,6 +126,7 @@
           if (p.district !== null) {
             tab = "states";
             panelOpen = true;
+            uncover(p.at);
           }
         });
         // a move the reader made (drag, wheel, pinch, keys) has an originalEvent; ours do not
@@ -129,7 +140,7 @@
           cover();
           home();
         }).observe(container);
-        home();
+        home().then(() => selected !== null && !userMoved && a.fit(selected, freePadding(), false));
         (window as unknown as { atlas: Atlas }).atlas = a; // for checks from the browser console
         if (poster)
           a.map.once("idle", () => {
@@ -148,17 +159,17 @@
   });
   $effect(() => atlas?.select(draft ? null : selected, draft ? null : place));
   $effect(() => atlas?.edit(draft && { set: draft.set, before: before?.districts ?? [], color: draft.state === null ? "#9c3d1c" : atlas.data.states[draft.state]!.color }));
-  // the panel opening or closing, or the timeline changing height, re-centres the map
+  // The panel opening or closing, or the timeline changing height, re-centres the map. Not when it
+  // opens on an upright phone: there the map stays as it is, and only makes the spot tapped show.
   $effect(() => {
-    void panelOpen;
     void dockH;
-    home(true);
+    if (drawn && !(panelOpen && stacked())) home(true);
   });
   $effect(() => atlas?.hover(hovered));
   // the panels open, close, grow with their list, or give way to the editor
   const editing = $derived(!!draft);
   $effect(() => {
-    if (!atlas || !now) return;
+    if (!drawn) return;
     void editing;
     const watch = new ResizeObserver(cover);
     for (const e of document.querySelectorAll(".chrome > *, .dockwrap")) watch.observe(e);
@@ -171,7 +182,7 @@
     place = null;
     if (state !== null && atlas) {
       userMoved = true; // the reader asked to look at this state: a resize should not jump back
-      atlas.fit(state, innerWidth >= NARROW ? 340 : 0);
+      atlas.fit(state, freePadding());
     }
   }
   /** Open the editor on a state's border this year, or on an empty map for a state that is missing. */
@@ -182,6 +193,7 @@
     draft = { ...draftFrom(atlas.data, before, year), state };
     steps = [];
     panelOpen = true;
+    if (state !== null) tick().then(() => atlas?.fit(state, freePadding()));
   }
   function go(y: number) {
     playing = false;
@@ -256,7 +268,7 @@
 {:else if !atlas || !data || !now}
   <p class="note">Loading the map…</p>
 {:else}
-  <div class="chrome" style:bottom="calc({dockH + 40}px + env(safe-area-inset-bottom))">
+  <div class="chrome" class:panel-open={panelOpen} style:--dock="{dockH}px">
     <header class="card title">
       <div class="row">
         <h1>Mapping India</h1>
@@ -303,12 +315,12 @@
 
   {#if draft && under !== null}
     {@const d = data.regions.districts[under]!}
-    <p class="caption" style:bottom="calc({dockH + 12}px + env(safe-area-inset-bottom))">
+    <p class="caption hint" style:bottom="{dockH + 12}px">
       <b>{d.name}</b>
       {data.regions.groups.get(d.group)!.name}
     </p>
   {:else if caption && !draft}
-    <p class="caption" aria-live="polite" style:bottom="calc({dockH + 12}px + env(safe-area-inset-bottom))">
+    <p class="caption" aria-live="polite" style:bottom="{dockH + 12}px">
       <b>{caption.year}</b>
       {caption.text}
     </p>
@@ -353,13 +365,14 @@
     background: rgba(255, 252, 245, 0.95);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
   }
-  /* The title and the panel share the space above the caption and the timeline: side by side on
-     wide screens, stacked on phones. Clicks pass through the gaps to the map. */
+  /* The title and the panel share the space above the caption and the timeline: side by side, or
+     stacked on a phone held upright. Clicks pass through the gaps to the map. */
   .chrome {
     position: absolute;
     top: env(safe-area-inset-top);
-    left: 0;
-    right: 0;
+    left: env(safe-area-inset-left);
+    right: env(safe-area-inset-right);
+    bottom: calc(var(--dock) + 40px);
     padding: 16px;
     display: flex;
     justify-content: space-between;
@@ -384,6 +397,7 @@
   }
   .about-btn {
     all: unset;
+    position: relative;
     flex: none;
     width: 26px;
     height: 26px;
@@ -394,6 +408,12 @@
     font: italic 700 15px/26px var(--serif);
     text-align: center;
     cursor: pointer;
+  }
+  /* more room for a finger than it shows */
+  .about-btn::after {
+    content: "";
+    position: absolute;
+    inset: -9px;
   }
   .about-btn:hover {
     background: var(--paper-2);
@@ -435,21 +455,20 @@
   .caption b {
     margin-right: 4px;
   }
-  @media (max-width: 719px) {
+  /* phones: less air, and the event gives way to an open panel */
+  @media (max-width: 559px), (max-width: 719px) and (orientation: portrait), (max-height: 430px) {
     .chrome {
-      flex-direction: column;
-      justify-content: flex-start;
-      align-items: stretch;
       gap: 8px;
       padding: 10px;
     }
-    .editor {
-      width: auto;
-      min-height: 0;
-      max-height: min(100%, 52dvh);
+    .chrome.panel-open {
+      bottom: var(--dock);
+    }
+    .chrome.panel-open ~ .caption:not(.hint) {
+      display: none;
     }
     .title {
-      max-width: none;
+      max-width: 240px;
       padding: 8px 12px;
     }
     h1 {
@@ -457,6 +476,22 @@
     }
     .disclaimer {
       margin-top: 4px;
+    }
+  }
+  /* held upright (Tape.svelte and Panel.svelte have the same rule) */
+  @media (max-width: 559px), (max-width: 719px) and (orientation: portrait) {
+    .chrome {
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: stretch;
+    }
+    .editor {
+      width: auto;
+      min-height: 0;
+      max-height: min(100%, 40dvh);
+    }
+    .title {
+      max-width: none;
     }
   }
 </style>

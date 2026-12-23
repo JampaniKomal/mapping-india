@@ -28,6 +28,8 @@
     "@sveltejs/ts-content-mapper": "^0.2.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@turf/turf": "^7.5.1",
+    "@types/earcut": "^2.1.4",
+    "earcut": "^2.2.4",
     "maplibre-gl": "^6.20.0",
     "mapshaper": "^0.8.23",
     "playwright": "^1.65.2",
