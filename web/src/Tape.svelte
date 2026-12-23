@@ -272,6 +272,10 @@
   .tape:active {
     cursor: grabbing;
   }
+  .tape:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
   .tape:focus-visible .needle {
     box-shadow: 0 0 0 3px rgba(29, 111, 165, 0.5);
   }

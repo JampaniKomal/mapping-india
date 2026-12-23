@@ -9,7 +9,8 @@
   import Editor from "./Editor.svelte";
   import { draftFrom, paint, type Draft } from "./edit.ts";
   import { keyYear, ticks } from "./timeline.ts";
-  import { formatView, parseView, recentEvent } from "./panels.ts";
+  import { formatView, parseView, parseYear, recentEvent } from "./panels.ts";
+  import { nearestYear, type Found } from "./find.ts";
   import type { Border, Notes } from "./map/types.ts";
 
   const params = new URLSearchParams(location.search);
@@ -27,16 +28,18 @@
   let container: HTMLDivElement;
   let atlas = $state.raw<Atlas | null>(null); // raw: the map and its data need no deep proxy
   let error = $state<string | null>(null);
-  let year = $state(Number(params.get("year")) || pageYear);
+  let year = $state(parseYear(params.get("year")) ?? pageYear);
   let playing = $state(false);
   let now = $state.raw<Now | null>(null);
   let notes = $state.raw<Notes | null>(null); // the borders' notes and sources, loaded a moment later
+  let notesFailed = $state(false);
   // states and districts go by number inside the site, and by id in the address
   let selected = $state<number | null>(null);
   let place = $state<number | null>(null);
   let hovered = $state<number | null>(null);
   // the view goes into the address only once the reader has moved the map
-  let view = $state<string | null>(params.get("view") && formatView(parseView(params.get("view"))!));
+  const startView = parseView(params.get("view")); // null too when the link was cut or mistyped
+  let view = $state<string | null>(startView && formatView(startView));
   // open from the start where it leaves the map room beside it (not on phones or portrait tablets)
   let panelOpen = $state(innerWidth >= 1000 || params.has("state") || params.has("place"));
   let tab = $state<"states" | "events">("states");
@@ -51,7 +54,7 @@
   let dockH = $state(130);
   // Until the reader moves the map, it keeps the subcontinent centred in the space the panels leave,
   // whatever the window's size; a shared view counts as moved.
-  let userMoved = !!params.get("view");
+  let userMoved = $state(!!startView);
 
   const data = $derived(atlas?.data);
   const eventTicks = $derived(data ? ticks(data.events, data.first, data.last) : []);
@@ -98,21 +101,28 @@
     atlas?.cover(boxes.map((r) => [r.left - m.left, r.top - m.top, r.right - m.left, r.bottom - m.top]));
   }
 
-  const fail = (e: unknown) => (error = e instanceof Error ? e.message : String(e));
+  const fail = (e: unknown) => {
+    const text = e instanceof Error ? e.message : String(e);
+    error = /webgl/i.test(text) ? "This browser cannot draw the map, because it has no WebGL 2. Please try another browser, or a newer one." : `The map could not load: ${text}`;
+  };
+  function readNotes() {
+    notesFailed = false;
+    atlas?.readNotes().then((n) => (notes = n)).catch(() => (notesFailed = true));
+  }
 
   onMount(() => {
     // The poster (a picture of this page's map, PLAN 3.7) shows while the code and the map load. It
     // moves into the map's box, under the title and panels, and fades once the map has drawn.
     const poster = document.querySelector<HTMLElement>(".poster");
     if (poster) container.append(poster);
-    createAtlas(container, dataUrl, year, parseView(params.get("view")) ?? undefined, folder)
+    createAtlas(container, dataUrl, year, startView ?? undefined, folder)
       .then((a) => {
         atlas = a;
         year = Math.max(a.data.first, Math.min(a.data.last, year));
         selected = a.data.byId.get(params.get("state") ?? "") ?? null;
         place = a.data.regions.index.get(params.get("place") ?? "") ?? null;
         now = a.now();
-        a.notes.then((n) => (notes = n)).catch(fail);
+        a.notes.then((n) => (notes = n)).catch(() => (notesFailed = true));
         a.onHover((d) => (under = d));
         a.onPick((p) => {
           if (draft) {
@@ -148,7 +158,10 @@
             setTimeout(() => poster.remove(), 400);
           });
       })
-      .catch(fail);
+      .catch((e) => {
+        fail(e);
+        if (poster) container.append(poster); // the picture stays, so the page is not empty
+      });
   });
 
   // Every year change moves the map, then the panels read what it shows.
@@ -199,34 +212,99 @@
     playing = false;
     year = y;
   }
+  /** Something picked in the search: a state (in the nearest year it is on the map), or a place. */
+  async function goTo(f: Found) {
+    if (!atlas) return;
+    tab = "states";
+    if (f.kind === "place") {
+      place = f.id;
+      selected = atlas.now().holder[f.id]?.state ?? null;
+      userMoved = true;
+      const [w, s, e, n] = atlas.data.boxes[f.id]!;
+      await tick();
+      atlas.show({ lng: (w + e) / 2, lat: (s + n) / 2 }, freePadding());
+      return;
+    }
+    go(nearestYear(atlas.data, f.id, f.year ?? year));
+    await tick(); // the map shows that year
+    choose(f.id);
+  }
+  /** Leave the editor; ask first when something would be lost. */
+  function leaveEditor() {
+    const touched = steps.length || draft?.name.trim() || draft?.source.trim() || draft?.why.trim();
+    if (!touched || confirm("Leave the editor? Your change has not been sent, and will be lost.")) draft = null;
+  }
+  function wholeMap() {
+    userMoved = false;
+    view = null;
+    home(true);
+  }
 
-  // Keep ?year=&view=&state=&place= in the address so links share what is on screen, at most every
-  // 400 ms: Play changes the year 25 times a second, and browsers refuse too many address changes.
+  // The Back button first closes what lies over the map (the editor, About, a card), as on any phone
+  // app, and only then leaves the site: opening the first of them adds one step to the history.
+  const over = $derived(!!draft || aboutOpen || selected !== null || place !== null);
+  let step = false;
+  $effect(() => {
+    if (!drawn) return;
+    if (over && !step) {
+      history.pushState(null, "", location.href);
+      step = true;
+    } else if (!over && step) {
+      step = false;
+      history.back();
+    }
+  });
+  function onpopstate() {
+    if (step) {
+      step = false;
+      if (draft) leaveEditor();
+      else if (aboutOpen) aboutOpen = false;
+      else selected = place = null;
+      if (draft || aboutOpen || selected !== null || place !== null) {
+        history.pushState(null, "", location.href);
+        step = true;
+      }
+    }
+    history.replaceState(null, "", address()); // the step gone back to may hold an older year
+  }
+
+  /** The address of what is on screen: ?year=&view=&state=&place=, on the page of its decade. */
+  function address(): string {
+    const url = new URL(location.href);
+    const decade = Math.floor(year / 10) * 10;
+    if (sharePages) url.pathname = new URL(decade ? `${decade}/` : "./", siteRoot).pathname;
+    const s = selected !== null ? data?.states[selected]?.id : null,
+      p = place !== null ? data?.regions.districts[place]?.id : null;
+    for (const [k, v] of [["year", String(year)], ["view", view], ["state", s], ["place", p]] as const) {
+      if (v) url.searchParams.set(k, v);
+      else url.searchParams.delete(k);
+    }
+    url.search = url.search.replaceAll("%2C", ","); // view=72.10,8.00,… reads better than %2C
+    return url.href;
+  }
+  // The address bar follows, so that a copied link shows the same, at most every 400 ms: Play changes
+  // the year 25 times a second, and browsers refuse too many address changes.
   let urlTimer: ReturnType<typeof setTimeout> | undefined;
   $effect(() => {
-    const y = year,
-      v = view,
-      s = selected !== null ? data?.states[selected]?.id : null,
-      p = place !== null ? data?.regions.districts[place]?.id : null;
     if (!data) return; // the state and place in the address have not been read yet
+    const now = address(),
+      decade = Math.floor(year / 10) * 10;
     clearTimeout(urlTimer);
     urlTimer = setTimeout(() => {
-      const url = new URL(location.href);
-      if (sharePages) {
-        const decade = Math.floor(y / 10) * 10;
-        url.pathname = new URL(decade ? `${decade}/` : "./", siteRoot).pathname;
-        // the same title the decade's page has (scripts/share.mjs), so tabs and bookmarks match
-        document.title = decade ? `South Asia in ${Math.max(decade, data?.first ?? 1)}–${decade + 9} CE · Mapping India` : "Mapping India";
-      }
-      url.searchParams.set("year", String(y));
-      if (v) url.searchParams.set("view", v);
-      for (const [k, id] of [["state", s], ["place", p]] as const) {
-        if (id) url.searchParams.set(k, id);
-        else url.searchParams.delete(k);
-      }
-      url.search = url.search.replaceAll("%2C", ","); // view=72.10,8.00,… reads better than %2C
-      history.replaceState(null, "", url);
+      // the same title the decade's page has (scripts/share.mjs), so tabs and bookmarks match
+      if (sharePages) document.title = decade ? `South Asia in ${Math.max(decade, data?.first ?? 1)}–${decade + 9} CE · Mapping India` : "Mapping India";
+      history.replaceState(null, "", now);
     }, 400);
+  });
+
+  // What a screen reader hears when the year has come to rest (the tape itself says its year only
+  // while it has the focus).
+  let said = $state("");
+  $effect(() => {
+    const text = now ? `${now.year} CE, ${now.borders.length} states on the map.` : "";
+    if (playing || !text) return;
+    const timer = setTimeout(() => (said = text), 900);
+    return () => clearTimeout(timer);
   });
 
   // Keys: ← → a year (Shift: ten), Home / End, Space to play or pause, Escape to close a state's
@@ -235,9 +313,9 @@
   // it keeps + and − for zoom.
   function onkeydown(e: KeyboardEvent) {
     if (!data || aboutOpen || e.altKey || e.ctrlKey || e.metaKey) return;
-    if (e.key === "Escape" && draft) return void (draft = null);
     const t = e.target as HTMLElement;
-    if (t.closest("input, textarea, select, [contenteditable]")) return; // typing a year in the year box
+    if (t.closest("input:not([type=checkbox]), textarea, select, [contenteditable]")) return; // typing
+    if (e.key === "Escape" && draft) return leaveEditor();
     if (e.key === "Escape" && (selected !== null || place !== null)) {
       selected = place = null;
       return;
@@ -258,16 +336,21 @@
   }
 </script>
 
-<svelte:window onkeydowncapture={onkeydown} />
+<svelte:window onkeydowncapture={onkeydown} {onpopstate} />
 
 <div class="map" bind:this={container} aria-label="Map of South Asia"></div>
 <div class="grain" aria-hidden="true"></div>
 
 {#if error}
-  <p class="note" role="alert">The map could not load: {error}</p>
+  <p class="note" role="alert">{error}</p>
 {:else if !atlas || !data || !now}
   <p class="note">Loading the map…</p>
 {:else}
+  <p class="heard" role="status">{said}</p>
+  <!-- before the panel, so that the Tab key reaches the years before the long list -->
+  <div class="dockwrap" bind:clientHeight={dockH}>
+    <Tape bind:year bind:playing min={data.first} max={data.last} ticks={eventTicks} />
+  </div>
   <div class="chrome" class:panel-open={panelOpen} style:--dock="{dockH}px">
     <header class="card title">
       <div class="row">
@@ -292,7 +375,7 @@
             if (draft && last) draft = { ...draft, set: last };
             steps = steps.slice(0, -1);
           }}
-          onclose={() => (draft = null)}
+          onclose={leaveEditor}
         />
       </aside>
     {:else}
@@ -300,6 +383,10 @@
       {data}
       {now}
       {notes}
+      {notesFailed}
+      onretry={readNotes}
+      {address}
+      onfind={goTo}
       {selected}
       {place}
       bind:open={panelOpen}
@@ -320,14 +407,20 @@
       {data.regions.groups.get(d.group)!.name}
     </p>
   {:else if caption && !draft}
-    <p class="caption" aria-live="polite" style:bottom="{dockH + 12}px">
+    <p class="caption" aria-live={playing ? "off" : "polite"} style:bottom="{dockH + 12}px">
       <b>{caption.year}</b>
       {caption.text}
     </p>
   {/if}
 
-  <div class="dockwrap" bind:clientHeight={dockH}>
-    <Tape bind:year bind:playing min={data.first} max={data.last} ticks={eventTicks} />
+  <div class="zoom" style:bottom="{dockH + 12}px">
+    <button class="card step" onclick={() => atlas?.zoom(1)} aria-label="Closer in" title="Closer in">+</button>
+    <button class="card step" onclick={() => atlas?.zoom(-1)} aria-label="Further out" title="Further out">−</button>
+    {#if userMoved}
+      <button class="card" onclick={wholeMap} aria-label="Show the whole map" title="Show the whole map">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.8" /></svg>
+      </button>
+    {/if}
   </div>
   <About bind:open={aboutOpen} />
 {/if}
@@ -425,7 +518,7 @@
   }
   .disclaimer {
     margin: 6px 0 0;
-    font: 11.5px/1.35 var(--sans);
+    font: 12px/1.35 var(--sans);
     color: var(--muted);
   }
   .editor {
@@ -454,6 +547,39 @@
   }
   .caption b {
     margin-right: 4px;
+    font-family: var(--sans); /* its digits are easier to tell apart when small */
+  }
+  /* read out, not shown */
+  .heard {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .zoom {
+    position: absolute;
+    left: calc(16px + env(safe-area-inset-left));
+    z-index: 1;
+    display: grid;
+    gap: 6px;
+  }
+  .zoom button {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    color: var(--ink);
+    font: 500 19px/1 var(--sans);
+    cursor: pointer;
+  }
+  .zoom button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
   }
   /* phones: less air, and the event gives way to an open panel */
   @media (max-width: 559px), (max-width: 719px) and (orientation: portrait), (max-height: 430px) {
@@ -466,6 +592,17 @@
     }
     .chrome.panel-open ~ .caption:not(.hint) {
       display: none;
+    }
+    /* fingers pinch: only the way back to the whole map stays, above the event */
+    .zoom .step {
+      display: none;
+    }
+    .zoom {
+      left: 10px;
+      margin-bottom: 44px;
+    }
+    .chrome.panel-open ~ .zoom {
+      margin-bottom: 0;
     }
     .title {
       max-width: 240px;

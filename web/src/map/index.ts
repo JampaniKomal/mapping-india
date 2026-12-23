@@ -55,6 +55,8 @@ export interface Atlas {
   data: Data;
   /** the text about borders and their sources; it loads after the map has drawn */
   notes: Promise<Notes>;
+  /** read them (again) */
+  readNotes(): Promise<Notes>;
   setYear(year: number, animate?: boolean): void;
   now(): Now;
   /** Outline a state (the selected one) and a district (the place clicked), or none. */
@@ -72,6 +74,8 @@ export interface Atlas {
   /** The start view: the subcontinent fitted into the map's box less this padding (the panels). */
   home(padding: Padding, animate?: boolean): void;
   view(): View;
+  /** Closer in (1) or further out (-1). */
+  zoom(by: number): void;
   /** The panels over the map, in px from its corner: big states' names keep out from under them. */
   cover(panels: ScreenBox[]): void;
   onPick(fn: (pick: Pick) => void): void;
@@ -81,8 +85,8 @@ export interface Atlas {
 
 const HOVER = 0.55;
 
-async function getJson<T>(url: URL): Promise<T> {
-  const r = await fetch(url);
+async function getJson<T>(url: URL, cache: RequestCache = "default"): Promise<T> {
+  const r = await fetch(url, { cache });
   if (!r.ok) throw new Error(`${url.pathname}: ${r.status} ${r.statusText}`);
   return (await r.json()) as T;
 }
@@ -101,11 +105,13 @@ export function startBounds(width: number, height: number): [[number, number], [
  * author built with `--out` and opens with `?data=`. */
 export async function createAtlas(container: HTMLElement, dataUrl: URL, year: number, view?: View, folder = "atlas"): Promise<Atlas> {
   const from = new URL(`${folder}/`, dataUrl);
-  const [topo, file, landTopo] = await Promise.all([
-    getJson<RegionsTopology>(new URL("regions.topo.json", from)),
-    getJson<AtlasFile>(new URL("borders.json", from)),
-    getJson<{ objects: { land: object } }>(new URL("land.topo.json", from)),
-  ]);
+  const both = (cache?: RequestCache) =>
+    Promise.all([getJson<RegionsTopology & { fit?: string }>(new URL("regions.topo.json", from), cache), getJson<AtlasFile>(new URL("borders.json", from), cache)]);
+  let [[topo, file], landTopo] = await Promise.all([both(), getJson<{ objects: { land: object } }>(new URL("land.topo.json", from))]);
+  // The borders name the pieces of land by number, so the two files must come from one build: just after
+  // the site changed, a browser may still hold an older copy of one of them.
+  if (topo.fit !== file.fit) [topo, file] = await both("reload");
+  if (topo.fit !== file.fit) throw new Error("the site is being updated right now. Please reload the page in a minute.");
   if (!file.borders.length) throw new Error("No borders yet: run `npm run build`.");
   const data = decode(topo, file);
   const land = feature(landTopo, landTopo.objects.land) as GeoJSON.FeatureCollection;
@@ -210,6 +216,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     const look = lookAt(data, frame, y);
     fader.to(look, animate);
     labels.update(frame.borders, data.dots.filter((_, i) => look[(data.rows.capital + i) * 4 + 3]));
+    if (hoveredDistrict !== null) hovered = stateIn(hoveredDistrict); // another state may hold the land under the pointer now
     if (selected !== null || hovered !== null) paintMarks();
   }
 
@@ -253,12 +260,21 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
     if (away > 0.5 || Math.abs(zoom - map.getZoom()) > 0.001) map.easeTo({ center, zoom, duration });
   }
 
+  // the notes go by the borders' numbers: an older copy is fetched again
+  const readNotes = async () => {
+    const url = new URL("notes.json", from),
+      n = await getJson<Notes>(url);
+    return n.generated === file.generated ? n : getJson<Notes>(url, "reload");
+  };
+  const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
   setYear(year, false);
   return {
     map,
     data,
     // after the first picture, so the text does not hold the map up
-    notes: new Promise((resolve) => map.once("idle", resolve)).then(() => getJson<Notes>(new URL("notes.json", from))),
+    notes: new Promise((resolve) => map.once("idle", resolve)).then(() => readNotes().catch(() => wait(3000).then(readNotes))),
+    readNotes,
     setYear,
     now: () => ({ year: shownYear, borders: frame.borders, holder: frame.holder }),
     select(state, district = null) {
@@ -312,6 +328,7 @@ export async function createAtlas(container: HTMLElement, dataUrl: URL, year: nu
       const b = map.getBounds();
       return [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
     },
+    zoom: (by) => void map.easeTo({ zoom: map.getZoom() + by, duration: 250 }),
     cover: (panels) => labels.cover(panels),
     onPick: (fn) => void pickers.push(fn),
     debug: () => ({ stage: shownStage, labels: labels.count(), states: frame.borders.length }),

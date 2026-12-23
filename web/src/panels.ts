@@ -9,7 +9,7 @@ const BRANCH = "main";
 export const fmtYear = (y: number): string => (y < 0 ? `${-y} BCE` : `${y} CE`);
 
 export function fmtArea(km2: number): string {
-  if (km2 >= 1e6) return `${(km2 / 1e6).toFixed(1)} million km²`;
+  if (km2 >= 999_500) return `${(km2 / 1e6).toFixed(1)} million km²`;
   if (km2 >= 9950) return `${Math.round(km2 / 1000)},000 km²`;
   return `${Math.max(1, Math.round(km2 / 100)) * 100} km²`;
 }
@@ -72,6 +72,12 @@ export function recentEvent(events: HistEvent[], year: number, within = 20): His
   let best: HistEvent | null = null;
   for (const e of events) if (e.year <= year && year - e.year < within && (!best || e.year >= best.year)) best = e;
   return best;
+}
+
+/** `?year=`, as a whole year, or null when it is missing or no number. */
+export function parseYear(s: string | null): number | null {
+  const y = Math.round(Number(s));
+  return s && Number.isFinite(y) && y ? y : null;
 }
 
 /** `?view=w,s,e,n`, or null when it is missing or not a sane box. */

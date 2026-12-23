@@ -30,7 +30,7 @@
 
 <section class="edit" aria-labelledby="edit-title">
   <button class="close" onclick={onclose} aria-label="Leave the editor">×</button>
-  <h2 id="edit-title">{s ? `Change ${s.name}` : "Add a state"}</h2>
+  <h2 id="edit-title" tabindex="-1" {@attach (e: HTMLElement) => e.focus({ preventScroll: true })}>{s ? `Change ${s.name}` : "Add a state"}</h2>
   <p class="how">
     Click a piece of land on the map to add it or take it away.
     <label><input type="checkbox" bind:checked={whole} /> Whole regions at once</label>
@@ -54,10 +54,13 @@
         {data.states[t.state]!.name} holds {names(t.districts)} in {t.from === t.to ? t.from : `${t.from}–${t.to}`}. It would lose this land.
       </p>
     {/each}
+    {#each c.own as o (o.from)}
+      <p class="warn">In {o.from === o.to ? o.from : `${o.from}–${o.to}`} the map has another border for this state{o.lost.length ? `; it would lose ${names(o.lost)}` : ""}. Yours would take its place.</p>
+    {/each}
   </div>
 
-  <label class="field">Source, with the page<textarea rows="2" bind:value={draft.source} placeholder="Author, title, year, page"></textarea></label>
-  <label class="field">What it says (optional)<textarea rows="2" bind:value={draft.why}></textarea></label>
+  <label class="field">Source, with the page<textarea rows="2" maxlength="300" bind:value={draft.source} placeholder="Author, title, year, page"></textarea></label>
+  <label class="field">What it says (optional)<textarea rows="2" maxlength="1200" bind:value={draft.why}></textarea></label>
 
   {#if todo}
     <p class="todo">{todo}</p>
@@ -71,6 +74,9 @@
   .edit {
     padding: 12px 16px 14px;
     overflow-y: auto;
+  }
+  h2:focus {
+    outline: none;
   }
   h2 {
     margin: 0 28px 4px 0;
@@ -168,5 +174,12 @@
   .field textarea:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 1px;
+  }
+  /* smaller, and an iPhone zooms the page in when a field is tapped */
+  @media (pointer: coarse) {
+    .field input,
+    .field textarea {
+      font-size: 16px;
+    }
   }
 </style>

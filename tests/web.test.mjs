@@ -11,7 +11,9 @@ import { buildAtlas } from "../scripts/build.mjs";
 import { ALPHA, boxOf, boxOfBorder, decode, districtUnder, edgesOf, frameAt, historyOf, lookAt, overlordAt, stage } from "../web/src/map/atlas.ts";
 import { Fader } from "../web/src/map/fade.ts";
 import { dotMesh, edgeMesh, flat, landMesh } from "../web/src/map/mesh.ts";
-import { REPO, changeText, editUrl, fmtArea, fmtSpan, formatView, issueUrl, parseView, recentEvent } from "../web/src/panels.ts";
+import { REPO, changeText, editUrl, fmtArea, fmtSpan, formatView, issueUrl, parseView, parseYear, recentEvent } from "../web/src/panels.ts";
+import { find, nearestYear } from "../web/src/find.ts";
+import { changes, draftFrom, missing, paint } from "../web/src/edit.ts";
 import { place } from "../web/src/map/collide.ts";
 import { ticks, keyYear, advance } from "../web/src/timeline.ts";
 import { miniRegions, miniTopology, polity } from "./helpers.mjs";
@@ -321,6 +323,38 @@ test("web: panels format dates, changes, areas and the caption's event", () => {
   assert.equal(recentEvent(events, 30).text, "c", "the later of two in one year");
   assert.equal(recentEvent(events, 49).text, "c");
   assert.equal(recentEvent(events, 50), null, "20 years on, the caption goes");
+});
+
+test("web: a year or a view that was cut or mistyped in the address is left out", () => {
+  assert.deepEqual(["1526", "1526.4", "", "0", "abc", "1e999", null].map((s) => parseYear(s)), [1526, 1526, null, null, null, null, null]);
+  assert.deepEqual(["72.1,8", "72.1,8,x,20", "", null].map((s) => parseView(s)), [null, null, null, null]);
+});
+
+test("web: an area just under a million is written as a million, never as 1000,000", () => {
+  assert.match(fmtArea(999_700), /million/);
+  assert.match(fmtArea(999_400), /^999,000/);
+});
+
+test("web: the search finds states, places and old capitals, and goes to a year they are on the map", () => {
+  const A = atlas(), a = A.byId.get("a"), b = A.byId.get("b");
+  assert.deepEqual(find(A, "k"), []); // one letter is too few
+  assert.deepEqual(find(A, "kingD").map((f) => [f.kind, f.id]), [["state", b]]); // any word of the name, in any case
+  assert.deepEqual(find(A, "m1").map((f) => [f.kind, f.id]), [["place", id(A, "m1")]]);
+  const [old] = find(A, "Old");
+  assert.deepEqual([old.kind, old.id, old.year], ["state", a, 0]); // a capital leads to its state, in its own time
+  assert.deepEqual([3, 12, 99].map((y) => nearestYear(A, b, y)), [10, 12, 29]);
+});
+
+test("web: the editor names the state's own other borders a draft would replace, and refuses a link GitHub would lose", () => {
+  const A = atlas(), before = frameAt(A, 5).borders.find((b) => b.state === A.byId.get("a"));
+  const draft = { ...draftFrom(A, before, 5), from: 1, last: 24 }; // a's next border begins in 20
+  assert.deepEqual(changes(A, draft, before).own, [{ from: 20, to: 24, lost: [] }]);
+  draft.set = paint(draft.set, id(A, "n1"), A.regions, false);
+  assert.deepEqual(changes(A, draft, before).own, [{ from: 20, to: 24, lost: [id(A, "n1")] }]);
+  draft.source = "Smith, A History (1914), p. 12";
+  assert.equal(missing(draft, changes(A, draft, before), A), null);
+  draft.why = "x".repeat(6000);
+  assert.match(missing(draft, changes(A, draft, before), A), /too long/);
 });
 
 test("web: ?view= round-trips and refuses nonsense", () => {

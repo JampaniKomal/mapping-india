@@ -11,6 +11,7 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
+import { createHash } from "node:crypto";
 import { gzipSync } from "node:zlib";
 import { quantize } from "topojson-client";
 import { topology } from "topojson-server";
@@ -80,11 +81,15 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   }
   const { atlas, notes } = buildAtlas(data);
   const land = JSON.parse(readFileSync(join(root, "data", "basemap", "land.geojson"), "utf8"));
+  // Borders name pieces of land by number, and notes go by the borders' order: these two marks let the
+  // site notice files that come from two different builds.
+  const generated = new Date().toISOString();
+  const fit = createHash("sha256").update(data.regions.districts.map((d) => d.id).join()).digest("hex").slice(0, 8);
   const files = {
-    "regions.topo.json": { ...quantize(data.regions.topo, 5e4), groups: data.regions.topo.groups },
+    "regions.topo.json": { ...quantize(data.regions.topo, 5e4), groups: data.regions.topo.groups, fit },
     "land.topo.json": topology({ land }, 1e5),
-    "borders.json": { generated: new Date().toISOString(), ...atlas },
-    "notes.json": notes,
+    "borders.json": { generated, fit, ...atlas },
+    "notes.json": { generated, ...notes },
   };
   const dir = join(root, "site", "data", out);
   rmSync(dir, { recursive: true, force: true }); // no stale files left behind

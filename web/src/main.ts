@@ -10,8 +10,18 @@ export default mount(App, { target });
 // every edit. It sits beside index.html, also for the share pages (whose <base> points there).
 if (import.meta.env.PROD && "serviceWorker" in navigator) {
   addEventListener("load", () => {
-    navigator.serviceWorker.register(new URL("sw.js", document.baseURI)).catch(() => {
-      // no service worker (a private window, an old browser): the site works the same, just not offline
-    });
+    navigator.serviceWorker
+      .register(new URL("sw.js", document.baseURI))
+      .then(() => navigator.serviceWorker.ready)
+      .then((sw) => {
+        // The first visit fetched its files before the worker was there to keep them. Tell it which: now,
+        // and once more when the notes and the last tiles have come. Then the map opens offline too.
+        const tell = () => sw.active?.postMessage({ keep: performance.getEntriesByType("resource").map((r) => r.name) });
+        tell();
+        setTimeout(tell, 8000);
+      })
+      .catch(() => {
+        // no service worker (a private window, an old browser): the site works the same, just not offline
+      });
   });
 }

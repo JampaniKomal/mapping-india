@@ -6,6 +6,48 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 23 Dec 2026, tenth part: the check before going public, first half (Claude's calls, delegated)
+
+Komal asked for a thorough check of everything in several rounds before the map goes public: score the repo, repair it, and score it again. This is the first half. It is not finished.
+
+### What was checked
+
+Four fresh copies of Claude, which had not worked on the map, read and tried out one part each. They are not outside reviewers; the scores only show where the work is.
+
+| Part | First score out of 10 |
+| --- | --- |
+| The site | 7 |
+| The code | 7 |
+| Tests and checks | 6.5 |
+| How a suggestion becomes a change | 6 |
+| README and first impression | 7 |
+| Guides and records | 5 |
+| Security and privacy | 7 |
+
+The data, the history, and the licences and wording have **no score yet**: that round was stopped after a few minutes and has to be run again.
+
+### Repaired on the site
+
+- A link that was cut short or mistyped no longer gives an empty page. If only the notes fail to load, the map stays and offers "Try again".
+- "Report a mistake" now always carries the year and state on screen.
+- The map works offline after **one** visit; before, it needed two. A decade never opened before works offline too.
+- New: a **search** for states, places and old capitals; a **key** to the signs on the map; the capital in a state's card; buttons to go closer in, further out and back to the whole map.
+- The Back button closes a card first, and only then leaves the site.
+- The border editor asks before it throws a draft away, says when a draft would replace the state's own other borders, and warns when a text is too long for GitHub's form.
+- For the keyboard and for screen readers: the years come before the long list, the focus follows the card that opens and closes, and the year is read out when it comes to rest.
+- A short text for browsers without JavaScript or WebGL 2.
+
+### Calls made on the way
+
+- **How the site keeps files for offline use.** The page tells the service worker what it has just loaded, instead of a fixed list. So a phone never downloads anything twice.
+- **Files that belong together carry the same mark.** Borders name pieces of land by number, so an old copy of one file beside a new copy of the other would colour the wrong land. The site now notices this and loads them again.
+- **5,800 characters** is the longest link the editor sends. GitHub lost the filled-in form somewhere between 6,100 and 6,500 characters when tried signed out.
+- **On a phone the search moves out of sight** when a card opens, because the card needs the room.
+
+### Still to do before going public
+
+How a suggestion becomes a change, the data check, the guides and records, then the second round (data, history, licences), its repairs, and the second score.
+
 ## 23 Dec 2026, ninth part: the Ganga plain after 1019, Kutch and Assam (Claude's calls, delegated)
 
 Komal: no phone test before the map is public, "I will do it once it goes public"; and "what all left, and continue". So these are the three thinnest spots from the list of weak spots. Now **595 states, 2,160 borders and 210 events on 951 pieces of land.** One new source: the *Bombay Gazetteer*, vol. 5 (1880), read online.

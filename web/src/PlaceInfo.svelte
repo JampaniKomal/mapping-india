@@ -21,7 +21,7 @@
 
 <section class="place" aria-labelledby="place-{d.id}">
   <button class="close" onclick={onclose} aria-label="Close this place">×</button>
-  <h3 id="place-{d.id}">{d.name} through time <span class="muted">{region === d.name ? "" : region}</span></h3>
+  <h3 id="place-{d.id}" tabindex="-1">{d.name} through time <span class="muted">{region === d.name ? "" : region}</span></h3>
   {#if !holder}<p class="muted">No state is mapped here in {fmtYear(now.year)}.</p>{/if}
   {#if spans.length}
     <ol>
@@ -46,6 +46,9 @@
   .place {
     padding: 10px 0 8px;
     border-bottom: 1px solid var(--line);
+  }
+  h3:focus {
+    outline: none;
   }
   h3 {
     margin: 0 34px 4px 16px;

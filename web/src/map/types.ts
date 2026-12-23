@@ -60,6 +60,8 @@ export interface Border {
 /** borders.json */
 export interface AtlasFile {
   generated: string;
+  /** the same mark as in regions.topo.json: the two belong together */
+  fit?: string;
   states: State[];
   borders: Border[];
   events: HistEvent[];
@@ -87,6 +89,8 @@ export interface BorderNotes {
 }
 /** notes.json: `states` and `borders` are in the same order as in borders.json */
 export interface Notes {
+  /** when the build ran: the same as in borders.json */
+  generated?: string;
   states: StateNotes[];
   borders: BorderNotes[];
   sources: Record<string, Source>;

@@ -1,6 +1,7 @@
 <script lang="ts">
   // The About dialog. The wording is docs/research/POLICY.md part C.2; change it there first.
   import { REPO } from "./panels.ts";
+  import Key from "./Key.svelte";
 
   let { open = $bindable() }: { open: boolean } = $props();
   let dialog = $state<HTMLDialogElement>();
@@ -27,6 +28,8 @@
     the lands that are today India, Pakistan, Bangladesh, Nepal, Bhutan and Sri Lanka, and parts of Afghanistan, the
     Tibetan plateau and Myanmar where their histories meet.
   </p>
+  <h3>How to read the map</h3>
+  <Key />
   <h3>Borders are approximate</h3>
   <p>
     Before modern surveys, most frontiers were zones, not lines, and much of what we know comes from inscriptions, coins

@@ -12,6 +12,11 @@
     data: Atlas;
     now: Now;
     notes: Notes | null;
+    /** the notes could not be read; this tries again */
+    notesFailed: boolean;
+    onretry: () => void;
+    /** the address of what is on screen, for a report */
+    address: () => string;
     onclose: () => void;
     /** jump to a state (overlord or vassal/tributary) */
     onselect: (state: number) => void;
@@ -20,7 +25,7 @@
     /** jump to a year the state is on the map */
     ongo: (year: number) => void;
   }
-  let { state, data, now, notes, onclose, onselect, onedit, ongo }: Props = $props();
+  let { state, data, now, notes, notesFailed, onretry, address, onclose, onselect, onedit, ongo }: Props = $props();
 
   const s = $derived(data.states[state]!);
   const about = $derived(notes?.states[state]);
@@ -37,18 +42,21 @@
   );
   const sources = $derived([...new Set([...(text?.sources ?? []), ...(ovText?.sources ?? [])])].map((key) => ({ key, ...notes?.sources[key] })));
   const change = $derived(text ? changeText(text) : null);
+  const capital = $derived(s.capitals.filter((c) => c.from <= now.year && now.year < c.to).map((c) => c.name).join(", "));
 </script>
 
 <section class="info" aria-labelledby="info-{s.id}">
   <button class="close" onclick={onclose} aria-label="Close details">×</button>
-  <h2 id="info-{s.id}"><span class="swatch" style:background={s.color}></span>{s.name}</h2>
+  <h2 id="info-{s.id}" tabindex="-1"><span class="swatch" style:background={s.color}></span>{s.name}</h2>
   <p class="span">On this map {fmtSpan(s)}</p>
   {#if about?.summary}<p>{about.summary}</p>{/if}
 
   {#if border}
     <div class="snapshot">
       <p class="when"><b>{border.name ? `${border.name} · ` : ""}{fmtSpan(border, text?.date_precision)}</b></p>
+      {#if capital}<p>Capital: {capital}</p>{/if}
       {#if text?.note}<p>{text.note}</p>{/if}
+      {#if notesFailed}<p>The notes and sources could not load. <button class="link" onclick={onretry}>Try again</button></p>{/if}
       {#if ov}
         <p class="rel">
           <span class="swatch rel-sw" style:background={lord !== undefined ? data.states[lord]!.color : "#888"}></span>
@@ -96,7 +104,7 @@
 
   <p class="actions">
     {#if about?.wikipedia}<a href={about.wikipedia} target="_blank" rel="noopener">Wikipedia</a>{/if}
-    <a href={issueUrl(s, border, now.year, location.href)} target="_blank" rel="noopener">Report a mistake</a>
+    <a href={issueUrl(s, border, now.year, address())} target="_blank" rel="noopener">Report a mistake</a>
     {#if border}<button onclick={() => onedit(state)}>Suggest a border change</button>{/if}
     {#if about}<a href={editUrl(about.file)} target="_blank" rel="noopener">Data file</a>{/if}
   </p>
@@ -107,6 +115,12 @@
     padding: 12px 16px 14px;
     border-bottom: 1px solid var(--line);
     background: color-mix(in srgb, var(--paper-2) 40%, var(--paper));
+  }
+  h2:focus {
+    outline: none;
+  }
+  .when b {
+    font: 600 13.5px var(--sans);
   }
   h2 {
     margin: 0 28px 2px 0;

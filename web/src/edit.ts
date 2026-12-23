@@ -48,6 +48,8 @@ export interface Changes {
   removed: number[];
   /** other states that hold some of the added land in these years: they would lose it */
   taken: { state: number; districts: number[]; from: number; to: number }[];
+  /** the state's own other borders in these years, which this one would replace */
+  own: { from: number; to: number; lost: number[] }[];
   km2: number;
 }
 
@@ -67,7 +69,10 @@ export function changes(atlas: Atlas, draft: Draft, before: Border | null): Chan
     if (last && last.to === from - 1 && last.districts.join() === lost.join()) last.to = to;
     else taken.push({ state: b.state, districts: lost, from, to });
   }
-  return { added, removed, taken, km2: km2Of([...draft.set], atlas.regions) };
+  const own = atlas.borders
+    .filter((b) => b.state === draft.state && b !== before && b.from <= draft.last && b.to > draft.from)
+    .map((b) => ({ from: Math.max(b.from, draft.from), to: Math.min(b.to - 1, draft.last), lost: b.districts.filter((i) => !draft.set.has(i)) }));
+  return { added, removed, taken, own, km2: km2Of([...draft.set], atlas.regions) };
 }
 
 /** Return a reason if the draft breaks the Himalayan frontier rule (POLICY.md B.1), or null. */
@@ -104,14 +109,18 @@ export function missing(draft: Draft, c: Changes, atlas?: Atlas): string | null 
   const rule = atlas ? frontierProblem(atlas, draft) : null;
   if (rule) return rule;
   if (draft.source.trim().length < 8) return "Name a published source, with the page.";
+  if (atlas && draftIssue(atlas, draft, c).length > MAX_LINK) return "This is too long for GitHub's form. Please shorten what the source says; you can add more on GitHub.";
   return null;
 }
 
 const list = (ids: number[], R: Regions, max = 40) =>
   ids.slice(0, max).map((i) => R.districts[i]!.name).join(", ") + (ids.length > max ? ` and ${ids.length - max} more` : "");
 
-/** The GitHub issue for a draft: the form, filled in. A long list of districts still fits: GitHub
- * takes addresses up to about 8,000 characters, and the longest border needs under 2,000. */
+/** GitHub keeps a filled-in form through its sign-in page up to an address of about 6,100 characters
+ * (tried on 23 Dec 2026); a longer one arrives empty. The longest border of today needs 1,750. */
+const MAX_LINK = 5800;
+
+/** The GitHub issue for a draft: the form, filled in. */
 export function draftIssue(atlas: Atlas, draft: Draft, c: Changes): string {
   const R = atlas.regions;
   const words = compress(draft.set, R);

@@ -4,7 +4,7 @@
   --paper: #f8f3e8;
   --paper-2: #efe6d3;
   --ink: #2b2118;
-  --muted: #6f6150;
+  --muted: #64564a;
   --line: #d9cbb0;
   --accent: #9c3d1c;
   --shadow: 0 6px 24px rgba(42, 32, 23, 0.16), 0 1px 3px rgba(42, 32, 23, 0.12);
@@ -27,6 +27,7 @@ body {
 /* the floating panels */
 .card,
 .paper {
+  background: var(--paper); /* for browsers without color-mix */
   background: var(--grain), color-mix(in srgb, var(--paper) 95%, transparent);
   backdrop-filter: blur(6px);
   border: 1px solid var(--line);
@@ -41,6 +42,13 @@ body {
   border-radius: 4px;
   border: 1px solid rgba(0, 0, 0, 0.25);
   box-sizing: border-box;
+}
+/* Windows high contrast takes colours away; here the colours are the information */
+@media (forced-colors: active) {
+  .swatch,
+  .tape {
+    forced-color-adjust: none;
+  }
 }
 /* the × that closes a card: small to see, with room for a finger */
 .close {
