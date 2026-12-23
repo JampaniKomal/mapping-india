@@ -1,29 +1,30 @@
 {
   "id": "orissa-garhjats",
-  "name": "Hill states of Orissa (Garhjats)",
+  "name": "Small hill states of Orissa (Garhjats)",
   "short_name": "Orissa Hill States",
   "color": "#c97b63",
   "wikipedia": "https://en.wikipedia.org/wiki/Orissa_Tributary_States",
   "wikidata": "Q15630982",
-  "summary": "Many small forest kingdoms of inland Orissa, drawn as one.",
+  "summary": "The smallest forest states of inland Orissa, such as Talcher, Hindol, Khandpara and Ranpur, drawn as one.",
   "overlords": [
     {
       "overlord": "mughal",
       "relation": "tributary",
       "from": 1592,
-      "to": 1707,
+      "to": 1717,
       "note": "Paid tribute through the governor at Cuttack or the king of Khurda.",
       "sources": [
         "wikipedia"
       ]
     },
     {
-      "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1707,
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
       "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
       "sources": [
-        "wikipedia"
+        "igi1909"
       ]
     },
     {
@@ -70,22 +71,36 @@
   "territories": [
     {
       "from": 1568,
-      "to": 1753,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
+      "to": 1650,
+      "date_precision": "exact",
       "begin_change": "independence",
+      "end_change": "founding",
+      "confidence": "medium",
+      "note": "Talcher, Ranpur, Narsinghpur, Ghumsur, Ganjam and other small hill chiefs, each under its own raja, were left on their own when the Gajapati kingdom fell in 1568. Khandpara was split from Nayagarh in 1599. (Cobden-Ramsay 1910 p.22-23, 232)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ganjam dhenkanal talcher khandpara ghumsur"
+    },
+    {
+      "from": 1650,
+      "to": 1753,
+      "date_precision": "circa",
+      "begin_change": "founding",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Mayurbhanj, Keonjhar, Dhenkanal, Ghumsur, Ganjam and other hill chiefs, each under its own raja, were left on their own when the Gajapati kingdom fell in 1568.",
+      "note": "A man of the Khurda royal family founds a state at Dhenkanal. (Imperial Gazetteer vol. 11 p.319)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "ganjam orissa-hills ghumsur"
+      "regions": "ganjam talcher khandpara ghumsur"
     },
     {
       "from": 1753,
@@ -101,70 +116,39 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "orissa-hills ghumsur"
+      "regions": "talcher khandpara ghumsur"
     },
     {
       "from": 1803,
-      "to": 1818,
-      "date_precision": "circa",
-      "begin_change": "treaty",
-      "end_change": "treaty",
-      "confidence": "high",
-      "note": "The larger states sign treaties with the Company and are drawn on their own from here. The others stay together. (Imperial Gazetteer vol. 19 on Orissa)",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
-        "igi1909"
-      ],
-      "status": "draft",
-      "regions": "orissa-hills -mayurbhanj -keonjhar -dhenkanal -baudh -khondmals -nayagarh ghumsur"
-    },
-    {
-      "from": 1818,
       "to": 1836,
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "medium",
-      "note": "Bamra, Bonai and Gangpur are separated from Sambalpur's old circle of chiefs.",
+      "confidence": "high",
+      "note": "The states make treaties with the Company in 1803 and 1804. (Cobden-Ramsay 1910 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "cobdenramsay1910",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "talcher angul rairakhol athmallik khandpara daspalla ghumsur"
+      "regions": "talcher khandpara ghumsur"
     },
     {
       "from": 1836,
-      "to": 1848,
+      "to": 1948,
       "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "annexation",
       "confidence": "high",
-      "note": "Ghumsur is annexed after a rising. The raja of Angul is deposed in 1848.",
+      "note": "Ghumsur is annexed after a rising. Left are Talcher, Pal Lahara, Hindol, Khandpara, Ranpur, Narsinghpur, Baramba and Tigiria, drawn as two pieces of land. (Cobden-Ramsay 1910 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "cobdenramsay1910",
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "talcher angul rairakhol athmallik khandpara daspalla"
-    },
-    {
-      "from": 1848,
-      "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
-      "begin_change": "treaty",
-      "confidence": "high",
-      "note": "Talcher, Rairakhol, Daspalla, Khandpara, Athmallik, Ranpur, Hindol and other small states, drawn as one. Angul itself becomes British. (Imperial Gazetteer vol. 21 p.61 and others)",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
-        "igi1909"
-      ],
-      "status": "draft",
-      "regions": "talcher rairakhol athmallik khandpara daspalla"
+      "regions": "talcher khandpara"
     }
   ]
 }

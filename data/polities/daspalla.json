@@ -1,0 +1,111 @@
+{
+  "id": "daspalla",
+  "name": "Daspalla State",
+  "short_name": "Daspalla",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daspalla_State",
+  "wikidata": "Q11916643",
+  "summary": "Small hill state on both banks of the Mahanadi, a branch of the Baudh family.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1717,
+      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
+      "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1858,
+      "note": "(Cobden-Ramsay 1910 p.24)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kunjaban",
+      "coordinates": [84.85, 20.35],
+      "from": 1803,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1803,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Said to have been founded about 1400 by a son of the raja of Baudh; it grew by taking in the Khond villages around. (Imperial Gazetteer vol. 11 p.193)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "daspalla"
+    },
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Its chief submits to the British after they storm the pass of Barmul in November 1803. Area in 1909: 568 square miles. (Cobden-Ramsay 1910 p.24, 157)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "daspalla"
+    }
+  ]
+}

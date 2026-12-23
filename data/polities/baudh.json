@@ -8,6 +8,46 @@
   "summary": "Hill state of Orissa on the middle Mahanadi.",
   "overlords": [
     {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1717,
+      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
+      "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1803,
@@ -37,31 +77,60 @@
   ],
   "territories": [
     {
+      "from": 1568,
+      "to": 1803,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "One of the oldest of these states: its list has forty-five rulers. Athmallik in the north and the Khond hills in the south belonged to it, at least in name. (Imperial Gazetteer vol. 7 p.134; Cobden-Ramsay 1910 p.135)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "baudh athmallik khondmals"
+    },
+    {
       "from": 1803,
       "to": 1855,
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "With the Khond hills to the south, whose people obeyed it only in part.",
+      "note": "British protection from 1804. With Athmallik in the north and the Khond hills to the south, whose people obeyed it only in part. (Cobden-Ramsay 1910 p.24)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baudh athmallik khondmals"
+    },
+    {
+      "from": 1855,
+      "to": 1874,
+      "date_precision": "circa",
+      "begin_change": "annexation",
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "The Khondmals, home of the Khond people, are placed under British officers; its chief had given up trying to control them in 1835. (Imperial Gazetteer vol. 7 p.134) One of the smaller states; its land is approximate.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "baudh khondmals"
+      "regions": "baudh athmallik"
     },
     {
-      "from": 1855,
+      "from": 1874,
       "to": 1948,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
-      "begin_change": "annexation",
+      "date_precision": "exact",
+      "begin_change": "conquest",
       "confidence": "medium",
-      "note": "The Khondmals, home of the Khond people, are placed under British officers; its chief had given up trying to control them in 1835. (Imperial Gazetteer vol. 7 p.134) One of the smaller states; its land is approximate.",
+      "note": "Athmallik becomes a state of its own. (Cobden-Ramsay 1910 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -8,6 +8,26 @@
   "summary": "Small forest state on the Brahmani.",
   "overlords": [
     {
+      "overlord": "sambalpur",
+      "relation": "tributary",
+      "from": 1568,
+      "to": 1797,
+      "note": "(Cobden-Ramsay 1910 p.285)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1797,
+      "to": 1818,
+      "note": "The Marathas of Nagpur take Sambalpur and its circle. (Cobden-Ramsay 1910 p.22)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1818,
@@ -36,6 +56,20 @@
     }
   ],
   "territories": [
+    {
+      "from": 1568,
+      "to": 1818,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The rajas hold power together with the Bhuiya clans, whose head may have been the first of them. Tributary to the Chauhans of Patna, then of Sambalpur. (Cobden-Ramsay 1910 p.144, 285)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "bonai"
+    },
     {
       "from": 1818,
       "to": 1948,

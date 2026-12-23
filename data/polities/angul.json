@@ -1,0 +1,97 @@
+{
+  "id": "angul",
+  "name": "Angul",
+  "short_name": "Angul",
+  "color": "#b8a12e",
+  "summary": "Hill state on the Brahmani, taken over by the British after its last raja took up arms.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1717,
+      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
+      "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1803,
+      "to": 1848,
+      "note": "(Imperial Gazetteer vol. 5 p.376)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Angul",
+      "coordinates": [85.1, 20.84],
+      "from": 1803,
+      "to": 1848
+    }
+  ],
+  "territories": [
+    {
+      "from": 1568,
+      "to": 1803,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Taken long ago by a Rajput family, like most of the hill states; no record of it is left. The chiefs acknowledged the raja of Puri. (Imperial Gazetteer vol. 5 p.375-376)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "angul"
+    },
+    {
+      "from": 1803,
+      "to": 1848,
+      "date_precision": "exact",
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Pays tribute to the Company. Raja Somnath Singh helped a Khond rising and raided Daspalla; Angul was annexed in December 1847. (Imperial Gazetteer vol. 5 p.376)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "angul"
+    }
+  ]
+}

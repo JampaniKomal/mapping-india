@@ -1,0 +1,46 @@
+{
+  "id": "athmallik",
+  "name": "Athmallik State",
+  "short_name": "Athmallik",
+  "color": "#d6a878",
+  "wikipedia": "https://en.wikipedia.org/wiki/Athmallik_State",
+  "wikidata": "Q17513838",
+  "summary": "Small hill state north of the Mahanadi, long a part of Baudh.",
+  "overlords": [
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1874,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Kaintiragarh",
+      "coordinates": [84.53, 20.72],
+      "from": 1874,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1874,
+      "to": 1948,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "high",
+      "note": "Long a part of Baudh, which never accepted its freedom; the British recognised it as a state of its own in 1874. Area in 1909: 730 square miles. (Cobden-Ramsay 1910 p.24, 135; Imperial Gazetteer vol. 6 p.121)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "athmallik"
+    }
+  ]
+}

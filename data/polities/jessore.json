@@ -1,0 +1,34 @@
+{
+  "id": "jessore",
+  "name": "Jessore (Pratapaditya)",
+  "short_name": "Jessore",
+  "color": "#b8a12e",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pratapaditya",
+  "wikidata": "Q7238612",
+  "summary": "Kingdom in the Sundarbans of Vikramaditya and his son Pratapaditya, who led the \"twelve chiefs\" of Bengal.",
+  "capitals": [
+    {
+      "name": "Iswaripur",
+      "coordinates": [89.11, 22.31],
+      "from": 1576,
+      "to": 1612
+    }
+  ],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1612,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "medium",
+      "note": "Vikramaditya, a minister of the last Karrani king, founded the city of Jessore at Iswaripur. His son Pratapaditya led the twelve chiefs for a time. The Gazetteer lets Man Singh take him prisoner before 1606; newer histories put his fall in 1611-12. (Imperial Gazetteer vol. 14 p.92; vol. 15 p.287)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jessore khulna"
+    }
+  ]
+}

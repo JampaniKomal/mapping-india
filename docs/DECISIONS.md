@@ -8,7 +8,7 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ## 23 Dec 2026, later: small ruling families get their own land (Claude's calls, delegated)
 
-The same run went on: the books fetched in the morning also describe many small families that the map had kept inside a larger state. Now **501 states, 1,954 borders and 208 events on 880 pieces of land.**
+The same run went on: the books fetched in the morning also describe many small families that the map had kept inside a larger state. Now **508 states, 1,973 borders and 208 events on 880 pieces of land.**
 
 ### What was added
 
@@ -18,6 +18,11 @@ The same run went on: the books fetched in the morning also describe many small 
 - **Andhra and Tamil country:** the Haihayas of Kona, the Kota chiefs of Amaravati, the Kayasthas, the Kongu Cholas and the Adigaimans.
 - **Rajasthan, the Ganga plain and central India:** the Guhilas of Chatsu, the Rashtrakutas of Hastikundi and of Badaun, the Paramaras of Vagada, Jalor and Kiradu, and the Nagas of Kawardha. Kanker now begins in 1130 instead of 1818.
 - **Punjab and Kashmir hills:** Lohara, Punch, Rajauri, Bhimber, Basohli, Jasrota, Nurpur, Guler and Jaswan.
+
+### Two groups taken apart
+
+- **The hill states of Orissa** were one state on the map before 1803. Now Mayurbhanj, Keonjhar, Baudh, Nayagarh, Daspalla, Angul, Bamra, Bonai and Gangpur have their own land from 1568, Dhenkanal from 1650, Rairakhol from 1700 and Athmallik from 1874. Most are `low`: the Bengal Gazetteer of 1910 calls their family histories mostly legend. It also says that neither the Mughals nor the Marathas changed how they were ruled, so the states themselves are not in doubt. Only the smallest are still drawn as one.
+- **The twelve chiefs of Bengal, 1576-1612.** Jessore under Pratapaditya, Bakla, and the brothers Chand Rai and Kedar Rai are drawn apart. Isa Khan's land and the others stay together, because no book we have gives their limits.
 
 ### Which families are drawn
 
@@ -36,11 +41,11 @@ The same run went on: the books fetched in the morning also describe many small 
 
 ### Checks and tools
 
-- **265 page references in the new notes** were tested by a program: the names and years in the note should stand on the page. Where they did not, the page was read.
+- **About 330 page references in the new notes** were tested by a program: the names and years in the note should stand on the page. Where they did not, the page was read.
 - **No article, no warning.** 27 of the new families have no Wikipedia article of their own. The data check asks for a Wikidata id only when a state has an article.
 - **A capital may lie up to 7 km outside its state's land** without a warning, because the lines are only good to 10-20 km ([REGIONS.md](REGIONS.md)).
-- **Better sizes.** The script that draws the pieces now ends in smaller steps. 91 of the 111 princely states with a known area are within 5% of it, 101 within 12%.
-- 95 tests, the format check, the data check and the type check pass. The built site was checked at all 755 different maps, on a desktop and a phone: no errors, no names on top of each other, and no big state without a name.
+- **Better sizes.** The script that draws the pieces now ends in smaller steps. 94 of the 114 princely states with a known area are within 5% of it, 104 within 12%.
+- 95 tests, the format check, the data check and the type check pass. The built site was checked at all 757 different maps, on a desktop and a phone: no errors, no names on top of each other, and no big state without a name.
 
 ---
 

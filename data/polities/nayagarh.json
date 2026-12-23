@@ -8,6 +8,46 @@
   "summary": "Hill state of Orissa south of the Mahanadi.",
   "overlords": [
     {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1592,
+      "to": 1717,
+      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "bengal-nawabs",
+      "relation": "tributary",
+      "from": 1717,
+      "to": 1751,
+      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "maratha",
+      "relation": "tributary",
+      "from": 1751,
+      "to": 1761,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1761,
+      "to": 1803,
+      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1803,
@@ -36,6 +76,21 @@
     }
   ],
   "territories": [
+    {
+      "from": 1568,
+      "to": 1803,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Said to have been founded by a prince from Rewah about 1400; the fourth chief built the fort at Nayagarh. Khandpara was split off for a younger son in 1599. (Cobden-Ramsay 1910 p.232, 262; Imperial Gazetteer vol. 18 p.430)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nayagarh"
+    },
     {
       "from": 1803,
       "to": 1948,

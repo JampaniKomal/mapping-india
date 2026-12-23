@@ -1,0 +1,33 @@
+{
+  "id": "bakla",
+  "name": "Bakla (Chandradwip)",
+  "short_name": "Bakla",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chandradwip",
+  "wikidata": "Q5071330",
+  "summary": "Land of a line of Hindu chiefs in the southern delta, among the \"twelve chiefs\" of Bengal.",
+  "capitals": [
+    {
+      "name": "Madhabpasha",
+      "coordinates": [90.28, 22.75],
+      "from": 1576,
+      "to": 1612
+    }
+  ],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1612,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "A line of Hindu landholders, one of the twelve chiefs, first at Kachua and then at Madhabpasha. One of them married a daughter of Pratapaditya of Jessore. (Imperial Gazetteer vol. 6 p.167)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bakarganj"
+    }
+  ]
+}

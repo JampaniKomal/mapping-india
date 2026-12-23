@@ -878,7 +878,7 @@ Calcutta 22.57 88.36 r=6
 Nadia 23.55 88.60
 Twenty-four Parganas 22.30 88.60
 Jessore 23.25 89.20
-Khulna 22.50 89.50
+Khulna 22.50 89.50 22.31 89.11
 Faridpur 23.45 89.80
 Bakarganj 22.55 90.30
 Dacca 23.75 90.40

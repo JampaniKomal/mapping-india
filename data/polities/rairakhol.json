@@ -1,0 +1,92 @@
+{
+  "id": "rairakhol",
+  "name": "Rairakhol State",
+  "short_name": "Rairakhol",
+  "color": "#d0a04b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rairakhol_State",
+  "wikidata": "Q2128542",
+  "summary": "Small forest state south of Bamra, ruled by a branch of the Bonai family.",
+  "overlords": [
+    {
+      "overlord": "sambalpur",
+      "relation": "tributary",
+      "from": 1700,
+      "to": 1797,
+      "note": "One of the \"eighteen forts\". (Imperial Gazetteer vol. 21 p.61)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1797,
+      "to": 1818,
+      "note": "The Marathas of Nagpur take Sambalpur and its circle. (Cobden-Ramsay 1910 p.22)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1818,
+      "to": 1858,
+      "note": "(Imperial Gazetteer vol. 21 p.61)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "british-raj",
+      "relation": "vassal",
+      "from": 1858,
+      "to": 1948,
+      "note": "Princely state under the British Crown.",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Rampur",
+      "coordinates": [84.34, 21.07],
+      "from": 1818,
+      "to": 1948
+    }
+  ],
+  "territories": [
+    {
+      "from": 1700,
+      "to": 1818,
+      "date_precision": "century",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Freed from Bamra in the 18th century and made one of the \"eighteen forts\" led by the Chauhans of Patna and Sambalpur. The year is not known. (Imperial Gazetteer vol. 21 p.61)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "rairakhol"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "high",
+      "note": "Comes under the British with the rest of the Sambalpur circle. Area in 1909: 833 square miles. (Imperial Gazetteer vol. 21 p.61)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "rairakhol"
+    }
+  ]
+}

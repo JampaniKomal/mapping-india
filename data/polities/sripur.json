@@ -1,0 +1,26 @@
+{
+  "id": "sripur",
+  "name": "Chand Rai and Kedar Rai",
+  "short_name": "Kedar Rai",
+  "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kedar_Ray",
+  "wikidata": "Q64348011",
+  "summary": "Two brothers among the \"twelve chiefs\" of Bengal, who held the banks of the Padma.",
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1576,
+      "to": 1612,
+      "date_precision": "circa",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The brothers Chand Rai and Kedar Rai held both banks of the Padma, from Rajabari in Dacca to Kedarpur in Faridpur. Other chiefs held the west of this land. The years are those of the twelve chiefs as a whole. (Imperial Gazetteer vol. 12 p.54-55)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "faridpur"
+    }
+  ]
+}

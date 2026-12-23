@@ -8,6 +8,26 @@
   "summary": "Forest state on the edge of Chota Nagpur.",
   "overlords": [
     {
+      "overlord": "sambalpur",
+      "relation": "tributary",
+      "from": 1568,
+      "to": 1797,
+      "note": "(Cobden-Ramsay 1910 p.285)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1797,
+      "to": 1818,
+      "note": "The Marathas of Nagpur take Sambalpur and its circle. (Cobden-Ramsay 1910 p.22)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1818,
@@ -37,6 +57,21 @@
   ],
   "territories": [
     {
+      "from": 1568,
+      "to": 1818,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Tributary to the Chauhans of Patna, then of Sambalpur, whose rights lasted in name until 1821. (Cobden-Ramsay 1910 p.285; Imperial Gazetteer vol. 12 p.140)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "gangpur"
+    },
+    {
       "from": 1818,
       "to": 1948,
       "date_precision": {
@@ -45,7 +80,7 @@
       },
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "Once under Sambalpur, whose rights over it the British cancelled in 1821. Area in 1909: 2,518 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "note": "The British cancelled Sambalpur's rights over it in 1821. (Imperial Gazetteer vol. 12 p.140) Area in 1909: 2,518 square miles (Imperial Gazetteer vol. 4 p.98).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

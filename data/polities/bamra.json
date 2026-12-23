@@ -8,6 +8,26 @@
   "summary": "Hill state in the north of the Sambalpur country.",
   "overlords": [
     {
+      "overlord": "sambalpur",
+      "relation": "tributary",
+      "from": 1568,
+      "to": 1797,
+      "note": "Paid a yearly tribute, once of sixteen elephants. (Cobden-Ramsay 1910 p.285)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
+      "overlord": "nagpur",
+      "relation": "tributary",
+      "from": 1797,
+      "to": 1818,
+      "note": "The Marathas of Nagpur take Sambalpur and its circle. (Cobden-Ramsay 1910 p.22)",
+      "sources": [
+        "cobdenramsay1910"
+      ]
+    },
+    {
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1818,
@@ -36,6 +56,36 @@
     }
   ],
   "territories": [
+    {
+      "from": 1568,
+      "to": 1700,
+      "date_precision": "exact",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "The family has a roll going back to 1602. It paid the Chauhan rajas of Patna and later Sambalpur; Rairakhol to the south was under Bamra. (Imperial Gazetteer vol. 6 p.344; vol. 21 p.61; Cobden-Ramsay 1910 p.285)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "rairakhol bamra"
+    },
+    {
+      "from": 1700,
+      "to": 1818,
+      "date_precision": "century",
+      "begin_change": "independence",
+      "confidence": "low",
+      "note": "Rairakhol is freed from Bamra some time in the 18th century, after long wars between the two. (Imperial Gazetteer vol. 21 p.61)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "bamra"
+    },
     {
       "from": 1818,
       "to": 1948,
