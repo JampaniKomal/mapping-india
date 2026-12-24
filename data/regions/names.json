@@ -1,0 +1,302 @@
+{
+  "ahmadnagar": [
+    "Ahilyanagar"
+  ],
+  "aijal": [
+    "Aizawl"
+  ],
+  "allahabad": [
+    "Prayagraj"
+  ],
+  "alleppey": [
+    "Alappuzha"
+  ],
+  "amraoti": [
+    "Amravati"
+  ],
+  "aror": [
+    "Sukkur"
+  ],
+  "ava": [
+    "Mandalay"
+  ],
+  "bakarganj": [
+    "Barishal"
+  ],
+  "balasore": [
+    "Baleswar"
+  ],
+  "bangalore": [
+    "Bengaluru"
+  ],
+  "baroda": [
+    "Vadodara"
+  ],
+  "basim": [
+    "Washim"
+  ],
+  "bassein": [
+    "Vasai"
+  ],
+  "belgaum": [
+    "Belagavi"
+  ],
+  "benares": [
+    "Varanasi"
+  ],
+  "bezwada": [
+    "Vijayawada"
+  ],
+  "bhatinda": [
+    "Bathinda"
+  ],
+  "bhilsa": [
+    "Vidisha"
+  ],
+  "bijapur": [
+    "Vijayapura"
+  ],
+  "bir": [
+    "Beed"
+  ],
+  "bombay": [
+    "Mumbai"
+  ],
+  "broach": [
+    "Bharuch"
+  ],
+  "buldana": [
+    "Buldhana"
+  ],
+  "burdwan": [
+    "Bardhaman"
+  ],
+  "calcutta": [
+    "Kolkata"
+  ],
+  "calicut": [
+    "Kozhikode"
+  ],
+  "cambay": [
+    "Khambhat"
+  ],
+  "cannanore": [
+    "Kannur"
+  ],
+  "cawnpore": [
+    "Kanpur"
+  ],
+  "chittagong": [
+    "Chattogram"
+  ],
+  "cochin": [
+    "Kochi"
+  ],
+  "comilla": [
+    "Cumilla"
+  ],
+  "cuddapah": [
+    "Kadapa"
+  ],
+  "dacca": [
+    "Dhaka"
+  ],
+  "debal": [
+    "Karachi"
+  ],
+  "dehra-dun": [
+    "Dehradun"
+  ],
+  "delhi": [
+    "New Delhi"
+  ],
+  "devagiri": [
+    "Aurangabad",
+    "Chhatrapati Sambhajinagar",
+    "Daulatabad"
+  ],
+  "dharwar": [
+    "Hubballi"
+  ],
+  "dhulia": [
+    "Dhule"
+  ],
+  "elgandal": [
+    "Karimnagar"
+  ],
+  "ellichpur": [
+    "Achalpur"
+  ],
+  "ellore": [
+    "Eluru"
+  ],
+  "ferozepore": [
+    "Firozpur"
+  ],
+  "fyzabad": [
+    "Ayodhya",
+    "Faizabad (Awadh)"
+  ],
+  "gauhati": [
+    "Guwahati"
+  ],
+  "golconda": [
+    "Hyderabad (Deccan)"
+  ],
+  "gulbarga": [
+    "Kalaburagi"
+  ],
+  "gurgaon": [
+    "Gurugram"
+  ],
+  "hissar": [
+    "Hisar"
+  ],
+  "hoshangabad": [
+    "Narmadapuram"
+  ],
+  "indur": [
+    "Nizamabad"
+  ],
+  "jessore": [
+    "Jashore"
+  ],
+  "jeypore": [
+    "Koraput"
+  ],
+  "jubbulpore": [
+    "Jabalpur"
+  ],
+  "jullundur": [
+    "Jalandhar"
+  ],
+  "khurda": [
+    "Bhubaneswar"
+  ],
+  "korkai": [
+    "Thoothukudi"
+  ],
+  "lyallpur": [
+    "Faisalabad"
+  ],
+  "madras": [
+    "Chennai"
+  ],
+  "mahasthan": [
+    "Bogura"
+  ],
+  "mangalore": [
+    "Mangaluru"
+  ],
+  "masulipatam": [
+    "Machilipatnam"
+  ],
+  "midnapore": [
+    "Medinipur"
+  ],
+  "mithila": [
+    "Darbhanga"
+  ],
+  "monghyr": [
+    "Munger"
+  ],
+  "montgomery": [
+    "Sahiwal"
+  ],
+  "moulmein": [
+    "Mawlamyine"
+  ],
+  "mysore": [
+    "Mysuru"
+  ],
+  "nander": [
+    "Nanded"
+  ],
+  "nasik": [
+    "Nashik"
+  ],
+  "nawanagar": [
+    "Jamnagar"
+  ],
+  "nowgong": [
+    "Nagaon"
+  ],
+  "osmanabad": [
+    "Dharashiv"
+  ],
+  "pagan": [
+    "Bagan"
+  ],
+  "palghat": [
+    "Palakkad"
+  ],
+  "pataliputra": [
+    "Patna (Bihar)"
+  ],
+  "pegu": [
+    "Bago"
+  ],
+  "pondicherry": [
+    "Puducherry"
+  ],
+  "poona": [
+    "Pune"
+  ],
+  "quilon": [
+    "Kollam"
+  ],
+  "ramnad": [
+    "Ramanathapuram"
+  ],
+  "rangoon": [
+    "Yangon"
+  ],
+  "ratanpur": [
+    "Bilaspur (Chhattisgarh)"
+  ],
+  "rawalpindi": [
+    "Islamabad"
+  ],
+  "saugor": [
+    "Sagar"
+  ],
+  "sholapur": [
+    "Solapur"
+  ],
+  "simla": [
+    "Shimla"
+  ],
+  "singhbhum": [
+    "Jamshedpur"
+  ],
+  "sirhind": [
+    "Chandigarh"
+  ],
+  "thana": [
+    "Thane"
+  ],
+  "tinnevelly": [
+    "Tirunelveli"
+  ],
+  "tranquebar": [
+    "Tharangambadi"
+  ],
+  "trichur": [
+    "Thrissur"
+  ],
+  "trivandrum": [
+    "Thiruvananthapuram"
+  ],
+  "uraiyur": [
+    "Tiruchirappalli"
+  ],
+  "vaishali": [
+    "Muzaffarpur"
+  ],
+  "vizagapatam": [
+    "Visakhapatnam"
+  ],
+  "yeotmal": [
+    "Yavatmal"
+  ]
+}

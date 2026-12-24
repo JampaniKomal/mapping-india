@@ -98,7 +98,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Attock is won from the Afghans, and Rawalpindi the next year. (Imperial Gazetteer vol. 21 on Rawalpindi)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -131,7 +131,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Multan is stormed and Hazara annexed. (Imperial Gazetteer vol. 13 on Hazara)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -147,7 +147,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Kashmir conquered after a battle at Shopian. (Imperial Gazetteer vol. 15 on Kashmir)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -163,7 +163,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The country between the Jhelum and the Indus, and the Derajat beyond it, are added. (for Kashmir valley: Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [

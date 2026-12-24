@@ -58,11 +58,30 @@
   "territories": [
     {
       "from": 1527,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1818,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "succession",
+      "confidence": "low",
+      "note": "The western half of the old kingdom of Vagad, for the elder son of Udai Singh. Seat of the elder branch of the Mewar family.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "dungarpur"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "The western half of the old kingdom of Vagad, for the elder son of Udai Singh. Seat of the elder branch of the Mewar family. Area in 1909: 1,447 square miles (Imperial Gazetteer vol. 21 p.106).",
+      "note": "Under British protection from 1818. Area in 1909: 1,447 square miles (Imperial Gazetteer vol. 21 p.106).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

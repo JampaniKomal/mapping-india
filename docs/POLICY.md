@@ -34,7 +34,7 @@ The marks are in `data/regions/regions.txt` (`empty=1800`, `not-tibet=1800`, `no
 
 ## Names and words
 
-1. **The usual English name,** as scholars write it: "Gupta Empire", "Delhi Sultanate", "Kingdom of Mysore". When in doubt, the title of the English Wikipedia article.
+1. **The usual English name,** as scholars write it: "Gupta Empire", "Delhi Sultanate", "Kingdom of Mysore". When in doubt, the title of the English Wikipedia article. One spelling everywhere; an older one may stand once in brackets. The names of today (Mumbai, Dhaka) are not on the map, but the search finds them.
 2. **No accents** in names. A note may give the accented form once.
 3. **No promotions.** The Chola dynasty stays a dynasty, however far it ruled. Where one state had several dynasties, the border's name says which: "Kashmir (Karkota dynasty)".
 4. **Own names** only where they are the usual English ones, such as Vijayanagara and Ahom. No "Bharat", "Hindustan" or "Al-Hind" as a label.

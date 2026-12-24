@@ -138,7 +138,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "name": "Maratha Kingdom",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "By the treaty of Purandar Shivaji gave 23 forts to the Mughals and kept 12. (for Raigad: Sarkar 1920 p.139; for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -342,7 +342,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "name": "Maratha Kingdom",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The Mughals recognise the home lands around Poona and the right to a quarter of the Deccan's revenue. The Gaekwads settle at Songadh. (Imperial Gazetteer vol. 8 on Bombay)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -549,7 +549,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "After ten years of raids on Bengal, Alivardi Khan cedes Orissa to the Bhonsles of Nagpur. (Imperial Gazetteer vol. 19 on Orissa)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -581,7 +581,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Ahmedabad falls, ending Mughal rule in Gujarat; the Peshwa and the Gaekwad share the province.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -677,7 +677,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "succession",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The Nizam cedes Ahmadnagar, Burhanpur and Bijapur after the battle of Udgir, but Ahmad Shah Durrani has driven the Marathas from the Punjab.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -853,7 +853,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "A share of Tipu Sultan's northern lands, after the war fought together with the British and the Nizam. (for Mandla: Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [

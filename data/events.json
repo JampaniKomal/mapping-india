@@ -15,6 +15,7 @@
   },
   {
     "year": 124,
+    "date_precision": "circa",
     "text": "Gautamiputra Satakarni defeats Nahapana",
     "polities": [
       "satavahana",
@@ -81,6 +82,7 @@
   },
   {
     "year": 475,
+    "date_precision": "circa",
     "text": "Harishena: Vakataka power at its height; Ajanta caves flourish",
     "polities": [
       "vakataka"
@@ -110,6 +112,7 @@
   },
   {
     "year": 575,
+    "date_precision": "circa",
     "text": "Simhavishnu takes the Kaveri delta for the Pallavas",
     "polities": [
       "pallava"
@@ -209,6 +212,7 @@
   },
   {
     "year": 736,
+    "date_precision": "circa",
     "text": "Start of the Bhauma-Kara era in Odisha",
     "polities": [
       "bhauma-kara"
@@ -240,6 +244,7 @@
   },
   {
     "year": 750,
+    "date_precision": "circa",
     "text": "Gopala is chosen king and founds the Pala dynasty in Bengal",
     "polities": [
       "pala"
@@ -262,6 +267,7 @@
   },
   {
     "year": 776,
+    "date_precision": "circa",
     "text": "An army from Arab-ruled Sindh sacks Valabhi; end of the Maitrakas",
     "polities": [
       "maitraka",
@@ -270,6 +276,7 @@
   },
   {
     "year": 786,
+    "date_precision": "circa",
     "text": "Dhruva marches north and defeats both the Pratiharas and the Palas",
     "polities": [
       "rashtrakuta",
@@ -279,6 +286,7 @@
   },
   {
     "year": 800,
+    "date_precision": "circa",
     "text": "Govinda III defeats Nagabhata II; Dharmapala of Bengal submits",
     "polities": [
       "rashtrakuta",
@@ -288,6 +296,7 @@
   },
   {
     "year": 816,
+    "date_precision": "circa",
     "text": "Nagabhata II takes Kannauj and makes it the Pratihara capital",
     "polities": [
       "gurjara-pratihara",
@@ -303,6 +312,7 @@
   },
   {
     "year": 822,
+    "date_precision": "circa",
     "text": "The Hindu Shahis succeed the Turk Shahis in Kabul",
     "polities": [
       "hindu-shahi",
@@ -325,6 +335,7 @@
   },
   {
     "year": 848,
+    "date_precision": "circa",
     "text": "Vijayalaya takes Thanjavur; rise of the Cholas",
     "polities": [
       "chola",
@@ -388,6 +399,7 @@
   },
   {
     "year": 942,
+    "date_precision": "circa",
     "text": "Mularaja founds the Chaulukya dynasty at Anahilapataka (Patan)",
     "polities": [
       "chaulukya",
@@ -1198,7 +1210,7 @@
   },
   {
     "year": 1674,
-    "text": "Shivaji is crowned king at Raigad",
+    "text": "Shivaji is crowned king at Raigad; the French settle at Pondicherry",
     "polities": [
       "maratha",
       "french-india"
@@ -1371,6 +1383,14 @@
     ]
   },
   {
+    "year": 1815,
+    "text": "The British take Kandy; all of Ceylon is under one power",
+    "polities": [
+      "kandy",
+      "british-ceylon"
+    ]
+  },
+  {
     "year": 1816,
     "text": "The treaty of Sugauli fixes Nepal's borders",
     "polities": [
@@ -1414,6 +1434,23 @@
     "polities": [
       "sikh-empire",
       "durrani"
+    ]
+  },
+  {
+    "year": 1843,
+    "text": "Sindh is annexed by the East India Company",
+    "polities": [
+      "talpur",
+      "east-india-company"
+    ]
+  },
+  {
+    "year": 1846,
+    "text": "After the first Sikh war Gulab Singh receives Kashmir and rules Jammu and Kashmir",
+    "polities": [
+      "jammu-and-kashmir",
+      "sikh-empire",
+      "east-india-company"
     ]
   },
   {

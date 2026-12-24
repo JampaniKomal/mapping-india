@@ -58,11 +58,29 @@
   "territories": [
     {
       "from": 1540,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1812,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "founding",
+      "confidence": "low",
+      "note": "Jam Rawal of Kutch founded Nawanagar in 1540. It was almost always at war with its neighbours or the Mughals, and paid the emperors tribute in Shah Jahan's time.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nawanagar"
+    },
+    {
+      "from": 1812,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "Jam Rawal of Kutch founded Nawanagar in 1540. It was almost always at war with its neighbours or the Mughals, and paid the emperors tribute in Shah Jahan's time. Area in 1909: 3,791 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "note": "Under British protection from 1812. Area in 1909: 3,791 square miles (Imperial Gazetteer vol. 4 p.97).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

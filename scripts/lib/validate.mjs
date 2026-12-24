@@ -16,6 +16,7 @@ export const CHANGE = ["founding", "conquest", "treaty", "succession", "annexati
 export const RELATION = ["vassal", "tributary"];
 const SHORT_NAME_MAX = 20; // map labels must stay short ("Gupta", not "Gupta Empire")
 const SUMMARY_MAX = 160;
+const LONG = 250; // years; see checkNote
 const EVENT_MAX = 100; // one line of the caption on a wide screen
 const ID_MAX = 60;
 // The map runs from 1 to 1947 CE. A border holds until the year before its "to", so the last "to" is 1948.
@@ -39,14 +40,15 @@ export function loadData(root) {
       return { file, parseError: e.message };
     }
   };
-  const sources = read("sources.json"), events = read("events.json"), regions = read("regions", "regions.topo.json");
+  const sources = read("sources.json"), events = read("events.json"), regions = read("regions", "regions.topo.json"), names = read("regions", "names.json");
   if (regions.parseError) throw new Error(`${regions.file}: ${regions.parseError}. A script makes this file (docs/REGIONS.md); never edit it by hand`);
   return {
     polities: readdirSync(join(root, "data", "polities")).filter((f) => f.endsWith(".json")).sort().map((f) => read("polities", f)),
     sources: sources.data ?? {},
     events: events.data ?? [],
     regions: readRegions(regions.data),
-    broken: [sources, events].filter((f) => f.parseError),
+    names: names.data ?? {}, // the names of today, for the search
+    broken: [sources, events, names].filter((f) => f.parseError),
   };
 }
 
@@ -158,6 +160,23 @@ function checkOverlaps(held, R, errors) {
 // A capital should lie on its own state's land while it is the capital. The borders are only good to a few
 // km, so a town within 0.07 degrees (about 7 km) of that land is fine too.
 const AROUND = [0, 1, 2, 3, 4, 5, 6, 7].map((k) => [0.07 * Math.cos((k * Math.PI) / 4), 0.07 * Math.sin((k * Math.PI) / 4)]);
+/** The text of a note without what stands in brackets, that is, without its references. */
+const outside = (note) => { let s = note, was; do { was = s; s = s.replace(/\([^()]*\)/g, " "); } while (s !== was); return s.trim(); };
+
+/** Does the note name a page (or a law) for its border? "(for Diu: … p.449)" does not count: that page is about one town. */
+export const hasPage = (note) => (note.match(/\((?:[^()]|\([^()]*\))*\)/g) ?? []).some((r) => !/^\(for /i.test(r) && /\bpp?\.\s?\d|\bAct \d{4}/.test(r));
+
+/** A note stands alone: it says something, does not break off, and names the person it is about. */
+function checkNote(t, before, w, errors, warnings) {
+  const said = outside(t.note);
+  if (!/[a-z]/i.test(said)) errors.push(`${w}: "note" holds only a reference; say what this border shows`);
+  if (/:\s*(\(|$)/.test(t.note)) errors.push(`${w}: "note" breaks off after a colon`);
+  if (/^(He|His|She|Her)\b/.test(said)) warnings.push(`${w}: "note" begins with "${said.split(" ")[0]}"; name the person, every note is read alone`);
+  if (before && before.note === t.note) warnings.push(`${w}: "note" is the same as that of the border before; say what changed`);
+  if (t.confidence === "high" && !hasPage(t.note)) errors.push(`${w}: "high" confidence needs a page for this border in its note; "(for a town: …)" is not enough`);
+  if (t.confidence !== "low" && t.to - t.from >= LONG) warnings.push(`${w}: no change in ${t.to - t.from} years usually means that nothing is recorded; mark it "low", or cut it where the sources begin`);
+}
+
 function checkCapitals(p, where, held, R, warnings) {
   (Array.isArray(p.capitals) ? p.capitals : []).forEach((c, k) => {
     if (!isObj(c) || !isInt(c.from) || !isInt(c.to) || !Array.isArray(c.coordinates)) return;
@@ -223,7 +242,7 @@ function checkCircles(links, errors) {
   for (const l of links) if (l.id > l.under) climb([l.under, l.id], l.from, l.to, l.w);
 }
 
-export function validate({ polities, sources: list, events, regions: R, broken = [] }) {
+export function validate({ polities, sources: list, events, regions: R, names = {}, broken = [] }) {
   const errors = [];
   const warnings = [];
   const ids = new Set();
@@ -320,6 +339,7 @@ export function validate({ polities, sources: list, events, regions: R, broken =
       }
       checkSources(t.sources, sources, w, "every border needs at least one source", errors);
       checkNamedBooks(t.note, t.sources, sources, w, errors);
+      if (isStr(t.note)) checkNote(t, p.territories.find((x) => x?.to === t.from), w, errors, warnings);
       if (Array.isArray(t.sources) && t.sources.length && t.confidence !== "low" && t.sources.every((s) => s === "wikipedia")) {
         errors.push(`${w}: a border that rests on Wikipedia alone is "low" confidence until a better source is added (CONTENT_POLICY.md)`);
       }
@@ -350,8 +370,10 @@ export function validate({ polities, sources: list, events, regions: R, broken =
   for (const { w, id, from, to } of overlordLinks) {
     if (unread.has(id)) continue;
     if (!ids.has(id)) { errors.push(`${w}: unknown overlord "${id}"`); continue; }
-    const onMap = (spansById.get(id) || []).some(([a, b]) => a < to && from < b);
-    if (!onMap) warnings.push(`${w}: the overlord ${id} has no territory in these years`);
+    const own = spansById.get(id) || [];
+    let year = from;
+    while (year < to) { const span = own.find(([a, b]) => a <= year && year < b); if (!span) break; year = span[1]; }
+    if (year < to) warnings.push(`${w}: the overlord ${id} has no territory in ${year}`);
   }
 
   for (const [key, s] of Object.entries(sources ?? {})) {
@@ -360,7 +382,15 @@ export function validate({ polities, sources: list, events, regions: R, broken =
     checkFields(s, KEY_ORDER.source, w, errors);
     if (!isStr(s.citation)) errors.push(`${w}: missing "citation"`);
     // The site turns this into a link, so only https (never javascript: or http:).
-    if (s.url != null && !(isStr(s.url) && /^https:\/\//.test(s.url))) errors.push(`${w}: "url" must be an https URL or null`);
+    const https = (u) => isStr(u) && /^https:\/\//.test(u);
+    if (s.url != null && !https(s.url)) errors.push(`${w}: "url" must be an https URL or null`);
+    if (s.volumes != null && !(isObj(s.volumes) && Object.values(s.volumes).every(https))) errors.push(`${w}: "volumes" must be { "1": "https://…", "2": "https://…" }`);
+  }
+
+  for (const [id, today] of Object.entries(names)) {
+    const w = `data/regions/names.json "${id}"`;
+    if (!R.index.has(id)) errors.push(`${w}: no piece of land has this id`);
+    if (!Array.isArray(today) || !today.length || !today.every(isStr)) errors.push(`${w}: must be a list of names, ["Mumbai"]`);
   }
 
   const told = new Map(); // an event's year and words -> where it stands
@@ -370,6 +400,7 @@ export function validate({ polities, sources: list, events, regions: R, broken =
     if (!isObj(e)) return errors.push(`${w}: must be an object, { "year": …, "text": … }`);
     checkFields(e, KEY_ORDER.event, w, errors);
     if (!isInt(e.year) || e.year < FIRST_YEAR || e.year > LAST_YEAR) errors.push(`${w}: "year" must be a whole year from ${FIRST_YEAR} to ${LAST_YEAR}`);
+    if (e.date_precision != null && e.date_precision !== "circa") errors.push(`${w}: "date_precision" of an event is "circa" (shown as "c. 750") or left out`);
     if (!isStr(e.text)) errors.push(`${w}: missing "text"`);
     else if (e.text.length > EVENT_MAX) warnings.push(`${w}: "text" is ${e.text.length} characters; keep it under ${EVENT_MAX}`);
     const key = `${e.year} ${e.text}`;

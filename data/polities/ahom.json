@@ -76,7 +76,7 @@
       },
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Sukapha builds his seat at Charaideo, south of the Brahmaputra, in 1253. The kingdom stays small for a century. (Gait 1906 p.358)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -277,7 +277,7 @@
       },
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gadadhar Singha's army won at Itakhuli in 1682, and the Manas river became the border with the Mughals. At its strongest under Rudra Singha, who had also made the kings of Cachar and Jaintia submit. From 1769 the Moamoria risings empty and divide the country.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -309,7 +309,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "annexation",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The British give upper Assam back to an Ahom prince, Purandar Singha, and annex it in 1838 when he cannot pay. (Imperial Gazetteer vol. 6 on Assam)",
       "method": "drawn from the sources' descriptions",
       "sources": [

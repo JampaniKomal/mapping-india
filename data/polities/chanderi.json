@@ -8,6 +8,16 @@
   "summary": "Bundela state between the Betwa and the Sind.",
   "overlords": [
     {
+      "overlord": "mughal",
+      "relation": "vassal",
+      "from": 1680,
+      "to": 1735,
+      "note": "Governors for the Mughals. (Imperial Gazetteer vol. 10 p.163)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
       "overlord": "gwalior",
       "relation": "tributary",
       "from": 1761,
@@ -26,6 +36,22 @@
     }
   ],
   "territories": [
+    {
+      "from": 1680,
+      "to": 1735,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Devi Singh Bundela, of a branch of Orchha, is made governor in 1680, and the fort stays with his family. (Imperial Gazetteer vol. 10 p.163; vol. 19 p.244)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "chanderi lalitpur"
+    },
     {
       "from": 1735,
       "to": 1811,

@@ -5,15 +5,32 @@
   "color": "#5b6abf",
   "wikipedia": "https://en.wikipedia.org/wiki/Safavid_Iran",
   "wikidata": "Q18234383",
-  "summary": "Persian empire; only its eastern provinces are drawn, in the years it held Kandahar.",
+  "summary": "Persian empire; only its eastern provinces are drawn.",
   "capitals": [],
   "territories": [
     {
-      "from": 1558,
-      "to": 1595,
-      "date_precision": "exact",
+      "from": 1510,
+      "to": 1558,
+      "date_precision": "circa",
       "begin_change": "conquest",
-      "end_change": "treaty",
+      "end_change": "unknown",
+      "confidence": "medium",
+      "note": "Shah Ismail takes Herat from the Uzbeks in 1510. They came back several times in these years. (Sykes 1915 vol. 2 p.243)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sykes1915",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sistan herat-region"
+    },
+    {
+      "from": 1558,
+      "to": 1588,
+      "date_precision": {
+        "from": "exact"
+      },
+      "begin_change": "conquest",
       "confidence": "medium",
       "note": "Persia took Kandahar from the Mughals in 1558. Herat and Sistan are drawn with it; the rest of Iran is outside this map. (Oxford History 1923 p.401)",
       "method": "drawn from the sources' descriptions",
@@ -23,6 +40,38 @@
       ],
       "status": "draft",
       "regions": "kandahar-region sistan herat-region quetta pishin"
+    },
+    {
+      "from": 1588,
+      "to": 1595,
+      "date_precision": {
+        "to": "exact"
+      },
+      "end_change": "treaty",
+      "confidence": "medium",
+      "note": "The Uzbeks hold Herat from 1588. Kandahar is Persian until 1595.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "oxford1923",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandahar-region sistan quetta pishin"
+    },
+    {
+      "from": 1598,
+      "to": 1622,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Shah Abbas takes Herat back from the Uzbeks in 1598.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sistan herat-region"
     },
     {
       "from": 1622,
@@ -40,6 +89,21 @@
       ],
       "status": "draft",
       "regions": "kandahar-region sistan herat-region quetta pishin"
+    },
+    {
+      "from": 1638,
+      "to": 1649,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Kandahar is in Mughal hands; Herat and Sistan stay Persian.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sistan herat-region"
     },
     {
       "from": 1649,

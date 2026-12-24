@@ -19,12 +19,12 @@
     },
     {
       "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1620,
+      "relation": "tributary",
+      "from": 1572,
       "to": 1752,
-      "note": "Under Mughal overlordship after the fall of Kangra. Tributary of the Mughals",
+      "note": "The hill states paid tribute from early in Akbar's reign; the first year is approximate. (Hutchison and Vogel vol. 1 p.74, 298)",
       "sources": [
-        "wikipedia"
+        "hutchison1933"
       ]
     },
     {
@@ -32,7 +32,7 @@
       "relation": "tributary",
       "from": 1809,
       "to": 1846,
-      "note": "Paid tribute to Lahore",
+      "note": "Paid tribute to Lahore.",
       "sources": [
         "wikipedia"
       ]
@@ -79,7 +79,7 @@
       "date_precision": "century",
       "begin_change": "founding",
       "end_change": "unknown",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "First ruled from Bharmour; Sahila Varman founds the town of Chamba about 920. A long line of kings is known from copper plates and inscriptions. (Hutchison and Vogel vol. 1 p.20)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -110,14 +110,29 @@
     },
     {
       "from": 1684,
-      "to": 1948,
+      "to": 1846,
       "date_precision": {
-        "from": "decade",
-        "to": "exact"
+        "from": "decade"
       },
       "begin_change": "conquest",
       "confidence": "medium",
-      "note": "Lahaul passed to Kullu in the late 1600s. (Imperial Gazetteer vol. 16 has about 1700) One of the oldest hill states; its rajas kept their own government under Mughals, Sikhs and British. Area in 1909: 3,216 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "note": "Lahaul passed to Kullu in the late 1600s. (Imperial Gazetteer vol. 16 has about 1700) One of the oldest hill states; its rajas kept their own government under Mughals, Sikhs and British.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "chamba"
+    },
+    {
+      "from": 1846,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1846. Area in 1909: 3,216 square miles (Imperial Gazetteer vol. 4 p.100).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

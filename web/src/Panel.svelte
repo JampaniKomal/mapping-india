@@ -6,7 +6,7 @@
   import type { Now } from "./map/index.ts";
   import { overlordAt, type Atlas } from "./map/atlas.ts";
   import type { Notes } from "./map/types.ts";
-  import { REPO, fmtArea, fmtYear, recentEvent } from "./panels.ts";
+  import { REPO, fmtArea, fmtYear, eventYear, recentEvent } from "./panels.ts";
   import { find, type Found } from "./find.ts";
   import Key from "./Key.svelte";
   import StateInfo from "./StateInfo.svelte";
@@ -191,7 +191,7 @@
           {#each events as e, i (i)}
             <li>
               <button class:active={e === current} onclick={() => ongo(e.year)} aria-current={e === current ? "true" : undefined}>
-                <b>{e.year}</b>
+                <b>{eventYear(e)}</b>
                 <span>{e.text}</span>
               </button>
             </li>

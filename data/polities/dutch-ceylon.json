@@ -23,16 +23,36 @@
   "territories": [
     {
       "from": 1640,
-      "to": 1656,
-      "date_precision": "exact",
+      "to": 1644,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "conquest",
-      "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Dutch, allied with Kandy, took Galle and Negombo from the Portuguese in 1640. (Tennent 1859 vol. 2 p.44)",
+      "note": "The Dutch, allied with Kandy, take Galle in 1640, and Negombo for some months. (Codrington 1926 p.108-109; Tennent 1859 vol. 2 p.44)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "tennent1859",
-        "wikipedia"
+        "wikipedia",
+        "codrington1926"
+      ],
+      "status": "draft",
+      "regions": "galle matara"
+    },
+    {
+      "from": 1644,
+      "to": 1656,
+      "date_precision": {
+        "to": "exact"
+      },
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Negombo is taken for good in January 1644. (for Galle: Tennent 1859 vol. 2 p.44)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "tennent1859",
+        "wikipedia",
+        "codrington1926"
       ],
       "status": "draft",
       "regions": "negombo galle matara"
@@ -126,7 +146,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "After a war Kandy gives up the rest of the coast, so the king is shut in from the sea. (for Ceylon coasts: Tennent 1859 p.61; for Nagapattinam: Imperial Gazetteer vol. 23 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [

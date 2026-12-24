@@ -2,27 +2,31 @@
 
 This is a list of what we are least sure of, so nobody has to guess, and so anyone who knows better can see where help counts most. If you have a good source for one of these, open the map, go to the year, select the state, and choose **Suggest a border change** or **Report a mistake**. [CONTRIBUTING.md](../CONTRIBUTING.md) explains how.
 
-As of 23 December 2026: 595 states, 2,160 borders. **All of them are drafts**: no person has yet checked them against their sources.
+As of 24 December 2026: 602 states, 2,203 borders. **All of them are drafts**: no person has yet checked them against their sources.
 
 ## True of the whole map
 
-- **The books are old.** 2,153 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
-- **7 borders rest on English Wikipedia alone:** the kings of Parata, the Kongu Cheras, the first Kalachuris of Tripuri, the Devas of Samatata and the last Khasa kings. No old book we searched knows them. They stay `low` until someone adds a better source; the data check insists on it.
+- **The books are old.** 2,193 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
+- **604 borders have no page for the whole border.** The notes of 233 give a page about one town only, 139 name a book without a page, and 232 name no book, although most have one among their sources. They are never marked `high`.
+- **10 borders rest on English Wikipedia alone:** the kings of Parata, the Kongu Cheras, the first Kalachuris of Tripuri, the Devas of Samatata, the last Khasa kings, two Safavid periods at Herat and the Japanese occupation of Burma. They stay `low` until someone adds a better source; the data check insists on it.
 - **A book named for a border often supports only a part of it:** one town, one year. The note says which place it was read for.
 - **Page numbers** were read from scans and checked against the page heads by a program. A few may be one page off.
-- **Confidence is a judgement.** 558 borders are `low`, 1,232 `medium` and 370 `high`. Paler land on the map means `low`.
-- **A border is made of whole districts** ([REGIONS.md](REGIONS.md)), so a state smaller than a district cannot be drawn, and a line can be off by half a district.
-- **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason.
+- **Confidence is a judgement.** 615 borders are `low`, 1,335 `medium` and 253 `high`. Paler land on the map means `low`.
+- **A border is made of whole pieces of land** ([REGIONS.md](REGIONS.md)), so a state smaller than a piece cannot be drawn, and a line can be off by half a piece.
+- **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason. If nothing changes for 250 years or more, the border is `low`.
+- **Captions and capitals carry no source of their own.** Where a book names only one seat of a state, that seat is shown for the whole time of the state. The years of some moves are rough: those of the Alupas, Bashahr, Bastar and Chotanagpur.
+- **Who stood under whom** rests on Wikipedia alone for 335 of 1,095 periods.
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
 - **Empty land** means one of three things:
   - We know of no state there, or not well enough.
   - No frontier was settled there: the high desert in the north-east of Ladakh and the Shaksgam valley after 1800.
-  - A neighbour held it that the map does not follow. Tibet is drawn until 842 (its west, Guge, until 1630), and Burma from 1752 (Arakan always). Persia and the Uzbek khanates are drawn at Herat and Balkh in some years only. Tawang before 1914, Darma from 1790 to 1815 and Chumbi after 1792 are empty for the reasons given in the [frontier rule](POLICY.md#the-frontier-rule).
+  - A neighbour held it that the map does not follow. Tibet is drawn until 842 (its west, Guge, until 1630), and Burma from 1752 (Arakan always). Persia and the Uzbek khanates are drawn at Herat and Balkh in some years only, the Seljuks and the Hephthalites not at all. Tawang before 1914, Darma from 1790 to 1815 and Chumbi after 1792 are empty for the reasons given in the [frontier rule](POLICY.md#the-frontier-rule).
 
 ## 1 to 650
 
-- Outside the big empires, most limits come from where coins and inscriptions were found. 99 of the 162 borders are `low`.
+- Outside the big empires, most limits come from where coins and inscriptions were found. 113 of the 169 borders are `low`.
 - Large parts are empty: the middle Ganga plain before the Guptas, most of Rajasthan, the forests of central India, the south between the Krishna and the Kaveri before 300.
+- Missing: the Maghas of Kaushambi, known from coins and inscriptions, whose years and land we could not settle.
 - The dates of Kanishka (used here: from 127), Nahapana and the later Kushans are debated.
 
 ## 650 to 1000
@@ -93,6 +97,7 @@ As of 23 December 2026: 595 states, 2,160 borders. **All of them are drafts**: n
 | Question | Sources | Used |
 |---|---|---|
 | Warangal falls to Delhi | 1321 or 1322 (Imperial Gazetteer, Haig), 1323 (Wikipedia) | 1323 |
+| Ajmer between Mewar, Marwar, Malwa and Gujarat | the Gazetteer gives two sets of years | Mewar until 1470 (marked low), Malwa 1470-1531, then Gujarat |
 | Mewar regains Chittor | 1326 (Wikipedia), towards the middle of the century (Imperial Gazetteer) | 1326 |
 | The Oiniwar kings of Mithila | 1324 to 1526 (Wikipedia), from about 1350 to 1556 (Imperial Gazetteer) | 1324-1526 |
 | Chunda of Marwar dies, Nagaur lost | 1428 (Wikipedia), 1408-09 (Imperial Gazetteer, Cambridge History) | 1428, marked low |
@@ -158,3 +163,4 @@ As of 23 December 2026: 595 states, 2,160 borders. **All of them are drafts**: n
 2. **British provinces are not shown**, because they were not states. The partition of Bengal (1905-1912) is an event.
 3. **The tribal lands of the north-west frontier** are drawn as British from 1895, and the North-East Frontier Tracts from 1914. Both were claimed far more than they were administered; the notes say so.
 4. **Kharan** left Kalat in 1931, 1940 or 1941, depending on the source. The map uses 1940.
+5. **Burma and the Andaman and Nicobar islands under Japan, 1942-1945,** are drawn as one block. The front moved all the time, and parts of the northern hills were never taken.

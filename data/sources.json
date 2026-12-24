@@ -1,11 +1,21 @@
 {
   "aitchison1909": {
     "citation": "Aitchison, C. U. A Collection of Treaties, Engagements and Sanads relating to India and Neighbouring Countries. 4th ed. Calcutta: Superintendent of Government Printing, 1909 (public domain). Volume numbers in a border's note.",
-    "url": null
+    "url": null,
+    "volumes": {
+      "1": "https://archive.org/details/india.history.resource.84278",
+      "2": "https://archive.org/details/dli.iipa.336",
+      "3": "https://archive.org/details/in.ernet.dli.2015.207455",
+      "6": "https://archive.org/details/dli.iipa.340",
+      "7": "https://archive.org/details/in.ernet.dli.2015.207461",
+      "9": "https://archive.org/details/in.ernet.dli.2015.207457",
+      "10": "https://archive.org/details/in.ernet.dli.2015.206823",
+      "11": "https://archive.org/details/in.ernet.dli.2015.206812"
+    }
   },
   "aitchison1929": {
-    "citation": "Aitchison, C. U. A Collection of Treaties, Engagements and Sanads relating to India and Neighbouring Countries, vol. 14. 5th ed. Calcutta: Government of India, 1929 (public domain).",
-    "url": null
+    "citation": "Aitchison, C. U. A Collection of Treaties, Engagements and Sanads relating to India and Neighbouring Countries, vol. 14. 5th ed. Calcutta: Government of India, 1929 (public domain). First printing. A printing of 1938 carries the same date but adds the Simla papers.",
+    "url": "https://archive.org/details/in.ernet.dli.2015.122313"
   },
   "aiya1906": {
     "citation": "Nagam Aiya, V. The Travancore State Manual, vol. 1. Trivandrum: Travancore Government Press, 1906 (public domain). Page numbers in a border's note.",
@@ -24,7 +34,7 @@
     "url": "https://archive.org/details/in.ernet.dli.2015.529161"
   },
   "beniprasad1922": {
-    "citation": "Beni Prasad. History of Jahangir. Oxford University Press, 1922. Page numbers in a border's note.",
+    "citation": "Beni Prasad. History of Jahangir. Oxford University Press, 1922. For facts only. Page numbers in a border's note.",
     "url": "https://archive.org/details/dli.csl.8208"
   },
   "bhattasali1929": {
@@ -32,12 +42,16 @@
     "url": "https://archive.org/details/in.ernet.dli.2015.536363"
   },
   "bombay1880": {
-    "citation": "Gazetteer of the Bombay Presidency, vol. 5: Cutch, Palanpur, and Mahi Kantha. Bombay: Government Central Press, 1880.",
+    "citation": "Gazetteer of the Bombay Presidency, vol. 5: Cutch, Palanpur, and Mahi Kantha. Bombay: Government Central Press, 1880 (public domain).",
     "url": "https://archive.org/details/1880GazetteerOfBombayPresidencyVol5KutchPalanpurAndMahikantha346D"
   },
   "bombay1896": {
     "citation": "Gazetteer of the Bombay Presidency, vol. 1, part 1: History of Gujarat; part 2: History of the Konkan, Dakhan and Southern Maratha Country. Bombay: Government Central Press, 1896 (public domain). Volume and page numbers in a border's note.",
-    "url": "https://archive.org/details/dli.csl.3207"
+    "url": "https://archive.org/details/dli.csl.3207",
+    "volumes": {
+      "1.1": "https://archive.org/details/india.history.resource.111906",
+      "1.2": "https://archive.org/details/dli.csl.3207"
+    }
   },
   "bowring1893": {
     "citation": "Bowring, Lewin B. Haidar Ali and Tipu Sultan. Rulers of India. Oxford: Clarendon Press, 1893 (public domain). Page numbers in a border's note.",
@@ -73,7 +87,11 @@
   },
   "ferishta1829": {
     "citation": "Ferishta, Mahomed Kasim. History of the Rise of the Mahomedan Power in India, till the Year A.D. 1612. Translated by John Briggs, 1829; 4 vols, Calcutta: R. Cambray, 1908 (public domain). Volume and page numbers in a border's note.",
-    "url": "https://archive.org/details/historyofriseofm01feri"
+    "url": "https://archive.org/details/historyofriseofm01feri",
+    "volumes": {
+      "1": "https://archive.org/details/historyofriseofm01feri",
+      "2": "https://archive.org/details/historyofriseofm02feri"
+    }
   },
   "fleet1888": {
     "citation": "Fleet, John Faithfull. Corpus Inscriptionum Indicarum, vol. 3: Inscriptions of the Early Gupta Kings and Their Successors. Calcutta: Superintendent of Government Printing, 1888 (public domain). Page numbers in a border's note.",
@@ -121,7 +139,11 @@
   },
   "hutchison1933": {
     "citation": "Hutchison, J., and J. Ph. Vogel. History of the Panjab Hill States. 2 vols. Lahore: Government Printing, Punjab, 1933. For facts only. Volume and page numbers in a border's note.",
-    "url": "https://archive.org/details/in.ernet.dli.2015.38533"
+    "url": "https://archive.org/details/in.ernet.dli.2015.38533",
+    "volumes": {
+      "1": "https://archive.org/details/in.ernet.dli.2015.38533",
+      "2": "https://archive.org/details/in.ernet.dli.2015.43323"
+    }
   },
   "igi1909": {
     "citation": "Imperial Gazetteer of India, new edition. Oxford: Clarendon Press, 1907–1909 (public domain). Volume 2 for history, and the articles on each state. Volume and page numbers in a border's note.",
@@ -129,7 +151,7 @@
   },
   "igihyd1909": {
     "citation": "Imperial Gazetteer of India, Provincial Series: Hyderabad State. Calcutta: Superintendent of Government Printing, 1909 (public domain). Page numbers in a border's note.",
-    "url": "https://archive.org/details/hyderabadstate00hydeuoft"
+    "url": "https://archive.org/details/in.ernet.dli.2015.11519"
   },
   "iia1947": {
     "citation": "Indian Independence Act 1947 (10 and 11 Geo. 6 c. 30), as enacted.",
@@ -156,7 +178,7 @@
     "url": "https://archive.org/details/historyofburma01phay"
   },
   "pieris1918": {
-    "citation": "Pieris, Paulus Edward. Ceylon and the Hollanders, 1658-1796. Tellippalai: American Ceylon Mission Press, 1918.",
+    "citation": "Pieris, Paulus Edward. Ceylon and the Hollanders, 1658-1796. Tellippalai: American Ceylon Mission Press, 1918. For facts only.",
     "url": "https://archive.org/details/ceylonhollanders00pieruoft"
   },
   "rapson1922": {
@@ -169,7 +191,11 @@
   },
   "ray1931": {
     "citation": "Ray, H. C. The Dynastic History of Northern India (Early Mediaeval Period). 2 vols. University of Calcutta, 1931-1936. For facts only. Volume and page numbers in a border's note.",
-    "url": "https://archive.org/details/in.ernet.dli.2015.39542"
+    "url": "https://archive.org/details/in.ernet.dli.2015.39542",
+    "volumes": {
+      "1": "https://archive.org/details/in.ernet.dli.2015.39542",
+      "2": "https://archive.org/details/in.ernet.dli.2015.502373"
+    }
   },
   "raychaudhuri1923": {
     "citation": "Raychaudhuri, Hemchandra. Political History of Ancient India, from the Accession of Parikshit to the Extinction of the Gupta Dynasty. University of Calcutta, 1923. For facts only. Page numbers in a border's note.",
@@ -180,11 +206,11 @@
     "url": "https://archive.org/details/in.ernet.dli.2015.70477"
   },
   "sarkar1920": {
-    "citation": "Sarkar, Jadunath. Shivaji and His Times. 2nd ed. Calcutta and London: Longmans, Green and Co., 1920. Page numbers in a border's note.",
+    "citation": "Sarkar, Jadunath. Shivaji and His Times. 2nd ed. Calcutta and London: Longmans, Green and Co., 1920. For facts only. Page numbers in a border's note.",
     "url": "https://archive.org/details/cu31924024056750"
   },
   "sarkar1924": {
-    "citation": "Sarkar, Jadunath. History of Aurangzib, vol. 5: The Closing Years, 1689-1707. Calcutta: M. C. Sarkar and Sons, 1924. Page numbers in a border's note.",
+    "citation": "Sarkar, Jadunath. History of Aurangzib, vol. 5: The Closing Years, 1689-1707. Calcutta: M. C. Sarkar and Sons, 1924. For facts only. Page numbers in a border's note.",
     "url": "https://archive.org/details/dli.ernet.1393"
   },
   "sarma1948": {
@@ -192,7 +218,7 @@
     "url": "https://archive.org/details/in.ernet.dli.2015.32066"
   },
   "schwartzberg1978": {
-    "citation": "Schwartzberg, Joseph E. (ed.). A Historical Atlas of South Asia. University of Chicago Press, 1978 (2nd impr. 1992).",
+    "citation": "Schwartzberg, Joseph E. (ed.). A Historical Atlas of South Asia. University of Chicago Press, 1978 (2nd impr. 1992). In copyright; used for facts only.",
     "url": "https://dsal.uchicago.edu/reference/schwartzberg/"
   },
   "sewell1900": {
@@ -229,11 +255,20 @@
   },
   "tennent1859": {
     "citation": "Tennent, James Emerson. Ceylon: An Account of the Island. 2 vols. London: Longman, Green, Longman, and Roberts, 1859 (public domain). Volume and page numbers in a border's note.",
-    "url": "https://archive.org/details/ceylonanaccount01tenngoog"
+    "url": "https://archive.org/details/ceylonanaccount01tenngoog",
+    "volumes": {
+      "1": "https://archive.org/details/ceylonanaccount00tenngoog",
+      "2": "https://archive.org/details/ceylonanaccount01tenngoog"
+    }
   },
   "tod1829": {
     "citation": "Tod, James. Annals and Antiquities of Rajasthan. 1829-1832; edited by William Crooke, 1920 (public domain). Chapters of the Annals, or volume and page numbers, in a border's note.",
-    "url": "https://www.ibiblio.org/britishraj/Tod1/index.html"
+    "url": "https://www.ibiblio.org/britishraj/Tod1/index.html",
+    "volumes": {
+      "1": "https://www.ibiblio.org/britishraj/Tod1/index.html",
+      "2": "https://archive.org/details/in.ernet.dli.2015.86187",
+      "3": "https://archive.org/details/in.ernet.dli.2015.62053"
+    }
   },
   "wikipedia": {
     "citation": "English Wikipedia, the state's own article, for facts and dates only; read December 2026.",
@@ -245,6 +280,6 @@
   },
   "wright1877": {
     "citation": "Wright, Daniel (ed.). History of Nepal, translated from the Parbatiya by Munshi Shew Shunker Singh and Pandit Shri Gunanand. Cambridge University Press, 1877 (public domain). Page numbers in a border's note.",
-    "url": null
+    "url": "https://archive.org/details/india.history.resource.116922"
   }
 }

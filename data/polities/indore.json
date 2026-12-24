@@ -12,7 +12,7 @@
       "relation": "vassal",
       "from": 1761,
       "to": 1802,
-      "note": "One of the Peshwa's great generals",
+      "note": "One of the Peshwa's great generals.",
       "sources": [
         "wikipedia"
       ]
@@ -59,7 +59,7 @@
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Malhar Rao Holkar had been given Malwa land from 1731 on. After him Ahilya Bai ruled from Maheshwar until 1795. (Imperial Gazetteer vol. 13 on Indore)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -75,7 +75,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Jaswant Rao Holkar makes peace with the British in December 1805. Sironj and Tonk go to his general Amir Khan. (Imperial Gazetteer vol. 13 on Indore)",
       "method": "drawn from the sources' descriptions",
       "sources": [

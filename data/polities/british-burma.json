@@ -11,17 +11,41 @@
       "name": "Rangoon",
       "coordinates": [96.15, 16.8],
       "from": 1937,
+      "to": 1942
+    },
+    {
+      "name": "Rangoon",
+      "coordinates": [96.15, 16.8],
+      "from": 1945,
       "to": 1948
     }
   ],
   "territories": [
     {
       "from": 1937,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1942,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "Separated from British India on 1 April 1937. Mostly held by Japan from 1942 to 1945. (Government of Burma Act 1935)",
+      "note": "Separated from British India on 1 April 1937. (Government of Burma Act 1935)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "goba1935",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "arakan upper-burma shan lower-burma"
+    },
+    {
+      "from": 1945,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "The British come back in 1945.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "goba1935",

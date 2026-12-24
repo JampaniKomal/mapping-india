@@ -33,10 +33,26 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 - **A small browser check** (`npm run smoke`) opens the built site and tries what a visitor does, also on a phone and without a network. It runs on every pull request, before the pictures.
 - A wrong address now shows a page of our own; a single year in the address (`/1526/`) opens the map at that year.
 
+### The data, after four reviews
+
+Four reviewers, all fresh copies of Claude and none of them a person, read the data against the books. What came of it:
+
+- **Seven new states:** Samatata, Davaka, Kartripura and the Madrakas (named on Samudragupta's pillar), the Tamil kings of Anuradhapura (436-463), Bishnupur (1582-1715), and the Japanese occupation of Burma and the Andaman and Nicobar islands (1942-1945). Before, the map showed Burma as British through the war.
+- **Corrected:** who stood under the Mughals in the Punjab hills, Herat between Persians, Uzbeks and Mughals, Ajmer from 1470, Burhanpur under Gwalior until 1860, Chanderi apart from Orchha from 1680, Negombo between Dutch and Portuguese, and about 250 notes and summaries that said more than their book does.
+- **Very long borders.** A border that did not change for 250 years or more mostly means that nothing is recorded. 23 of these are now `low`. 17 others belong to states that lived on to 1948; they are cut at their treaty with the British, because what is known before and after it differs.
+- **`high` needs a page.** 120 borders were marked `high` although their note gave no page for the border itself. They are `medium` now.
+- **Capitals.** Where a book names only one seat, it is shown for the whole time of the state. Not chosen: leaving the capital out, because then the map would hide something the book does say.
+- **Rough years** of twelve captions are shown as "c. 750".
+- **The data check now asks for all this:** a note that says something and stands alone, a page for `high`, no 250 quiet years without `low`, an overlord who is on the map for the whole period.
+- **Books in several volumes** have an address for each volume. Each address was opened once; one scan was left out because its page numbers differ from ours.
+- **For others to use:** [data/README.md](../data/README.md) explains every file and field, and `scripts/export.mjs` saves one year as GeoJSON.
+- Not chosen: the Maghas of Kaushambi, whose years and land we could not settle.
+
 ### What the site says about itself
 
 - **Empty land.** The site said that empty land means "no state is known to have held it". Two reviewers showed that this is not true everywhere: Tibet after 842, Burma before 1752, and Persia and the Uzbeks in some years at Herat and Balkh are neighbours the map does not follow. The key, the About page, the list of weak spots and the frontier rule now say so. Not chosen for now: drawing those neighbours. They lie at the edge of the subject, and each would be new research.
 - **Licences.** The site's list of licences now has the 18 small libraries that come inside MapLibre; pictures and posters of the map are under CC BY 4.0, like the data; the citation file names only that licence, because two in the list would read as "either".
+- **The search knows today's names** (Mumbai, Dhaka, Kochi: 102 of them, in `data/regions/names.json`). The map itself keeps the names of the time.
 - **Whose words:** the page about the collected facts says that the quotes belong to the books' authors, and that the table of events is a program's list, not a checked one.
 - **Very small windows:** at 400% zoom an open panel takes the whole window; before, it was a strip two pixels high. High contrast was looked at and is fine.
 
@@ -464,7 +480,7 @@ Seven eras were drawn apart, so at 1000, 1300, 1526, 1707 and 1858 the map jumpe
 - **[WEAK_SPOTS.md](WEAK_SPOTS.md)** lists what is guessed, missing or disputed, century by century.
 - **Who did what:** Komal leads and decides; Claude wrote most of the code, read the sources and drew the borders; Gemini, through Antigravity, prepared part of the early data. The old text said a person reviews every border, which was not true.
 - **Confidence says how good the evidence is, not how the map should look.** Thirteen borders of 1526-1707 had been moved a step (seven up, six down) to keep the colour steady; they went back.
-- **Captions** are one short sentence. For 1914 it says that British and Tibetan envoys agreed on a border line during the Simla conference, and nothing more.
+- **Captions** are one short sentence. For 1914 it says that British and Tibetan envoys agreed on a border line at Simla, and that China did not sign.
 - Added: Guru Nanak's birth, the Company's charter, Akbar's death, the Taj Mahal, the Khalsa, the Lahore resolution of 1940.
 
 ### Checked

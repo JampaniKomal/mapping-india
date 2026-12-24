@@ -1,0 +1,28 @@
+{
+  "id": "japan",
+  "name": "Japanese occupation",
+  "short_name": "Japan",
+  "color": "#8c5a6b",
+  "wikipedia": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Burma",
+  "wikidata": "Q1521499",
+  "summary": "Burma and the Andaman and Nicobar islands while Japan held them, 1942-1945.",
+  "overlords": [],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 1942,
+      "to": 1945,
+      "date_precision": "exact",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Japan takes Burma and the Andaman and Nicobar islands in the first half of 1942. The British kept or won back parts of the north and west before 1945, and the islands were given up in October 1945.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "arakan upper-burma shan lower-burma islands"
+    }
+  ]
+}

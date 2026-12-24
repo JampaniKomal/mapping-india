@@ -103,16 +103,36 @@
     },
     {
       "from": 1640,
-      "to": 1656,
-      "date_precision": "exact",
+      "to": 1644,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "conquest",
-      "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Dutch took Galle and Negombo in 1640. Hooghly, a Portuguese town in Bengal, had been lost to the Mughals in 1632. (for Diu: Imperial Gazetteer vol. 2 p.449)",
+      "note": "The Dutch take Galle in 1640. Negombo is lost to them in February 1640 and won back in November. (Codrington 1926 p.108-109) Hooghly, a Portuguese town in Bengal, had been lost to the Mughals in 1632.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "codrington1926"
+      ],
+      "status": "draft",
+      "regions": "diu daman bassein salsette bombay goa jaffna-region puttalam maya-rata -galle"
+    },
+    {
+      "from": 1644,
+      "to": 1656,
+      "date_precision": {
+        "to": "exact"
+      },
+      "end_change": "conquest",
+      "confidence": "medium",
+      "note": "Negombo is lost to the Dutch for good in January 1644. (for Diu: Imperial Gazetteer vol. 2 p.449)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia",
+        "codrington1926"
       ],
       "status": "draft",
       "regions": "diu daman bassein salsette bombay goa jaffna-region puttalam kurunegala kotte ratnapura"
@@ -190,7 +210,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The Marathas grant Nagar Haveli, inland from Daman, as payment for a captured ship; Dadra is bought in 1785. (for Nagar Haveli: Danvers 1894 vol. 2 p.465; for Old Goa: Imperial Gazetteer vol. 2 p.448)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -209,7 +229,7 @@
         "to": "exact"
       },
       "begin_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Goa with the New Conquests (the hill country around it, taken between 1746 and 1788 from local chiefs), Daman with Nagar Haveli, and Diu. (for Old Goa: Imperial Gazetteer vol. 2 p.448)",
       "method": "drawn from the sources' descriptions",
       "sources": [

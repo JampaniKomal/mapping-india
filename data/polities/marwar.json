@@ -22,7 +22,7 @@
       "relation": "vassal",
       "from": 1710,
       "to": 1740,
-      "note": "At peace with the emperors again from 1710",
+      "note": "At peace with the emperors again from 1710.",
       "sources": [
         "wikipedia"
       ]
@@ -189,7 +189,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Chunda takes Nagaur in 1408 and lives there until he is killed in 1428. (the Imperial Gazetteer, vol. 14 p.183, and the Cambridge History, vol. 3 p.522, put his death in 1408-09)",
+      "note": "Rao Chunda takes Nagaur for a time and is killed there. The Imperial Gazetteer (vol. 14 p.183) and the Cambridge History (vol. 3 p.522) put his death in 1408-09, others in 1428.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -197,7 +197,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "marwar-region -jalor -bhinmal -godwar -bali -sirohi"
+      "regions": "jodhpur phalodi merta pali mallani"
     },
     {
       "from": 1428,
@@ -413,7 +413,7 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Ajit Singh takes Jodhpur back from the Mughals as soon as Aurangzeb is dead.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -477,7 +477,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Godwar is lent by the rana of Mewar, in return for troops, and kept. (Tod vol. 1 ch. 16)",
       "method": "drawn from the sources' descriptions",
       "sources": [

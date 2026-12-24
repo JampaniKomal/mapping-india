@@ -14,8 +14,8 @@ export const KEY_ORDER = {
   capital: ["name", "coordinates", "from", "to"],
   overlord: ["overlord", "relation", "from", "to", "note", "sources"],
   territory: ["from", "to", "date_precision", "begin_change", "end_change", "name", "short_name", "confidence", "note", "method", "sources", "status", "regions"],
-  event: ["year", "text", "polities"],
-  source: ["citation", "url"],
+  event: ["year", "date_precision", "text", "polities"],
+  source: ["citation", "url", "volumes"],
 };
 
 const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);

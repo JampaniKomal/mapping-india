@@ -29,12 +29,12 @@
     },
     {
       "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1707,
+      "relation": "tributary",
+      "from": 1572,
       "to": 1752,
-      "note": "Tributary of the Mughals.",
+      "note": "The hill states paid tribute from early in Akbar's reign; the first year is approximate. (Hutchison and Vogel vol. 1 p.74; vol. 2 p.382, 499)",
       "sources": [
-        "wikipedia"
+        "hutchison1933"
       ]
     },
     {
@@ -200,7 +200,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Baltistan conquered. In 1841 Zorawar Singh dies in Tibet; a peace with Lhasa in 1842 restores the old border. (Imperial Gazetteer vol. 15 on Kashmir)",
       "method": "drawn from the sources' descriptions",
       "sources": [

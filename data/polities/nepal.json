@@ -63,7 +63,7 @@
       "date_precision": "circa",
       "end_change": "succession",
       "name": "Nepal (Licchavi dynasty)",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "The Kathmandu valley and the hills around it. Nepal kept its autonomy under Samudragupta's suzerainty (c. 350) and depended on Tibet from the 640s until 703. (Smith 1914 p.279, 366-367; Oxford History 1923 p.175)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -98,7 +98,7 @@
       "begin_change": "succession",
       "end_change": "succession",
       "name": "Nepal (Malla dynasty)",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Ari Malla starts the Malla line about 1200. An earthquake in 1255 killed King Abhaya Malla. Raided by the Khasa kings and, in 1345-46, by Ilyas Shah of Bengal. Jayasthiti Malla brought the valley under one hand from 1382. (Imperial Gazetteer vol. 19 p.32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -167,7 +167,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Prithvi Narayan Shah of Gorkha takes Kathmandu and Patan in 1768 and Bhadgaon in 1769, and makes Kathmandu his capital. The country is now called Nepal. (for Kathmandu: Oxford History 1923 p.176)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -253,7 +253,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "name": "Kingdom of Nepal (Shah dynasty)",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Kumaon falls early in 1790, after Jumla and Doti. (Imperial Gazetteer vol. 12 on Garhwal)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -287,7 +287,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The widest reach: Garhwal, Dehra Dun and the Simla hills as far as the Sutlej. Palpa, the last independent kingdom of the middle hills, is absorbed between 1804 and 1806. (Imperial Gazetteer vol. 12 on Garhwal)",
       "method": "drawn from the sources' descriptions",
       "sources": [

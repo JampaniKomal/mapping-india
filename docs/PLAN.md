@@ -6,6 +6,7 @@
 
 - **The whole timeline is drawn,** 1 to 1947 CE. Every border is still a draft: no person has checked it against its sources yet.
 - **The site is complete for a first version:** the map, the tape, search, a place through time, the border editor, and a page to share for every decade.
+- **One known fault:** opened again without a network, the map now and then hangs until the page crashes. It never did so with a network in our tests. The cause is not found yet, and it has to be before the map goes public.
 - **The repository is private** until Komal decides to open it.
 
 ## Before the map goes public
@@ -23,7 +24,7 @@ Then, in this order:
 6. Make the repository public.
 7. *Settings → Pages → Source:* GitHub Actions. Run **Publish site** by hand. Open the address, one decade page, and the map again without a network.
 8. A rule for `main`: no force push, no deletion, and a pull request with green checks. The owner may pass it.
-9. Turn on private vulnerability reporting ([SECURITY.md](../SECURITY.md) points to it).
+9. Turn on private vulnerability reporting ([SECURITY.md](../SECURITY.md) points to it), and the Dependabot alerts.
 10. The site's address, topics and a preview picture in the repository's settings.
 11. One test suggestion from the editor on the live map, and a look on a real phone.
 12. Connect Zenodo, and only then make release v1.0.0, so that the release gets a DOI. The DOI goes into `CITATION.cff` and the README.

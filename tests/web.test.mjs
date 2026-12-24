@@ -340,6 +340,8 @@ test("web: the search finds states, places and old capitals, and goes to a year 
   assert.deepEqual(find(A, "k"), []); // one letter is too few
   assert.deepEqual(find(A, "kingD").map((f) => [f.kind, f.id]), [["state", b]]); // any word of the name, in any case
   assert.deepEqual(find(A, "m1").map((f) => [f.kind, f.id]), [["place", id(A, "m1")]]);
+  A.regions.districts[id(A, "m1")].today = ["New Town"];
+  assert.deepEqual(find(A, "new t").map((f) => [f.kind, f.id, f.name]), [["place", id(A, "m1"), "New Town"]]); // by today's name
   const [old] = find(A, "Old");
   assert.deepEqual([old.kind, old.id, old.year], ["state", a, 0]); // a capital leads to its state, in its own time
   assert.deepEqual([3, 12, 99].map((y) => nearestYear(A, b, y)), [10, 12, 29]);

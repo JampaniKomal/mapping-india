@@ -8,6 +8,7 @@
   // its own.
   // Three other designs were tried and set aside on 21 Dec 2026 (docs/DECISIONS.md says how to get
   // them back from git).
+  import { eventYear } from "./panels.ts";
   import YearBox from "./YearBox.svelte";
   import Play from "./Play.svelte";
 
@@ -185,7 +186,7 @@
     >
       <div class="beyond before"><span>No maps before {min} CE</span></div>
       <div class="beyond after"><span>No maps after {max} CE</span></div>
-      {#each ticks as t (t.year + t.text)}<i class="dot" style:left="{x(t.year)}px" title="{t.year} CE: {t.text}"></i>{/each}
+      {#each ticks as t (t.year + t.text)}<i class="dot" style:left="{x(t.year)}px" title="{eventYear(t)} CE: {t.text}"></i>{/each}
       <div class="ticks"></div>
       {#each decades as d (d)}<span class="num" class:century={d % 100 === 0} style:left="{x(d)}px">{d}</span>{/each}
     </div>

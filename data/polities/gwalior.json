@@ -12,7 +12,7 @@
       "relation": "vassal",
       "from": 1761,
       "to": 1802,
-      "note": "First among the Peshwa's generals",
+      "note": "First among the Peshwa's generals.",
       "sources": [
         "wikipedia"
       ]
@@ -59,7 +59,7 @@
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Ranoji Sindhia had received Ujjain in 1731-32. Mahadji Sindhia, who survived Panipat, builds a state of his own from here.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -263,7 +263,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Ajmer goes to the Company; the Rajput states no longer pay tribute to Sindhia directly.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -286,7 +286,7 @@
         "aitchison1909"
       ],
       "status": "draft",
-      "regions": "champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa gird lalitpur harda"
+      "regions": "champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa burhanpur gird lalitpur harda"
     },
     {
       "from": 1844,
@@ -301,18 +301,33 @@
         "igi1909"
       ],
       "status": "draft",
-      "regions": "champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa gird"
+      "regions": "champaner dohad ujjain mandsaur neemuch shajapur agar bhilsa burhanpur gird"
     },
     {
       "from": 1853,
-      "to": 1948,
+      "to": 1860,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "The Panch Mahals (Champaner and Dohad) come under British management. The Scindia state lies in many scattered pieces; its main blocks are drawn.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ujjain mandsaur neemuch shajapur agar bhilsa burhanpur gird"
+    },
+    {
+      "from": 1860,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "The Panch Mahals (Champaner and Dohad) come under British management. Area in 1909: 25,041 square miles (Imperial Gazetteer vol. 4 p.93). The Scindia state, in many scattered pieces; its main blocks are drawn.",
+      "note": "Burhanpur is ceded to the British in 1860. (Imperial Gazetteer vol. 19 p.108-109) Area in 1909: 25,041 square miles. (Imperial Gazetteer vol. 4 p.93) The Scindia state lies in many scattered pieces; its main blocks are drawn.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

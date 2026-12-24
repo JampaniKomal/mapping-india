@@ -197,14 +197,30 @@
     },
     {
       "from": 1698,
-      "to": 1948,
+      "to": 1819,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "succession",
       "confidence": "medium",
-      "note": "Morvi goes to an elder branch of the family. The Rann and the sea kept the limits of Kutch steady, though armies from Sind raided it in the 1760s. Area in 1909: 7,616 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "note": "Morvi goes to an elder branch of the family. The Rann and the sea kept the limits of Kutch steady, though armies from Sind raided it in the 1760s.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "bombay1880",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kutch"
+    },
+    {
+      "from": 1819,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1819. Area in 1909: 7,616 square miles (Imperial Gazetteer vol. 4 p.97).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "bombay1880",

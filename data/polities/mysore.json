@@ -304,7 +304,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Haidar Ali, the army's commander, takes control of the state and wins Sira and Tarikere; the Wodeyar kings keep the throne only. (for Sira: Bowring 1893 p.34; for Tarikere: Rice 1909 p.162)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -339,7 +339,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Haidar Ali conquers Keladi (Bednore) and its ports on the west coast.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -355,7 +355,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The chief of Sonda is driven out. (Imperial Gazetteer vol. 23 on Sonda)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -402,7 +402,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Malabar conquered again. (Imperial Gazetteer vol. 17 on Malabar)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -450,7 +450,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Chitradurga and Cuddapah are conquered. (Imperial Gazetteer vol. 10 on Chitaldroog)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -546,7 +546,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The treaty of Seringapatam: Tipu Sultan gives half his lands to the British, the Nizam and the Marathas.",
       "method": "drawn from the sources' descriptions",
       "sources": [

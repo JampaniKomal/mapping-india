@@ -8,15 +8,6 @@
   "summary": "Kingdom of the Manikya rulers in the hills east of Bengal.",
   "overlords": [
     {
-      "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1707,
-      "to": 1733,
-      "sources": [
-        "wikipedia"
-      ]
-    },
-    {
       "overlord": "bengal-nawabs",
       "relation": "vassal",
       "from": 1733,
@@ -96,14 +87,29 @@
     },
     {
       "from": 1516,
-      "to": 1948,
+      "to": 1761,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "conquest",
+      "confidence": "low",
+      "note": "The Manikya kings fought Bengal and Arakan for Chittagong in the 1500s, and Mughal troops held the capital for some years after 1618. Only the hills are drawn; the plains around Comilla were Mughal from the 17th century, then the Company's, with the raja as landlord.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "tripura-region"
+    },
+    {
+      "from": 1761,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "The Manikya kings fought Bengal and Arakan for Chittagong in the 1500s, and Mughal troops held the capital for some years after 1618. Only the hills are drawn; the plains around Comilla were Mughal from the 17th century, then the Company's, with the raja as landlord. Area in 1909: 4,086 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "note": "Under British protection from 1761. Area in 1909: 4,086 square miles (Imperial Gazetteer vol. 4 p.98).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

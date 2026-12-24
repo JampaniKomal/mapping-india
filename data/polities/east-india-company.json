@@ -235,7 +235,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Ranchi and Lohardaga from Chotanagpur.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -251,7 +251,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Broach (until then a state of its own).",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -267,7 +267,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Jalpaiguri from Cooch Behar.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -315,7 +315,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The Dutch port of Nagapattinam is captured. (for Burdwan: Imperial Gazetteer vol. 2 p.478; for Nagapattinam: Aitchison vol. 10 p.69)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -364,7 +364,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "founding",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Guntur from Hyderabad.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -396,7 +396,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "From the war with Tipu Sultan: Malabar, Salem, Baramahal and Dindigul. (Imperial Gazetteer vol. 17 on Malabar)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -428,7 +428,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained part of Western Orissa from Jeypore.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -444,7 +444,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Ramnad (until then a state of its own).",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -460,7 +460,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The settlement in the Andamans is given up.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -654,14 +654,14 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Gained Khandwa and Burhanpur from Gwalior.",
+      "note": "The northern part of Nimar, round Khandwa, comes under British management. (Imperial Gazetteer vol. 19 p.108-109)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
+      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara"
     },
     {
       "from": 1825,
@@ -669,7 +669,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The Burmese are driven from Assam. (Imperial Gazetteer vol. 6 on Assam)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -677,7 +677,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh mikir-hills"
+      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh mikir-hills"
     },
     {
       "from": 1826,
@@ -694,7 +694,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh mikir-hills arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh mikir-hills arakan moulmein tavoy mergui"
     },
     {
       "from": 1832,
@@ -702,7 +702,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Khaspur from the Kachari kingdom.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -710,7 +710,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh khaspur mikir-hills arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh khaspur mikir-hills arakan moulmein tavoy mergui"
     },
     {
       "from": 1833,
@@ -718,14 +718,14 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "annexation",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Upper Assam is given back to an Ahom prince for five years. (Imperial Gazetteer vol. 6 on Assam)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills arakan moulmein tavoy mergui"
     },
     {
       "from": 1834,
@@ -733,7 +733,7 @@
       "date_precision": "exact",
       "begin_change": "annexation",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Coorg is annexed after a short war. (Aitchison vol. 9)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -741,7 +741,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills arakan moulmein tavoy mergui"
     },
     {
       "from": 1835,
@@ -749,7 +749,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Jaintia (until then a state of its own); Darjeeling from Sikkim.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -757,7 +757,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1836,
@@ -773,7 +773,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand -singhbhum utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1837,
@@ -781,7 +781,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Singhbhum.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -789,7 +789,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam sadiya khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1838,
@@ -797,7 +797,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained most of Upper Assam from the Ahoms.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -805,7 +805,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -kurnool -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam -dibrugarh khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1839,
@@ -813,7 +813,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Kurnool (until then a state of its own); Dibrugarh from Matak.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -821,7 +821,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu jubbal baghat ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu jubbal baghat ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami bassein thana salsette bombay mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -banki -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1840,
@@ -829,7 +829,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Kolaba (until then a state of its own); Kalpi from Jalaun; Banki, whose raja was deposed for murder. (for Banki: Cobden-Ramsay 1910 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -838,7 +838,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu baghat ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa burhanpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu baghat ajmer dhandhuka ahmedabad viramgam kaira broach surat khandwa kalpi mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1842,
@@ -846,7 +846,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Dangs.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -854,7 +854,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa burhanpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa kalpi mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1843,
@@ -870,7 +870,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa burhanpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa kalpi mahoba banda kalinjar dahala -balaghat -chhindwara -harda khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1844,
@@ -878,7 +878,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Lalitpur and Harda from Gwalior.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -886,7 +886,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -tranquebar -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1845,
@@ -902,7 +902,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "haryana -thanesar -loharu upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "haryana -thanesar -loharu upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1846,
@@ -918,7 +918,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh nasik junnar ahmadnagar sangamner poona sholapur karmala belgaum dharwar savanur guttal gadag badami north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1848,
@@ -934,7 +934,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1849,
@@ -950,7 +950,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa burhanpur lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul sambalpur jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka ahmedabad viramgam kaira broach surat dangs khandwa lalitpur kalpi mahoba banda kalinjar dahala -balaghat -chhindwara khandesh desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul sambalpur jeypore umerkote rayagada ghumsur varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan moulmein tavoy mergui"
     },
     {
       "from": 1853,
@@ -967,7 +967,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan toungoo lower-burma"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam khaspur mikir-hills jaintia darjeeling arakan toungoo lower-burma"
     },
     {
       "from": 1854,
@@ -975,7 +975,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Dimapur and Maibang from the Kachari kingdom.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -983,7 +983,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan toungoo lower-burma"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan toungoo lower-burma"
     },
     {
       "from": 1855,
@@ -991,7 +991,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "annexation",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Khondmals from Baudh.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -999,7 +999,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan toungoo lower-burma"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan toungoo lower-burma"
     },
     {
       "from": 1856,
@@ -1015,7 +1015,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia naya-muluk darjeeling arakan toungoo lower-burma"
+      "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -loharu kangra-hills -chamba -mandi -suket baghat upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region osmanabad desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur raichur-doab kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia naya-muluk darjeeling arakan toungoo lower-burma"
     }
   ]
 }

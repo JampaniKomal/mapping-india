@@ -78,6 +78,8 @@ Lower confidence is drawn paler. If good sources disagree, say what each says in
 ## Names and words
 
 - The standard English name as scholars use it, without accents: "Delhi Sultanate", "Vijayanagara Empire", "Kingdom of Mysore".
+- Each note stands alone, because the reader sees one year at a time: name the person ("Bahadur Shah takes Raisen", not "He takes Raisen"), and say what is new in these years. The data check asks for both.
+- `high` needs a page for the border itself in the note. A border that stays the same for 250 years or more is `low`, or is cut where the sources begin.
 - Plain, neutral notes for people who don't know the subject: who, where, when. No "invaders", "glorious", "liberated", "foreign yoke"; no religious labels unless they are part of the standard name. Modern countries only to locate a place: "in present-day Bihar".
 - All rules for names and words are in [POLICY.md](POLICY.md#names-and-words).
 

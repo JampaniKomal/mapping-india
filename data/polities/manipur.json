@@ -28,9 +28,9 @@
     {
       "overlord": "british-raj",
       "relation": "vassal",
-      "from": 1891,
+      "from": 1858,
       "to": 1948,
-      "note": "Princely state after the war of 1891.",
+      "note": "The British recognised each raja and kept a Political Agent there; the state was reordered after the rising of 1891. (Imperial Gazetteer vol. 17 p.187)",
       "sources": [
         "igi1909"
       ]

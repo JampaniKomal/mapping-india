@@ -9,7 +9,7 @@
   import Editor from "./Editor.svelte";
   import { draftFrom, paint, type Draft } from "./edit.ts";
   import { keyYear, ticks } from "./timeline.ts";
-  import { formatView, parseView, parseYear, recentEvent } from "./panels.ts";
+  import { formatView, parseView, parseYear, eventYear, recentEvent } from "./panels.ts";
   import { nearestYear, type Found } from "./find.ts";
   import type { Border, Notes } from "./map/types.ts";
 
@@ -408,7 +408,7 @@
     </p>
   {:else if caption && !draft}
     <p class="caption" aria-live={playing ? "off" : "polite"} style:bottom="{dockH + 12}px">
-      <b>{caption.year}</b>
+      <b>{eventYear(caption)}</b>
       {caption.text}
     </p>
   {/if}

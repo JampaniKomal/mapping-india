@@ -1,0 +1,47 @@
+{
+  "id": "bishnupur",
+  "name": "Bishnupur (Malla kingdom)",
+  "short_name": "Bishnupur",
+  "color": "#a3563c",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mallabhum_kingdom",
+  "wikidata": "Q6744020",
+  "summary": "Kingdom of the Malla rajas in western Bengal, for long the strongest house there.",
+  "overlords": [
+    {
+      "overlord": "mughal",
+      "relation": "tributary",
+      "from": 1582,
+      "to": 1715,
+      "note": "A fixed tribute from 1582, paid mostly in name. (Imperial Gazetteer vol. 6 p.384; vol. 8 p.248)",
+      "sources": [
+        "igi1909"
+      ]
+    }
+  ],
+  "capitals": [
+    {
+      "name": "Bishnupur",
+      "coordinates": [87.33, 23.08],
+      "from": 1582,
+      "to": 1715
+    }
+  ],
+  "territories": [
+    {
+      "from": 1582,
+      "to": 1715,
+      "date_precision": "circa",
+      "begin_change": "treaty",
+      "end_change": "annexation",
+      "confidence": "medium",
+      "note": "The family counted its years from the 8th century, but nothing of the time tells of its land before the Mughals. It was assessed at a fixed tribute in 1582 and mostly left alone; in 1715 it was made a landed estate. (Imperial Gazetteer vol. 6 p.384; vol. 8 p.248)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bishnupur"
+    }
+  ]
+}

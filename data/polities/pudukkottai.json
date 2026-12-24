@@ -58,14 +58,29 @@
   "territories": [
     {
       "from": 1680,
-      "to": 1948,
+      "to": 1800,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "founding",
       "confidence": "medium",
-      "note": "Raghunatha Tondaiman was given Pudukkottai about 1680. Founded about 1686 under Ramnad; a steady ally of the British from the 1750s. Area in 1909: 1,100 square miles (Imperial Gazetteer vol. 4 p.96).",
+      "note": "Raghunatha Tondaiman was given Pudukkottai about 1680. Founded about 1686 under Ramnad; a steady ally of the British from the 1750s.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "pudukkottai"
+    },
+    {
+      "from": 1800,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1800. Area in 1909: 1,100 square miles (Imperial Gazetteer vol. 4 p.96).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

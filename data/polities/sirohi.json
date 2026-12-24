@@ -18,15 +18,6 @@
       ]
     },
     {
-      "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1707,
-      "to": 1730,
-      "sources": [
-        "wikipedia"
-      ]
-    },
-    {
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1823,
@@ -65,11 +56,30 @@
   "territories": [
     {
       "from": 1311,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1823,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "conquest",
+      "confidence": "low",
+      "note": "Rao Lumba takes Abu and Chandravati from the Paramaras in 1311; the town of Sirohi dates from 1425. Marwar claimed to be overlord of its Deora Chauhans until the British refused the claim.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sirohi"
+    },
+    {
+      "from": 1823,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "Rao Lumba takes Abu and Chandravati from the Paramaras in 1311; the town of Sirohi dates from 1425. Marwar claimed to be overlord of its Deora Chauhans until the British refused the claim. Area in 1909: 1,964 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "note": "Under British protection from 1823. Area in 1909: 1,964 square miles (Imperial Gazetteer vol. 4 p.95).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

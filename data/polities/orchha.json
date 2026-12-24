@@ -103,10 +103,11 @@
     },
     {
       "from": 1626,
-      "to": 1735,
-      "date_precision": "circa",
+      "to": 1680,
+      "date_precision": {
+        "from": "circa"
+      },
       "begin_change": "succession",
-      "end_change": "independence",
       "confidence": "medium",
       "note": "Datia was split off for a son of Bir Singh Deo, who died in 1627. (Imperial Gazetteer vol. 19) The senior Bundela state.",
       "method": "drawn from the sources' descriptions",
@@ -118,17 +119,18 @@
       "regions": "jhansi orchha lalitpur"
     },
     {
-      "from": 1735,
+      "from": 1680,
       "to": 1742,
-      "date_precision": "decade",
-      "begin_change": "independence",
+      "date_precision": {
+        "to": "circa"
+      },
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The branch at Chanderi goes its own way. (Imperial Gazetteer vol. 19 p.244)",
+      "note": "Another branch of the family holds Chanderi and Lalitpur from about 1680. (Imperial Gazetteer vol. 10 p.163; vol. 19 p.244)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "igi1909"
       ],
       "status": "draft",
       "regions": "jhansi orchha"

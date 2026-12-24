@@ -261,7 +261,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Kshetra Singh (1364-82) takes Ajmer and Mandalgarh; the year is an estimate within his reign. (for Mewar: Cambridge History vol. 3 p.526)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -277,7 +277,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Rana Kumbha holds Mandore, the seat of Marwar, for fifteen years, and claims Ranthambore and other forts taken from Malwa and Nagaur. (Imperial Gazetteer vol. 24 p.88)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -293,7 +293,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "independence",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Ranthambore is in the hands of Malwa. (Cambridge History of India vol. 3, 1928) (Imperial Gazetteer vol. 24 p.88)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -305,9 +305,40 @@
     },
     {
       "from": 1453,
-      "to": 1519,
-      "date_precision": "exact",
+      "to": 1470,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "independence",
+      "confidence": "low",
+      "note": "Mandore goes back to Rao Jodha. Malwa twice took Mandalgarh and for a time the country up to Ajmer; the two sides' accounts disagree. (Imperial Gazetteer vol. 2 p.380; vol. 24 Udaipur)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "godwar bali tonk ajmer kishangarh mewar-region"
+    },
+    {
+      "from": 1470,
+      "to": 1505,
+      "confidence": "medium",
+      "note": "Ajmer passes to Malwa about 1470. (Imperial Gazetteer vol. 5 p.141)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "godwar bali tonk kishangarh mewar-region"
+    },
+    {
+      "from": 1505,
+      "to": 1519,
+      "date_precision": {
+        "to": "exact"
+      },
       "end_change": "conquest",
       "confidence": "medium",
       "note": "Mandore goes back to Rao Jodha. Malwa twice took Mandalgarh and for a time the country up to Ajmer; the two sides' accounts disagree. (Imperial Gazetteer vol. 2 p.380; vol. 24 Udaipur)",
@@ -317,7 +348,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar bali tonk ajmer kishangarh mewar-region"
+      "regions": "godwar bali tonk kishangarh mewar-region"
     },
     {
       "from": 1519,
@@ -336,7 +367,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar bali tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura raisen bhilsa sironj sheopur guna chanderi"
+      "regions": "godwar bali tonk ranthambore kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura raisen bhilsa sironj sheopur guna chanderi"
     },
     {
       "from": 1528,
@@ -352,7 +383,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "godwar bali tonk ranthambore ajmer kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura sheopur"
+      "regions": "godwar bali tonk ranthambore kishangarh mewar-region jhalawar mandsaur sitamau neemuch bhanpura sheopur"
     },
     {
       "from": 1532,
@@ -364,7 +395,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bahadur Shah of Gujarat took the Malwa forts, Ranthambore and Ajmer in 1532-33 and besieged Chittor. (Imperial Gazetteer vol. 5 p.141; Imperial Gazetteer vol. 21 p.96)",
+      "note": "Bahadur Shah of Gujarat took the Malwa forts and Ranthambore in 1532-33 and besieged Chittor. (Imperial Gazetteer vol. 5 p.141; Imperial Gazetteer vol. 21 p.96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

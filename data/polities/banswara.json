@@ -58,11 +58,30 @@
   "territories": [
     {
       "from": 1527,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1818,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "succession",
+      "confidence": "low",
+      "note": "The eastern half of the old kingdom of Vagad, for a younger son of Udai Singh. Split from Dungarpur about 1527.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "banswara"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "The eastern half of the old kingdom of Vagad, for a younger son of Udai Singh. Split from Dungarpur about 1527. Area in 1909: 1,946 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "note": "Under British protection from 1818. Area in 1909: 1,946 square miles (Imperial Gazetteer vol. 4 p.95).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

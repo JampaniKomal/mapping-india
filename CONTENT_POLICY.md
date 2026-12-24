@@ -4,7 +4,7 @@ Mapping India draws history, not present-day politics. Contributions are judged 
 
 ## 1. Sources are required
 
-Every new or changed border, name or date cites at least one source in `data/sources.json`, with page or plate. The first version does not meet this everywhere yet: some borders name a book without a page, and the captions of events and the capitals do not carry a source of their own. [WEAK_SPOTS.md](docs/WEAK_SPOTS.md) has the numbers.
+Every new or changed border, name or date cites at least one source in `data/sources.json`, with page or plate. The first version does not meet this everywhere yet: 604 of 2,203 borders have no page for the whole border, and the captions of events and the capitals do not carry a source of their own. [WEAK_SPOTS.md](docs/WEAK_SPOTS.md) has the numbers.
 
 - *Counts:* peer-reviewed books and articles; university-press histories; scholarly atlases (Schwartzberg, Habib); standard references (Cambridge History, Imperial Gazetteer); published inscriptions and their editions.
 - *Supporting only:* Wikipedia, encyclopedias, museum pages (must be checked against a scholarly source where possible). Some drafts still rest on Wikipedia where no read scholarly source covered a state; those stay marked `low` confidence until a scholarly source is added, and the data check enforces this.

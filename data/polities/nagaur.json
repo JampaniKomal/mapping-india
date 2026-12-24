@@ -45,15 +45,12 @@
   "territories": [
     {
       "from": 1405,
-      "to": 1408,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1428,
+      "date_precision": "circa",
       "begin_change": "founding",
-      "end_change": "conquest",
-      "confidence": "medium",
-      "note": "Shams Khan sets himself up at Nagaur, until Rao Chunda takes the town. (Bayley 1886 p.95)",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "Shams Khan, of the family of the sultans of Gujarat, holds Nagaur; Rao Chunda of Marwar took it for a time. (Bayley 1886 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "bayley1886",

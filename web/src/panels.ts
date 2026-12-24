@@ -67,6 +67,9 @@ export function issueUrl(state: State, border: Pick<Border, "from" | "to"> | und
   return `https://github.com/${REPO}/issues/new?${q}`;
 }
 
+/** An event's year as the reader sees it: "1526", or "c. 750" where the books only know it roughly. */
+export const eventYear = (e: HistEvent) => (e.date_precision ? `c. ${e.year}` : `${e.year}`);
+
 /** The event to show as a caption: the latest one within `within` years before (or in) the year. */
 export function recentEvent(events: HistEvent[], year: number, within = 20): HistEvent | null {
   let best: HistEvent | null = null;

@@ -29,8 +29,12 @@ export function find(atlas: Atlas, text: string, max = 12): Found[] {
   atlas.regions.districts.forEach((d, id) => {
     const rank = fit(d.name, q);
     if (rank >= 0) out.push({ rank, kind: "place", id, name: d.name, about: "place through time" });
+    for (const name of d.today ?? []) {
+      const r = fit(name, q);
+      if (r >= 0) out.push({ rank: r + 0.1, kind: "place", id, name, about: `today; on this map: ${d.name}` });
+    }
   });
-  const places = new Set(out.map((x) => plain(x.name)));
+  const places = new Set(out.map((x) => plain(x.name))); // a capital of the same name need not be listed too
   atlas.states.forEach((s, id) => {
     const ranks = [fit(s.name, q), fit(s.short_name, q)].filter((r) => r >= 0);
     if (ranks.length) return out.push({ rank: Math.min(...ranks) + 0.2, kind: "state", id, name: s.name, about: `state, ${s.from}–${s.to - 1}` });

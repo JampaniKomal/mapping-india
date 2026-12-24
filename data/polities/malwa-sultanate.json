@@ -133,10 +133,11 @@
     },
     {
       "from": 1467,
-      "to": 1505,
-      "date_precision": "circa",
+      "to": 1470,
+      "date_precision": {
+        "from": "circa"
+      },
       "begin_change": "treaty",
-      "end_change": "independence",
       "name": "Malwa Sultanate (Khalji dynasty)",
       "confidence": "medium",
       "note": "A treaty with the Bahmanis leaves Kherla (Betul) to Malwa. (Imperial Gazetteer vol. 2 p.380)",
@@ -147,6 +148,24 @@
       ],
       "status": "draft",
       "regions": "ranthambore jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda betul"
+    },
+    {
+      "from": 1470,
+      "to": 1505,
+      "date_precision": {
+        "to": "circa"
+      },
+      "end_change": "independence",
+      "name": "Malwa Sultanate (Khalji dynasty)",
+      "confidence": "medium",
+      "note": "Ajmer is held by Malwa from about 1470 until 1531. (Imperial Gazetteer vol. 5 p.141)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "ranthambore ajmer jhalawar malwa bhopal-region nimar -burhanpur guna chanderi lalitpur saugor damoh hoshangabad harda betul"
     },
     {
       "from": 1505,
@@ -163,7 +182,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ranthambore jhalawar malwa bhopal-region nimar -burhanpur guna chanderi saugor damoh hoshangabad harda betul"
+      "regions": "ranthambore ajmer jhalawar malwa bhopal-region nimar -burhanpur guna chanderi saugor damoh hoshangabad harda betul"
     },
     {
       "from": 1513,
@@ -180,7 +199,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "ranthambore jhalawar malwa bhopal-region -bhopal nimar -burhanpur guna chanderi harda"
+      "regions": "ranthambore ajmer jhalawar malwa bhopal-region -bhopal nimar -burhanpur guna chanderi harda"
     },
     {
       "from": 1519,
@@ -196,7 +215,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "malwa -mandsaur -sitamau -neemuch -bhanpura sehore khandwa harda"
+      "regions": "ajmer malwa -mandsaur -sitamau -neemuch -bhanpura sehore khandwa harda"
     },
     {
       "from": 1536,
@@ -204,7 +223,7 @@
       "date_precision": "exact",
       "begin_change": "independence",
       "end_change": "conquest",
-      "name": "Qadir Shah",
+      "name": "Malwa (Qadir Shah)",
       "confidence": "medium",
       "note": "A former officer of the sultans, Mallu Khan, took the title Qadir Shah when the Mughals left. Sher Shah removed him in 1542. (Imperial Gazetteer vol. 17 p.104)",
       "method": "drawn from the sources' descriptions",
@@ -224,7 +243,7 @@
       },
       "begin_change": "independence",
       "end_change": "conquest",
-      "name": "Baz Bahadur",
+      "name": "Malwa (Baz Bahadur)",
       "confidence": "medium",
       "note": "Baz Bahadur, son of the Sur governor, made himself king as Sur rule broke up. Akbar's army beat him in March 1561. (Imperial Gazetteer vol. 2 p.380)",
       "method": "drawn from the sources' descriptions",

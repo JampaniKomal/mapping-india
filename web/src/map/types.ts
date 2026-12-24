@@ -18,6 +18,8 @@ export interface Capital {
 }
 export interface HistEvent {
   year: number;
+  /** the year is only about right */
+  date_precision?: "circa";
   text: string;
   polities?: string[];
 }
@@ -25,6 +27,8 @@ export interface HistEvent {
 export interface Source {
   citation: string;
   url?: string | null;
+  /** where each volume can be read, by its number */
+  volumes?: Record<string, string>;
 }
 
 export interface State {

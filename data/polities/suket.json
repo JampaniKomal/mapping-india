@@ -9,12 +9,12 @@
   "overlords": [
     {
       "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1707,
+      "relation": "tributary",
+      "from": 1572,
       "to": 1752,
-      "note": "Tributary of the Mughals",
+      "note": "The hill states paid tribute from early in Akbar's reign; the first year is approximate. (Hutchison and Vogel vol. 1 p.74; vol. 2 p.382, 499)",
       "sources": [
-        "wikipedia"
+        "hutchison1933"
       ]
     },
     {
@@ -74,14 +74,28 @@
     },
     {
       "from": 1330,
-      "to": 1948,
+      "to": 1846,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "succession",
+      "confidence": "low",
+      "note": "Mandi becomes a state of its own; frequent wars between the two follow.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "suket"
+    },
+    {
+      "from": 1846,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "Mandi becomes a state of its own; frequent wars between the two follow. Area in 1909: 420 square miles. (Imperial Gazetteer vol. 23 p.118)",
+      "note": "Under British protection from 1846. Area in 1909: 420 square miles. (Imperial Gazetteer vol. 23 p.118)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

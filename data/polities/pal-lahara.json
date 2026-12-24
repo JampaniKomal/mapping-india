@@ -8,51 +8,11 @@
   "summary": "Hill state of Orissa around the mountain Malayagiri.",
   "overlords": [
     {
-      "overlord": "mughal",
-      "relation": "tributary",
-      "from": 1600,
-      "to": 1717,
-      "note": "Paid tribute; the Mughals left its affairs alone. (Cobden-Ramsay 1910 p.23)",
-      "sources": [
-        "cobdenramsay1910"
-      ]
-    },
-    {
-      "overlord": "bengal-nawabs",
-      "relation": "tributary",
-      "from": 1717,
-      "to": 1751,
-      "note": "The governors of Bengal ruled Orissa until 1751. (Imperial Gazetteer vol. 19 p.250)",
-      "sources": [
-        "igi1909"
-      ]
-    },
-    {
-      "overlord": "maratha",
-      "relation": "tributary",
-      "from": 1751,
-      "to": 1761,
-      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
-      "sources": [
-        "igi1909"
-      ]
-    },
-    {
-      "overlord": "nagpur",
-      "relation": "tributary",
-      "from": 1761,
-      "to": 1803,
-      "note": "Paid tribute to the Marathas of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
-      "sources": [
-        "igi1909"
-      ]
-    },
-    {
-      "overlord": "east-india-company",
+      "overlord": "keonjhar",
       "relation": "vassal",
-      "from": 1803,
-      "to": 1858,
-      "note": "Among the states that came under the Company in 1803 and 1804. (Cobden-Ramsay 1910 p.24)",
+      "from": 1600,
+      "to": 1874,
+      "note": "Not named in the earlier treaties; a tributary of Keonjhar until 1874. (Cobden-Ramsay 1910 p.24)",
       "sources": [
         "cobdenramsay1910"
       ]
@@ -60,11 +20,11 @@
     {
       "overlord": "british-raj",
       "relation": "vassal",
-      "from": 1858,
+      "from": 1874,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "A state of its own by the grant of 1874. (Cobden-Ramsay 1910 p.24)",
       "sources": [
-        "igi1909"
+        "cobdenramsay1910"
       ]
     }
   ],
@@ -93,11 +53,29 @@
     },
     {
       "from": 1803,
+      "to": 1874,
+      "date_precision": {
+        "from": "exact"
+      },
+      "begin_change": "treaty",
+      "confidence": "low",
+      "note": "Held under Keonjhar. The raja helped to put down the rising there in 1867-68. (Cobden-Ramsay 1910 p.24, 276)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "cobdenramsay1910"
+      ],
+      "status": "draft",
+      "regions": "pal-lahara"
+    },
+    {
+      "from": 1874,
       "to": 1948,
-      "date_precision": "exact",
+      "date_precision": {
+        "to": "exact"
+      },
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "British protection from 1803. The raja helped to put down the rising in Keonjhar in 1867-68. Area in 1908: 452 square miles. (Cobden-Ramsay 1910 p.24, 275-276)",
+      "note": "The British recognise it as a state of its own in 1874. Area in 1908: 452 square miles. (Cobden-Ramsay 1910 p.24, 276)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "cobdenramsay1910"

@@ -123,14 +123,30 @@
     },
     {
       "from": 1576,
-      "to": 1948,
+      "to": 1818,
       "date_precision": {
-        "from": "decade",
-        "to": "exact"
+        "from": "decade"
       },
       "begin_change": "unknown",
+      "confidence": "low",
+      "note": "When Pokaran came back to Jaisalmer is not known; Marwar held it again at times. The state lost land on the Sutlej side to the Daudpotras of Bahawalpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jaisalmer-region"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "When Pokaran came back to Jaisalmer is not known; Marwar held it again at times. The state lost land on the Sutlej side to the Daudpotras of Bahawalpur. Area in 1909: 16,062 square miles (Imperial Gazetteer vol. 21 p.106).",
+      "note": "Under British protection from 1818. Area in 1909: 16,062 square miles (Imperial Gazetteer vol. 21 p.106).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

@@ -6,7 +6,7 @@
 
 ![The map in 1760: the Maratha Confederacy across the middle, Durrani lands in the north-west, Bengal in the east, and about 240 other states](docs/images/map-1760.jpg)
 
-595 states, 2,160 borders and 210 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
+602 states, 2,203 borders and 213 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
 
 | 400 | 1030 | 1605 | 1856 |
 |---|---|---|---|
@@ -26,7 +26,7 @@ It works on phones, and offline after the first visit. Nothing on the page comes
 
 ## How sure is it?
 
-This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 2,153 of the 2,160 borders cite a book: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. Most notes name the page. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The other 7 rest on Wikipedia alone and are marked low confidence. The map shows doubt: the paler the colour, the less certain the land.
+This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 2,193 of the 2,203 borders cite a book: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. For 1,599 borders the note names the page; for the others it names a page about one town only, a book without a page, or no book. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The other 10 rest on Wikipedia alone and are marked low confidence. The map shows doubt: the paler the colour, the less certain the land.
 
 [Where the map is weakest](docs/WEAK_SPOTS.md) lists, century by century, what is guessed, what is missing and where the sources disagree. If you know one of those subjects, that is where help counts most.
 
@@ -58,6 +58,7 @@ To work on the site itself, run `npm run dev` after the data build: http://local
 | `npm run budgets` | Checks the download sizes: the site before the map engine at most 250 KB, the whole timeline 300 KB, the notes 300 KB |
 | `npm run smoke` | Opens the built site in Chrome and tries it: a desktop, a phone, a state's card, a broken link, no network |
 | `npm run screenshots` | Photographs the site at fixed years and compares with `tests/screenshots/`; `-- --update` saves new pictures once you have looked at them |
+| `node scripts/export.mjs 1200 > 1200.geojson` | Saves one year of the map for QGIS and other map programs; every file and field is explained in [data/README.md](data/README.md) |
 
 Keys: `←` `→` step a year (with Shift, ten), `Home` and `End` go to the first and last, `Space` plays or pauses, `Escape` closes what is open.
 
@@ -69,7 +70,7 @@ The trick is that borders are not drawings. The land is cut once, like a jigsaw,
 data/polities/*.json   a file per state: names, colour, capitals, overlords, borders
 data/events.json       the captions and the dots on the tape
 data/sources.json      the works that borders cite
-data/regions/          the pieces of land
+data/regions/          the pieces of land, and the names of today for the search
         │
         ▼  npm run build      checks everything, then writes the whole timeline
 site/data/atlas/

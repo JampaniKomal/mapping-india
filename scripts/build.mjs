@@ -81,6 +81,8 @@ if (isMain(import.meta.url)) {
     process.exit(1);
   }
   const { atlas, notes } = buildAtlas(data);
+  // the names of today go along with each piece of land, for the search
+  for (const [id, today] of Object.entries(data.names)) data.regions.topo.objects.regions.geometries[data.regions.index.get(id)].properties.today = today;
   const land = JSON.parse(readFileSync(join(root, "data", "basemap", "land.geojson"), "utf8"));
   // Borders name pieces of land by number, and notes go by the borders' order: these two marks let the
   // site notice files that come from two different builds.

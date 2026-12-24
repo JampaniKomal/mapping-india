@@ -67,7 +67,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Alaungpaya takes Pegu and unites the Irrawaddy valley. (for Pegu: Phayre 1883 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -83,7 +83,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Arakan conquered at the turn of 1784-85 (older books say 1784); many Arakanese flee into Bengal. (for Arakan: Imperial Gazetteer vol. 9 p.123)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -99,7 +99,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Manipur is taken. (Aitchison vol. 2)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -115,7 +115,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Assam, entered in 1817 and 1819, is ruled directly from 1821. (Imperial Gazetteer vol. 6 on Assam)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -131,7 +131,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Driven out of Assam by British troops in the first war with Britain. (Imperial Gazetteer vol. 6 on Assam)",
       "method": "drawn from the sources' descriptions",
       "sources": [

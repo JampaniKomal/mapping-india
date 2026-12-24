@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { booksIn, loadData, validate } from "./lib/validate.mjs";
+import { booksIn, hasPage, loadData, validate } from "./lib/validate.mjs";
 import { formatData } from "./lib/format.mjs";
 import { isMain } from "./lib/main.mjs";
 import { applyBorder } from "./lib/change.mjs";
@@ -76,7 +76,9 @@ export function applyIssue(data, { kind, number, fields: f }) {
   if (problems.length) throw new Error(`The list of districts cannot be used: ${problems.slice(0, 5).join("; ")}. Use the editor on the map, or fix the list in the issue`);
   if (line(f.source).length < 8) throw new Error("There is no source");
 
-  const key = `issue-${number}`, why = line(f.why), evidence = /^(high|medium|low)/.exec(f.confidence ?? "")?.[1];
+  const key = `issue-${number}`, why = line(f.why);
+  let evidence = /^(high|medium|low)/.exec(f.confidence ?? "")?.[1];
+  if (evidence === "high" && !hasPage(why)) evidence = "medium"; // "high" needs a page in the note
   data.sources[key] = { citation: line(f.source), url: null };
   const say = why.length > NOTE_MAX ? "" : why && !/[.!?)]$/.test(why) ? `${why}.` : why;
   const known = booksIn(say, data.sources); // a book that the note names must stand in the sources too

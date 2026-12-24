@@ -117,11 +117,30 @@
     },
     {
       "from": 1544,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1818,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "conquest",
+      "confidence": "low",
+      "note": "The family returned after Sher Shah beat Marwar in 1544. The limits hardly changed after that. Its rajas had served the Mughals; the deserts kept the Marathas away.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bikaner-region"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "medium",
-      "note": "The family returned after Sher Shah beat Marwar in 1544. The limits hardly changed after that. Its rajas had served the Mughals; the deserts kept the Marathas away. Area in 1909: 23,311 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "note": "Under British protection from 1818. Area in 1909: 23,311 square miles (Imperial Gazetteer vol. 4 p.94).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

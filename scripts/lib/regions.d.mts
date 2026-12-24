@@ -9,6 +9,8 @@ export interface District {
   /** the region it belongs to */
   group: string;
   km2: number;
+  /** names of today, for the search (data/regions/names.json) */
+  today?: string[];
   empty?: number;
   not?: Record<string, number>;
 }

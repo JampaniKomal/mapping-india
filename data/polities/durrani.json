@@ -77,7 +77,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The Punjab, Multan and Kashmir are won from the Mughals; Balkh is taken in the north. (Imperial Gazetteer vol. 15 on Kashmir; vol. 13 on Hazara)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -253,7 +253,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Kashmir is lost to the Sikhs. (Imperial Gazetteer vol. 15 on Kashmir)",
       "method": "drawn from the sources' descriptions",
       "sources": [

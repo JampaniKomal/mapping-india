@@ -9,12 +9,12 @@
   "overlords": [
     {
       "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1707,
+      "relation": "tributary",
+      "from": 1572,
       "to": 1752,
-      "note": "Tributary of the Mughals",
+      "note": "The hill states paid tribute from early in Akbar's reign; the first year is approximate. (Hutchison and Vogel vol. 1 p.74; vol. 2 p.382, 499)",
       "sources": [
-        "wikipedia"
+        "hutchison1933"
       ]
     },
     {
@@ -22,7 +22,7 @@
       "relation": "tributary",
       "from": 1804,
       "to": 1815,
-      "note": "Called in the Gurkhas against Kangra",
+      "note": "Called in the Gurkhas against Kangra.",
       "sources": [
         "wikipedia"
       ]

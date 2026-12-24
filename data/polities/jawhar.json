@@ -68,7 +68,7 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "By the family's own account Jayaba Mukne took the hill fort in 1306. Ahmadnagar later held these hills. The Gazetteer dates the title of raja to 1343. (Imperial Gazetteer vol. 14 p.88)",
+      "note": "By the family's own account Jayaba Mukne took the hill fort in 1306. The Gazetteer dates the title of raja to 1343. (Imperial Gazetteer vol. 14 p.88)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -78,12 +78,45 @@
       "regions": "jawhar"
     },
     {
+      "from": 1499,
+      "to": 1636,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The family goes on in its hills, at war with the Portuguese on the coast. (Imperial Gazetteer vol. 14 p.88)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jawhar"
+    },
+    {
       "from": 1636,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1818,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "independence",
       "confidence": "medium",
       "note": "The Mukne family comes back into view with the end of Ahmadnagar. The Marathas took the state over three times between 1742 and 1761, each time giving back a smaller one. Its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jawhar"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1818.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

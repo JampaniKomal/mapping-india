@@ -3,6 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import * as turf from "@turf/turf";
 import { buildAtlas } from "../scripts/build.mjs";
+import { yearAsGeoJson } from "../scripts/export.mjs";
 import { labelPoint, sparePoints } from "../scripts/lib/label.mjs";
 import { contains } from "../scripts/lib/regions.mjs";
 import { miniRegions, polity } from "./helpers.mjs";
@@ -60,4 +61,12 @@ test("a big state's name has spare spots, each on its land and some way from the
   const parts = { type: "MultiPolygon", coordinates: [box(70, 10, 76, 14), box(85, 20, 90, 24), box(95, 5, 95.2, 5.2)] };
   assert.ok(sparePoints(parts, [73, 12]).some(([x]) => x > 85 && x < 90), "a second big part gets one too");
   assert.ok(!sparePoints(parts, [73, 12]).some(([x]) => x > 94), "a tiny island does not");
+});
+
+test("one year as GeoJSON holds the states of that year, with the overlord of that year", () => {
+  const under = polity({ overlords: [{ overlord: "lord", relation: "vassal", from: 100, to: 150, sources: ["s1"] }] });
+  const at = (year) => yearAsGeoJson({ polities: [under], regions: miniRegions() }, year).features;
+  assert.deepEqual([at(99).length, at(100).length, at(199).length, at(200).length], [0, 1, 1, 0]);
+  assert.deepEqual([at(100)[0].properties.overlord, at(150)[0].properties.overlord], ["lord", null]);
+  assert.match(at(100)[0].geometry.type, /Polygon$/);
 });

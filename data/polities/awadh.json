@@ -49,7 +49,7 @@
       "date_precision": "exact",
       "begin_change": "independence",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Saadat Khan is made governor of Awadh and founds a line of hereditary rulers. (for Faizabad: Imperial Gazetteer vol. 19 p.280)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -145,7 +145,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Allahabad is bought back from the Company.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -177,7 +177,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Benares and its country pass to the Company; the capital moves to Lucknow. (for Bareilly: Imperial Gazetteer vol. 21 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [

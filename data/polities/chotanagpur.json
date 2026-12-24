@@ -19,20 +19,10 @@
     },
     {
       "overlord": "mughal",
-      "relation": "vassal",
-      "from": 1615,
-      "to": 1707,
-      "note": "The raja was taken in 1615 and later sent back.",
-      "sources": [
-        "wikipedia"
-      ]
-    },
-    {
-      "overlord": "mughal",
       "relation": "tributary",
-      "from": 1707,
+      "from": 1615,
       "to": 1733,
-      "note": "Paid tribute when Mughal governors sent troops.",
+      "note": "The raja was taken in 1615 and let go for a yearly tribute; later he paid when Mughal governors sent troops.",
       "sources": [
         "wikipedia"
       ]
@@ -77,7 +67,7 @@
       },
       "begin_change": "founding",
       "end_change": "treaty",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Family tradition goes back much further, but their history is only clear from the 15th century. The Mughals counted the Ranchi plateau with Bihar from 1615, and governors marched in for tribute, but the family ruled on. Under the Company from 1771, first as a tributary. (Imperial Gazetteer vol. 21 p.200)",
       "method": "drawn from the sources' descriptions",
       "sources": [

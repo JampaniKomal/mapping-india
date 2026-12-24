@@ -43,7 +43,7 @@
       "date_precision": "circa",
       "begin_change": "succession",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Built up by Raghuji Bhonsle, who took Nagpur, Chhattisgarh and Orissa between 1741 and 1751; drawn on its own from the battle of Panipat. Berar's revenue is shared with the Nizam.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -59,7 +59,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Sambalpur is conquered. (Imperial Gazetteer vol. 22 on Sambalpur)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -75,7 +75,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Mandla and Jubbulpore are taken over from the Marathas of Saugor. (Imperial Gazetteer vol. 17 on Mandla)",
       "method": "drawn from the sources' descriptions",
       "sources": [

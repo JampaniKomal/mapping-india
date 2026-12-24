@@ -85,7 +85,7 @@ test("a capital outside its own state's land gives a warning", () => {
   assert.equal(warns(cap([80.5, 23.95])), "", "a few km over the border is fine");
   // held by two borders in a row, with no year missing
   const p = polity({ capitals: cap([80.5, 24.5], 100, 300) });
-  p.data.territories.push({ ...p.data.territories[0], from: 200, to: 300, regions: "north" });
+  p.data.territories.push({ ...p.data.territories[0], from: 200, to: 300, regions: "north", note: "The whole north." });
   assert.equal(run([p]).warnings.join(), "");
 });
 
@@ -161,6 +161,8 @@ test("every rule of a state's file answers a wrong value", () => {
 test("every rule of the events and the sources answers a wrong value", () => {
   const events = (...list) => run([polity()], list).errors.join("\n");
   assert.equal(events({ year: 1, text: "x" }, { year: 1947, text: "x", polities: ["test"] }), "");
+  assert.equal(events({ year: 750, date_precision: "circa", text: "x" }), "");
+  assert.match(events({ year: 750, date_precision: "decade", text: "x" }), /"date_precision" of an event is "circa"/);
   assert.match(events({ year: 0, text: "x" }), /"year" must be a whole year from 1 to 1947/);
   assert.match(events({ year: 1948, text: "x" }), /"year" must be a whole year from 1 to 1947/);
   assert.match(events({ year: 150 }), /missing "text"/);
@@ -279,5 +281,29 @@ test("overlord periods outside either state's years give warnings", () => {
   const { errors, warnings } = run([boss(), under([period({ from: 250, to: 260 })])]);
   assert.deepEqual(errors, []);
   assert.match(warnings.join(), /test has no territory in these years/);
-  assert.match(warnings.join(), /the overlord boss has no territory in these years/);
+  assert.match(warnings.join(), /the overlord boss has no territory in 250/);
+});
+
+test("a border's note stands alone, and high confidence needs a page for the border", () => {
+  const all = (...terr) => { const p = polity(), t = p.data.territories[0]; p.data.territories = terr.map((x) => ({ ...t, ...x })); const r = run([p]); return [...r.errors, ...r.warnings].join("\n"); };
+  assert.match(all({ note: "(Gait 1906 p.1)" }), /holds only a reference/);
+  assert.match(all({ note: "The state reaches: (Gait 1906 p.1)" }), /breaks off after a colon/);
+  assert.match(all({ note: "He takes Delhi in 1206." }), /begins with "He"/);
+  assert.match(all({ from: 100, to: 150, note: "The same land." }, { from: 150, to: 200, note: "The same land." }), /same as that of the border before/);
+  assert.match(all({ from: 100, to: 500, confidence: "medium", note: "The same land." }), /no change in 400 years/);
+  assert.match(all({ confidence: "high", note: "It holds the coast. (for Diu: Imperial Gazetteer vol. 2 p.449)" }), /needs a page for this border/);
+  assert.doesNotMatch(all({ confidence: "high", note: "It holds the coast. (Imperial Gazetteer vol. 2 p.449)" }), /needs a page/);
+});
+
+test("an overlord is on the map for the whole of the period", () => {
+  const under = polity({ overlords: [{ overlord: "lord", relation: "vassal", from: 100, to: 200, sources: ["s1"] }] }), lord = polity({ id: "lord" }, { from: 100, to: 150, regions: "s1" });
+  assert.match(run([under, { ...lord, file: "data/polities/lord.json" }]).warnings.join("\n"), /overlord lord has no territory in 150/);
+});
+
+test("today's names belong to a piece of land, and each volume has an https address", () => {
+  const errs = (more) => validate({ polities: [polity()], sources, events: [], regions, ...more }).errors.join("\n");
+  assert.equal(errs({ names: { n1: ["Mumbai"] } }), "");
+  assert.match(errs({ names: { nowhere: ["Mumbai"] } }), /no piece of land has this id/);
+  assert.match(errs({ names: { n1: "Mumbai" } }), /must be a list of names/);
+  assert.match(errs({ sources: { ...sources, b: { citation: "Book", volumes: { 1: "http://x.org" } } } }), /"volumes" must be/);
 });

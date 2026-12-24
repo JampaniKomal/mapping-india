@@ -79,6 +79,7 @@
           {@const url = x.url ?? (x.key === "wikipedia" ? about?.wikipedia : null)}
           <li>
             {#if url}<a href={url} target="_blank" rel="noopener">{x.citation ?? x.key}</a>{:else}{x.citation ?? x.key}{/if}
+            {#each Object.entries(x.volumes ?? {}) as [n, at] (n)}{" "}<a href={at} target="_blank" rel="noopener">vol. {n}</a>{/each}
           </li>
         {/each}
       </ul>

@@ -21,7 +21,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The coasts are taken from the Dutch; from 1802 a Crown colony, separate from the Company's India. (for Ceylon: Tennent 1859 p.74)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -36,7 +36,7 @@
       "to": 1948,
       "date_precision": "exact",
       "begin_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The chiefs of Kandy hand over their kingdom by the Kandyan Convention of March 1815. The whole island is a Crown colony, apart from British India. (for Kandy: Tennent 1859 p.90; Oxford History 1923 p.593)",
       "method": "drawn from the sources' descriptions",
       "sources": [

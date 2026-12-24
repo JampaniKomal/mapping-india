@@ -118,7 +118,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Yanam from the Mughals.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -134,7 +134,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Mahe from Kolathunadu.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -150,7 +150,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gained Karaikal from Thanjavur.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -182,7 +182,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Lost Madras to the East India Company.",
       "method": "drawn from the sources' descriptions",
       "sources": [

@@ -76,7 +76,7 @@
       "date_precision": "exact",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Sandur is seized by the Maratha chief Siddoji Ghorpade.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -188,7 +188,7 @@
       "date_precision": "circa",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Ahmadnagar, Bijapur and Burhanpur are lost to the Marathas after Udgir.",
       "method": "drawn from the sources' descriptions",
       "sources": [

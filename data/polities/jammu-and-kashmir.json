@@ -49,7 +49,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "By the treaty of Amritsar (16 March 1846) the British hand Kashmir to Gulab Singh for 75 lakh rupees. (Imperial Gazetteer vol. 15 on Kashmir)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -97,7 +97,7 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Chilas and Yasin come under the Gilgit Agency.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -129,7 +129,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "end_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "Gilgit leased to the British in 1935.",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -144,7 +144,7 @@
       "to": 1948,
       "date_precision": "exact",
       "begin_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The last map, the eve of 15 August 1947: the Gilgit lease has just ended (the sources give dates from 1 July to 1 August).",
       "method": "drawn from the sources' descriptions",
       "sources": [

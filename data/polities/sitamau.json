@@ -66,11 +66,28 @@
   "territories": [
     {
       "from": 1695,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1820,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "founding",
       "confidence": "medium",
-      "note": "Kesho Das, a grandson of Ratan Singh of Ratlam, receives a grant from Aurangzeb. Part of it was later seized by Gwalior and Dewas. Area in 1909: about 350 square miles. (Imperial Gazetteer vol. 23 p.52)",
+      "note": "Kesho Das, a grandson of Ratan Singh of Ratlam, receives a grant from Aurangzeb. Part of it was later seized by Gwalior and Dewas.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sitamau"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1820. Area in 1909: about 350 square miles. (Imperial Gazetteer vol. 23 p.52)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
