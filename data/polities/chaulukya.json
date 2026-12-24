@@ -88,10 +88,10 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Jayasimha Siddharaja takes Saurashtra from the Chudasamas, and south Gujarat from the Chalukyas of Lata. (for Patan: Smith 1914 p.389)",
+      "note": "Jayasimha Siddharaja takes Saurashtra from the Chudasamas, and south Gujarat from the Chalukyas of Lata. (Ray vol. 2 p.969)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -104,10 +104,10 @@
       "begin_change": "annexation",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Malwa annexed after a long war; Siddharaja takes the title \"lord of Avanti\". An inscription of 1140 is at Dohad. (for Patan: Smith 1914 p.389)",
+      "note": "Malwa annexed after a long war; Siddharaja takes the title \"lord of Avanti\". An inscription of 1140 is at Dohad. (Ray vol. 2 p.884, 965)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
+        "ray1931",
         "wikipedia"
       ],
       "status": "draft",
@@ -120,10 +120,10 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "low",
-      "note": "Malwa lost in the disputed succession after Siddharaja's death. (for Patan: Smith 1914 p.389)",
+      "note": "Malwa lost in the disputed succession after Siddharaja's death. (for Patan: Imperial Gazetteer vol. 20 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -136,11 +136,11 @@
       "begin_change": "annexation",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Kumarapala's kingdom at its widest: Gujarat, Malwa and Chittor, with the rulers of Abu, Nadol and Mewar as dependants. (for Patan: Smith 1914 p.389) Kutch stays with the kingdom until Samma chiefs from Sind take the west of it, more than a century later. (Bombay Gazetteer vol. 5 p.131-133)",
+      "note": "Kumarapala's kingdom at its widest: Gujarat, Malwa and Chittor, with the rulers of Abu, Nadol and Mewar as dependants. (for Patan: Imperial Gazetteer vol. 20 p.24) Kutch stays with the kingdom until Samma chiefs from Sind take the west of it, more than a century later. (Bombay Gazetteer vol. 5 p.131-133)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "bombay1880",
-        "smith1914",
         "wikipedia"
       ],
       "status": "draft",
@@ -153,10 +153,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A Ghurid army was defeated at Kasahrada, near Abu, in 1178. (for Patan: Smith 1914 p.389)",
+      "note": "A Ghurid army was defeated at Kasahrada, near Abu, in 1178. (for Patan: Imperial Gazetteer vol. 20 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
