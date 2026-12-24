@@ -112,9 +112,29 @@ test("file name must match id, ids unique", () => {
   assert.match(run([polity(), polity()]).errors.join(), /duplicate id/);
 });
 
-test("swapped lat/lon gives a warning", () => {
-  const { warnings } = run([polity({ capitals: [{ name: "C", coordinates: [24.5, 80.5], from: 100, to: 200 }] })]);
-  assert.match(warnings.join(), /swapped/);
+test("swapped lat/lon is an error, a place far away only a warning", () => {
+  const at = (coordinates) => run([polity({ capitals: [{ name: "C", coordinates, from: 100, to: 200 }] })]);
+  assert.match(at([24.5, 80.5]).errors.join(), /swapped; write \[80\.5, 24\.5\]/);
+  assert.deepEqual(at([51.7, 32.6]).errors, []);
+  assert.match(at([51.7, 32.6]).warnings.join(), /outside South Asia/);
+});
+
+test("names are in plain letters, and no text has signs that nobody sees", () => {
+  const errs = (over, terr) => run([polity(over, terr)]).errors.join("\n");
+  assert.match(errs({ name: "Haidar\u0101b\u0101d" }), /without accents/);
+  assert.match(errs({}, { short_name: "Delh\u012b" }), /without accents/);
+  assert.match(errs({ summary: "A state\u202e of the north." }), /hidden sign/);
+  assert.match(errs({}, { note: "It holds\u200b the coast." }), /hidden sign/);
+  assert.equal(errs({ summary: "Kings of 300–350, by L\u00e9vi." }), "", "other texts may have accents and long dashes");
+});
+
+test("a book cannot tell what came after it", () => {
+  const books = { s1: { citation: "x" }, wikipedia: { citation: "w" }, igi1909: { citation: "i" }, goba1935: { citation: "a" }, "issue-1234": { citation: "new" } };
+  const errs = (from, confidence, ...list) => validate({ polities: [polity({}, { from, to: 1948, confidence, sources: list })], sources: books, events: [], regions }).errors.join("\n");
+  assert.match(errs(1940, "medium", "igi1909", "wikipedia"), /newest book is from 1909, so it cannot tell of 1940/);
+  assert.equal(errs(1940, "low", "igi1909", "wikipedia"), "");
+  assert.equal(errs(1937, "medium", "goba1935"), "", "an Act takes effect after it is printed");
+  assert.equal(errs(1940, "medium", "igi1909", "issue-1234"), "", "a source whose year the key does not say");
 });
 
 test("source url must be https or null", () => {

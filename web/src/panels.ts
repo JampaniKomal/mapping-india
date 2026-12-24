@@ -2,7 +2,7 @@
 import type { Border, BorderNotes, HistEvent, State } from "./map/types.ts";
 import type { View } from "./map/index.ts";
 
-/** The GitHub repository that "Report a mistake" and "Edit this border" open. */
+/** The GitHub repository that "Report a mistake" and "Data file" open. */
 export const REPO = "JampaniKomal/mapping-india";
 const BRANCH = "main";
 

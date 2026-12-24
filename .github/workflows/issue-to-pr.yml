@@ -3,7 +3,8 @@
 # "Propose a border" or "Add a state". scripts/issue.mjs changes the data and runs every data check;
 # the pull request still needs a person's review. If the issue cannot be used, a comment says why.
 # Taking the label off and putting it on again makes the pull request anew, from the main branch as it is
-# then and the issue as it reads then: after an edit of the issue, or when another change got in the way.
+# then and the issue as it reads then: after an edit of the issue. It never overwrites what a person has added to
+# the branch. When another suggestion was merged first, both are kept with GitHub's "Resolve conflicts" button.
 # Repo setting needed: Actions -> General -> "Allow GitHub Actions to create and approve pull requests".
 name: Issue to pull request
 
@@ -75,11 +76,18 @@ jobs:
           git add data
           title=$(head -n 1 "$RUNNER_TEMP/result.md")
           git commit -m "$title" -m "Closes #$N" -m "Co-authored-by: $AUTHOR <$AUTHOR_ID+$AUTHOR@users.noreply.github.com>"
-          git push --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "issue-$N"
+          origin="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git"
+          if git fetch --quiet --depth 1 "$origin" "refs/heads/issue-$N" && [ "$(git log -1 --format=%ae FETCH_HEAD)" != "$(git config user.email)" ]; then
+            gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body "Nothing was changed: a person has added to the branch \`issue-$N\` since it was made. Carry on there, or delete the branch and put the label \`approved\` on again."
+            exit 0
+          fi
+          git push --force "$origin" "issue-$N"
           { tail -n +3 "$RUNNER_TEMP/result.md"; echo; echo "Closes #$N. Proposed by @$AUTHOR."; } > "$RUNNER_TEMP/body.md"
           # the pull request may be there already, from the first time the label was put on
-          if [ -n "$(gh pr list --head "issue-$N" --state open --json number --jq '.[].number')" ]; then
-            gh pr edit "issue-$N" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          # (a fork may have a branch of the same name: that one is not ours)
+          pr=$(gh pr list --head "issue-$N" --state open --json number,isCrossRepository --jq '.[] | select(.isCrossRepository | not) | .number')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file "$RUNNER_TEMP/body.md"
           else
             gh pr create --base main --head "issue-$N" --title "$title" --body-file "$RUNNER_TEMP/body.md"
           fi

@@ -1,7 +1,7 @@
 // npm run budgets — checks the new site's download sizes against the limits in docs/SITE.md:
 //   1. the app before the map engine: everything the page loads except MapLibre (HTML, our JS and
-//      CSS, fonts.css, the two Latin font files and, after `npm run build:share`, the biggest poster
-//      any page shows) ≤ 250 KB;
+//      CSS, fonts.css, the two Latin font files, and the biggest poster any page shows; before
+//      `npm run build:share` made them, the most a poster may have) ≤ 250 KB;
 //   2. the map data it starts with (districts, land, and the whole timeline) ≤ 300 KB;
 //   3. the notes and sources, which load after the map has drawn, ≤ 300 KB.
 // Sizes are what a browser downloads: text files gzipped (as GitHub Pages sends them), fonts and
@@ -16,6 +16,8 @@ import { isMain } from "./lib/main.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(root, "site");
 const KB = 1024;
+/** The most a poster may have; `npm run build:share` makes them no bigger. */
+export const POSTER_MAX = 80 * KB;
 
 /** What a browser downloads for this file, in bytes. */
 export function wireSize(file) {
@@ -49,7 +51,8 @@ export function startFiles(siteDir) {
 export function checkBudgets(siteDir) {
   const { app } = startFiles(siteDir);
   const sum = (files) => files.reduce((s, f) => s + wireSize(f), 0) / KB;
-  const results = [{ name: "app before the map engine", kb: sum(app), limit: 250, files: app }];
+  const poster = app.some((f) => /-(wide|tall)\.webp$/.test(f)) ? 0 : POSTER_MAX / KB; // so a pull request is judged like the published site
+  const results = [{ name: "app before the map engine", kb: sum(app) + poster, limit: 250, files: app }];
   const data = (names) => names.map((f) => join(siteDir, "data", "atlas", f)).filter(existsSync);
   const start = data(["regions.topo.json", "land.topo.json", "borders.json"]), notes = data(["notes.json"]);
   if (start.length) results.push({ name: "map data at the start", kb: sum(start), limit: 300, files: start });

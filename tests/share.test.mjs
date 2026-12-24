@@ -55,9 +55,9 @@ test("share: a decade page keeps charset first, puts <base> before every link, a
   assert.match(html.slice(html.indexOf("<body>")), /if\(window\.posterSrc\)\{.*document\.body\.prepend\(p\)\}/);
 });
 
-test("share: the first decade is the site's own page (no <base>), and writing a page again replaces the block", () => {
+test("share: the first decade is the site's own page, with the site as its <base> too, and writing a page again replaces the block", () => {
   const once = page(TEMPLATE, { d: 0, first: 1, description: "x", home: HOME, poster: "m0" });
-  assert.doesNotMatch(once, /<base/);
+  assert.match(once, /<base href="\.\/">/); // the address bar moves to /1760/, and sw.js must still be found
   assert.match(once, /<title>Mapping India<\/title>/);
   assert.match(once, /<meta property="og:url" content="https:\/\/example\.github\.io\/mapping-india\/">/);
   assert.match(once, /<meta name="share-year" content="1">/);

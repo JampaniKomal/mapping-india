@@ -2,7 +2,8 @@
 //   node scripts/issue.mjs event.json      event.json: the payload GitHub gives a workflow ($GITHUB_EVENT_PATH)
 // Writes the changed files, ready to commit, and prints a title and a text for the pull request, in Markdown.
 // Exits 2 if the issue cannot be used as it is, and prints why, for a comment. The issue's text is a stranger's: it is only ever
-// read as data here, and printed again only inside backticks, where it cannot call anybody or pass for our words.
+// read as data here, and printed again only inside backticks, where it cannot call anybody or pass for our words. Only a
+// state's name goes into the title as it is, so it may hold nothing but plain letters and a few signs.
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -53,7 +54,8 @@ const year = (s, what) => {
   if (!Number.isInteger(n) || n < 1 || n > 1947) throw new Error(`${what} must be a whole year from 1 to 1947, not "${short(line(s), 20)}"`);
   return n;
 };
-const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const noAccents = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const slug = (s) => noAccents(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // A colour that no state on the map in these years comes close to.
 export function freeColor(polities, from, to) {
@@ -87,8 +89,9 @@ export function applyIssue(data, { kind, number, fields: f }) {
   let id;
   const text = [], byHand = [];
   if (kind === "new-state") {
-    const name = line(f.name);
+    const name = noAccents(line(f.name)); // as everywhere on the map
     if (name.length > NAME_MAX) throw new Error(`The name has ${name.length} letters; ${NAME_MAX} is the most`);
+    if (!/^[A-Za-z][A-Za-z0-9 '().,-]*$/.test(name)) throw new Error("Give the state's usual English name in plain letters (a-z); digits, spaces and ' ( ) . , - may be in it too");
     id = slug(line(f.proposed_id) || name);
     if (!id) throw new Error("The state has no name");
     if (data.polities.some((p) => p.data.id === id)) throw new Error(`There is already a state "${short(id, 60)}". If it is the same one, use "Propose a border"; if not, give another id`);
@@ -127,7 +130,8 @@ export function applyIssue(data, { kind, number, fields: f }) {
     title: `${kind === "new-state" ? "Add" : "Change"} ${name}, ${span(from, to)}`,
     text: [
       `From issue #${number}.`, "", ...text, "", "In the proposer's words:", "", ...said.map(([what, v]) => `- ${what}: ${quote(v)}`), "",
-      "Before merging:", "", "- [ ] I looked the source up, and it says this", "- [ ] The note says what the land shows, in neutral words", "- [ ] The confidence fits the evidence",
+      "Before merging:", "", "- [ ] I looked the source up, and it says this", "- [ ] The note says what the land shows, in neutral words", "- [ ] The confidence fits the evidence", "",
+      "If GitHub reports a conflict in `data/sources.json` (another suggestion was merged first): press **Resolve conflicts** and keep both entries, with a comma between them.",
     ].join("\n"),
   };
 }

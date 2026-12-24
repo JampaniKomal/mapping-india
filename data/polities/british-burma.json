@@ -44,7 +44,7 @@
       "date_precision": {
         "to": "exact"
       },
-      "confidence": "medium",
+      "confidence": "low",
       "note": "The British come back in 1945.",
       "method": "drawn from the sources' descriptions",
       "sources": [

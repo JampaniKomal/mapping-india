@@ -144,6 +144,7 @@ test("issue: a new state gets a file, an id and a colour of its own", () => {
   const r = applyIssue(d, { kind: "new-state", number: 8, fields: { name: "Śaka Republic", wikidata: "Q42", year_from: "100", year_to: "149", districts: "south -s4", source: "Smith 1914, p. 13" } });
   const p = r.changed[0];
   assert.equal(p.file, "data/polities/saka-republic.json");
+  assert.equal(p.data.name, "Saka Republic", "names on the map have no accents");
   assert.equal(p.data.wikidata, "Q42");
   assert.match(p.data.color, /^#[0-9a-f]{6}$/);
   assert.notEqual(p.data.color, freeColor(d.polities, 100, 150), "the next state gets another colour");
@@ -158,6 +159,8 @@ test("issue: what cannot be used is refused, with the reason", () => {
   assert.throws(go({ state_id: "zz" }), /no state "zz"/);
   assert.throws(go({ name: "A", proposed_id: "a" }, "new-state"), /already a state "a"/);
   assert.throws(go({ name: "x".repeat(200) }, "new-state"), /200 letters; 80 is the most/);
+  // the name goes into the title of the pull request as it is
+  for (const name of ["मराठा", "Fixes #1", "<img src=x>", "@everyone"]) assert.throws(go({ name, districts: "south -s4" }, "new-state"), /usual English name in plain letters/);
   assert.throws(go({ name: "Con", districts: "south -s4" }, "new-state"), /cannot be called "con" on Windows/);
   assert.equal(go({ name: "New", proposed_id: "../../Etc", districts: "south -s4" }, "new-state")().changed[0].file, "data/polities/etc.json", "an id is letters, digits and dashes, never a path");
   assert.throws(go({ from: "120", year_to: "1850", districts: "s4" }), /would not pass its checks: .*frontier rule/);

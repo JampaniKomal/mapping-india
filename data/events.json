@@ -1,6 +1,7 @@
 [
   {
     "year": 30,
+    "date_precision": "circa",
     "text": "Kujula Kadphises unites the Yuezhi tribes in Bactria",
     "polities": [
       "kushan"
@@ -24,6 +25,7 @@
   },
   {
     "year": 127,
+    "date_precision": "circa",
     "text": "Kanishka begins his reign",
     "polities": [
       "kushan"
@@ -60,6 +62,7 @@
   },
   {
     "year": 350,
+    "date_precision": "circa",
     "text": "Samudragupta's Allahabad pillar lists his conquests",
     "polities": [
       "gupta"
@@ -1392,7 +1395,7 @@
   },
   {
     "year": 1816,
-    "text": "The treaty of Sugauli fixes Nepal's borders",
+    "text": "By the treaty of Sugauli Nepal gives up land in the west, the south and Sikkim",
     "polities": [
       "nepal",
       "east-india-company"
@@ -1580,7 +1583,7 @@
   },
   {
     "year": 1914,
-    "text": "British and Tibetan envoys agree on a border line at Simla; China does not sign",
+    "text": "British and Tibetan envoys agree on a line; China does not sign the Simla convention",
     "polities": [
       "british-raj"
     ]

@@ -56,6 +56,18 @@ const isInt = (n) => Number.isInteger(n);
 const isStr = (s) => typeof s === "string" && s.trim().length > 0;
 const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
 
+// Signs nobody sees, or that turn the direction of the text: they come along when a name is copied from a page.
+const HIDDEN_RE = /[\u0000-\u001f\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]/;
+/** Every text in a file, however deep. */
+function checkHidden(v, w, errors) {
+  if (typeof v === "string") { if (HIDDEN_RE.test(v)) errors.push(`${w}: a hidden sign in "${v.slice(0, 40)}"; type the text again instead of copying it`); }
+  else if (v && typeof v === "object") for (const x of Object.values(v)) checkHidden(x, w, errors);
+}
+/** Names on the map are written in plain letters (docs/POLICY.md, "Names and words"). */
+const plainName = (s) => /^[\x20-\x7e]+$/.test(s);
+/** The year in which a source was printed, from its key: "smith1914", "iyb1947"; null if the key does not say. */
+const printed = (key) => Number(/^[a-z]+(\d{4})$/.exec(key)?.[1]) || null;
+
 /** A field nobody knows is a slip of the pen, and what it says would be lost without a word. */
 function checkFields(obj, known, w, errors) {
   for (const k of Object.keys(obj)) {
@@ -86,7 +98,9 @@ function checkPosition(p, where, errors, warnings) {
     return false;
   }
   if (lon < BBOX.west || lon > BBOX.east || lat < BBOX.south || lat > BBOX.north) {
-    warnings.push(`${where}: point [${lon}, ${lat}] is outside South Asia. Are longitude and latitude swapped?`);
+    const swapped = lat >= BBOX.west && lat <= BBOX.east && lon >= BBOX.south && lon <= BBOX.north;
+    if (swapped) errors.push(`${where}: longitude and latitude are swapped; write [${lat}, ${lon}]`);
+    else warnings.push(`${where}: point [${lon}, ${lat}] is outside South Asia`);
   }
   return true;
 }
@@ -109,6 +123,7 @@ function namedBooks(text, sources) {
     const name = book.toLowerCase().replace(/[^a-z]/g, "");
     const isIt = (key) => {
       if (book.endsWith("Imperial Gazetteer")) return key === "igi1909";
+      if (book.endsWith("Indian Year Book")) return key.startsWith("iyb") && key.endsWith(year);
       const author = key.match(/^([a-z]+)\d{4}$/)?.[1];
       return author && key.endsWith(year) && (name.startsWith(author) || name.endsWith(author));
     };
@@ -267,6 +282,10 @@ export function validate({ polities, sources: list, events, regions: R, names = 
       if (p.id.length > ID_MAX) errors.push(`${where}: "id" has ${p.id.length} letters; ${ID_MAX} is the most`);
       if (NOT_ON_WINDOWS.test(p.id)) errors.push(`${where}: a file cannot be called "${p.id}" on Windows; use another id`);
     }
+    checkHidden(p, where, errors);
+    for (const n of [p, ...(Array.isArray(p.territories) ? p.territories.filter(isObj) : [])].flatMap((x) => [x.name, x.short_name])) {
+      if (isStr(n) && !plainName(n)) errors.push(`${where}: the name "${n}" has letters that the map does not use; write it without accents (docs/POLICY.md)`);
+    }
     if (!isStr(p.name)) errors.push(`${where}: missing "name"`);
     if (!isStr(p.short_name)) errors.push(`${where}: missing "short_name" (the map label, e.g. "Gupta")`);
     else if (p.short_name.length > SHORT_NAME_MAX) warnings.push(`${where}: "short_name" is ${p.short_name.length} characters; map labels should be ${SHORT_NAME_MAX} or fewer`);
@@ -343,6 +362,9 @@ export function validate({ polities, sources: list, events, regions: R, names = 
       if (Array.isArray(t.sources) && t.sources.length && t.confidence !== "low" && t.sources.every((s) => s === "wikipedia")) {
         errors.push(`${w}: a border that rests on Wikipedia alone is "low" confidence until a better source is added (CONTENT_POLICY.md)`);
       }
+      // A book cannot tell what came after it. (An Act is printed a year or two before it takes effect.)
+      const books = (Array.isArray(t.sources) ? t.sources : []).filter((s) => s !== "wikipedia").map(printed), newest = Math.max(...books);
+      if (books.length && books.every(Boolean) && newest + 2 < t.from && t.confidence !== "low") errors.push(`${w}: its newest book is from ${newest}, so it cannot tell of ${t.from}; name a later source, or mark the border "low"`);
       if (t.geometry) errors.push(`${w}: borders are lists of districts now ("regions"), not "geometry"`);
       const { set, problems } = expand(t.regions, R);
       for (const x of problems) errors.push(`${w}: "regions": ${x}`);
@@ -376,6 +398,8 @@ export function validate({ polities, sources: list, events, regions: R, names = 
     if (year < to) warnings.push(`${w}: the overlord ${id} has no territory in ${year}`);
   }
 
+  checkHidden(sources, "data/sources.json", errors);
+  checkHidden(events, "data/events.json", errors);
   for (const [key, s] of Object.entries(sources ?? {})) {
     const w = `data/sources.json "${key}"`;
     if (!isObj(s)) { errors.push(`${w}: must be an object, { "citation": …, "url": … }`); continue; }

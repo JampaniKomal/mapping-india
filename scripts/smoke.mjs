@@ -1,6 +1,6 @@
 // npm run smoke — opens the built site in the installed Chrome and looks that a visit works: the map, the
-// names and the list on a desktop, a tap on a phone, a state's card with its sources, a link with rubbish in it, an
-// address without a page, and the map without a network. Run it after `npm run build` and `npm run build:web`.
+// names and the list on a desktop, a tap on a phone, a state's card with its sources, the border editor, a link with
+// rubbish in it, an address without a page, and the map without a network. Run it after `npm run build` and `npm run build:web`.
 // Pictures are compared by scripts/screenshots.mjs, not here. Exits 1 if a check fails.
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
@@ -55,6 +55,23 @@ const CHECKS = {
     const { page, faults } = await visit("?year=1700&state=mughal", DESK);
     await page.getByRole("heading", { name: "Sources" }).waitFor();
     assert.ok((await page.locator(".info li").count()) > 0);
+    assert.match(await page.locator(".disclaimer").innerText(), /Not official boundaries/, "the disclaimer is always on screen (docs/POLICY.md)");
+    assert.match(await page.locator(".info .badges").innerText(), /draft border/i);
+    return faults;
+  },
+  "the border editor: a piece of land by click, one by name, and the form on GitHub": async (visit) => {
+    const { page, faults } = await visit("?year=1700&state=mughal", DESK);
+    await page.getByRole("button", { name: "Suggest a border change" }).click();
+    const { x, y } = await page.evaluate(() => window.atlas.map.project([77.2, 28.6]));
+    await page.mouse.click(x, y);
+    assert.match(await page.locator(".edit .minus").innerText(), /Delhi/);
+    await page.getByLabel("Or by its name").fill("Goa");
+    await page.keyboard.press("Enter");
+    assert.match(await page.locator(".edit .plus").innerText(), /Goa/);
+    await page.getByLabel("Source, with the page").fill("Smith 1914 p.1");
+    const to = new URL(await page.locator(".edit .send").getAttribute("href"));
+    assert.equal(to.origin + to.pathname, "https://github.com/JampaniKomal/mapping-india/issues/new");
+    assert.equal(to.searchParams.get("template"), "2-propose-a-border.yml");
     return faults;
   },
   "a link with rubbish in it opens the map all the same": async (visit) => {
@@ -76,7 +93,7 @@ const CHECKS = {
     const { page, context, faults } = await visit("?year=1526", { ...DESK, serviceWorkers: "allow" });
     const needed = await page.evaluate(async () => JSON.parse((await (await fetch("sw.js")).text()).match(/NEEDED = (\[.*?\])/)[1]));
     assert.ok(needed.some((f) => f.includes("worker")), "MapLibre's worker is on the list of files to keep: without it the map waits for ever");
-    const kept = async (files) => (await Promise.all([location.href.split("?")[0], ...files].map((f) => caches.match(f)))).every(Boolean);
+    const kept = async (files) => (await Promise.all([new URL("./", document.baseURI).href, ...files].map((f) => caches.match(f)))).every(Boolean);
     await page.waitForFunction(kept, needed, { timeout: 30_000, polling: 250 });
     const online = faults.splice(0);
     await context.setOffline(true);

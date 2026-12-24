@@ -1,28 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync, statSync } from "node:fs";
-import { fileURLToPath } from "node:url";
-import { dirname, join, relative } from "node:path";
 import { formatData, kindOf } from "../scripts/lib/format.mjs";
-import { readRegions } from "../scripts/lib/regions.mjs";
 import { miniRegions } from "./helpers.mjs";
-
-const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const walk = (dir) => readdirSync(dir).flatMap((f) => {
-  const p = join(dir, f);
-  return statSync(p).isDirectory() ? walk(p) : f.endsWith(".json") && !f.endsWith(".topo.json") ? [p] : [];
-});
-const R = readRegions(JSON.parse(readFileSync(join(root, "data", "regions", "regions.topo.json"), "utf8")));
-
-test("every data file in the repo is formatted (run npm run format)", () => {
-  const files = walk(join(root, "data"));
-  assert.ok(files.length > 0);
-  const bad = files.filter((f) => {
-    const text = readFileSync(f, "utf8");
-    return text !== formatData(JSON.parse(text), kindOf(relative(root, f)), R);
-  });
-  assert.deepEqual(bad.map((f) => relative(root, f)), []);
-});
 
 test("coordinates on one line, numbers as JavaScript prints them, newline at the end", () => {
   const text = formatData({ id: "x", capitals: [{ name: "c", coordinates: [74.0, 17.5] }] }, "polity");

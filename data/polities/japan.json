@@ -16,9 +16,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Japan takes Burma and the Andaman and Nicobar islands in the first half of 1942. The British kept or won back parts of the north and west before 1945, and the islands were given up in October 1945.",
+      "note": "Japan takes Burma and the Andaman and Nicobar islands in the first half of 1942. The British kept or won back parts of the north and west before 1945, and the islands were given up in October 1945. (for the Andamans: Indian Year Book 1947 p.174)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "iyb1947",
         "wikipedia"
       ],
       "status": "draft",

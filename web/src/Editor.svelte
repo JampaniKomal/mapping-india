@@ -14,14 +14,28 @@
     /** paint whole regions instead of single pieces */
     whole: boolean;
     canUndo: boolean;
+    /** a piece of land chosen by its name */
+    onpick: (district: number) => void;
     onundo: () => void;
     onclose: () => void;
   }
-  let { data, draft = $bindable(), before, whole = $bindable(), canUndo, onundo, onclose }: Props = $props();
+  let { data, draft = $bindable(), before, whole = $bindable(), canUndo, onpick, onundo, onclose }: Props = $props();
 
   const s = $derived(draft.state === null ? null : data.states[draft.state]!);
   const c = $derived(changes(data, draft, before));
   const todo = $derived(missing(draft, c, data));
+  // by name: a few names are there twice, and those carry their id
+  const pieces = $derived.by(() => {
+    const all = data.regions.districts, seen = new Map<string, number>();
+    for (const d of all) seen.set(d.name, (seen.get(d.name) ?? 0) + 1);
+    return all.map((d) => (seen.get(d.name)! > 1 ? `${d.name} (${d.id})` : d.name));
+  });
+  function byName(e: Event & { currentTarget: HTMLInputElement }) {
+    const k = pieces.findIndex((n) => n.toLowerCase() === e.currentTarget.value.trim().toLowerCase());
+    if (k < 0) return;
+    onpick(k);
+    e.currentTarget.value = "";
+  }
   const names = (ids: number[]) => {
     const all = ids.map((i) => data.regions.districts[i]!.name);
     return all.length > 12 ? `${all.slice(0, 12).join(", ")} and ${all.length - 12} more` : all.join(", ");
@@ -35,6 +49,8 @@
     Click a piece of land on the map to add it or take it away.
     <label><input type="checkbox" bind:checked={whole} /> Whole regions at once</label>
   </p>
+  <label class="field">Or by its name<input type="text" list="pieces" onchange={byName} placeholder="A town or region, then Enter" /></label>
+  <datalist id="pieces">{#each pieces as name (name)}<option value={name}></option>{/each}</datalist>
 
   {#if !s}
     <label class="field">Name<input type="text" bind:value={draft.name} placeholder="Its usual English name" maxlength="80" /></label>

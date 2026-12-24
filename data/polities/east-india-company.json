@@ -236,7 +236,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Ranchi and Lohardaga from Chotanagpur.",
+      "note": "The Company takes charge of Ranchi and Lohardaga; a settlement with the Nagbansi Maharaja follows in 1772. (Imperial Gazetteer vol. 21 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -252,7 +252,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Broach (until then a state of its own).",
+      "note": "A British force takes Broach in 1772. (Imperial Gazetteer vol. 8 p.291)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -268,7 +268,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Jalpaiguri from Cooch Behar.",
+      "note": "Cooch Behar asks for help against Bhutan, and by the treaty of April 1773 its raja comes under the Company. Jalpaiguri passes to the Company. (Imperial Gazetteer vol. 10 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -365,7 +365,7 @@
       "begin_change": "treaty",
       "end_change": "founding",
       "confidence": "medium",
-      "note": "Gained Guntur from Hyderabad.",
+      "note": "The Company takes over Guntur, which Hyderabad gives up for good only in 1823. (Imperial Gazetteer vol. 12 p.390)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -429,7 +429,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained part of Western Orissa from Jeypore.",
+      "note": "The Company takes part of Western Orissa from Jeypore.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -445,7 +445,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Ramnad (until then a state of its own).",
+      "note": "The Company deposes the ruler of Ramnad and annexes the state. (Imperial Gazetteer vol. 21 p.178)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -526,7 +526,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Gained Etah and Farrukhabad from the nawabs of Farrukhabad. The small chiefs around Dholera hand over their land for protection. (Imperial Gazetteer vol. 5 p.96)",
+      "note": "The Company takes over Etah and Farrukhabad and pensions the nawab. (Imperial Gazetteer vol. 12 p.65) The small chiefs around Dholera hand over their land for protection. (Imperial Gazetteer vol. 5 p.96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -703,9 +703,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Khaspur from the Kachari kingdom.",
+      "note": "The Company annexes the plains of Cachar, with Khaspur, two years after the last raja was murdered. (Aitchison vol. 2)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "aitchison1909",
         "igi1909",
         "wikipedia"
       ],
@@ -750,7 +751,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Jaintia (until then a state of its own); Darjeeling from Sikkim.",
+      "note": "The Company annexes Jaintia after British subjects were abducted there. (Imperial Gazetteer vol. 6 p.34) Sikkim cedes Darjeeling. (Imperial Gazetteer vol. 11 p.168)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -766,7 +767,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Gained Ghumsur (until then a state of its own). (Imperial Gazetteer vol. 12 p.146)",
+      "note": "British troops put down the chiefs of Ghumsur, and the state is annexed. (Imperial Gazetteer vol. 12 p.146)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -782,7 +783,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Singhbhum.",
+      "note": "A British force occupies Singhbhum in the winter of 1836-37. The land of the Hos, the Kolhan, comes under a British officer. (Imperial Gazetteer vol. 23 p.5)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -798,7 +799,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained most of Upper Assam from the Ahoms.",
+      "note": "The Company takes over upper Assam when Purandar Singha declares that he cannot carry on. (Imperial Gazetteer vol. 6 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -814,9 +815,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Kurnool (until then a state of its own); Dibrugarh from Matak.",
+      "note": "The nawab of Kurnool is found preparing arms in secret; the Company removes him and annexes the state. (Imperial Gazetteer vol. 16 p.34) It annexes Matak too. (Gait 1906 p.286)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "igi1909",
         "wikipedia"
       ],
@@ -830,9 +832,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Kolaba (until then a state of its own); Kalpi from Jalaun; Banki, whose raja was deposed for murder. (for Banki: Cobden-Ramsay 1910 p.24)",
+      "note": "The line of the Angres ends and the Company annexes Kolaba. (Aitchison vol. 7) Jalaun lapses in the same year, with Kalpi. (Imperial Gazetteer vol. 14 p.19) The raja of Banki is deposed for murder. (Cobden-Ramsay 1910 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "aitchison1909",
         "cobdenramsay1910",
         "igi1909",
         "wikipedia"
@@ -847,7 +850,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Dangs.",
+      "note": "The Bhil chiefs of the Dangs lease their forests to the Company. (Imperial Gazetteer vol. 11 p.146-147)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -879,7 +882,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Lalitpur and Harda from Gwalior.",
+      "note": "Gwalior hands over Harda and Lalitpur to pay for a force under British officers. (Imperial Gazetteer vol. 13 p.182; vol. 16 p.133)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -976,9 +979,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Dimapur and Maibang from the Kachari kingdom.",
+      "note": "The Company annexes the northern hills of the Kacharis, with Dimapur and Maibang. (Aitchison vol. 2)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "aitchison1909",
         "igi1909",
         "wikipedia"
       ],
@@ -992,7 +996,7 @@
       "begin_change": "treaty",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Gained Khondmals from Baudh.",
+      "note": "The Khondmals, where the raja of Baudh had little say, pass to the Company. (Imperial Gazetteer vol. 5 p.376; vol. 15 p.283)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

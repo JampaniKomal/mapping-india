@@ -41,8 +41,6 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci --ignore-scripts
-      - name: Data files in the one layout (fix with "npm run format")
-        run: npm run format -- --check
       - name: Check the data
         run: |
           printf '## The data check\n\n' >> "$GITHUB_STEP_SUMMARY"
@@ -87,3 +85,9 @@ jobs:
           name: map-pictures
           path: out/snapshots
           if-no-files-found: ignore
+      # Last, so that an edit made by hand on GitHub still gets every answer above.
+      - name: Data files in the one layout (a maintainer can put this right)
+        if: ${{ !cancelled() }}
+        run: |
+          printf '\n## The layout of the files\n\n' >> "$GITHUB_STEP_SUMMARY"
+          npm run --silent format -- --check | sed 's/^/    /' | tee -a "$GITHUB_STEP_SUMMARY"

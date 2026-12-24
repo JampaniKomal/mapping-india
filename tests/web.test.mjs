@@ -364,7 +364,7 @@ test("web: ?view= round-trips and refuses nonsense", () => {
   for (const bad of [null, "", "1,2,3", "a,b,c,d", "92,8,66,30", "66,30,92,8", "66,8,92,90"]) assert.equal(parseView(bad), null, bad);
 });
 
-test("web: 'Edit this border' and 'Report a mistake' open the right page on GitHub", () => {
+test("web: 'Data file' and 'Report a mistake' open the right page on GitHub", () => {
   assert.equal(editUrl("data/polities/gupta.json"), `https://github.com/${REPO}/edit/main/data/polities/gupta.json`);
   const issue = new URL(issueUrl({ id: "gupta", name: "Gupta Empire" }, { from: 335, to: 500 }, 400, "https://x.test/?year=400"));
   assert.equal(issue.pathname, `/${REPO}/issues/new`);

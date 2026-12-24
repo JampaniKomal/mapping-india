@@ -17,6 +17,7 @@
   let text = $state("");
   let note = $state("");
   let input = $state<HTMLInputElement>();
+  let button = $state<HTMLButtonElement>();
   let noteTimer: ReturnType<typeof setTimeout> | undefined;
 
   async function edit() {
@@ -44,7 +45,8 @@
     } else if (e.key === "Escape") {
       e.preventDefault();
       editing = false;
-    }
+    } else return;
+    void tick().then(() => button?.focus()); // the box is gone: the keyboard stays with the year
   }
 </script>
 
@@ -61,7 +63,7 @@
       onblur={commit}
     />
   {:else}
-    <button class="year" type="button" onclick={edit} title="Type a year to go there" aria-label="Year {year} CE. Type a year to go there">
+    <button bind:this={button} class="year" type="button" onclick={edit} title="Type a year to go there" aria-label="Year {year} CE. Type a year to go there">
       {year}<small>CE</small>
     </button>
   {/if}

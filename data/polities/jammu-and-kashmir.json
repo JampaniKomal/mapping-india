@@ -130,9 +130,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gilgit leased to the British in 1935.",
+      "note": "Gilgit is leased to the British in 1935; the state keeps the title to it. A British political agent sits there. (Indian Year Book 1947 p.231)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "iyb1947",
         "igi1909",
         "wikipedia"
       ],
@@ -145,9 +146,10 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "confidence": "medium",
-      "note": "The last map, the eve of 15 August 1947: the Gilgit lease has just ended (the sources give dates from 1 July to 1 August).",
+      "note": "The last map, the eve of 15 August 1947: the Gilgit lease has just ended (the sources give dates from 1 July to 1 August). (Indian Year Book 1947 p.231)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "iyb1947",
         "igi1909",
         "wikipedia"
       ],

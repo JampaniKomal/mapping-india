@@ -47,6 +47,7 @@ export class Labels {
     this.fadeMs = fadeMs;
     this.box = document.createElement("div");
     this.box.className = "lbls";
+    this.box.ariaHidden = "true"; // the same names stand as buttons in the panel
     map.getCanvasContainer().append(this.box);
     this.measure = ruler(this.box);
     const resize = () => {

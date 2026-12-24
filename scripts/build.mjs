@@ -53,7 +53,7 @@ export function buildAtlas({ polities, events, sources, regions: R }) {
   const notes = {
     states: list.map(({ data: p, file }) => ({
       ...pick(p, ["wikipedia", "wikidata", "summary"]),
-      file: file.split("\\").join("/"), // what "Edit this border" opens
+      file: file.split("\\").join("/"), // what "Data file" opens
       ...(p.overlords?.length ? { overlords: p.overlords.map((o) => pick(o, ["note", "sources"])) } : {}),
     })),
     borders: borders.map(({ t }) => pick(t, ["note", "method", "sources", "status", "date_precision", "begin_change", "end_change"])),

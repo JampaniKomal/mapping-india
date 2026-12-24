@@ -17,6 +17,7 @@ import { fileURLToPath } from "node:url";
 import { startServer } from "./serve.mjs";
 import { idle, launchChrome, settle } from "./lib/browser.mjs";
 import { isMain } from "./lib/main.mjs";
+import { POSTER_MAX } from "./budgets.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(root, "site");
@@ -46,7 +47,8 @@ export function describe(d, first, names) {
   return `Who held which land in South Asia in ${span(d, first)}: ${list}. Borders are approximate and drawn from cited sources.`;
 }
 
-/** The decade's page: the built index.html with a <base> (decade pages sit one folder down), its own
+/** The decade's page: the built index.html with a <base> (the address bar moves between the pages, and
+ * files are always looked for from the site's own folder), its own
  * title and preview tags, and its poster. A small script in <head>, before the stylesheets so nothing
  * holds it up, picks the wide or tall poster and starts loading it, unless the link asks for another
  * decade or a view of its own (the poster would show the wrong map). The <body> script then puts it
@@ -58,7 +60,7 @@ export function page(template, { d, first, description, home, poster }) {
   const abs = (p) => (home ? new URL(p, home).href : p);
   const head = [
     START,
-    d ? `<base href="../">` : "",
+    `<base href="${d ? "../" : "./"}">`,
     `<meta name="share-pages" content="decades">`,
     `<meta name="share-year" content="${Math.max(d, first)}">`,
     `<meta property="og:type" content="website">`,
@@ -130,7 +132,6 @@ export async function webp(p, png, quality) {
 // broke the 250 KB app budget; at 0.55 it was 94 KB. With the whole timeline (22 Dec) the fullest map was 105 KB, so
 // 0.42 now. A poster shows only until the map has drawn, so the fullest maps go lower still, down to POSTER_MAX.
 const POSTER_QUALITY = 0.42;
-const POSTER_MAX = 80 * 1024;
 async function squeeze(p, png) {
   for (let quality = POSTER_QUALITY; ; quality -= 0.06) {
     const file = await webp(p, png, quality);

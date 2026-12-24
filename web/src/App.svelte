@@ -126,9 +126,7 @@
         a.onHover((d) => (under = d));
         a.onPick((p) => {
           if (draft) {
-            if (p.district === null) return;
-            steps = [...steps, draft.set];
-            draft = { ...draft, set: paint(draft.set, p.district, a.data.regions, whole) };
+            if (p.district !== null) toggle(p.district);
             return;
           }
           selected = p.state;
@@ -229,9 +227,15 @@
     await tick(); // the map shows that year
     choose(f.id);
   }
+  /** Add a piece of land to the draft, or take it away. */
+  function toggle(district: number) {
+    if (!draft || !atlas) return;
+    steps = [...steps, draft.set];
+    draft = { ...draft, set: paint(draft.set, district, atlas.data.regions, whole) };
+  }
+  const touched = $derived(!!draft && !!(steps.length || draft.name.trim() || draft.source.trim() || draft.why.trim()));
   /** Leave the editor; ask first when something would be lost. */
   function leaveEditor() {
-    const touched = steps.length || draft?.name.trim() || draft?.source.trim() || draft?.why.trim();
     if (!touched || confirm("Leave the editor? Your change has not been sent, and will be lost.")) draft = null;
   }
   function wholeMap() {
@@ -321,7 +325,7 @@
       return;
     }
     if (e.code === "Space") {
-      if (t.closest("button, a")) return;
+      if (t.closest("button, a, summary, input")) return; // Space is their own key
       e.preventDefault();
       e.stopPropagation();
       playing = !playing;
@@ -336,7 +340,7 @@
   }
 </script>
 
-<svelte:window onkeydowncapture={onkeydown} {onpopstate} />
+<svelte:window onkeydowncapture={onkeydown} {onpopstate} onbeforeunload={(e) => touched && e.preventDefault()} />
 
 <div class="map" bind:this={container} aria-label="Map of South Asia"></div>
 <div class="grain" aria-hidden="true"></div>
@@ -370,6 +374,7 @@
           {before}
           bind:whole
           canUndo={steps.length > 0}
+          onpick={toggle}
           onundo={() => {
             const last = steps.at(-1);
             if (draft && last) draft = { ...draft, set: last };

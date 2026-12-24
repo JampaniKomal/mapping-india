@@ -187,9 +187,10 @@
       "date_precision": "circa",
       "begin_change": "independence",
       "confidence": "medium",
-      "note": "Kharan recognised as a state of its own (the date is given between 1931 and 1941).",
+      "note": "Kharan is counted as a state of its own under the suzerainty of Kalat. (the date is given between 1931 and 1941; Indian Year Book 1947 p.174, 190)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "iyb1947",
         "igi1909",
         "wikipedia"
       ],
