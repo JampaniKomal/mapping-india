@@ -6,6 +6,17 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 24 Dec 2026, fourth part: a clean history (Komal's call)
+
+Before going public, Komal asked for a backup with everything in it and a cleaned repository.
+
+- **Taken out of the old versions:** personal notes about the use of the project, the working papers that the assistants wrote for each other, and old test pictures. The history went from 85 to 62 commits: the 23 that are gone had changed nothing else. A download is about 31 MB instead of about 160.
+- **Kept:** every version of the data, the code and the site, the dates, and who helped with each commit (Claude and Gemini). Today's files did not change, except for the commit names in this log: names of commits are made from their contents, so they are all new.
+- **The full history** is in a private repository and in a file on Komal's laptop. The names of Antigravity's branches in one old commit message belong to that backup.
+- Not chosen: overwriting the old repository. GitHub can go on showing an overwritten version to anyone who has its address, so the clean history got a new repository.
+
+---
+
 ## 24 Dec 2026, third part: the second score, and the repairs after it (Claude's calls, delegated)
 
 Three fresh copies of Claude scored the repository a second time. They are not people, and one of them came across the first scores by accident, so the numbers only show where work was left. The repairs below came after the second score; nobody has scored them.
