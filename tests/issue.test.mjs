@@ -50,7 +50,7 @@ test("answers parses every field of the border proposal form", () => {
     "My source is not a map",
     "",
     "### How firm is the evidence?",
-    "medium: one scholarly source",
+    "medium: the core and the rough limits are known from inscriptions, chronicles or coins",
   ].join("\n");
   assert.deepEqual(answers(body, form), {
     state_id: "",
@@ -62,7 +62,7 @@ test("answers parses every field of the border proposal form", () => {
     source: "Imperial Gazetteer vol. 2 p. 100",
     why: "",
     map_status: "My source is not a map",
-    confidence: "medium: one scholarly source",
+    confidence: "medium: the core and the rough limits are known from inscriptions, chronicles or coins",
   });
 });
 
@@ -91,7 +91,7 @@ test("answers parses every field of the new-state form", () => {
     "Test Chronicle p. 42",
     "",
     "### How firm is the evidence?",
-    "low: sources disagree or the evidence is thin",
+    "low: the evidence is thin, or sources disagree",
   ].join("\n");
   const out = answers(body, form);
   assert.equal(out.name, "Principality of the North");
@@ -111,7 +111,7 @@ test("applyIssue trims trailing space when short_name is sliced to 20 characters
       year_to: "180",
       districts: "m1 m2",
       source: "Test Chronicle p. 42",
-      confidence: "low: sources disagree",
+      confidence: "low: the evidence is thin, or sources disagree",
     },
   });
   const added = data.polities.find((p) => p.data.id === "principality-of-the-north");
@@ -135,7 +135,7 @@ test("applyIssue updates borders and reports states losing land", () => {
       districts: "n1 n2 n3",
       source: "Test Book p. 12",
       change: "Alpha takes n3.",
-      confidence: "medium: one scholarly source",
+      confidence: "medium: the core and the rough limits are known from inscriptions, chronicles or coins",
     },
   });
   assert.equal(res.title, "Change Alpha Kingdom, 120–140");

@@ -4,7 +4,7 @@ How a border gets onto Mapping India: what to draw, how sure to be, and what eve
 
 ## What the map is
 
-Mapping India shows, year by year from 1 to 1947 CE, which states held which land in the Indian subcontinent: the lands that are today India, Pakistan, Bangladesh, Nepal, Bhutan and Sri Lanka, with parts of Afghanistan and Burma when a state of the subcontinent reached them. It is for everyone, not only historians. It draws no present-day border.
+Mapping India shows, year by year from 1 to 1947 CE, which states held which land in the Indian subcontinent: the lands that are today India, Pakistan, Bangladesh, Nepal, Bhutan and Sri Lanka, and parts of Afghanistan, the Tibetan plateau and Burma where their histories meet. It is for everyone, not only historians. It draws no present-day border.
 
 ## One state, one file
 
@@ -14,27 +14,27 @@ Mapping India shows, year by year from 1 to 1947 CE, which states held which lan
 {
   "id": "rashtrakuta",                        // lowercase-with-dashes, for ever
   "name": "Rashtrakuta Dynasty",              // the usual English name
-  "short_name": "Rashtrakuta",                // the label on the map: 20 letters at most, no "Empire" or "Dynasty"
-  "color": "#7b4fa0",
-  "wikipedia": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty",
+  "short_name": "Rashtrakuta",                // the label on the map: 20 letters at most; no "Empire" or "Dynasty", unless the name is unclear without it ("Sikh Empire")
+  "color": "#8a62b5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire",
   "wikidata": "Q856691",                      // the Wikidata item of that article (leave both out if there is no article)
-  "summary": "One neutral sentence, under 160 characters.",
+  "summary": "Dynasty of the Deccan that …",         // one neutral sentence, 160 characters at most
   "overlords": [ … ],                         // optional: years as a vassal or tributary (below)
-  "capitals": [ { "name": "Manyakheta", "coordinates": [77.16, 17.18], "from": 818, "to": 973 } ],
+  "capitals": [ { "name": "Manyakheta (Malkhed)", "coordinates": [77.16, 17.2], "from": 818, "to": 973 } ],
   "territories": [
     {
-      "from": 753, "to": 780,                 // shown when from <= year < to
-      "date_precision": "circa",              // optional: exact, circa, decade or century; or { "from": "exact", "to": "circa" }
-      "begin_change": "conquest",             // optional: why it begins and ends (below)
+      "from": 753, "to": 757,                 // shown when from <= year < to
+      "date_precision": { "from": "exact", "to": "circa" }, // optional: exact, circa, decade or century; one word for both ends, or for one end only
+      "begin_change": "independence",         // optional: why it begins and ends (below)
       "end_change": "conquest",
       "name": "Rashtrakuta Dynasty (…)",      // optional: another name for these years, e.g. a new dynasty
       "short_name": "Rashtrakuta",            // optional: another map label for these years ("Amber" before Jaipur was built)
       "confidence": "medium",                 // high, medium or low
-      "note": "Dantidurga overthrows the Chalukyas of Badami.",
+      "note": "Dantidurga defeats his Chalukya overlord. … (Oxford History 1923 p.210)", // with the page
       "method": "drawn from the sources' descriptions",
       "sources": ["oxford1923", "wikipedia"], // keys in data/sources.json
       "status": "draft",                      // "reviewed" only after a person has checked it against the source
-      "regions": "marathwada desh berar -yeotmal"
+      "regions": "rajpipla lata burhanpur khandesh berar nagpur-region -aheri -sironcha …"
     }
   ]
 }
@@ -43,7 +43,7 @@ Mapping India shows, year by year from 1 to 1947 CE, which states held which lan
 `npm run format` puts a file in this order and layout, and `npm run validate` checks it. Coordinates (only capitals have them) are `[longitude, latitude]`.
 
 - **One id per state**, through all its dynasties: `kashmir`, `nepal`, `mewar`, `delhi-sultanate`. The dynasty goes in the border's `name`.
-- **Overlords.** A vassal or tributary is drawn as its own state, with a strip of its overlord's colour. One overlord at a time, each with a source:
+- **Overlords.** A vassal or tributary is drawn as its own state, with a strip of its overlord's colour. One overlord at a time, each with a source; the note can be left out:
   `{ "overlord": "pushyabhuti", "relation": "vassal", "from": 633, "to": 647, "note": "Feudatory of Harsha.", "sources": ["smith1914"] }`.
   `vassal`: a subordinate ruler who owed service. `tributary`: paid tribute but ran his own affairs.
 - **`begin_change`, `end_change`:** `founding`, `conquest`, `treaty`, `succession` (a new ruler or dynasty), `annexation` (without a war), `independence`, `collapse`, `unknown`.

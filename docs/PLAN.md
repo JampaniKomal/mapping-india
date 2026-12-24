@@ -15,7 +15,7 @@ While the repository is still private:
 1. Two-factor sign-in on the owner's GitHub account.
 2. Seven labels, which the forms and the robots use: `mistake`, `border`, `new-state`, `event`, `concern`, `contested`, `approved`.
 3. *Settings → Actions → General:* turn Actions on, keep the default permission read-only, and allow Actions to create pull requests.
-4. A rehearsal: one suggestion sent as an issue, the label `approved`, the pull request it makes, the comment with the pictures, the merge.
+4. A rehearsal: one suggestion sent as an issue, the label `approved`, the pull request it makes, the **Checks** page with the words and the attached pictures, the merge. Then **Publish site** once by hand: while the repository is private its last job fails, because there is no address yet, but the job before it shows whether everything builds on GitHub's own machine.
 5. The push trigger back in `publish.yml`, so that every merge rebuilds the site. The pictures for the screenshot test, made on GitHub's own machine.
 
 Then, in this order:

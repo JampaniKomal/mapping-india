@@ -31,6 +31,12 @@ export function fmtSpan(t: { from: number; to: number }, p?: BorderNotes["date_p
   return a === b ? `${a} CE` : `${a} – ${b} CE`;
 }
 
+/** A note, and apart from it the page that speaks of one town only: "(for Daulatabad: Imperial Gazetteer vol. 11 p.201)" does not prove the sentence before it. */
+export function splitNote(note: string): { said: string; read: string | null } {
+  const page = /\s*\(for ([^:()]+): ([^()]+)\)/.exec(note);
+  return page ? { said: note.replace(page[0], "").trim(), read: `Read for ${page[1]} only: ${page[2]}.` } : { said: note, read: null };
+}
+
 /** Why a border begins or ends, in words; unknown says nothing. */
 const CHANGE: Record<string, string> = {
   founding: "the state's founding",

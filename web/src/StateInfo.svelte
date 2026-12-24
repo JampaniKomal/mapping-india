@@ -5,7 +5,7 @@
   import type { Now } from "./map/index.ts";
   import { overlordAt, type Atlas } from "./map/atlas.ts";
   import type { Notes } from "./map/types.ts";
-  import { changeText, editUrl, fmtSpan, fmtYear, issueUrl } from "./panels.ts";
+  import { changeText, editUrl, fmtSpan, fmtYear, issueUrl, splitNote } from "./panels.ts";
 
   interface Props {
     state: number;
@@ -41,6 +41,7 @@
     }),
   );
   const sources = $derived([...new Set([...(text?.sources ?? []), ...(ovText?.sources ?? [])])].map((key) => ({ key, ...notes?.sources[key] })));
+  const note = $derived(splitNote(text?.note ?? ""));
   const change = $derived(text ? changeText(text) : null);
   const capital = $derived(s.capitals.filter((c) => c.from <= now.year && now.year < c.to).map((c) => c.name).join(", "));
 </script>
@@ -55,7 +56,8 @@
     <div class="snapshot">
       <p class="when"><b>{border.name ? `${border.name} · ` : ""}{fmtSpan(border, text?.date_precision)}</b></p>
       {#if capital}<p>Capital: {capital}</p>{/if}
-      {#if text?.note}<p>{text.note}</p>{/if}
+      {#if note.said}<p>{note.said}</p>{/if}
+      {#if note.read}<p class="muted">{note.read}</p>{/if}
       {#if notesFailed}<p>The notes and sources could not load. <button class="link" onclick={onretry}>Try again</button></p>{/if}
       {#if ov}
         <p class="rel">

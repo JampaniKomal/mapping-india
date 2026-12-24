@@ -11,7 +11,7 @@ import { buildAtlas } from "../scripts/build.mjs";
 import { ALPHA, boxOf, boxOfBorder, decode, districtUnder, edgesOf, frameAt, historyOf, lookAt, overlordAt, stage } from "../web/src/map/atlas.ts";
 import { Fader } from "../web/src/map/fade.ts";
 import { dotMesh, edgeMesh, flat, landMesh } from "../web/src/map/mesh.ts";
-import { REPO, changeText, editUrl, fmtArea, fmtSpan, formatView, issueUrl, parseView, parseYear, recentEvent } from "../web/src/panels.ts";
+import { REPO, changeText, editUrl, fmtArea, fmtSpan, formatView, issueUrl, parseView, parseYear, recentEvent, splitNote } from "../web/src/panels.ts";
 import { find, nearestYear } from "../web/src/find.ts";
 import { changes, draftFrom, missing, paint } from "../web/src/edit.ts";
 import { place } from "../web/src/map/collide.ts";
@@ -314,6 +314,8 @@ test("web: panels format dates, changes, areas and the caption's event", () => {
   assert.equal(changeText({ begin_change: "unknown", end_change: "collapse" }), "Ends with the state's collapse.");
   assert.equal(changeText({ begin_change: "founding", end_change: "treaty" }), "Begins with the state's founding; ends with a treaty.");
   assert.equal(changeText({}), null);
+  assert.deepEqual(splitNote("Berar is annexed. (for Daulatabad: Imperial Gazetteer vol. 11 p.201) Then peace."), { said: "Berar is annexed. Then peace.", read: "Read for Daulatabad only: Imperial Gazetteer vol. 11 p.201." });
+  assert.deepEqual(splitNote("Won in 1574. (Smith 1914 p.5; for Nasik: Ray 1931 p.6)"), { said: "Won in 1574. (Smith 1914 p.5; for Nasik: Ray 1931 p.6)", read: null }, "a page for the sentence stays with it");
   assert.equal(fmtArea(2_345_678), "2.3 million km²");
   assert.equal(fmtArea(331_400), "331,000 km²");
   assert.equal(fmtArea(4_260), "4300 km²");

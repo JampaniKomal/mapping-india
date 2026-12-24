@@ -106,7 +106,7 @@ test("issue: the label tells which form it is, and without a label its headings 
 
 test("issue: an approved border becomes valid data, with its source", () => {
   const d = data();
-  const r = applyIssue(d, { kind: "border", number: 7, fields: { state_name: "a empire", year_from: "120", year_to: "179", districts: "north m1", source: "Smith 1914,\n p. 12", confidence: "medium: one scholarly source" } });
+  const r = applyIssue(d, { kind: "border", number: 7, fields: { state_name: "a empire", year_from: "120", year_to: "179", districts: "north m1", source: "Smith 1914,\n p. 12", confidence: "medium: the core and the rough limits are known from inscriptions, chronicles or coins" } });
   assert.deepEqual(land(d, "a"), ["100-120 north", "120-180 north m1", "180-200 north"]);
   assert.deepEqual(d.sources["issue-7"], { citation: "Smith 1914, p. 12", url: null });
   const now = d.polities[0].data.territories[1];
@@ -119,7 +119,7 @@ test("issue: an approved border becomes valid data, with its source", () => {
 test("issue: years without a border get one from the proposal; what the source says becomes its note", () => {
   const d = data();
   d.sources.logan1887 = { citation: "Logan, Malabar" };
-  const r = applyIssue(d, { kind: "border", number: 7, fields: { state_id: "a", year_from: "190", year_to: "249", districts: "north", source: "Logan 1887, p. 4", why: "The king held on until 249 (Logan 1887 p.4)", change: "Longer.", confidence: "medium: one scholarly source" } });
+  const r = applyIssue(d, { kind: "border", number: 7, fields: { state_id: "a", year_from: "190", year_to: "249", districts: "north", source: "Logan 1887, p. 4", why: "The king held on until 249 (Logan 1887 p.4)", change: "Longer.", confidence: "medium: the core and the rough limits are known from inscriptions, chronicles or coins" } });
   const [old, now] = d.polities[0].data.territories.slice(-2);
   assert.deepEqual([old.from, old.to, old.end_change, old.note], [190, 200, "collapse", "n The king held on until 249 (Logan 1887 p.4)"]);
   assert.deepEqual([now.from, now.to, now.confidence, now.note], [200, 250, "medium", "The king held on until 249 (Logan 1887 p.4)"]);

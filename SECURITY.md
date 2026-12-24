@@ -1,6 +1,6 @@
 # Security
 
-Mapping India is a folder of plain files. It has no server, no accounts and no cookies, and it collects nothing about its visitors. What could go wrong is in the code that runs in the browser, and in the robots that turn a suggestion into a change.
+Mapping India is a folder of plain files. It has no server, no accounts and no cookies, and it collects nothing about its visitors. (GitHub, which hosts the site, logs visitors' IP addresses for its own security.) What could go wrong is in the code that runs in the browser, and in the robots that turn a suggestion into a change.
 
 **If you find a weakness,** please don't open a public issue. Use [Report a vulnerability](https://github.com/JampaniKomal/mapping-india/security/advisories/new), which only the maintainer can read. Say what you did, what happened, and on which page or in which file.
 

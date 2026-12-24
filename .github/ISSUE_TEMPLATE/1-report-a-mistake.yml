@@ -63,9 +63,9 @@ body:
     attributes:
       label: How firm is the evidence?
       options:
-        - "high: two or more scholarly sources agree"
-        - "medium: one scholarly source"
-        - "low: sources disagree or the evidence is thin"
+        - "high: the limits are documented (a treaty, a survey, a list of provinces)"
+        - "medium: the core and the rough limits are known from inscriptions, chronicles or coins"
+        - "low: the evidence is thin, or sources disagree"
         - "not sure"
     validations:
       required: true

@@ -18,7 +18,8 @@
     "check:web": "svelte-check --tsconfig ./web/tsconfig.json",
     "budgets": "node scripts/budgets.mjs",
     "smoke": "node scripts/smoke.mjs",
-    "screenshots": "node scripts/screenshots.mjs"
+    "screenshots": "node scripts/screenshots.mjs",
+    "numbers": "node scripts/numbers.mjs"
   },
   "engines": {
     "node": ">=22.18"

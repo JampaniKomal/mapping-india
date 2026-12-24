@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         The easiest way: open the map in a year the state existed, choose **Add a missing state** under the list of states, and click the land it held.
-        Please use the standard English scholarly name, as in the naming policy, without diacritics.
+        Please use the standard English name that scholars use, without accents: see the [naming rules](https://github.com/JampaniKomal/mapping-india/blob/main/docs/POLICY.md#names-and-words).
         Issues are public, so please don't include personal details.
   - type: input
     id: name
@@ -19,7 +19,7 @@ body:
     id: proposed_id
     attributes:
       label: Proposed id (optional)
-      description: Lowercase letters, digits and single dashes, as in the naming policy. If the state continues one already on the map, use that one's id.
+      description: Lowercase letters, digits and single dashes, such as "eastern-ganga". The [naming rules](https://github.com/JampaniKomal/mapping-india/blob/main/docs/POLICY.md#names-and-words) say more. If the state continues one already on the map, use that one's id.
   - type: input
     id: wikidata
     attributes:
@@ -73,9 +73,9 @@ body:
     attributes:
       label: How firm is the evidence?
       options:
-        - "high: two or more scholarly sources agree"
-        - "medium: one scholarly source"
-        - "low: sources disagree or the evidence is thin"
+        - "high: the limits are documented (a treaty, a survey, a list of provinces)"
+        - "medium: the core and the rough limits are known from inscriptions, chronicles or coins"
+        - "low: the evidence is thin, or sources disagree"
         - "not sure"
     validations:
       required: true

@@ -6,7 +6,7 @@
 
 ![The map in 1760: the Maratha Confederacy across the middle, Durrani lands in the north-west, Bengal in the east, and about 240 other states](docs/images/map-1760.jpg)
 
-602 states, 2,203 borders and 213 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
+602 states, 2,247 borders and 213 events, each border with its sources. All of it is plain text in [`data/`](data/), and anyone can suggest a fix, on the map itself and without code.
 
 | 400 | 1030 | 1605 | 1856 |
 |---|---|---|---|
@@ -26,7 +26,7 @@ It works on phones, and offline after the first visit. Nothing on the page comes
 
 ## How sure is it?
 
-This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 2,193 of the 2,203 borders cite a book: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. For 1,599 borders the note names the page; for the others it names a page about one town only, a book without a page, or no book. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The other 10 rest on Wikipedia alone and are marked low confidence. The map shows doubt: the paler the colour, the less certain the land.
+This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. 2,237 of the 2,247 borders cite a book: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. For 1,652 borders the note names the page; for the others it names a page about one town only, a book without a page, or no book. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The other 10 rest on Wikipedia alone and are marked low confidence. The map shows doubt: the paler the colour, the less certain the land.
 
 [Where the map is weakest](docs/WEAK_SPOTS.md) lists, century by century, what is guessed, what is missing and where the sources disagree. If you know one of those subjects, that is where help counts most.
 
@@ -56,9 +56,10 @@ To work on the site itself, run `npm run dev` after the data build: http://local
 | `npm run check:web` | Type-checks the site |
 | `npm run build:share` | After both builds: a page, a preview picture and a poster for every decade, photographed in Chrome (a few minutes) |
 | `npm run budgets` | Checks the download sizes: the site before the map engine at most 250 KB, the whole timeline 300 KB, the notes 300 KB |
-| `npm run smoke` | Opens the built site in Chrome and tries it: a desktop, a phone, a state's card, a broken link, no network |
+| `npm run smoke` | Opens the built site in Chrome and tries it: a desktop, a phone, a state's card, the border editor, a broken link, no network |
+| `npm run numbers` | Compares the counts in these guides with the data; `-- --write` corrects them |
 | `npm run screenshots` | Photographs the site at fixed years and compares with `tests/screenshots/`; `-- --update` saves new pictures once you have looked at them |
-| `node scripts/export.mjs 1200 > 1200.geojson` | Saves one year of the map for QGIS and other map programs; every file and field is explained in [data/README.md](data/README.md) |
+| `node scripts/export.mjs 1200 1200.geojson` | Saves one year of the map for QGIS and other map programs; every file and field is explained in [data/README.md](data/README.md) |
 
 Keys: `←` `→` step a year (with Shift, ten), `Home` and `End` go to the first and last, `Space` plays or pauses, `Escape` closes what is open.
 
@@ -107,7 +108,7 @@ On GitHub, [`check.yml`](.github/workflows/check.yml) tests every pull request a
 
 Mapping India is created and led by **Jampani Komal**, who decides what the map covers, which sources count, how doubt is shown, what the site looks like and when it goes public.
 
-It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic. Under Komal's direction Claude wrote most of the code, read the sources and drew the borders from them; a second Claude collected facts from old books. Google's **Gemini**, through Antigravity, prepared part of the early data, mended five things in the code, and checked sources, capitals, sizes and colours. The facts they collected are in [docs/research](docs/research/README.md). [docs/DECISIONS.md](docs/DECISIONS.md) records every choice, who made it, and what was not chosen.
+It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic. Under Komal's direction Claude wrote most of the code, read the sources and drew the borders from them; a second Claude collected facts from old books. Google's **Gemini**, through Antigravity, prepared part of the early data, mended five things in the code, and checked sources, capitals, sizes and colours. The facts they collected are in [docs/research](docs/research/README.md). [docs/DECISIONS.md](docs/DECISIONS.md) records every choice, who made it, and what was not chosen. Many choices of detail were delegated to Claude; the log marks each one.
 
 AI is never a source. The works behind each border are listed with it, so anyone can check them.
 
@@ -120,7 +121,7 @@ For wording that seems offensive, or anything else that is not a border or a dat
 ## Licences
 
 - Code: [MIT](LICENSE).
-- Data (`data/`), and pictures and posters of the map: [CC BY 4.0](data/LICENSE). Credit "Mapping India contributors" and say if you changed anything.
+- Data (`data/`), the texts and fact tables in `docs/`, and pictures and posters of the map: [CC BY 4.0](data/LICENSE). Quotes belong to the books they come from. Credit "Mapping India contributors" and say if you changed anything.
 - Relief, rivers, lakes and coastline: Natural Earth (public domain), served from `site/basemap/`.
 - Fonts: Fraunces and Inter, SIL Open Font License 1.1, served from `site/fonts/` with their licence texts.
 - Map library: MapLibre GL JS (BSD-3-Clause). [CREDITS.md](CREDITS.md) lists everything else the project uses.

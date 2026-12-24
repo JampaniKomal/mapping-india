@@ -34,7 +34,7 @@
   <p>
     Before modern surveys, most frontiers were zones, not lines, and much of what we know comes from inscriptions, coins
     and chronicles. Every shape is a reconstruction. It is made of whole pieces of land, 951 in all, so no line here is
-    finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians.
+    finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians. The colour stands for the border as a whole: one stretch of it can be much less certain than the rest.
   </p>
   <p>
     Empty land has one of three reasons. No state is known to have held it. Or its frontier was never settled. Or it
@@ -75,7 +75,7 @@
     form in GitHub issues. Issues are public, so leave out private details; copyright claims go through
     <a href="https://github.com/contact/dmca" target="_blank" rel="noopener">GitHub's DMCA form</a>, and anything that
     must stay private can be reported to GitHub from the "..." menu on the content. All of these use GitHub; the
-    project has no email address.
+    project has no email address. The map sets no cookies and follows nobody; GitHub, which hosts it, logs visitors' IP addresses for its own security.
   </p>
   <h3>Why it ends in 1947</h3>
   <p>
@@ -90,7 +90,7 @@
   </p>
   <h3>Licences and credits</h3>
   <p>
-    Map data, and pictures of the map: © Mapping India contributors, CC BY 4.0. Code: MIT. Relief, rivers, lakes and coastline: Natural Earth
+    Map data, texts, and pictures of the map: © Mapping India contributors, CC BY 4.0. Code: MIT. Relief, rivers, lakes and coastline: Natural Earth
     (public domain); the rivers follow their present-day courses, and some have moved since. Fonts: Fraunces and Inter
     (SIL Open Font License). Map library: MapLibre GL JS (BSD-3-Clause). The licence texts of every library used are
     <a href="./assets/licences.txt" target="_blank">here</a>. The data is provided as is, without warranty of any kind.
