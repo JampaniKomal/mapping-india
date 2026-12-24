@@ -631,4 +631,31 @@
       max-width: none;
     }
   }
+  /* a very low window (a page zoomed to 400%) has room for one thing at a time: an open panel covers all */
+  @media (max-width: 559px) and (max-height: 330px) {
+    .title {
+      padding: 6px 12px;
+    }
+    h1 {
+      font-size: 17px;
+    }
+    .disclaimer {
+      margin-top: 0;
+    }
+    .caption:not(.hint) {
+      display: none;
+    }
+    .chrome {
+      bottom: var(--dock);
+      gap: 4px;
+      padding: 4px 8px;
+    }
+    .chrome.panel-open {
+      bottom: 0;
+      z-index: 3;
+    }
+    .chrome.panel-open .title {
+      display: none;
+    }
+  }
 </style>

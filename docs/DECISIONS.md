@@ -33,6 +33,13 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 - **A small browser check** (`npm run smoke`) opens the built site and tries what a visitor does, also on a phone and without a network. It runs on every pull request, before the pictures.
 - A wrong address now shows a page of our own; a single year in the address (`/1526/`) opens the map at that year.
 
+### What the site says about itself
+
+- **Empty land.** The site said that empty land means "no state is known to have held it". Two reviewers showed that this is not true everywhere: Tibet after 842, Burma before 1752, and Persia and the Uzbeks in some years at Herat and Balkh are neighbours the map does not follow. The key, the About page, the list of weak spots and the frontier rule now say so. Not chosen for now: drawing those neighbours. They lie at the edge of the subject, and each would be new research.
+- **Licences.** The site's list of licences now has the 18 small libraries that come inside MapLibre; pictures and posters of the map are under CC BY 4.0, like the data; the citation file names only that licence, because two in the list would read as "either".
+- **Whose words:** the page about the collected facts says that the quotes belong to the books' authors, and that the table of events is a program's list, not a checked one.
+- **Very small windows:** at 400% zoom an open panel takes the whole window; before, it was a strip two pixels high. High contrast was looked at and is fine.
+
 ---
 
 ## 23 Dec 2026, tenth part: the check before going public, first half (Claude's calls, delegated)

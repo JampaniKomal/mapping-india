@@ -119,7 +119,7 @@ For wording that seems offensive, or anything else that is not a border or a dat
 ## Licences
 
 - Code: [MIT](LICENSE).
-- Data (`data/`): [CC BY 4.0](data/LICENSE). Credit "Mapping India contributors" and say if you changed anything.
+- Data (`data/`), and pictures and posters of the map: [CC BY 4.0](data/LICENSE). Credit "Mapping India contributors" and say if you changed anything.
 - Relief, rivers, lakes and coastline: Natural Earth (public domain), served from `site/basemap/`.
 - Fonts: Fraunces and Inter, SIL Open Font License 1.1, served from `site/fonts/` with their licence texts.
 - Map library: MapLibre GL JS (BSD-3-Clause). [CREDITS.md](CREDITS.md) lists everything else the project uses.

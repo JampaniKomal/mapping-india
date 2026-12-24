@@ -17,9 +17,11 @@ Some high Himalayan land had no agreed frontier in the 19th and 20th centuries a
 |---|---|
 | Aksai Chin and the Shaksgam valley | Stay empty |
 | Tawang to the Lohit valley | Not shown as Tibet. No state is shown before 1914; then British India, with a note that the land was claimed but hardly administered |
-| Darma, at the head of the Kali valley | Not shown as Nepal. British from 1815 |
+| Darma, at the head of the Kali valley | Not shown as Nepal, which took the rest of Kumaon in 1790. Empty from then until 1815, then British |
 
-**This is a caution, not a finding.** It keeps land from being shown under a state whose successor does not hold it today, and it says nothing about who was right, then or now. Before 1800 the map follows the sources, as it does everywhere else.
+**This is a caution, not a finding.** It keeps land from being shown under a state whose successor does not hold it today, and it says nothing about who was right, then or now. Everywhere else the map follows the sources.
+
+**Tibet** lies outside this map. It is drawn only while its empire reached the lands of the map, until 842, and in the west as Guge, until 1630. After that, land that was Tibet's is empty, and so is Chumbi from 1792. Empty land there does not mean that nobody ruled it.
 
 The marks are in `data/regions/regions.txt` (`empty=1800`, `not-tibet=1800`, `not-nepal=1800`), and the data check enforces them.
 

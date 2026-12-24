@@ -35,7 +35,14 @@
     Before modern surveys, most frontiers were zones, not lines, and much of what we know comes from inscriptions, coins
     and chronicles. Every shape is a reconstruction. It is made of whole pieces of land, 951 in all, so no line here is
     finer than that. Stronger colours are better documented; paler areas are uncertain or disputed among historians.
-    Empty land means no state is known to have held it, or that the frontier was not defined at the time.
+  </p>
+  <p>
+    Empty land has one of three reasons. No state is known to have held it. Or its frontier was never settled. Or it
+    belonged to a neighbour that this map does not follow in that year: Tibet after 842, Burma before 1752, and Persia
+    and the Uzbek khanates in some years at Herat and Balkh. In a few Himalayan places that are disputed today, some
+    rulers are left out from 1800 on; the
+    <a href="https://github.com/{REPO}/blob/main/docs/POLICY.md#the-frontier-rule" target="_blank" rel="noopener">frontier rule</a>
+    says which, and why.
   </p>
   <h3>Historical only. No present-day claim</h3>
   <p>
@@ -83,7 +90,7 @@
   </p>
   <h3>Licences and credits</h3>
   <p>
-    Map data: © Mapping India contributors, CC BY 4.0. Code: MIT. Relief, rivers, lakes and coastline: Natural Earth
+    Map data, and pictures of the map: © Mapping India contributors, CC BY 4.0. Code: MIT. Relief, rivers, lakes and coastline: Natural Earth
     (public domain); the rivers follow their present-day courses, and some have moved since. Fonts: Fraunces and Inter
     (SIL Open Font License). Map library: MapLibre GL JS (BSD-3-Clause). The licence texts of every library used are
     <a href="./assets/licences.txt" target="_blank">here</a>. The data is provided as is, without warranty of any kind.

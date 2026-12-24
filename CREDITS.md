@@ -13,15 +13,15 @@ This file lists the base data, historical sources, fonts, and software that Mapp
 - What may be read, and what may be traced: [docs/POLICY.md](docs/POLICY.md#reading-and-tracing).
 
 ## Bundled site libraries and fonts
-No external tile server, font CDN, or script CDN is called when a visitor loads the map. Everything below is bundled locally from npm:
-- **MapLibre GL JS** (`maplibre-gl`, BSD-3-Clause)
+No external tile server, font CDN, or script CDN is called when a visitor loads the map. Everything below comes from npm and is served by the site itself:
+- **MapLibre GL JS** (`maplibre-gl`, BSD-3-Clause). It comes with smaller libraries inside, under the MIT, ISC and BSD licences: point-geometry, tiny-sdf, unitbezier and vector-tile (Mapbox), geojson-vt, maplibre-gl-style-spec, mlt and vt-pbf (MapLibre), bidi-js, earcut, gl-matrix, kdbush, murmurhash-js, pbf, potpack, quickselect, tinyqueue and zustand
 - **Svelte** (`svelte`, MIT)
 - **TopoJSON Client** (`topojson-client`, ISC)
 - **Earcut** (`earcut`, ISC), which cuts the shapes into triangles for the graphics card
 - **Fraunces Variable** (`@fontsource-variable/fraunces`, SIL Open Font License 1.1)
 - **Inter Variable** (`@fontsource-variable/inter`, SIL Open Font License 1.1)
 
-The build puts the libraries' licence texts beside the code, in `site/assets/licences.txt`, and the About dialog links to them. The fonts' licence texts are in `site/fonts/`.
+The build puts the licence texts of all these libraries beside the code, in `site/assets/licences.txt`, and the About dialog links to them. The two font packages are only where the font files came from: the files in `site/fonts/` are committed, with their licence texts.
 
 ## Build and test tools (not shipped to visitors)
 - **Vite** (`vite`, MIT) and `@sveltejs/vite-plugin-svelte` (MIT)

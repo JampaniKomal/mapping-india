@@ -14,7 +14,10 @@ As of 23 December 2026: 595 states, 2,160 borders. **All of them are drafts**: n
 - **A border is made of whole districts** ([REGIONS.md](REGIONS.md)), so a state smaller than a district cannot be drawn, and a line can be off by half a district.
 - **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason.
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
-- **Empty land** means we know of no state there, or not well enough. The high desert in the north-east of Ladakh and the Shaksgam valley stay empty after 1800 because no frontier was settled there.
+- **Empty land** means one of three things:
+  - We know of no state there, or not well enough.
+  - No frontier was settled there: the high desert in the north-east of Ladakh and the Shaksgam valley after 1800.
+  - A neighbour held it that the map does not follow. Tibet is drawn until 842 (its west, Guge, until 1630), and Burma from 1752 (Arakan always). Persia and the Uzbek khanates are drawn at Herat and Balkh in some years only. Tawang before 1914, Darma from 1790 to 1815 and Chumbi after 1792 are empty for the reasons given in the [frontier rule](POLICY.md#the-frontier-rule).
 
 ## 1 to 650
 

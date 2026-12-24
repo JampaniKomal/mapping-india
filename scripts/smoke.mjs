@@ -38,7 +38,7 @@ const CHECKS = {
     await page.evaluate(() => window.atlas.setYear(1760, false));
     await settle(page);
     const after = await colorAt(page, [79.1, 20.6]);
-    assert.ok(Math.hypot(...before.map((v, i) => v - after[i])) > 12, `the land kept its colour: ${before.map(Math.round)} and ${after.map(Math.round)}`);
+    assert.ok(Math.hypot(...before.map((v, i) => v - after[i])) > 40, `the land kept its colour: ${before.map(Math.round)} and ${after.map(Math.round)}`);
     return faults;
   },
   "a phone: a tap on the map says who held the place": async (visit) => {

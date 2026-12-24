@@ -7,7 +7,7 @@
 // /basemap/ and /fonts/ to match.
 import { defineConfig, type Plugin } from "vite";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
-import { readFile, readdir, rm } from "node:fs/promises";
+import { appendFile, readFile, readdir, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { extname, join, normalize, sep } from "node:path";
@@ -90,6 +90,40 @@ function serviceWorker(): Plugin {
   };
 }
 
+// MapLibre arrives with smaller libraries already inside it, which Vite's list of licences does not see. Its source
+// maps name them, so their licence texts are added from there.
+function licencesInsideMapLibre(): Plugin {
+  return {
+    name: "licences-inside-maplibre",
+    apply: "build",
+    async writeBundle() {
+      const modules = fileURLToPath(new URL("./node_modules/", import.meta.url));
+      const maplibre = join(modules, "maplibre-gl");
+      const names = new Set<string>();
+      for (const file of ["maplibre-gl.mjs.map", "maplibre-gl-worker.mjs.map"]) {
+        const { sources } = JSON.parse(await readFile(join(maplibre, "dist", file), "utf8")) as { sources: string[] };
+        for (const s of sources) {
+          const name = s.split("node_modules/").at(-1)!.match(/^(@[^/]+\/)?[^/]+/)?.[0];
+          if (s.includes("node_modules/") && name) names.add(name);
+        }
+      }
+      if (names.size < 10) this.error(`only ${names.size} libraries found inside MapLibre: have its source maps changed?`);
+      let text = "";
+      for (const name of [...names].sort()) {
+        // its own copy, if it needs another version than the rest
+        const dir = await readdir(join(maplibre, "node_modules", name)).then(() => join(maplibre, "node_modules", name), () => join(modules, name));
+        const { version, license } = JSON.parse(await readFile(join(dir, "package.json"), "utf8"));
+        const file = (await readdir(dir)).find((f) => /^licen[cs]e/i.test(f));
+        const readme = async () => (await readFile(join(dir, "README.md"), "utf8")).match(/^#+ *Licen[cs]e[\s\S]*/im)?.[0].replace(/^#.*\n/, "");
+        const words = file ? await readFile(join(dir, file), "utf8") : await readme();
+        if (!words) this.error(`no licence text found for ${name}`);
+        text += `\n## ${name} - ${version} (${license}), inside maplibre-gl\n\n${words.trim()}\n`;
+      }
+      await appendFile(join(site, "assets", "licences.txt"), text);
+    },
+  };
+}
+
 // The page for addresses that do not exist (web/404.html), with the site's address filled in.
 function notFoundPage(): Plugin {
   return {
@@ -106,7 +140,7 @@ function notFoundPage(): Plugin {
 export default defineConfig({
   root: fileURLToPath(new URL("./web/", import.meta.url)), // so it runs from any folder
   base: "./",
-  plugins: [svelte(), serveSiteFolders(), clearLastBuild(), serviceWorker(), notFoundPage()],
+  plugins: [svelte(), serveSiteFolders(), clearLastBuild(), serviceWorker(), notFoundPage(), licencesInsideMapLibre()],
   server: { port: 5175, strictPort: true },
   build: {
     outDir: "../site",

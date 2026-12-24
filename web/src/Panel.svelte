@@ -411,4 +411,10 @@
       max-height: min(100%, 40dvh);
     }
   }
+  /* a very low window: see App.svelte */
+  @media (max-width: 559px) and (max-height: 330px) {
+    .panel.open {
+      max-height: 100%;
+    }
+  }
 </style>
