@@ -74,13 +74,17 @@ const CHECKS = {
   },
   "without a network, after one visit": async (visit) => {
     const { page, context, faults } = await visit("?year=1526", { ...DESK, serviceWorkers: "allow" });
-    await page.waitForFunction(async () => (await caches.match("data/atlas/borders.json")) && (await caches.match("data/atlas/notes.json")) && (await caches.match(location.href.split("?")[0])), null, { timeout: 30_000, polling: 500 });
+    const needed = await page.evaluate(async () => JSON.parse((await (await fetch("sw.js")).text()).match(/NEEDED = (\[.*?\])/)[1]));
+    assert.ok(needed.some((f) => f.includes("worker")), "MapLibre's worker is on the list of files to keep: without it the map waits for ever");
+    const kept = async (files) => (await Promise.all([location.href.split("?")[0], ...files].map((f) => caches.match(f)))).every(Boolean);
+    await page.waitForFunction(kept, needed, { timeout: 30_000, polling: 250 });
     const online = faults.splice(0);
     await context.setOffline(true);
     await page.reload();
     await settle(page);
     assert.ok((await page.evaluate(() => window.atlas.debug().labels)) > 10);
-    return online;
+    // relief tiles that the first visit did not get to may be missing, nothing else
+    return [...online, ...faults.filter((f) => f.startsWith("failed:") && !f.includes("/relief/"))];
   },
 };
 

@@ -54,6 +54,7 @@ Four reviewers, all fresh copies of Claude and none of them a person, read the d
 - **Licences.** The site's list of licences now has the 18 small libraries that come inside MapLibre; pictures and posters of the map are under CC BY 4.0, like the data; the citation file names only that licence, because two in the list would read as "either".
 - **The search knows today's names** (Mumbai, Dhaka, Kochi: 102 of them, in `data/regions/names.json`). The map itself keeps the names of the time.
 - **Whose words:** the page about the collected facts says that the quotes belong to the books' authors, and that the table of events is a program's list, not a checked one.
+- **Without a network after one visit** was not always true. On a slow line the file of MapLibre's worker had not come yet when the page told the service worker what to keep, and the map opened later without a network waited for it for ever (three of four visits in a test with that file 1.5 seconds late). Rivers and lakes were never kept, because the worker loads them itself. The build now writes a fixed list of the files the map needs, and the browser check looks for each of them.
 - **Very small windows:** at 400% zoom an open panel takes the whole window; before, it was a strip two pixels high. High contrast was looked at and is fine.
 
 ---

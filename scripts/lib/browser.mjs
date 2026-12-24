@@ -18,27 +18,39 @@ export function faultsOf(page) {
   return faults;
 }
 
+// A page that never comes to rest would hold the script for ever.
+const REST = 45_000;
+const inTime = (rest) => {
+  let clock;
+  const late = new Promise((_, no) => (clock = setTimeout(() => no(new Error(`the map did not come to rest in ${REST / 1000} s`)), REST)));
+  return Promise.race([rest, late]).finally(() => clearTimeout(clock));
+};
+
 /** Waits for the app, its fonts, the map and its tiles, then the fades (300 ms) and the panel's
  * transitions, then one more full frame, so a picture shows the end state. */
 export async function settle(page) {
   await page.waitForFunction(() => window.atlas, null, { timeout: 30_000 });
-  await page.evaluate(async () => {
-    const { map } = window.atlas;
-    await document.fonts.ready;
-    if (!(map.loaded() && map.areTilesLoaded())) await new Promise((r) => map.once("idle", r));
-  });
+  await inTime(
+    page.evaluate(async () => {
+      const { map } = window.atlas;
+      await document.fonts.ready;
+      if (!(map.loaded() && map.areTilesLoaded())) await new Promise((r) => map.once("idle", r));
+    }),
+  );
   await page.waitForTimeout(700);
   await idle(page);
 }
 
 /** Redraws the map and waits until it is idle (every tile and source drawn). */
 export function idle(page) {
-  return page.evaluate(
-    () =>
-      new Promise((r) => {
-        // resolve with nothing: the event holds the whole map, which takes seconds to send to Node
-        window.atlas.map.once("idle", () => r());
-        window.atlas.map.triggerRepaint();
-      }),
+  return inTime(
+    page.evaluate(
+      () =>
+        new Promise((r) => {
+          // resolve with nothing: the event holds the whole map, which takes seconds to send to Node
+          window.atlas.map.once("idle", () => r());
+          window.atlas.map.triggerRepaint();
+        }),
+    ),
   );
 }

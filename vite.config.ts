@@ -68,7 +68,8 @@ async function walk(dir: string, sub = ""): Promise<string[]> {
 }
 
 // The service worker (web/sw.js) with its two cache versions filled in: one from the bundle's file
-// names (they carry content hashes), one from the content of site/basemap/ and site/fonts/.
+// names (they carry content hashes), one from the content of site/basemap/ and site/fonts/. And with the
+// list of files the map needs without a network.
 function serviceWorker(): Plugin {
   return {
     name: "service-worker",
@@ -82,9 +83,15 @@ function serviceWorker(): Plugin {
       const files: (string | Buffer)[] = [];
       for (const folder of ["basemap", "fonts"])
         for (const f of await walk(join(site, folder))) files.push(`${folder}/${f}`, await readFile(join(site, folder, f)));
+      const needed = [
+        ...Object.keys(bundle).filter((f) => /\.(m?js|css)$/.test(f)).sort(),
+        ...["borders.json", "land.topo.json", "notes.json", "regions.topo.json"].map((f) => `data/atlas/${f}`),
+        ...["basemap/lakes.json", "basemap/rivers.json"],
+      ];
       const source = (await readFile(fileURLToPath(new URL("./web/sw.js", import.meta.url)), "utf8"))
         .replace("__APP_VERSION__", hash(Object.keys(bundle).sort()))
-        .replace("__FILES_VERSION__", hash(files));
+        .replace("__FILES_VERSION__", hash(files))
+        .replace("/* __NEEDED__ */ []", JSON.stringify(needed));
       this.emitFile({ type: "asset", fileName: "sw.js", source });
     },
   };

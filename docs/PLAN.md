@@ -6,7 +6,6 @@
 
 - **The whole timeline is drawn,** 1 to 1947 CE. Every border is still a draft: no person has checked it against its sources yet.
 - **The site is complete for a first version:** the map, the tape, search, a place through time, the border editor, and a page to share for every decade.
-- **One known fault:** opened again without a network, the map now and then hangs until the page crashes. It never did so with a network in our tests. The cause is not found yet, and it has to be before the map goes public.
 - **The repository is private** until Komal decides to open it.
 
 ## Before the map goes public

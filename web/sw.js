@@ -14,6 +14,9 @@ const FILES = `${OURS}files-__FILES_VERSION__`;
 const DATA = `${OURS}data`;
 const SHARE = `${OURS}share`;
 const KEEP = [APP, FILES, DATA, SHARE];
+// What the map cannot open without: our code, MapLibre and its worker, the borders, rivers and lakes. The
+// build writes the list.
+const NEEDED = /* __NEEDED__ */ [];
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
@@ -37,12 +40,14 @@ async function cacheFirst(req, name) {
 const cacheOf = (path) =>
   path === "" || /^\d+\/$/.test(path) || path.startsWith("assets/") ? APP : path.startsWith("data/") ? DATA : /^(basemap|fonts)\//.test(path) ? FILES : path.startsWith("share/") ? SHARE : null;
 
-// What the page had loaded before this worker took over, and the front page: kept from now on. The
-// browser has nearly all of it in its own cache already, so this downloads next to nothing.
+// What the map needs, what the page had loaded before this worker took over, and the front page: kept from
+// now on. The page's own list is not enough: on a slow line MapLibre's worker is still on its way when the
+// page tells us, and what that worker loads itself (rivers, lakes) is never on it. The browser has nearly
+// all of it in its own cache already, so this downloads next to nothing.
 self.addEventListener("message", (e) => {
   const scope = self.registration.scope;
   if (!Array.isArray(e.data?.keep)) return;
-  const urls = new Set([scope, e.source?.url?.split("?")[0], ...e.data.keep].filter((u) => typeof u === "string" && u.startsWith(scope)));
+  const urls = new Set([scope, e.source?.url?.split("?")[0], ...NEEDED.map((f) => scope + f), ...e.data.keep].filter((u) => typeof u === "string" && u.startsWith(scope)));
   e.waitUntil(
     Promise.all(
       [...urls].map(async (u) => {
