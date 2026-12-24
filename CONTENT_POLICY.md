@@ -10,7 +10,7 @@ Every new or changed border, name or date cites at least one source in `data/sou
 - *Supporting only:* Wikipedia, encyclopedias, museum pages (must be checked against a scholarly source where possible). Some drafts still rest on Wikipedia where no read scholarly source covered a state; those stay marked `low` confidence until a scholarly source is added, and the data check enforces this.
 - *Does not count:* blogs, social media, YouTube, political party or government publicity, religious tracts, self-published books, AI-generated text, other unsourced maps.
 
-**Public-domain maps.** We trace only maps that are in the public domain in both India and the United States (our reading of the rules, not legal advice; see `docs/research/POLICY.md`). From copyrighted maps we take facts only (which places a state held), never the drawn line.
+**Public-domain maps.** We trace only maps that are in the public domain in both India and the United States (our reading of the rules, not legal advice; see [docs/POLICY.md](docs/POLICY.md#reading-and-tracing)). From copyrighted maps we take facts only (which places a state held), never the drawn line.
 
 ## 2. Show what the sources show
 
@@ -18,11 +18,11 @@ Where scholars disagree, draw the mainstream view and set `confidence: low`; nam
 
 ## 3. No present-day claims
 
-No modern borders, no present-day country outlines, no wording that claims territory for any present-day state or group. The map ends on the eve of independence and partition in August 1947. Changes in disputed Himalayan frontier zones (1800–1947) need a maintainer's review under the frontier rule in `docs/research/POLICY.md`.
+No modern borders, no present-day country outlines, no wording that claims territory for any present-day state or group. The map ends on the eve of independence and partition in August 1947. Changes in disputed Himalayan frontier zones (1800–1947) need a maintainer's review under the [frontier rule](docs/POLICY.md#the-frontier-rule).
 
 ## 4. Neutral wording
 
-Follow the naming policy in `docs/research/POLICY.md` (part C.3). Notes describe; they don't praise or condemn.
+Follow the [rules for names and words](docs/POLICY.md#names-and-words). Notes describe; they don't praise or condemn.
 
 ## 5. Disputes
 
@@ -30,7 +30,7 @@ Discuss on the pull request, with sources. The maintainer decides by weight of s
 
 ## 6. Vandalism and nationalist edits
 
-PRs that remove sources, inflate a state without a source, insert present-day claims or use abusive language are closed without debate. Repeat offenders are blocked under the Code of Conduct. Nothing reaches `main` without review; branch protection requires the data check, and pull requests from anyone other than the maintainer also need the maintainer's approval.
+PRs that remove sources, inflate a state without a source, insert present-day claims or use abusive language are closed without debate. Repeat offenders are blocked under the Code of Conduct. A change from somebody else reaches the map only after the checks have passed and the maintainer has approved it. (The first version was drawn before there was anyone to review it. Every border in it is marked as a draft for that reason.)
 
 ## 7. Takedown or legal concerns
 

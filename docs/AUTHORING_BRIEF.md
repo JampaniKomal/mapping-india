@@ -1,6 +1,6 @@
 # The drawing standard
 
-How a border gets onto Mapping India: what to draw, how sure to be, and what every field means. [CONTRIBUTING.md](../CONTRIBUTING.md) is the short version; [REGIONS.md](REGIONS.md) explains the districts.
+How a border gets onto Mapping India: what to draw, how sure to be, and what every field means. [CONTRIBUTING.md](../CONTRIBUTING.md) is the short version; [REGIONS.md](REGIONS.md) explains the pieces of land, called districts here.
 
 ## What the map is
 
@@ -55,8 +55,8 @@ Mapping India shows, year by year from 1 to 1947 CE, which states held which lan
 - **Who held it, not who should have.** If two states fought over a district for years, give it to the one that held it longer in that span, and say so in the note.
 - **Leave land empty** where no state is known, or where forest and hill peoples lived outside any state. The note or the About page explains it; never fill a gap for looks.
 - **Vassals of the British** (the princely states) keep their own shape and colour, with the British strip.
-- **The frontier rule:** some Himalayan land stays empty from 1800 on ([REGIONS.md](REGIONS.md#the-frontier-rule)).
-- **The end:** the last map is August 1947, before partition. Partition is a caption, never a line.
+- **The frontier rule:** some Himalayan land stays empty from 1800 on ([POLICY.md](POLICY.md#the-frontier-rule)).
+- **The end:** the last map is August 1947, before partition. A state that lasted until then has `"to": 1948`. Partition is a caption, never a line.
 
 ## How sure to be
 
@@ -79,7 +79,7 @@ Lower confidence is drawn paler. If good sources disagree, say what each says in
 
 - The standard English name as scholars use it, without accents: "Delhi Sultanate", "Vijayanagara Empire", "Kingdom of Mysore".
 - Plain, neutral notes for people who don't know the subject: who, where, when. No "invaders", "glorious", "liberated", "foreign yoke"; no religious labels unless they are part of the standard name. Modern countries only to locate a place: "in present-day Bihar".
-- The full naming policy is in [research/POLICY.md](research/POLICY.md), part C.3.
+- All rules for names and words are in [POLICY.md](POLICY.md#names-and-words).
 
 ## Colours
 

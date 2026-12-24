@@ -73,7 +73,7 @@ body {
   inset: 0;
 }
 
-/* The poster: a picture of the page's map (npm run build:share, PLAN 3.7), shown until the map has
+/* The poster: a picture of the page's map (npm run build:share), shown until the map has
    drawn. Fixed to the window while the code loads, then inside the map's box. */
 .poster {
   position: fixed;

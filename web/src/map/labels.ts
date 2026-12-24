@@ -1,4 +1,4 @@
-// State names, as HTML over the map: the browser shapes every script (STACK.md). The page holds only
+// State names, as HTML over the map: the browser shapes every script (docs/SITE.md). The page holds only
 // the names that show, and they are measured without asking the browser to lay the page out, so a
 // year costs a cheap phone little. Bigger states place first. A name that would cover a capital's dot
 // moves just above or below it; one that still collides, or is much bigger than its state on screen,

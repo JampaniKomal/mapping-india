@@ -1,0 +1,209 @@
+year,status,suggested_source,page,facts_file,polities,event_text,sample_quote
+30,found in facts,SMITH1914,p.277,e0_facts.csv,kushan,Kujula Kadphises unites the Yuezhi tribes in Bactria,Kao-fu (Kabul)
+78,polity-border-sources-only,smith1914;wikipedia,,,western-satraps,Start of the Shaka era (still used in India's national calendar),
+124,found in facts,SMITH1914,p.210,e0_facts.csv,satavahana;western-satraps,Gautamiputra Satakarni defeats Nahapana,about a.d. 124
+127,polity-border-sources-only,smith1914;wikipedia,,,kushan,Kanishka begins his reign,
+150,found in facts,SMITH1914,p.210,e0_facts.csv,western-satraps,"Rudradaman's Junagadh inscription, an early long Sanskrit inscription",completed before a.d. 150
+230,polity-border-sources-only,smith1914;wikipedia,,,kushano-sasanian;kushan,Sasanians take Bactria from the Kushans,
+320,found in facts,SMITH1914,p.280; p.331,e0_facts.csv,gupta,Chandragupta I founds the Gupta era,"February 26, A.D. 320"
+345,polity-border-sources-only,smith1914;wikipedia,,,kadamba,Mayurasharma founds the Kadamba dynasty,
+350,found in facts,SMITH1914,p.286,e0_facts.csv,gupta,Samudragupta's Allahabad pillar lists his conquests,southern frontier
+401,polity-border-sources-only,smith1914;wikipedia,,,gupta;western-satraps,Chandragupta II ends the rule of the Western Satraps,
+455,found in facts,SMITH1914,p.309; p.311,e0_facts.csv,gupta,Skandagupta repels the Hunas,in the spring of 455
+475,found in facts,WIKIPEDIA,Vakataka dynasty,e0_facts.csv,vakataka,Harishena: Vakataka power at its height; Ajanta caves flourish,Harishena (c. 475–500)
+499,polity-border-sources-only,smith1914;wikipedia,,,gupta,Aryabhata writes the Aryabhatiya,
+528,polity-border-sources-only,smith1914;wikipedia,,,alchon;aulikara,Yashodharman defeats Mihirakula,
+543,found in facts,WIKIPEDIA,Chalukya dynasty,e0_facts.csv,chalukya,Pulakeshin I fortifies Vatapi (Badami),established by Pulakeshin I in 543
+575,found in facts,SMITH1914,p.472,e0_facts.csv,pallava,Simhavishnu takes the Kaveri delta for the Pallavas,acc. c. a.d. 575
+606,found in facts,SMITH1914,p.356,e0_facts.csv,pushyabhuti,Harsha becomes king,so far subject
+618,polity-border-sources-only,smith1914;wikipedia,,,chalukya;pushyabhuti,Pulakeshin II stops Harsha at the Narmada,
+630,polity-border-sources-only,smith1914;wikipedia,,,pushyabhuti,Xuanzang begins his travels in India,
+642,found in facts,SMITH1914,p.426-7,e0_facts.csv,pallava;chalukya,Narasimhavarman I takes Badami; Pulakeshin II dies,"In A.D. 642 ... Narasimhavarman, captured and plundered his capital"
+647,found in facts,SMITH1914,p.313,e0_facts.csv,pushyabhuti,Death of Harsha; his empire breaks up,"asserted his independence after the death of ... Harsha, in a. d. 647"
+651,polity-border-sources-only,smith1914;wikipedia,,,sasanian;caliphal-sind,"Death of Yazdegerd III, the last Sasanian king",
+655,found in facts,SMITH1914,p.427,e0_facts.csv,chalukya;pallava,Vikramaditya I recovers Badami from the Pallavas,"In A.D. 655, Vikramaditya I ... restored the fallen fortunes"
+665,found in facts,SMITH1914;WIKIPEDIA,p.374; Turk_Shahis,e1_facts.csv,turk-shahi;nezak,The Turk Shahis replace the Nezak Huns in Kabul,until ... a.d. 870
+674,found in facts,OXF1923;IGI1909,p.200; v2 p.328,e1_facts.csv,chalukya;pallava,Vikramaditya I captures Kanchipuram; the Pallavas win it back at Peruvalanallur,(674) a son of Pulakesin revenged his father's death and captured Kanchi
+703,found in facts,OXF1923,p.175 n.4; ch.1 table,e1_facts.csv,nepal;tibetan-empire,Nepal ends its dependence on Tibet,In A.D. 703 both Nepal and India [scil. Tirhut] threw off the Tibetan sovereignty.
+712,found in facts,IGI1909,v2 p.351,e1_facts.csv,caliphal-sind;sindh-brahmin,Muhammad ibn al-Qasim conquers Sindh and Multan for the Umayyad Caliphate,"Muhammad, son of Qasim, finally penetrated as far as Multan"
+731,found in facts,OXF1923;SCHW1992,p.182; 188b1,e1_facts.csv,yashovarman,Yashovarman of Kannauj sends an embassy to China,"Nothing definite is known about it until 731 when its king, Yasovarman"
+736,polity-border-sources-only,wikipedia,,,bhauma-kara,Start of the Bhauma-Kara era in Odisha,
+739,found in facts,OXF1923;IGI1909,p.210; v2 p.329,e1_facts.csv,chalukya-navsari;caliphal-sind,A Chalukya governor defeats an Umayyad army near Navsari in Gujarat,severe defeat ... in A.D. 740
+740,found in facts,OXF1923,p.182,e1_facts.csv,kashmir;yashovarman,Lalitaditya of Kashmir defeats Yashovarman of Kannauj,In or about 740 Yasovarman was defeated and slain by Lalitaditya
+747,polity-border-sources-only,wikipedia,,,patola-shahi;tibetan-empire,A Tang army crosses the Pamirs and takes Gilgit,
+750,found in facts,OXF1923;SCHW1992,p.180; p.185; 188b2,e1_facts.csv,pala,Gopala is chosen king and founds the Pala dynasty in Bengal,"Bengal came under the sway of the Palas, apparently an indigenous dynasty"
+753,found in facts,OXF1923;SCHW1992,p.210; 188c2,e1_facts.csv,rashtrakuta;chalukya,Dantidurga overthrows the Chalukyas and founds the Rashtrakuta empire,who had to make way for the Rashtrakutas in A.D. 753
+770,polity-border-sources-only,schwartzberg1978;wikipedia,,,rashtrakuta,The Kailasa temple is cut from the rock at Ellora under Krishna I,
+776,polity-border-sources-only,igi1909;smith1914;wikipedia,,,maitraka;caliphal-sind,An army from Arab-ruled Sindh sacks Valabhi; end of the Maitrakas,
+786,found in facts,SCHW1992,188c1,e1_facts.csv,rashtrakuta;gurjara-pratihara;pala,Dhruva marches north and defeats both the Pratiharas and the Palas,786 the Rastrakuta king Dhruva led an expedition that occupied Malava
+800,found in facts,SCHW1992,188c1,e1_facts.csv,rashtrakuta;gurjara-pratihara;pala,Govinda III defeats Nagabhata II; Dharmapala of Bengal submits,"defeated his overlord in the latter's capital, Mudgagiri, itself"
+816,found in facts,OXF1923;SCHW1992,p.182; 188b2,e1_facts.csv,gurjara-pratihara;ayudha,Nagabhata II takes Kannauj and makes it the Pratihara capital,The Parihars remained in possession for two centuries until 1018-19
+818,polity-border-sources-only,igi1909;smith1914;wikipedia,,,rashtrakuta,Amoghavarsha makes Manyakheta the Rashtrakuta capital,
+822,found in facts,WIKIPEDIA,Hindu_Shahis,e1_facts.csv,hindu-shahi;turk-shahi,The Hindu Shahis succeed the Turk Shahis in Kabul,Kabul (822–870)
+825,found in facts,OXF1923,p.215,e1_facts.csv,chera,"Start of the Kollam era, still used in Kerala",seems to mark
+842,polity-border-sources-only,wikipedia,,,tibetan-empire,The Tibetan Empire breaks up after the death of Langdarma,
+848,polity-border-sources-only,smith1914;wikipedia,,,chola;muttaraiyar,Vijayalaya takes Thanjavur; rise of the Cholas,
+854,found in facts,WIKIPEDIA,Habbari_dynasty,e1_facts.csv,habbari;caliphal-sind,The Habbari family makes itself independent at Mansura in Sindh,semi-independent emirate from 854 to 1024
+855,found in facts,IGI1909,v2 p.310,e1_facts.csv,kashmir,Avantivarman founds the Utpala dynasty in Kashmir,"The Utpala dynasty, which succeeded the Nagas, was short-lived (A.D. 835-939)"
+870,found in facts,SMITH1914,p.374,e1_facts.csv,saffarid;hindu-shahi,Yaqub ibn al-Layth takes Kabul; the Shahis move to Hund on the Indus,the capture of that city by the Arab general Yakub-i- Lais in a.d. 870
+879,polity-border-sources-only,oxford1923;smith1914;wikipedia,,,nepal,"Start of the Nepal Sambat, the traditional era of Nepal",
+880,polity-border-sources-only,igi1909;oxford1923;smith1914;wikipedia,,,pallava;chola;pandya,The Pallavas and Cholas defeat the Pandyas at Tiruppurambiyam,
+897,polity-border-sources-only,oxford1923;smith1914;wikipedia,,,chola;pallava,Aditya I defeats Aparajita; end of Pallava rule at Kanchipuram,
+916,found in facts,OXF1923;SCHW1992,pp.189-90; 188b2,e1_facts.csv,rashtrakuta;gurjara-pratihara,Indra III of the Rashtrakutas sacks Kannauj,"in A.D. 916 when Indra III, the Rashtrakuta king of the Deccan, captured Kanauj"
+942,found in facts,IGI1909;OXF1923,v2 p.311; p.193; ch.2 table,e1_facts.csv,chaulukya;chavda,Mularaja founds the Chaulukya dynasty at Anahilapataka (Patan),Anhilvada or Patan
+949,found in facts,IGI1909;SCHW1992,v2 p.332; 189a1,e1_facts.csv,rashtrakuta;chola;western-ganga,Krishna III defeats the Cholas at Takkolam,seem to have passed
+954,polity-border-sources-only,oxford1923;smith1914;wikipedia,,,chandela,An inscription at Khajuraho names the Chandela kings; its great temples are rising,
+962,found in facts,SCHW1992,189b2,e1_facts.csv,ghaznavid;lawik,Alp-Tegin takes Ghazni,The establishment of a new kingdom at Ghazni
+973,found in facts,OXF1923;IGI1909,p.202; v2 p.333,e1_facts.csv,western-chalukya;rashtrakuta,Tailapa II ends Rashtrakuta rule and founds the Western Chalukya dynasty,"In A.D. 973 the second Chalukya dynasty, with its capital at Kalyani"
+977,found in facts,IGI1908,v13 leaf 402,round13_facts.csv,ghaznavid,Sabuktigin becomes ruler of Ghazni,"according to an inscription at Gwalior dated a. ]:>. 977,"
+980,polity-border-sources-only,smith1914;wikipedia,,,kashmir,Didda takes the throne of Kashmir in her own name,
+983,found in facts,OXF1923,p.199,e1_facts.csv,western-ganga,The colossal statue of Gommateshvara is completed at Shravanabelagola,The colossal statue of Gomata
+985,found in facts,IGI1909,v2 p.333,e1_facts.csv,chola,Rajaraja I becomes king of the Cholas,Between A.D. 985 and 999 he overran some Eastern Chalukyan territory
+987,found in facts,SCHW1992;OXF1923,189b2; pp.189-90,e1_facts.csv,ghaznavid;hindu-shahi,Sabuktigin defeats Jayapala and takes Laghman,succeeded in expanding his kingdom into the KabulLamghan region in 986
+993,found in facts,WIKIPEDIA;SMITH1914,Anuradhapura_Kingdom; p.465,e1_facts.csv,chola;anuradhapura,Rajaraja I conquers northern Ceylon; Anuradhapura is abandoned as capital,Rajaraja I invaded Sri Lanka in 993 AD and conquered the northern part
+998,polity-border-sources-only,wikipedia,,,ghaznavid,Mahmud becomes ruler of Ghazni,
+1001,found in facts,OXF1923,p.191,e2_facts.csv,ghaznavid;hindu-shahi,Mahmud of Ghazni defeats the Hindu Shahi king Jayapala near Peshawar,inflicted a severe defeat near Peshāwar on Jaipāl
+1010,polity-border-sources-only,igi1909;oxford1923;wikipedia,,,chola,Rajaraja I completes the great temple at Thanjavur,
+1017,found in facts,WIKIPEDIA,Anuradhapura_Kingdom,e2_facts.csv,chola;anuradhapura,A Chola army takes the south of Ceylon and captures King Mahinda V,"Rajendra I, son of Rajaraja I, launched a large invasion in 1017"
+1019,found in facts,OXF1923,p.182; p.192,e2_facts.csv,ghaznavid;gurjara-pratihara,Mahmud of Ghazni takes Kannauj; the Pratihara court moves across the Ganga,The seven forts which guarded Kanauj were all taken in one day
+1023,found in facts,OXF1923,p.186; p.211,e2_facts.csv,chola;pala,Rajendra Chola's army marches to the Ganga and defeats Mahipala of Bengal,"about A.D. 1023, and defeated Mahīpāla, the Pāla king of Bihār and Bengal"
+1025,found in facts,OXF1923,p.193,e2_facts.csv,ghaznavid;chaulukya,Mahmud of Ghazni marches across the desert and sacks the temple of Somnath,"about March, A.D. 1024, or, according to other authorities, 1025"
+1040,polity-border-sources-only,igi1909;oxford1923;wikipedia,,,ghaznavid,"The Seljuks defeat the Ghaznavids at Dandanaqan, and Khurasan is lost",
+1055,polity-border-sources-only,oxford1923;smith1914;wikipedia,,,paramara;chaulukya;kalachuri-tripuri,Bhoja of Malwa dies while Gujarat and Tripuri attack his kingdom,
+1070,found in facts,IGI1909;SMITH1914,v2 p.335; v2 p.339; p.468,e2_facts.csv,polonnaruwa;chola,Vijayabahu I takes Polonnaruwa and ends Chola rule in Ceylon,held his court at Kanchi
+1070,found in facts,IGI1909;SMITH1914,v2 p.335; v2 p.339; p.468,e2_facts.csv,chola;eastern-chalukya,Kulottunga I becomes king of both the Cholas and Vengi,held his court at Kanchi
+1097,found in facts,SMITH1914,p.419,e2_facts.csv,karnat-mithila,"Nanyadeva founds Simraungadh, capital of Mithila","Nanyadeva of Tirhut, who founded Simraun in a. d. 1097"
+1114,polity-border-sources-only,igi1909;smith1914;wikipedia,,,eastern-ganga;somavamshi,Anantavarman Chodaganga takes coastal Odisha for the Eastern Gangas,
+1117,polity-border-sources-only,igi1909;smith1914;wikipedia,,,hoysala;chola,Vishnuvardhana the Hoysala takes Talakad from the Cholas,
+1136,polity-border-sources-only,smith1914;wikipedia,,,chaulukya;paramara,Jayasimha Siddharaja of Gujarat annexes Malwa,
+1152,polity-border-sources-only,igi1909;oxford1923;smith1914;wikipedia,,,chahamana;tomara,Vigraharaja IV of Ajmer becomes overlord of Delhi,
+1157,found in facts,IGI1909;SMITH1914,v2 p.338; p.432,e2_facts.csv,kalachuri-kalyani;western-chalukya,Bijjala the Kalachuri takes Kalyani from the Western Chalukyas,drove Taila III from his throne in 1156
+1163,found in facts,WIKIPEDIA,Kakatiya_dynasty,e2_facts.csv,kakatiya,Rudradeva declares the Kakatiyas independent,in 1163 CE
+1178,found in facts,IGI1909,v2 p.353,e2_facts.csv,ghurid;chaulukya,"A Ghurid army is defeated at Kasahrada, near Mount Abu","reached Nahrwāla in Gujarāt, where he was defeated by Rāe Bhīm Deo"
+1186,found in facts,IGI1909,v2 p.353; v2 p.355,e2_facts.csv,ghurid;ghaznavid,Muhammad of Ghor takes Lahore and ends the Ghaznavid dynasty,re-united to the kingdom of Ghaznī
+1187,found in facts,IGI1909;SMITH1914,v2 p.340; p.434,e2_facts.csv,seuna,Bhillama V founds an independent Seuna kingdom at Devagiri,Bhillama had assumed royal titles in A.D. 1187
+1191,found in facts,IGI1909,v2 p.353,e2_facts.csv,chahamana;ghurid,Prithviraja III defeats Muhammad of Ghor in the first battle of Tarain,Tarāīn (now Tarāwari)
+1192,found in facts,IGI1908,v13 leaf 403,round13_facts.csv,ghurid;chahamana,Muhammad of Ghor defeats Prithviraja III in the second battle of Tarain,was killed with tlie latter in 11 92
+1194,found in facts,IGI1909;OXF1923,v2 p.354; p.195,e2_facts.csv,ghurid;gahadavala,King Jayachandra of Kannauj is killed at the battle of Chandwar,Battle of Chandawar
+1204,found in facts,SMITH1914,p.371,e2_facts.csv,bengal;sena,Bakhtiyar Khalji raids Nadia and makes Lakhnauti his capital in Bengal,A.D. 1204-5
+1206,found in facts,IGI1909,v2 p.355; v2 p.357,e2_facts.csv,delhi-sultanate;ghurid,Muhammad of Ghor is killed; Qutb ud-Din Aibak rules north India from Lahore,Delhi and Lahore
+1215,polity-border-sources-only,igi1909;wikipedia,,,polonnaruwa,Magha of Kalinga takes Polonnaruwa,
+1221,polity-border-sources-only,wikipedia,,,mongol-empire;khwarazmian,A Mongol army defeats Jalal al-Din of Khwarazm on the bank of the Indus,
+1228,found in facts,SMITH1914,p.370,e2_facts.csv,ahom,Sukapha founds the Ahom kingdom in the upper Brahmaputra valley,about a.d. 1228
+1236,found in facts,IGI1908,v8 leaf 120,round11_facts.csv,delhi-sultanate,"Razia becomes ruler of Delhi, the only woman to hold its throne","In 1235 Bhilsa was attacked and sacked by Altamsh,"
+1241,polity-border-sources-only,igi1909;wikipedia,,,mongol-empire;delhi-sultanate,A Mongol army sacks Lahore,
+1258,polity-border-sources-only,igi1909;smith1914;wikipedia,,,pandya;hoysala;chola,The Pandyas defeat the Hoysalas and make the Cholas their vassals,
+1279,polity-border-sources-only,igi1909;oxford1923;smith1914;wikipedia,,,chola;pandya,"Rajendra III, the last Chola king, is heard of for the last time",
+1290,found in facts,IGI1908,v8 leaf 120,round11_facts.csv,delhi-sultanate,Jalal ud-Din Khalji takes the throne of Delhi,in 1290 Ala-ud-dln captured the town.
+1296,polity-border-sources-only,igi1909;smith1914;wikipedia,,,seuna;delhi-sultanate,"Ala ud-Din Khalji attacks Devagiri, takes a large tribute and becomes sultan of Delhi",
+1299,found in facts,IGI1908,v8 leaf ~298,round10_facts.csv,vaghela;delhi-sultanate,An army of Delhi takes Gujarat from the Vaghelas,"governors were sent to Gujarat by the Sultans of Delhi,"
+1301,found in facts,IGI1909,v2 p.362; p.363,e3_facts.csv,delhi-sultanate;chahamana-ranthambore,Alauddin Khalji of Delhi takes the fort of Ranthambore from the Chahamanas,"Alā-ud-dīn Muhammad Shāh, Khaljī, 1296-1316"
+1303,found in facts,IGI1909;WIKIPEDIA,v2 p.362; Kingdom_of_Mewar,e3_facts.csv,delhi-sultanate;mewar;chagatai,Chittor falls to Delhi after a long siege; a Mongol army reaches Delhi and turns back,Chitor was captured in 1303.
+1305,found in facts,IGI1908,v17 leaf 183,round15_facts.csv,delhi-sultanate;paramara,Delhi's army ends Paramara rule in Malwa,"In 1304 it was taken by Ain-ul-mulk,"
+1311,found in facts,IGI1909;SEWELL1900,v2 p.363; ch.1,e3_facts.csv,delhi-sultanate;hoysala;pandya,Malik Kafur's raid for Delhi reaches the Hoysala capital and Madurai,built a mosque at Rāmeswaram
+1323,found in facts,HAIG1907,p.67,e2e3_south_haig_facts.csv,delhi-sultanate;kakatiya,"Warangal falls to Delhi, and the Kakatiya kingdom ends","where he reigned, as a vassal of Delhi until his death in 1325"
+1327,found in facts,WIKIPEDIA;IGI1909;SEWELL1900,Muhammad_bin_Tughluq; v2 p.364; ch.1,e3_facts.csv,delhi-sultanate,Muhammad bin Tughluq moves his capital from Delhi to Daulatabad for some years,"In 1327, Tughluq ordered to move his capital from Delhi to Daulatabad"
+1336,found in facts,SEWELL1900;IGI1909;WIKIPEDIA,ch.2; v2 p.382; Vijayanagara_Empire,e3_facts.csv,vijayanagara,Harihara and Bukka found Vijayanagara on the Tungabhadra,"Thus, in or about the year A.D. 1336, sprung into existence the great city"
+1339,found in facts,IGI1909,v2 p.372,e3_facts.csv,kashmir,Shah Mir founds the line of sultans that rules Kashmir for two centuries,the governor of Sonārgaon had declared himself independent
+1347,found in facts,HAIG1907,p.73,e2e3_south_haig_facts.csv,delhi-sultanate;bahmani,Officers in the Deccan crown Bahman Shah: the Bahmani Sultanate breaks with Delhi,Bhongir became the frontier post of the Bahmani kingdom
+1352,found in facts,IGI1909;WIKIPEDIA,v2 p.372; Bengal_Sultanate,e3_facts.csv,bengal;sonargaon,Ilyas Shah brings all Bengal under one sultan,reunited in 1352
+1371,found in facts,IGI1908,"v16 leaves 407, 423",round4_facts.csv,vijayanagara;madurai-sultanate,Prince Kampana of Vijayanagara takes Madurai,"in 1372, the Muhammadans were driven out by the kings of Vijayanagar"
+1398,found in facts,IGI1909;WIKIPEDIA,v2 p.366; Sack_of_Delhi_(1398),e3_facts.csv,timurid;delhi-sultanate,"Timur sacks Delhi, and the sultanate's provinces go their own way","Delhi was occupied (December 18, 1398)"
+1407,found in facts,WIKIPEDIA;IGI1909,Gujarat_Sultanate; v2 p.376,e3_facts.csv,gujarat-sultanate,Zafar Khan is crowned sultan of Gujarat as Muzaffar Shah,"In 1407, he declared himself as Sultan Muzaffar Shah I"
+1414,found in facts,IGI1909,v2 p.367; p.369,e3_facts.csv,delhi-sultanate,Khizr Khan takes Delhi and founds the Sayyid dynasty,"expelled from Delhi (May 28, 1414) by a Saiyid governor"
+1424,found in facts,IGI1909,v2 p.344; p.345,e3_facts.csv,bahmani;recherla,The Bahmanis take Warangal; their capital moves to Bidar in these years,not definitely annexed to Gulbarga till 1424
+1434,found in facts,IGI1908,v19 leaf 266,round9_facts.csv,gajapati;eastern-ganga,Kapilendra Deva takes the throne of Orissa and founds the Gajapati Empire,In 1434 Kapileswar Deva of the Solar line usurped the throne.
+1443,found in facts,IGI1909,v2 p.345; p.346,e3_facts.csv,calicut;vijayanagara,The Persian envoy Abdur Razzaq visits Calicut and Vijayanagara,the debatable land of the Raichur Doab once more passed
+1450,found in facts,WIKIPEDIA,Jaffna_kingdom,e3_facts.csv,kotte;jaffna,"Kotte takes Jaffna, and one king rules all of Ceylon until 1467",overpowered by the rival Kotte Kingdom around 1450
+1451,found in facts,IGI1909,v2 p.367,e3_facts.csv,delhi-sultanate,Bahlul Lodi takes Delhi and founds the Lodi dynasty,"The Lodīs, 1451-1526"
+1459,found in facts,WIKIPEDIA,Kingdom_of_Marwar,e3_facts.csv,marwar,Rao Jodha founds Jodhpur,to Jodhpur in 1459 by Rao Jodha.
+1469,polity-border-sources-only,igi1909;wikipedia,,,delhi-sultanate,"Guru Nanak, the founder of Sikhism, is born near Lahore",
+1479,polity-border-sources-only,igi1909;wikipedia,,,delhi-sultanate;jaunpur,Bahlul Lodi takes Jaunpur,
+1484,found in facts,IGI1909;WIKIPEDIA,v2 p.376; Gujarat_Sultanate,e3_facts.csv,gujarat-sultanate;champaner,Mahmud Begada of Gujarat takes Champaner and makes it his capital,Chāmpāner (in 1484)
+1490,found in facts,IGI1909,v2 p.388,e3_facts.csv,bahmani;bijapur;ahmadnagar;berar,"The governors of Bijapur, Ahmadnagar and Berar stop obeying the Bahmani king",The founder had been governor of Junnar under the Bahmanīs.
+1498,found in facts,IGI1908,v12 leaf 265,round18_facts.csv,calicut,Vasco da Gama reaches Calicut after sailing round Africa from Portugal,Goa became subject to the Adil Shahi dynasty
+1504,polity-border-sources-only,wikipedia,,,mughal;arghun,Babur takes Kabul,
+1505,polity-border-sources-only,wikipedia,,,kotte,The Portuguese reach Ceylon,
+1510,found in facts,IGI1908,v12 leaf 265,round18_facts.csv,portuguese-india;bijapur,Afonso de Albuquerque takes Goa for Portugal,"until February 17, 1510, when Goa was captured by Affonso de Albuquerque."
+1515,found in facts,SEWELL1900,note 207; ch.9,e3_facts.csv,vijayanagara;gajapati,Krishnadevaraya of Vijayanagara takes Kondavidu from Orissa,and finally Rajahmundry
+1518,found in facts,IGI1909;WIKIPEDIA,v2 p.367; Kingdom_of_Mewar,e3_facts.csv,delhi-sultanate;tomara-gwalior,Ibrahim Lodi takes Gwalior from the Tomaras,"attacked the powerful Rānā Sanga, Sesodia, of Chitor"
+1519,polity-border-sources-only,igi1909;wikipedia,,,mewar;malwa-sultanate,Rana Sanga of Mewar defeats and captures the sultan of Malwa near Gagron,
+1520,found in facts,IGI1909;SEWELL1900;WIKIPEDIA,v2 p.346; ch.10; Battle_of_Raichur,e3_facts.csv,vijayanagara;bijapur,Vijayanagara wins the battle of Raichur against Bijapur,"defeated the Adil Shah in a pitched battle, and seized Raichur"
+1520,found in facts,IGI1909,v2 p.370,e3_facts.csv,arghun;samma,"Shah Beg Arghun of Kandahar enters Thatta, and Samma rule in Sind soon ends","finally took Tatta, the capital, in December, 1520"
+1523,found in facts,WIKIPEDIA,Ahom_kingdom,e3_facts.csv,ahom;chutia,The Ahoms annex the Chutia kingdom in upper Assam,the reign of Suhungmung (1497–1539)
+1526,found in facts,IGI1909;WIKIPEDIA,v2 p.367; p.368; First_Battle_of_Panipat,e3_facts.csv,mughal,"Babur defeats Ibrahim Lodi at Panipat: the Delhi Sultanate ends, Mughal rule begins",Ibrāhīm himself slain
+1527,found in facts,IGI1909,v2 p.394,e4_facts.csv,mughal;mewar;mewat,Babur defeats Rana Sanga of Mewar and his allies at Khanwa,"fought near Kanwa, three marches from Biana, on March 16, 1527"
+1535,found in facts,IGI1909,v2 p.449,europeans_british_facts.csv,gujarat-sultanate;portuguese-india;mughal,Bahadur Shah of Gujarat cedes Bassein and Bombay to the Portuguese and lets them fortify Diu,possession of the island of Diu ... from the Sultan of Gujarat in 1535
+1540,found in facts,IGI1909,v2 p.395,e4_facts.csv,sur;mughal,Sher Shah defeats Humayun near Kannauj; Mughal rule stops for fifteen years,"ended in disaster near Kanauj on the Ganges (May 16, 1540"
+1556,found in facts,IGI1909,v2 p.397,e4_facts.csv,mughal;sur,Akbar becomes emperor and defeats Hemu at the second battle of Panipat,"in a well-contested battle at Panipat, the Hindu general was wounded"
+1565,found in facts,IGI1909,v2 p.382; v2 p.386,e4_facts.csv,vijayanagara;bijapur;golconda;ahmadnagar;bidar,Four Deccan sultanates defeat Vijayanagara near Talikota; its capital is sacked,"January, 1565"
+1568,found in facts,IGI1909,v2 p.398,e4_facts.csv,mughal;mewar,Akbar takes the fort of Chittor; Rana Udai Singh rules on from Udaipur,The Rajputs were attacked and Chitor taken (1568)
+1573,found in facts,IGI1908,v8 leaf 41,round11_facts.csv,mughal;gujarat-sultanate,Akbar completes the conquest of Gujarat and gains his first seaports,Akbar's troops are known to have marched through it
+1576,found in facts,IGI1908,v24 leaf 106,round13_facts.csv,mughal;bengal;mewar,Akbar's armies end the Bengal Sultanate and fight Rana Pratap at Haldighati,"he suffered a severe defeat at Haldighat in 1576,"
+1597,polity-border-sources-only,igi1909;wikipedia,,,kotte;portuguese-india,Dharmapala of Kotte dies and leaves his kingdom in Ceylon to the Portuguese crown,
+1600,found in facts,IGI1909,v2 p.398,e4_facts.csv,,The English East India Company receives its charter in London,"the citadel of Ahmadnagar was taken (July, 1600)"
+1605,found in facts,IGI1908,v8 leaf 120,round11_facts.csv,mughal,Akbar dies; his son Jahangir becomes emperor,Under Akbar it formed the head-quarters of one of the mahals
+1612,polity-border-sources-only,igi1909;wikipedia,,,mughal;baro-bhuyan,The chiefs of eastern Bengal and Sylhet submit to the Mughal governor at Dacca,
+1615,found in facts,IGI1909,"v2 pp.399, 403",e4_facts.csv,mewar;mughal,Mewar makes peace with the Mughals after nearly fifty years of war,succeeded (1614) in forcing the Rana to make his submission
+1632,polity-border-sources-only,wikipedia,,,mughal,Work on the Taj Mahal begins at Agra,
+1636,found in facts,IGI1909,v2 pp.400-401,e4_facts.csv,ahmadnagar;mughal;bijapur,The Ahmadnagar Sultanate ends and is shared between the Mughals and Bijapur,but in 1635 terms were made
+1640,found in facts,IGI1909,"v2 p.457, 471",europeans_british_facts.csv,east-india-company;vijayanagara,The English East India Company builds Fort St George at Madras,In 1639 Francis Day procured a grant of land
+1656,polity-border-sources-only,wikipedia,,,dutch-ceylon;portuguese-india;kandy,The Dutch take Colombo from the Portuguese,
+1658,found in facts,IGI1909,v2 p.401,e4_facts.csv,mughal,Aurangzeb wins the war between Shah Jahan's sons and takes the throne,near Ujjain in Malwa
+1671,polity-border-sources-only,wikipedia,,,ahom;mughal,"The Ahoms defeat a Mughal fleet at Saraighat, near Gauhati",
+1674,found in facts,IGI1909,v2 p.440,e4_facts.csv,maratha;french-india,Shivaji is crowned king at Raigad,being enthroned with great pomp at his hill-fort of Raigarh
+1679,found in facts,IGI1909,v2 p.403,e4_facts.csv,marwar;mewar;mughal,Aurangzeb annexes Marwar; its Rathors fight on until 1707,"On the death of Jaswant Singh, Rathor (Dec. 8, 1678)"
+1686,found in facts,IGI1909,v2 p.403,e4_facts.csv,mughal;bijapur;golconda,"The Mughals annex Bijapur and, a year later, Golconda",the capital was taken and the monarchy destroyed (1686)
+1690,found in facts,IGI1909,"v2 pp.460, 474",europeans_british_facts.csv,east-india-company,Job Charnock founds the English settlement at Calcutta,"In August, 1690, Job Charnock once more moored his ships"
+1699,unmatched,,,,,Guru Gobind Singh founds the Khalsa at Anandpur,
+1707,found in facts,IGI1909,v2 p.440,e5_facts.csv,mughal,"Aurangzeb dies; the Mughal Empire is at its widest, and his sons fight for the throne",On Aurangzeb's death (1707) Shahu was set free
+1724,found in facts,IGI1909; IGI1908,v2 p.407; v12 leaf 100,e5_facts.csv,hyderabad;mughal,Nizam-ul-Mulk makes himself master of the Deccan,"a pitched battle at Shakar Khera on September 30, 1724"
+1739,found in facts,IGI1909,v2 pp.408-409,e5_facts.csv,afsharid;mughal,Nadir Shah of Persia defeats the Mughals at Karnal and sacks Delhi,the two monarchs proceeded to Delhi
+1741,polity-border-sources-only,igi1909;wikipedia,,,travancore,Travancore defeats a Dutch force at Colachel,
+1746,found in facts,IGI1909,v2 p.471,europeans_british_facts.csv,french-india;east-india-company,The French capture Madras; the Carnatic wars begin,"Madras taken, 1746"
+1757,found in facts,IGI1909,"v2 pp.474, 476, 480",europeans_british_facts.csv,east-india-company;bengal-nawabs,The East India Company defeats the nawab of Bengal at Plassey,Murshid Kuli Khan transferred his residence to Murshidabad
+1761,found in facts,IGI1909,"v2 pp.411, 441",e5_facts.csv,durrani;maratha,Ahmad Shah Durrani defeats the Marathas at Panipat,"at length on January 13, 1761, inflicted on them a crushing defeat"
+1764,found in facts,IGI1909,v2 p.411,e5_facts.csv,east-india-company;awadh;mughal,"The Company defeats Bengal, Awadh and the emperor at Buxar","At the battle of Buxar (October 23, 1764), fought by the British against Shuja-ud-daulah"
+1765,found in facts,IGI1909,v2 p.480,europeans_british_facts.csv,east-india-company;mughal,The emperor grants the Company the revenues of Bengal and Bihar,"Grant of Diwani of Bengal, 1765"
+1768,found in facts,IGI1908,v16 leaf 123,igi1908_places_facts.csv,nepal;gorkha,Prithvi Narayan Shah of Gorkha takes Kathmandu,For the thirty years following Ahmad Shah's final departure (1767-97)
+1770,polity-border-sources-only,igi1909;igihyd1909;wikipedia,,,east-india-company,A famine kills millions in Bengal and Bihar,
+1782,found in facts,IGI1909,v2 p.443,e5_facts.csv,maratha;east-india-company,The treaty of Salbai ends the first war between the Marathas and the British,"(1782), by which all conquests were restored, except Salsette Island"
+1784,unmatched,,,,,William Jones founds the Asiatic Society at Calcutta,
+1793,polity-border-sources-only,igi1909;wikipedia,,,east-india-company,The Permanent Settlement fixes the land tax of Bengal,
+1799,found in facts,IGI1909; IGI1908,v2 p.503; v16 leaf 123,europeans_british_facts.csv,mysore;sikh-empire,Tipu Sultan dies defending Seringapatam; Ranjit Singh takes Lahore,"Ranjit Singh, 1780-1839"
+1803,found in facts,IGI1909,"v2 pp.412, 443",e5_facts.csv,east-india-company;mughal;gwalior,British troops enter Delhi,"shattered the French-trained battalions of Sindhia at Laswari, and occupied Delhi"
+1806,found in facts,IGI1909,v2 p.492,europeans_british_facts.csv,east-india-company,Indian soldiers of the Company mutiny at Vellore,mutiny of the Madras sepoys at Vellore (1806)
+1809,found in facts,IGI1908,v16 leaf 28,igi1908_places_facts.csv,sikh-empire;east-india-company,The Sutlej becomes the border between Ranjit Singh and the British,made himself master of the hills
+1816,found in facts,IGI1909,v2 p.494,europeans_british_facts.csv,nepal;east-india-company,The treaty of Sugauli fixes Nepal's borders,In 1816 the same general made his brilliant march
+1818,found in facts,IGI1908,v8 leaf 238,round12_facts.csv,maratha;east-india-company,The last Peshwa surrenders; Maratha power ends,"a period of Maratha admin- istration supervened until 1S53,"
+1826,found in facts,CEN1911I; AITCHISON1909,p.67; v2 narrative,census_1911_1921_facts.csv,konbaung;east-india-company,"Burma gives up Assam, Manipur, Arakan and Tenasserim",under British rule (in 1826) were Arakan and Tenasserim.
+1829,polity-border-sources-only,aitchison1909;igi1909;wikipedia,,,east-india-company,"Sati, the burning of widows, is made a crime in Bengal",
+1835,found in facts,AITCHISON1909,v2 leaf 337,aitchison_treaties_facts.csv,east-india-company,English becomes the language of higher education under the Company,the unconditional cession by the Maharaja of the Darjeeling tract
+1839,found in facts,AITCHISON1909,v7 leaf 418,aitchison_treaties_facts.csv,sikh-empire;durrani,Ranjit Singh dies; a British army marches to Kabul,died on the oth April 1840
+1849,found in facts,IGI1908,v21 leaf 284,round20_facts.csv,sikh-empire;east-india-company,The Punjab is annexed after the second Sikh war,"It was at Rawalpindi that, on March 14, 1849,"
+1853,polity-border-sources-only,aitchison1909;igi1909;wikipedia,,,east-india-company,"The first passenger railway opens, from Bombay to Thana",
+1855,polity-border-sources-only,igi1909;wikipedia,,,east-india-company,The Santhals rise in Bengal and Bihar,
+1856,found in facts,IGI1909,v2 p.507,europeans_british_facts.csv,awadh;east-india-company,The Company annexes Awadh,"Annexation of Oudh, 1856"
+1857,found in facts,IGI1909,v2 p.511,europeans_british_facts.csv,east-india-company,Indian soldiers rise at Meerut; the revolt spreads across north India,"On the afternoon of Sunday, May 10, 1857"
+1858,found in facts,IGI1909,v2 p.515,e6_facts.csv,british-raj,The British Crown takes over from the East India Company,which finally transferred the entire administration from the Company to the Crown
+1860,found in facts,AITCHISON1909,v2 leaf 123,aitchison_treaties_facts.csv,nepal,The western Tarai goes back to Nepal,ist November 1860
+1865,found in facts,AITCHISON1909,v2 leaf 329,aitchison_treaties_facts.csv,bhutan;british-raj,The Bhutan war: British India takes the Duars,the whole of the tract known as the Eighteen Doars
+1876,polity-border-sources-only,igi1909,,,british-raj,Famine in the Deccan and the south kills millions,
+1877,polity-border-sources-only,igi1909,,,british-raj,Queen Victoria is proclaimed Empress of India at Delhi,
+1879,found in facts,IGI1909,v2 p.518,e6_facts.csv,afghanistan;british-raj,Treaty of Gandamak with Afghanistan,at Gandamak (1879)
+1881,found in facts,AITCHISON1909,v9 leaf 248,aitchison_treaties_facts.csv,mysore,Mysore is handed back to its royal family,"with effect from the date of his accession, vzz., 25th March 1881"
+1885,unmatched,,,,,The Indian National Congress meets for the first time,
+1886,found in facts,IGI1909; WIKIPEDIA,v2 p.521; British rule in Burma,e6_facts.csv,british-raj,Upper Burma is annexed to British India,"Upper Burma were annexed to British India by proclamation on January 1, 1886."
+1893,found in facts,IGI1909,v2 p.525,e6_facts.csv,afghanistan;british-raj,British India and Afghanistan agree on spheres of influence,The Durand agreement with Afghānistān had placed Chitrāl within the British sphere of influence
+1905,found in facts,CEN1911I,p.14; p.19,census_1911_1921_facts.csv,british-raj,Bengal is divided into two provinces; they are reunited in 1912,in exchange for the district of Sambalpur
+1906,found in facts,IGI1909; WIKIPEDIA,v2 p.529; Assam Province,e6_facts.csv,,The All-India Muslim League is founded at Dacca,"the new Province of Eastern Bengal and Assam, with Dacca as its capital"
+1911,found in facts,WIKIPEDIA; FORT1912,New Delhi; leaf 208,e6_facts.csv,british-raj,The capital moves from Calcutta to Delhi,declared that the capital of the Raj would be shifted from Calcutta to Delhi
+1914,polity-border-sources-only,igi1909;wikipedia,,,british-raj,British and Tibetan envoys agree on a border line during the Simla conference,
+1919,polity-border-sources-only,igi1909;wikipedia,,,british-raj,"Amritsar: troops fire on a crowd in the Jallianwala Bagh, killing hundreds",
+1930,unmatched,,,,,Gandhi walks to the sea at Dandi to break the salt law,
+1935,found in facts,WIKIPEDIA,Gilgit Agency,e6_facts.csv,jammu-and-kashmir;british-raj,Gilgit is leased to the British,Gilgit Wazarat leased: 26 March 1935
+1937,found in facts,WIKIPEDIA; GOIA1935,British rule in Burma; s.311(1),e6_facts.csv,british-raj;british-burma,Burma is separated from British India,The British separated Burma Province from British India on 1 April 1937.
+1940,polity-border-sources-only,igi1909;wikipedia,,,british-raj,"At Lahore, the Muslim League calls for independent states in Muslim-majority areas",
+1942,polity-border-sources-only,igi1909;wikipedia,,,british-raj;british-burma,The Quit India movement; Japan takes Burma and the Andaman islands,
+1943,polity-border-sources-only,igi1909;wikipedia,,,british-raj,Famine in Bengal kills an estimated two to three million people,
+1947,found in facts,IIA1947,s.3,e6_facts.csv,british-raj,15 August: independence and partition; this map ends on the eve,shall cease to exist.

@@ -102,7 +102,7 @@ export default defineConfig({
     // The licence texts of every library in the bundle, which they ask to go with it (About links here).
     license: { fileName: "assets/licences.txt" },
     // MapLibre (about 280 KB gzip) gets its own file: it changes rarely, so browsers keep it cached
-    // while our code changes, and the size budget (PLAN 3.5) counts the rest on its own.
+    // while our code changes, and the size budget counts the rest on its own.
     chunkSizeWarningLimit: 1100,
     rolldownOptions: { output: { codeSplitting: { groups: [{ name: "maplibre", test: /node_modules[\\/]maplibre-gl/ }] } } },
   },

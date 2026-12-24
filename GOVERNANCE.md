@@ -15,7 +15,7 @@ Mapping India is a small project with one maintainer, **Jampani Komal** (`Jampan
 3. A reviewer, or the maintainer, checks the source and the wording. For a proposal made as an issue, the label `approved` turns it into a pull request.
 4. The maintainer merges it. The contributor is credited in the commit.
 
-A border stays `draft` until a person has checked it against its source; only then does it become `reviewed`.
+A border stays `draft` until a person has checked it against its source; only then does it become `reviewed`. The first version was drawn by AI assistants under the maintainer's direction, before these steps were in use, and all of it is still `draft`.
 
 ## When people disagree
 

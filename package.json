@@ -2,7 +2,7 @@
   "name": "mapping-india",
   "version": "0.1.0",
   "private": true,
-  "description": "Open, year-by-year map of who ruled where in South Asia. Data lives in JSON; every merged PR rebuilds the site.",
+  "description": "Who held which land in the Indian subcontinent, for every year from 1 CE to 1947: an open map with a source for every border.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://jampanikomal.github.io/mapping-india/",

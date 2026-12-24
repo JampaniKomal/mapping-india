@@ -1,0 +1,19 @@
+place,lat,lon,wikidata,year_from,year_to,holder,holder_wikidata,kind,source,page,confidence,note
+"Panipat (1526, 1556, 1761)",29.3875,76.9700,Q139706,1526,1761,mughal,Q33296,battle,igi1908_v19,p. 338,high,"1526 Babur, 1556 Akbar, 1761 Ahmad Shah."
+Panipat (1767 Sikh battle),29.3875,76.9700,Q139706,1767,1767,sikh-misls,,battle,igi1908_v19,p. 338,medium,1767 Panipat Sikhs vs Delhi emperor; later Perron -> British 1803.
+Panipat (British 1803),29.3875,76.9700,Q139706,1803,1858,east-india-company,Q83164,border,igi1908_v19,p. 338,high,"Perron held Panipat before passing to British 1803 (OCR ""1S03"")."
+Multan (Timur Shah 1779),30.2000,71.4667,Q185453,1779,1818,durrani,Q467627,conquest,igi1908_v18,Multan Dist. art.,medium,Timur Shah expelled Bhangis 1779; Muzaffar Khan Sadozai 1779-1818.
+Multan (Ranjit Singh 1818),30.2000,71.4667,Q185453,1818,1849,sikh-empire,Q83572,conquest,igi1908_v18,Muzaffargarh art.,high,"Dera Ghazi Khan 1819, Mankera 1821."
+Multan (British 1849),30.2000,71.4667,Q185453,1849,1858,east-india-company,Q83164,annexation,igi1908_v18,Muzaffargarh art.,high,1849 Punjab annexation.
+Arcot (1780 Haidar Ali),12.9047,79.3238,Q589185,1780,1782,mysore,Q266923,conquest,igi1908_v05,p. 430,medium,
+Arcot / Carnatic (1801 cession),12.9047,79.3238,Q589185,1801,1858,east-india-company,Q83164,treaty,igi1908_v05,p. 419,high,
+Coorg (1834 annexation),12.4209,75.7397,Q298416,1834,1858,east-india-company,Q83164,annexation,igi1908_v11,Coorg art.,high,
+Daulatabad (1633 Mughal),19.9427,75.2132,Q88667786,1633,1724,mughal,Q33296,conquest,igi1908_v11,p. 201,high,Also in the Badshah-nama.
+Kalinjar (1545 Sher Shah),,,Q3630997,1545,1569,sur,Q373650,conquest,igi1908_v14,p. 312,medium,Islam Shah crowned inside fort.
+Kalinjar (1569 Akbar),,,Q3630997,1569,1731,mughal,Q33296,conquest,igi1908_v14,p. 312,medium,Corroborates baghela->mughal 1569.
+Chanderi (1528 Babur),24.7200,78.1300,Q860192,1528,1540,mughal,Q33296,conquest,igi1908_v10,p. 163,medium,Sher Shah 1540; Bundelas 1586.
+Bobbili (1757 Bussy),18.5667,83.3667,Q861841,1757,1757,french-india,Q646374,battle,igi1908_v08,p. 253,medium,
+Punch / Poonch (1820),33.7703,74.0925,Q2575156,1820,1846,jammu-and-kashmir,Q2571484,grant,igi1908_v15,J&K art.,medium,Gulab Singh created Raja of Jammu 1820.
+Baltistan / Skardu (1840),35.2903,75.6444,Q976955,1840,1846,jammu-and-kashmir,Q2571484,conquest,igi1908_v15,J&K art.,medium,
+Ladakh & Tibet (1841),34.1529,77.5773,Q230818,1841,1842,jammu-and-kashmir,Q2571484,battle,igi1908_v15,J&K art.,medium,
+Jammu & Kashmir (1846 Treaty),34.0900,74.7900,Q170115,1846,1947,jammu-and-kashmir,Q2571484,treaty,igi1908_v15,J&K art.,high,1846 Treaty of Amritsar (2nd PD source with Aitchison v8).

@@ -9,7 +9,8 @@ This file lists the base data, historical sources, fonts, and software that Mapp
 - Every state and border cites its sources in `data/sources.json` (and in the details panel on the map).
 - Coordinates and identifiers: **Wikidata** (CC0).
 - Copyrighted atlases (such as Joseph E. Schwartzberg's *A Historical Atlas of South Asia*, 1978/1992) are consulted for facts only; no lines or images are traced from copyrighted maps.
-- See [CONTENT_POLICY.md](CONTENT_POLICY.md) and `docs/research/duet/SOURCES_LICENCES.md` for full source licensing notes.
+- The old books were read online, thanks to the [Internet Archive](https://archive.org), the [Digital South Asia Library](https://dsal.uchicago.edu) of the University of Chicago, [LacusCurtius](https://penelope.uchicago.edu/Thayer/E/) (Bill Thayer), [Wikisource](https://en.wikisource.org), [Project Gutenberg](https://www.gutenberg.org), [ibiblio](https://www.ibiblio.org) and [legislation.gov.uk](https://www.legislation.gov.uk).
+- What may be read, and what may be traced: [docs/POLICY.md](docs/POLICY.md#reading-and-tracing).
 
 ## Bundled site libraries and fonts
 No external tile server, font CDN, or script CDN is called when a visitor loads the map. Everything below is bundled locally from npm:

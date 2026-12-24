@@ -1,8 +1,8 @@
-# The map of districts
+# The pieces of land
 
-Every border on Mapping India is a list of **historical districts**: pieces of land, like the pieces of a jigsaw. There are 951 of them, in 143 regions. The land is cut once, and all 1,947 years use the same pieces. Only the holder of a piece changes: Peshawar passes from the Mughals to Nadir Shah, the Durranis, the Sikhs and then the British.
+Every border on Mapping India is a list of **pieces of land**, like the pieces of a jigsaw. There are 951 of them, in 143 regions. The land is cut once, and all 1,947 years use the same pieces. Only the holder of a piece changes: Peshawar passes from the Mughals to Nadir Shah, the Durranis, the Sikhs and then the British.
 
-They are not the districts of any government, then or now. They are the smallest areas this map can tell apart.
+This guide also calls them *districts*, for short. They are not the districts of any government, then or now. They are the smallest areas this map can tell apart.
 
 ```json
 "regions": "malwa nimar -burhanpur dhar"
@@ -42,8 +42,8 @@ Say so in an issue, with the place and the source. Splitting a district is bette
 python scripts/regions/make.py
 ```
 
-It needs Python with numpy, scipy and Pillow, and Natural Earth's shaded relief (the script says where), and takes under a minute. Afterwards, add the new district to every border that held the old one, unless a source says otherwise. `node scripts/diff.mjs <old copy of the repo>` lists what moved.
+It needs Python with numpy, scipy and Pillow, and Natural Earth's shaded relief (the script says where), and takes about two minutes. Afterwards, add the new district to every border that held the old one, unless a source says otherwise. `node scripts/diff.mjs <old copy of the repo>` lists what moved.
 
 ## The frontier rule
 
-Some high Himalayan land had no agreed frontier in the 19th and 20th centuries and is disputed today. `regions.txt` marks it: `empty=1800` (no state is shown there from 1800 on) and `not-tibet=1800` or `not-nepal=1800` (that state is not shown there). The data check enforces this. The reasons are in [research/POLICY.md](research/POLICY.md), part B 1.6.
+Some high Himalayan land had no agreed frontier in the 19th and 20th centuries and is disputed today. `regions.txt` marks it: `empty=1800` (no state is shown there from 1800 on) and `not-tibet=1800` or `not-nepal=1800` (that state is not shown there). The data check enforces this. The whole rule, and the reason for it, is in [POLICY.md](POLICY.md#the-frontier-rule).

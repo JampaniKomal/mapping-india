@@ -1,4 +1,4 @@
-// npm run budgets — checks the new site's download sizes against the budgets in STACK.md:
+// npm run budgets — checks the new site's download sizes against the limits in docs/SITE.md:
 //   1. the app before the map engine: everything the page loads except MapLibre (HTML, our JS and
 //      CSS, fonts.css, the two Latin font files and, after `npm run build:share`, the biggest poster
 //      any page shows) ≤ 250 KB;
@@ -37,7 +37,7 @@ export function startFiles(siteDir) {
     for (const m of readFileSync(fontsCss, "utf8").matchAll(/url\(([^)]+)\)[^}]*unicode-range: U\+0000-/g))
       app.push(join(dirname(fontsCss), m[1]));
   }
-  // A page shows one poster (wide or tall, PLAN 3.7); count the biggest of all, the worst page.
+  // A page shows one poster (wide or tall); count the biggest of all, the worst page.
   const share = join(siteDir, "share");
   const posters = existsSync(share) ? readdirSync(share).filter((f) => /-(wide|tall)\.webp$/.test(f)) : [];
   if (posters.length) app.push(posters.map((f) => join(share, f)).reduce((a, b) => (wireSize(b) > wireSize(a) ? b : a)));

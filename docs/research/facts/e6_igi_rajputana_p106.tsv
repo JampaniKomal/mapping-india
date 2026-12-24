@@ -1,0 +1,33 @@
+# IGI 1909 vol. 21 p. 106 (Rajputana, "Distribution of Population in 1901"), read 16 Dec 2026 as page image
+# https://dsal.uchicago.edu/cgi-bin/reference/gazetteer/query.py?object=112&bookid=DS405.1.I34_V21&display_type=page_display
+group	state	area_sq_mi
+Mewar Residency	Udaipur*	12,753
+Mewar Residency	Banswara	1,946
+Mewar Residency	Dungarpur	1,447
+Mewar Residency	Partabgarh	886
+Mewar Residency	Total	17,032
+Western States Residency	Jodhpur	34,963
+Western States Residency	Jaisalmer	16,062
+Western States Residency	Sirohi	1,964
+Western States Residency	Total	52,989
+Jaipur Residency	Jaipur	15,579
+Jaipur Residency	Kishangarh	858
+Jaipur Residency	Lawa	19
+Jaipur Residency	Total	16,456
+Haraoti-Tonk Agency	Bundi	2,220
+Haraoti-Tonk Agency	Tonk+	1,114
+Haraoti-Tonk Agency	Shahpura	405
+Haraoti-Tonk Agency	Total	3,739
+Eastern States Agency	Bharatpur	1,982
+Eastern States Agency	Dholpur	1,155
+Eastern States Agency	Karauli	1,242
+Eastern States Agency	Total	4,379
+Kotah-Jhalawar Agency	Kotah	5,684
+Kotah-Jhalawar Agency	Jhalawar	810
+Kotah-Jhalawar Agency	Total	6,494
+(Bikaner)	Bikaner	23,311
+(Alwar)	Alwar	3,141
+all	Grand total (double dagger)	127,541
+# * "Including small tracts belonging to Central India chiefs--62 square miles"
+# + "Rajputana districts only."
+# double dagger: "This is the area of the several States and chiefships in 1901, excluding about 210 square miles of disputed lands."

@@ -1,0 +1,20 @@
+place,lat,lon,wikidata,year_from,year_to,holder,holder_wikidata,kind,source,page,confidence,note
+Benares (Treaty of 1775),25.3189,83.0128,Q79980,1775,1801,east-india-company,Q83164,treaty,aitchison1909_v1,Treaty XXXIX,high,"Corroborates awadh:1775-1801 (high-wiki-only); OCR ""tothe"". Circars Benares, Ghazipur, Chunar."
+Kandy (Convention of 1815),7.2931,80.6350,Q203197,1815,1948,british-ceylon,Q918153,treaty,tennent1859_v2,pp. 89-90,high,Corroborates british-ceylon:1815-1948 (high-wiki-only); formally deposed king and vested dominions in British Crown.
+Dutch Ceylon (Treaty of 1766),6.9344,79.8428,Q35381,1766,1781,dutch-ceylon,Q1841483,treaty,tennent1859_v1,ch. II,high,"Corroborates dutch-ceylon:1766-1781 (high-wiki-only); OCR ""imder"" = under."
+Bassein (Vasai),19.4700,72.8000,Q1949022,1739,1740,maratha,Q83618,conquest,danvers1894,1739 ch.,high,Corroborates maratha:1739-1740 (high-single-book igi1909); 14 May 1739.
+Seringapatam Treaty (1792),12.4140,76.7040,Q653988,1792,1799,maratha,Q83618,treaty,aitchison1909_v9,Treaty XLII,high,Corroborates maratha:1792-1799 (high-wiki-only); includes Schedule of territory ceded to the Peshwa.
+Mysore Partition (1799),12.3086,76.6531,Q10086,1799,1800,hyderabad,Q1240096,treaty,aitchison1909_v9,Partition 1799,high,Corroborates hyderabad:1799-1800 (high-single-book igihyd1909); Ceded Districts passed to EIC in 1800.
+Western Tarai (Nepal 1860),28.0500,81.6167,Q1025462,1860,1865,nepal,Q1648546,treaty,aitchison1909_v2,Nepal narr.,high,Corroborates british-raj:1860-1865 (high-single-book igi1909) western Tarai restoration.
+Raichur Doab (1860),16.2000,77.3700,Q916838,1860,1865,hyderabad,Q1240096,treaty,aitchison1909_v9,Treaty XVI/XVIII,high,Corroborates british-raj:1860-1865 (high-single-book igi1909); Raichur Doab/Osmanabad restored to Nizam.
+Ponda (Novas Conquistas),15.4028,74.0078,Q2287007,1763,1788,portuguese-india,Q323904,border,danvers1894,vol. 2 / App. D,medium,"Corroborates portuguese-india:1788-1948 (high-wiki-only; OCR ""Conqnistas"")."
+Bundi (Rao Surjan),25.4400,75.6400,Q862612,1569,1734,bundi,Q4997536,overlord,igi1908_v09,p. 86,high,"Corroborates bundi->mughal vassalage 1569-1734 (165y, wiki-only overlord; OCR ""Kara"" = Hara)."
+Bikaner (Kalyan Singh),28.0167,73.3119,Q200718,1570,1730,bikaner,Q859966,overlord,igi1908_v08,Bikaner art.,high,Corroborates Bikaner submission to Akbar at Nagaur (1570).
+Kangra (22 Hill Chiefs),32.1031,76.2733,Q662868,1620,1752,kangra,Q3192661,overlord,igi1908_v14,p. 385,high,Corroborates kangra/chamba/hill states->mughal vassalage after 1620 fall of Kangra fort.
+Dehra Dun / Garhwal (1654),30.3450,78.0290,Q199528,1654,1655,garhwal,Q1381495,border,igi1908_v12,Garhwal art.,high,Corroborates Shah Jahan 1654 expedition against Raja Pirthi Shah of Garhwal.
+Broach (1752-1772),21.7120,72.9930,Q760153,1752,1772,broach,Q760153,polity,igi1908_v08,Broach art.,high,Corroborates independent Broach state 1752-1772.
+Kamrup (Koch Hajo),26.1722,91.7458,Q199605,1593,1613,koch-hajo,Q6424763,polity,gait1906,Koch Hajo table,medium,Corroborates end of Parikshit Narayan 1613 (mughal:1612-1615 high-wiki-only).
+Ladakh (Palgyigon),34.1529,77.5773,Q230818,930,1630,ladakh,Q476501,founding,francke1907,p. 63,medium,"Addresses LOW #5 (ladakh:930-1630, 87M km2*y); Zoji Pass to Rutog."
+Sumra / Soomra (Sindh),24.7461,67.9244,Q27212,1051,1351,soomra,Q3042057,polity,igi1908_v02,p. 370,medium,"Addresses LOW #22 (soomra:1026-1206). CLASH: IGI dates Sumras from 1051 (OCR ""u."" / ""jjower"")."
+Satavahana / Nahapana,19.9975,73.7898,Q200235,60,90,satavahana,Q5257,polity,smith1914,Andhra ch.,medium,"Addresses LOW #9 (satavahana:35-124, 40M km2*y); OCR ""betMcen""."
+Kamarupa (Brahmapala),26.1722,91.7458,Q199605,900,1110,kamarupa,Q1194765,polity,gait1906,Copperplate app.,medium,"Addresses LOW #23 (kamarupa:900-1110, 18M km2*y); Pala line of Kamarupa."

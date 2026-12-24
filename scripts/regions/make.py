@@ -61,7 +61,7 @@ def read_regions():
         opts = {}
         while "=" in words[-1] and len(words[-1]) > 1:
             k, v = words.pop().split("=")
-            if k.startswith("not-"):               # the frontier rule (docs/research/POLICY.md)
+            if k.startswith("not-"):               # the frontier rule (docs/POLICY.md)
                 opts.setdefault("not", {})[k[4:]] = int(v)
             else:
                 opts[k] = int(v) if k == "empty" else float(v)

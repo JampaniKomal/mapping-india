@@ -1,5 +1,5 @@
 // npm run build:share — run after `npm run build` and `npm run build:web`. For every decade on the
-// map it writes (PLAN 3.7 and 3.8):
+// map it writes:
 //   site/share/<d>.jpg        the preview image (1200×630) that a shared link shows on WhatsApp, X, …
 //   site/share/<map>-wide.webp  the poster that paints first on a wide screen, before the map has
 //                             loaded; one per map, so decades that show the same borders share it

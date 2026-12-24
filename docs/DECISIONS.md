@@ -6,6 +6,21 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 24 Dec 2026: the check before going public, second half (Claude's calls, delegated)
+
+### Documents: fewer, shorter, and only what a reader needs
+
+- **Out of the repository:** the briefs, handoffs, reviews and drafts that the assistants had written for each other (73 files), and the four old experiments in `spikes/` (20 files). They were working papers, and nobody who comes to read the map or to help with it needs them.
+- **Kept, in one place:** the facts collected from old books and the lines they were taken from, now in [research/](research/README.md) with a page that says who collected them, how they were checked, and how far to trust them.
+- **The plan is one page** ([PLAN.md](PLAN.md)): where we are, the list for the day the map goes public, and what comes after. The first decisions moved from it into this file, at the end.
+- **The rules are one page** ([POLICY.md](POLICY.md)) in place of a long memo: what the map never shows, the frontier rule, what may be traced, and the rules for names. It says plainly that the frontier rule is a caution and not a finding, and which way it leans.
+- **How the site is built, and why,** is one page too ([SITE.md](SITE.md)).
+- **[SECURITY.md](../SECURITY.md)** says how to report a weakness without telling everybody.
+- **Said truthfully:** most borders also use the English Wikipedia for facts and dates, not only the books. No outside review stood behind the first version, so every border is a draft.
+- Not chosen: keeping every working paper in view. Openness is this file and the sources of each border; a stranger should not have to dig through two hundred files to find them.
+
+---
+
 ## 23 Dec 2026, tenth part: the check before going public, first half (Claude's calls, delegated)
 
 Komal asked for a thorough check of everything in several rounds before the map goes public: score the repo, repair it, and score it again. This is the first half. It is not finished.
@@ -50,7 +65,7 @@ How a suggestion becomes a change, the data check, the guides and records, then 
 
 ## 23 Dec 2026, ninth part: the Ganga plain after 1019, Kutch and Assam (Claude's calls, delegated)
 
-Komal: no phone test before the map is public, "I will do it once it goes public"; and "what all left, and continue". So these are the three thinnest spots from the list of weak spots. Now **595 states, 2,160 borders and 210 events on 951 pieces of land.** One new source: the *Bombay Gazetteer*, vol. 5 (1880), read online.
+Komal decided that the test on a real phone comes once the map is public. This part is about the three thinnest spots from the list of weak spots. Now **595 states, 2,160 borders and 210 events on 951 pieces of land.** One new source: the *Bombay Gazetteer*, vol. 5 (1880), read online.
 
 ### What was added
 
@@ -86,7 +101,7 @@ Komal: no phone test before the map is public, "I will do it once it goes public
 
 ## 23 Dec 2026, eighth part: the small states of Kathiawar, Palanpur, Mahi Kantha and the Simla hills (Claude's calls, delegated)
 
-Komal: "continue". Now **587 states, 2,132 borders and 208 events on 947 pieces of land.**
+Now **587 states, 2,132 borders and 208 events on 947 pieces of land.**
 
 ### What was added
 
@@ -123,7 +138,7 @@ Each of these corners was one block before, called "Small states of Kathiawar" a
 
 ## 23 Dec 2026, seventh part: the site on a slow phone (Claude's calls, delegated)
 
-Komal: "continue". No history changed in this part. It is about how the site runs on a cheap phone.
+No history changed in this part. It is about how the site runs on a cheap phone.
 
 ### How it was tested
 
@@ -170,7 +185,7 @@ The licence texts of the libraries inside the site (MapLibre, Svelte, TopoJSON, 
 
 ## 23 Dec 2026, sixth part: the small states of Orissa and the "twelve chiefs" of Bengal (Claude's calls, delegated)
 
-Komal: "Keep going". Now **556 states, 2,058 borders and 208 events on 914 pieces of land.**
+Now **556 states, 2,058 borders and 208 events on 914 pieces of land.**
 
 ### What was added
 
@@ -195,7 +210,7 @@ Komal: "Keep going". Now **556 states, 2,058 borders and 208 events on 914 piece
 
 ## 23 Dec 2026, fifth part: Tulu Nadu, Baltistan and the valleys round Gilgit (Claude's calls, delegated)
 
-Komal: "Keep going". Now **539 states, 2,031 borders and 208 events on 902 pieces of land.**
+Now **539 states, 2,031 borders and 208 events on 902 pieces of land.**
 
 ### What was added
 
@@ -219,7 +234,7 @@ Komal: "Keep going". Now **539 states, 2,031 borders and 208 events on 902 piece
 
 ## 23 Dec 2026, fourth part: the small kingdoms of Nepal and Kerala (Claude's calls, delegated)
 
-Komal: "Keep going". Now **529 states, 2,004 borders and 208 events on 892 pieces of land.**
+Now **529 states, 2,004 borders and 208 events on 892 pieces of land.**
 
 ### What was added
 
@@ -288,12 +303,12 @@ The same run went on: the books fetched in the morning also describe many small 
 
 ## 23 Dec 2026: old books behind the borders that had only Wikipedia (Claude's calls, delegated)
 
-Komal: "Start todyas run", with usage to spare. Claude proposed this work; Komal agreed to the downloads ("Yes, download them"). Now **462 states, 1,831 borders and 208 events on 860 pieces of land.**
+Claude proposed this work, and Komal agreed to the downloads. Now **462 states, 1,831 borders and 208 events on 860 pieces of land.**
 
 ### What was done
 
 - **295 borders had rested on Wikipedia alone; 7 still do.** The others now cite an old history book, with the page in the note.
-- **About 50 more books** were fetched from archive.org as plain text, and only for looking things up. They stay on Komal's laptop and never go to GitHub. 29 of them are new in `data/sources.json`.
+- **About 50 more books** were fetched from archive.org as plain text, and only for looking things up. They stay on Komal's own computer and never go to GitHub. 29 of them are new in `data/sources.json`.
 - **Every page number was checked by a program:** 324 references, each with a few words that must stand on the page named, or one page either side. Six failed at first and were looked up again.
 - **132 borders went from `low` to `medium`,** because the book shows inscriptions, coins or chronicles behind them. Borders known only from family tradition or late poems stayed `low`, even with a book.
 - **The 7 left:** the kings of Parata, the Kongu Cheras (two borders), the first Kalachuris of Tripuri (two), the Devas of Samatata and the last Khasa kings. None of the books knows them.
@@ -318,11 +333,11 @@ The note names the other view. Newer research, which the map follows here, has m
 
 ## 22 Dec 2026, evening: the helpers' research goes into the map (Claude's calls, delegated)
 
-Komal: "Antigravity cooked", and then "do all necessary steps, dont ask me always to commit and push do it". Now **462 states, 1,830 borders and 208 events on 860 pieces of land.**
+Now **462 states, 1,830 borders and 208 events on 860 pieces of land.**
 
 ### What the helpers brought
 
-- **Duet** (Komal's cloud Claude): 62 fact files with 1,825 rows, each with a page and a short quote. **Antigravity** (Gemini): 15 packs of facts and checks, and five code fixes, which went in with `36e7b06`. [LAPTOP_CHECK.md](research/duet/LAPTOP_CHECK.md) says what was checked.
+- **Duet** (Komal's cloud Claude): 62 fact files with 1,825 rows, each with a page and a short quote. **Antigravity** (Gemini): 15 packs of facts and checks, and five code fixes, which went in with `36e7b06`. [research/README.md](research/README.md) says what was checked.
 - **Antigravity's 21 branches** were compared with `main` file by file, recorded with their last commits in `756ddaa`, and deleted. Only `main` is left, as Komal asked.
 - **A script held every fact with a place and a year against the map:** 1,124 agree, 294 do not. Each of those was read. Most are raids, trading posts, single forts or years that say "about". The rest led to the corrections below.
 
@@ -360,12 +375,12 @@ Komal: "Antigravity cooked", and then "do all necessary steps, dont ask me alway
 
 - **`data/polities/*.json` is the only truth.** The kit that drew the first draft is retired; changes are made in the files or with the editor.
 - `scripts/build.mjs` lost a line that did nothing (Antigravity's find).
-- **Said more plainly:** the README and [REGIONS.md](REGIONS.md) call the districts "pieces of land", because "districts" had puzzled Komal: they are not the districts of any government.
+- **Said more plainly:** the README and [REGIONS.md](REGIONS.md) call the districts "pieces of land", because "districts" misleads: they are not the districts of any government.
 - **Standing rule:** finished and checked work in this repo is committed and pushed without asking. Going public is still a separate yes.
 
 ### Two history questions, settled
 
-Duet had left both for Komal, who answered: "the history choices you make those". Both stay as drawn.
+Duet had left both for Komal, who delegated them. Both stay as drawn.
 
 - **Delhi in 1857 stays with the Company.** The map shows one holder a year, the one that held a place longest, and the rebels held Delhi for about four months. The rising is an event, and the Company's note says that Delhi, Lucknow and Jhansi were out of its hands. Not chosen: a Mughal Delhi for one year, which would look as if the Company had lost it for all of 1857.
 - **Mysore, 1831-1881, stays a state of its own,** named "Mysore (under British commissioners)", with the British strip. The raja kept his title, the kingdom was never annexed, and it was handed back in 1881. Not chosen: British colour for those fifty years.
@@ -434,13 +449,13 @@ Seven eras were drawn apart, so at 1000, 1300, 1526, 1707 and 1858 the map jumpe
 ### Checked
 
 - The built site at all 726 years in which the map changes, on a desktop and a phone: no errors, and no two names on top of each other. One big state still has no name on a desktop, the Kushano-Sasanians (230-350), whose land lies behind the title.
-- All 594 Wikidata ids in Duet's packs exist. 31 are only spelled another way or carry today's name ("Calcutta", "Kolkata"). One for Diu is a sea battle, not the town; no data file uses it. Duet's final pack is filed in `docs/research/duet/`.
+- All 594 Wikidata ids in Duet's packs exist. 31 are only spelled another way or carry today's name ("Calcutta", "Kolkata"). One for Diu is a sea battle, not the town; no data file uses it. Duet's facts are in `docs/research/`.
 
 ---
 
 ## 22 Dec 2026: borders become lists of historical districts (Claude's call, delegated)
 
-Komal: "time to go all in … lets complete this project fully." To draw seven eras well, the way borders are made had to change first.
+To draw seven eras well, the way borders are made had to change first.
 
 ### The change
 
@@ -449,12 +464,12 @@ Komal: "time to go all in … lets complete this project fully." To draw seven e
 - **Where the edges come from:** each district grows from its historical town over the terrain (steep ground slow, rivers cost a crossing), so edges settle on rivers and ridges. Where the 1909 Imperial Gazetteer gives a princely state's area, the edge is moved to match; drawn areas are within a few percent for most. No modern boundary is used anywhere.
 - **The site** loads the districts once and only recolours them, so any of the 1,947 years is one step from any other, with nothing to load in between.
 - **What it removed:** the border cleanup, the per-era files and the slice machinery (`scripts/lib/cleanup.mjs`, `clean-worker.mjs`, `eras.mjs`, `report.mjs`, `web/src/map/era.ts`), and three packages (`@turf/jsts`, `terra-draw`, its MapLibre adapter). They are in git history up to commit `d9d8a9b`. The data build went from about 20 seconds to under one.
-- **Not chosen:** redrawing every polygon by hand along rivers (slow, and neighbours still would not match); a fine hexagon grid (STACK.md's "base cells"; exact but unreadable in a diff).
+- **Not chosen:** redrawing every polygon by hand along rivers (slow, and neighbours still would not match); a fine hexagon grid (exact, but unreadable in a diff).
 
 ### New on the site
 
 - **A place through time:** click anywhere and see every state that held that district, year by year.
-- **The border editor** (plan step 5.5): "Suggest a border change" shows the districts; click them on or off, name a source, and GitHub opens with the form filled in. "Add a missing state" works the same way.
+- **The border editor** : "Suggest a border change" shows the districts; click them on or off, name a source, and GitHub opens with the form filled in. "Add a missing state" works the same way.
 - An approved issue becomes a pull request by itself (`issue-to-pr.yml`), and each pull request says in words, with before and after pictures, what it changes on the map (`check.yml`).
 
 ### The eras
@@ -472,20 +487,19 @@ Komal: "time to go all in … lets complete this project fully." To draw seven e
 ### Merges and branches
 
 - Antigravity's four branches were merged, each with its own merge commit, and deleted. Three of its 13 Wikidata ids were wrong and were corrected.
-- Duet's pack 4 (308 rows; the points and ids for 1526-1947 filled in) is filed in `docs/research/duet/`. Its ids were checked against Wikidata later that day.
+- Duet's pack 4 (308 rows; the points and ids for 1526-1947 filled in) is in `docs/research/`. Its ids were checked against Wikidata later that day.
 
 ---
 
-## 21 Dec 2026: launch quietly (Komal's call)
+## 21 Dec 2026: a quiet launch (Komal's call)
 
-- **Asked:** can the site go public without legal trouble, or being picked up on X and attacked?
-- **Claude's answer:** the legal risk is low, because the map draws no present-day border and stops before Partition (1947). The real risk is a hostile reading of a border or a sentence, so the texts (4.1) get a "hostile reader" review by Duet first.
-- **Komal decided:**
-  - **A quiet launch.** The repo and the site will simply be public; nothing is posted on X or anywhere else. People find it on their own.
+- **Decided:** one day the repository and the site will simply be public. Nothing is posted anywhere; people find it on their own.
+- **What that leaves to do:** the map draws no present-day border and stops before partition, so the thing to guard against is a border or a sentence that can be read as taking a side. The texts are read once more with such a reader in mind before anything is public.
+- Not chosen: a launch post, or a legal review first. Both can still happen later.
 
 ---
 
-## 21 Dec 2026: e0 quality pass, part 1 (Komal said "start with e0")
+## 21 Dec 2026: the first 650 years checked again, part 1 (Komal's call)
 
 ### Sources: cite only what was read
 
@@ -500,7 +514,7 @@ Komal: "time to go all in … lets complete this project fully." To draw seven e
 
 ### Facts from Duet's e0 audit
 
-Dates, capitals and notes per `docs/research/duet/e0_AUDIT.md`, each checked against the file:
+Dates, capitals and notes from Duet's audit of the years 1 to 650, each checked against the file:
 - **Capitals:** Bagram (Kushan) now starts in 60 CE; Madurai (Pandya) is split into 1–300 and 590–650, the years Pandya has a border; Alchon gets Kapisa and then Sakala; Chola gets Uraiyur, then Puhar, then Uraiyur.
 - **Overlords added:** Kamarupa paid tribute to the Guptas (350–375) and served Harsha (606–647); the Maitrakas served Harsha (633–647); the Pandyas probably paid tribute to the Pallavas (640–650). Each cites Smith.
 - Licchavi (Gupta suzerainty) and Western Ganga (Chalukya overlordship from an unverified year) got a note instead of an overlord period, because the years are not firm.
@@ -640,23 +654,34 @@ Checked at 7 sizes. India's middle lands at 46–50% across and about 43–50% d
 
 ### Questions raised, not yet decided
 
-- **Is there a visual border editor, or do people edit code?** A visual editor was built and tested as spike 2 (16 Dec, `spikes/editor/`, 9 of 9 checks passed: drag points, draw, snap to neighbours, undo, save as our JSON). It is not in the site yet; that is plan step 5.5. Today a contributor edits the border's JSON file on GitHub ("Edit this border" opens it).
+- **Is there a visual border editor, or do people edit code?** A visual editor was built and tested as spike 2 (16 Dec, `spikes/editor/`, 9 of 9 checks passed: drag points, draw, snap to neighbours, undo, save as our JSON). It is not in the site yet. Today a contributor edits the border's JSON file on GitHub ("Edit this border" opens it).
 - **Is the code base too complicated?** Answered by the code audit below.
 
 ---
 
 ## 21 Dec 2026: relief edges on wide screens (delegated)
 
-- On screens 1366 px and wider, the edges of the relief and land layers showed at the sides. Komal said "you take the best decision".
+- On screens 1366 px and wider, the edges of the relief and land layers showed at the sides. Komal delegated it.
 - Claude widened the relief to the land layer's box (40–110° E) and stopped the map at that box. That stopping caused the off-centre bug above, which was fixed the same day by widening everything to 25–145° E.
 
 ---
 
 ## 15–21 Dec 2026: earlier decisions
 
-- **D1–D9** (name, licences, GitHub-only contact, reviewers, when to go public, local git, vassals, historical outer lines, using it in applications): the table in `docs/PLAN.md`, "Decisions".
-- **The stack:** MapLibre GL, Vite, Svelte 5 and TypeScript, its own relief basemap from Natural Earth, era-split data files. The reasons are in `docs/research/STACK.md`, and the spike results in `docs/research/STACK_NOTES.md`.
-- **Contact:** GitHub only, no email anywhere (Komal: no issues in the inbox).
+- **The first eight decisions,** settled on 15 December before anything was built (they stood in the plan until 24 December):
+
+  | | Decision |
+  |---|---|
+  | Name (Komal) | "Mapping India", with a note in About on what "India" means here |
+  | Licences (delegated) | CC BY 4.0 for the data, MIT for the code. Whoever uses the data names the project and says what they changed |
+  | Contact (Komal) | GitHub only, no email. Corrections and concerns go through issue forms, copyright claims through GitHub's own form |
+  | Reviewers (delegated) | One maintainer at the start. What the sources do not settle gets the label `contested` and waits for better ones, not for votes. Reviewers come from the first contributors |
+  | Going public (delegated) | Once the new site, the free relief and the first era work. Komal moved it later on, until the whole timeline was drawn and checked |
+  | Git (delegated) | From the first day |
+  | Vassals (delegated) | Drawn as their own state, with a thin strip of the overlord's colour; one rule for every era |
+  | Old lines that match today's (delegated) | Drawn when they were the line of that year (the Durand Line, Nepal after 1816), and never made to look like a present-day border |
+
+- **The stack:** MapLibre GL, Vite, Svelte 5 and TypeScript, and our own relief from Natural Earth. [SITE.md](SITE.md) has the reasons.
 - **Credit:** this repo credits Claude openly in every commit (`Co-Authored-By`).
 - **Downloads:** each new package or data file is asked about first. The accepted ones were the Natural Earth relief, rivers and lakes; the build packages (@turf/jsts, topojson-server, topojson-client); Vite, Svelte, TypeScript and svelte-check; @sveltejs/ts-content-mapper; the Fraunces and Inter fonts; and, on 21 Dec, Natural Earth's land file.
 - **Privacy:** the repo stays private until Komal says so. Nothing personal goes into it.

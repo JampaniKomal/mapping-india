@@ -63,7 +63,7 @@ body:
     id: map_status
     attributes:
       label: If your source is a map, is it in the public domain?
-      description: See our public-domain rule in CONTENT_POLICY.md and docs/research/POLICY.md (it advances each January as copyrights expire).
+      description: Our rule for old maps is in docs/POLICY.md, under "Reading and tracing".
       options:
         - My source is not a map
         - "Yes, public domain"

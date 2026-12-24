@@ -1,0 +1,13 @@
+place,lat,lon,wikidata,year_from,year_to,holder,holder_wikidata,kind,source,page,confidence,note
+Patna,25.61,85.1414,Q80484,1763,1763,East India Company,Q83164,conquest,IGI1908,v20 p.56-57,low,"""ordered his sepoys to occupy Patna city,""; ""which was done the following morning, June 25.""; year 1763 from the existing IGI 1909 Patna row"
+Patna,25.61,85.1414,Q80484,1765,1858,East India Company,Q83164,held,IGI1908,v20 p.56-57,medium,"""in August, 1765, after the decisive battle of Buxar,""; ""was made over to the East India Company.""; end year is the Company era end"
+Patna,25.61,85.1414,Q80484,1770,1858,East India Company,Q83164,capital,IGI1908,v20 p.56-57,medium,"""in 1770 a Council for Bihar was established at Patna.""; seat of Company rule in Bihar; end year is the Company era end"
+Calcutta,22.5675,88.37,Q1348,1756,1757,Bengal (Nawabs),Q2637089,conquest,IGI1908,v20 p.156,medium,"""After the capture of Calcutta by Siraj-ud-daula in June, 1756,""; second copy of the existing 1756-1757 row"
+Calcutta,22.5675,88.37,Q1348,1757,1757,East India Company,Q83164,conquest,IGI1908,v20 p.156,medium,"""he recaptured Calcutta in January, 1757.""; second copy of the existing row from 1757"
+Chandernagore,22.8671,88.3674,Q695591,1757,1757,East India Company,Q83164,conquest,IGI1908,v20 p.156,medium,"""In March Chandernagore was taken from the French,""; year 1757 from the same passage; second copy of the existing row"
+Plassey,23.7898,88.2583,Q3346548,1757,1757,East India Company,Q83164,battle,IGI1908,v20 p.156,medium,"""the scene of Clive's victory over Siraj-ud-daula, Nawab of Bengal, on June 23, 1757.""; second copy of the IGI 1909 row"
+Purnia,25.78,87.47,Q1771762,1722,1722,Bengal (Nawabs),Q2637089,held,IGI1908,v20 p.414-415,medium,"""In 1722 the post of faujddr was held by Saif Khan,""; a district governor under the Bengal Nawabs"
+Purnia,25.78,87.47,Q1771762,1765,1858,East India Company,Q83164,held,IGI1908,v20 p.414-415,medium,"""The District came into the possession of the British in 1765,""; end year is the Company era end"
+Port Blair,11.666666666,92.75,Q203476,1789,1796,East India Company,Q83164,held,IGI1908,v20 p.192-193,medium,"""established by the well-known Marine Surveyor Archibald Blair in 1789,""; ""On the abandonment of the settlement in 1796,"""
+Port Blair,11.666666666,92.75,Q203476,1858,1858,East India Company,Q83164,held,IGI1908,v20 p.192-193,low,"""remained unoccupied by the Indian Government till 1856,""; ""the present Penal Settlement being formed two years later.""; 1858 computed, so low"
+Pauni,20.78,79.63,Q2719440,1818,1818,East India Company,Q83164,conquest,IGI1908,v20 p.79,medium,"""a fort which was stormed by the British in 1818."""

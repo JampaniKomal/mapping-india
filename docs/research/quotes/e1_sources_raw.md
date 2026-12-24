@@ -1,0 +1,251 @@
+# e1/e2 source notes (working file, read 2026-12-16)
+
+Source SMITH1914: V. A. Smith, The Early History of India, 3rd ed., Oxford: Clarendon, 1914.
+URL: https://archive.org/stream/earlyhistoryofin00smit/earlyhistoryofin00smit_djvu.txt
+PD: author died 1920; published 1914 (PD-US pre-1931; India: author died before 1966).
+Quotes copied from the OCR text; OCR slips not corrected inside quotes.
+
+## Ch. XII, The kingdoms of the north (pp.361-380)
+- p.362 China nominally held Western Turk lands by 659: "Kapisa (Ki-pin) was a province of the empire"
+- p.362 "A terrible defeat inflicted by the Tibetans in 670"
+- p.363 "Chandrapida, king of Kashmir, received investiture as king from the emperor in 720"
+- p.363 "his brother Muktapida-Lalitaditya was similarly honoured in 733"
+- p.363 Chinese defeat by Arabs 751 (Talas)
+- p.366 Nepal: "The ruling dynasty during the sixth and the early part of the seventh century was a Lichchhavi family"
+- p.366 "King Amsuvarman, founder of the Thakuri dynasty, who died about a.d. 642"
+- p.366-7 "at the beginning of the eighth century Nepal was still dependent on Tibet"
+- p.367 "a new Nepalese era dating from October, a.d. 879"; liberation from Tibet only a hypothesis (Smith: "no credible record")
+- p.369 Kamarupa "extended westward to the Karatoya river"
+- p.369 Hiuen Tsang at Kamarupa "early in a.d. 643"; king Bhaskaravarman, Harsha's subordinate ("his suzerain", p.369)
+- p.370 Kamarupa under some Pala kings; Kumarapala's minister Vaidyadeva (12th c.); Ahoms "about a.d. 1228"
+- p.371 Bakhtiyar's son's Kamarupa raid "A.D. 1204-5"; Karatoya "then formed the western frontier of Kamarupa"
+- p.372 Karkota "founded by Durlabhavardhana during Harsha's lifetime"
+- p.372 Lalitaditya "about the year 740 inflicted a crushing defeat upon Yasovarman" (footnote: between 736 and 747)
+- p.372 Jayapida "defeated and dethroned the king of Kanauj, apparently Vajrayudha" (Smith: "Probably it is true")
+- p.373 Avantivarman margin "A.D. 855-"; Sankaravarman "A.D. 883-"
+- p.373 "the last of the Turki Shahiya kings ... was overthrown by the Brahman" Lalliya
+- p.374 "The Turki Shahiya kings had ruled in Kabul until the capture of that city by the Arab general Yakub-i- Lais in a.d. 870"
+- p.374 "After that date the capital was shifted to Ohind, on the Indus."
+- p.374 Hindu Shahiyas "lasted until A.I), 1021, when it was extirpated"
+- p.374 famine "a. d. 917-18"; Unmattavanti died "a. d. 939"
+- p.375 Didda margin "a. d. 950-"; Sangrama "a. d. 1003-"; Kalasa "1063-89"; Harsha "1089-"
+- p.375 "A local Muhamniadan dynasty obtained power in 1339"
+- p.377 Kanauj taken "in a. u. 1194 (a.h. 590), by Shihab-ud-din"
+- p.377 "Harsha's death, in a.d. 647, was followed by a period of ... anarchy"
+- p.378 "Yasovarnian, who sent an embassy to China in a.d. 731"
+- p.378 "Indrayudha, who is known to have been reigning in A.D. 783"; "dethroned, about a.d. 800, by Dharmapala"
+- p.378 Chakrayudha installed by Dharmapala; "About A.D. 816 he was deprived of his throne by Nagabhata"
+- p.378 Gurjara-Pratihara capital before Kanauj "at Bhilmal"
+- p.379 "Ramabhadra (Ramadeva), who reigned from about a.d. 825 to 840"
+- p.379 Mihira Bhoja "long reign of about half a century (c. 840-90)"
+- p.379 Bhoja's west boundary: "the lost Hakra or Wahindah river"; north-west "probably ... the Sutlaj"
+- p.379 "the growing Chandel kingdom of Jejakabhukti, the modern Bundelkhand"
+- p.380 Mahendrapala ruled "from the borders of Bihar (Magadha) to the sliore of the Arabian sea" (OCR "sliore")
+
+## Ch. XII cont. (pp.380-397) — Kanauj, Chandels, Chedi, Paramaras, Bengal
+- p.380 Mahipala "(c. a.d. 910-40)"; "In a. d. 916 the armies of the Rashtrakuta king, Indra III, once more captured Kanauj" (OCR "nu)re", "Kaiuiuj")
+- p.380 "Surashtra, which was still subject to Mahipala in 914"
+- p.381 "the next king of Kanauj, Devapala (c. 940-55)" surrendered Vishnu image to Chandel Yasovarman
+- p.381 "Yasovarman had established his power by the occupation of the strong fortress of Kalinjar" (OCR "Kfihinjar")
+- p.381 "In the reign of Dhanga ... the Jumna is known to have formed the boundary"
+- p.381 Vijayapala "c. A. D. 955-90"; lost Gwalior to Kachchhapaghata Vajradaman, dynasty "held the fortress until a.d. 1128"? (OCR "\\\\9S" — UNREADABLE; do not use)
+- p.381 Solanki (Chaulukya) of Anhilwara "by Mularaja, about the middle of the tenth century"; fn Mularaja inscriptions "Aug. a. d. 971 to Jan. 995"; chronicles 942-997
+- p.381 "The Arab conquest of Sind, in A.D. 712, did not seriously affect the kingdoms of the interior."
+- p.382 Jaipal "whose capital was at Bathindah (Bhatinda)" (Smith follows Raverty; single source)
+- p.382 "Sabuktigin ... made his first raid into Indian territory in A. D. 986-7"
+- p.382 annexation of "Lamghan (Jalal- abad)"; c.991 confederacy defeated "in or near the Kurram (Kurmah) valley, and Peshawar was occupied"
+- p.382 "Jaipal, who was again defeated in November, 1001, by Sultan Mahmud"
+- p.383 "Early in January, a.d. 1019, he appeared before Kanauj."; Rajyapala "retired to Bari on the other side of the Ganges" (OCR "Barl")
+- p.383 "Early in a.d. 1020 he captured Bari, the new Pratihara capital"
+- p.384 Trilochanapala grant "near Allahabad in a.d. 1027"; Yasahpala inscription "of a.d. 1036"
+- p.384 "Kanauj had been conquered and occupied, a little before A.D. 1090, by a raja of the Gaharwar clan, named Chandra- deva"
+- p.384 "The city of Delhi had been founded about a century earlier, in A.D. 993-4."
+- p.385 Gaharwar dynasty "lasted until the subjugation of Kanauj by Shihab-ud-dln, in a.d. 1194"
+- p.385 Govindachandra reign "included the years a.d. 1104 and 1155"
+- p.385 Jaichand killed; "Shihab-ud-din met him at Chandawar in the Etawah District"
+- p.386 Chauhans "governed the principality of Sambhar (Sakambhari) in Rajputana, to which Ajmer was attached"
+- p.386 fn "Ajmer was founded about a. d. 1100 by Ajaya- deva Chauhan"
+- p.386 Anangapala Tomara iron pillar "set up in a.d. 1052"
+- p.387 Prithviraja: "the capture of Mahoba in 1182"
+- p.388 "in a.d. 1191 (a.h. 587) Prithivi-raja succeeded in inflicting a severe defeat" at Tarain
+- p.388 1192: "Prithivi-raja, having been taken prisoner, was executed"
+- p.389 "In A. D. 1193, 1194 (a. h. 589, 590), both Delhi and Kanauj fell."
+- p.389 "The surrender of Gwalior in 1196, the capture in 1197 of Anhilwara ... the capitulation of Kalanjar in 1203"
+- p.389 Shihab-ud-din "died in A.D. 1205-6 (a.h. 602)"; fn Kanauj "certainly was taken by Iltutmish (Altamsh) in or about a.d. 1226"
+- p.390 Chedi from 11th c.: "Western Chedi, or Dahala, with its capital at Tripura, near Jabalpur" and "Eastern Chcdi, or Mahakosala, with its capital at Ratanpur"
+- p.390 "Nannuka Chandel, about A.D. 831, overthrew a Parihar chieftain"
+- p.391 "in the first half of the tenth century the Chandels certainly had become independent"
+- p.391 "King Dhanga, son of Yasovarman (a. d. 950-99)"
+- p.392 "Dhanga's son Ganda (999-1025)"; Kalanjar surrendered to Mahmud "early in 1023 (a. h. 413)"
+- p.392 "Gangeyadeva Kalachuri of Chedi (circa 1015-40)"; "In 1019 his suzerainty was recognized in distant Tirhut"
+- p.392 Karnadeva "(circa 1040- 70)"; crushed Bhoja "about a.d. 1060"
+- p.392 "Kirtivarman Chandel (1049-1100)"
+- p.393 "Paramardi, or Parmal (1165-1203)"; Kalanjar captured "in 1203 (a.h. 599) by Kutb-ud-din Ibak" (variant 597 = 1200-1201)
+- p.394 Kalachuris of Chedi "last men- tioned in an inscription of the year a.d. 1181"
+- p.394 Chandels "lingered on in Bundelkhand as purely local chiefs until the sixteenth century"
+- p.395 Paramara "founded by a chief named Upendra or Krishnaraja, early in the ninth century"
+- p.395 Munja "executed about a.d. 995"; fn accession "in A.D. 974"
+- p.395 Bhoja "ascended the throne of Dhara, in those days the capital of Malwa, about a.d. 1018"
+- p.396 "About A.D. 1060 this accomplished prince succumbed to an attack by the confederate kings of Gujarat and Chedi"
+- p.396 Malwa "crown passed to Muhammadan kings in 1401"
+- p.397 "Early in the eighth century (c. a. d, 730-40) a chieftain named Gopala was elected king of Bengal"
+
+## Ch. XII cont. (pp.397-412) — Palas, Senas, Gurjaras
+- p.397-8 Gopala "is said to have reigned forty-five years"; defeated by Gurjara Vatsaraja
+- p.398 Gopala's monastery at "Uddandapura, or Otantapuri, the existing town of Bihar"
+- p.398 Dharmapala "known to have reigned for at least thirty-two years"; Taranath: rule "from the Bay of Bengal to Delhi and Jalandhar" (single tradition source)
+- p.398 Chakrayudha installed "soon after a. d. 800"; grant "issued from the royal head-quarters at Pataliputra"; court there "about a.d. 810"
+- p.399 Devapala grant "issued from the court at Mudgagiri, or Monghyr"; "said to have reigned for forty-eight years"
+- p.399 Kamboja usurper; Dinajpur pillar "erected apparently in a.d. 966"
+- p.399 Mahipala I "reigning in a. d. 1026"; won back throne "about a.d. 978 or 980"
+- p.400 Mahipala I "attacked by Rajendra, the Chola king of Kanchi, about a.d. 1023"
+- p.400 Vigrahapala III "died about a.d. 1080"; Kaivarta revolt (Divyoka, Bhima) in Varendra
+- p.400-1 Ramapala (margin c.1084-1130) conquered Mithila; Kumarapala gave Kamarupa to Vaidyadeva
+- p.401 "King Govindapala is known to have been on the throne in A. D. 1175"
+- p.402 Palas held "Magadha or South Bihar, and Mungir ... almost throughout to the end"
+- p.402 Dharmapala and Devapala "from about a.d. 780 to 892"
+- p.402 fn "Mahendrapala Gurjara-Prati- hara of Kanauj ... seems to have annexed Magadha for a few years"
+- p.402 Choraganga "the powerful king of Kalinga (ace. 1076)" reached north Orissa c.1080
+- p.403 Vijayasena independent "early in the twelfth century (?a.d. 1119)"; reign "about forty years"
+- p.403 Vallalasena "(c. A.D. 1158)"; Lakshmanasena "probably about a.d. 1170"
+- p.404 Bakhtiyar's son "stormed Bihar in or about a.d. 1197"
+- p.405 Lakshmanasena "held his court at Nudiah"; "Probably in a.d. 1199" Nudiah captured
+- p.406 Muslim seat moved to "Lakhnauti, or Gaur"; Lakshmanasena fled "to Bikrampur"
+- p.406 fn Senas "continued to exist as a local dynasty in Eastern Ben- gal ... for four generations"
+- p.410 Harsha "paramount power dates from 613 a. d. and continued until his death in 647"
+- p.411 Bhoja "(c. a.d. 840- 90) ... belonged to the Prati- hara (Parihar) clan of the Gurjara tribe"
+- p.412 "in the seventh century the Parihars ruled a large part of Raj- putana from Bhinmal"
+- p.412 "About a.d. 800 Nagabhata ... conquered Kanauj" (vs p.378 "About A.D. 816"; Smith inconsistent — show both)
+
+## App. O and Ch. XV (pp.416-432) — Senas, Deccan
+- p.418 Nudiah raid "Probably the event took place during the cold season of 1199-1200"
+- p.419 fn Sena chronology: Vijayasena acc. "1119", Vallalasena "1158", Lakshmanasena "1172 or 1180 (?)"
+- p.417 "Choraganga of Orissa ... seventy-one years complete (a. d. 1076-1147)"
+- p.419 "Nanyadeva of Tirhut, who founded Simraun in a. d. 1097"
+- p.420 Choraganga "supreme lord of all Orissa ... prior to A. D. 1118"
+- p.420 earliest Sena seat "Kasipuri, the modern Kasiari, on the Suvarnarekha" (OCR "Kaslpurl ... Suvarnarckha")
+- p.424 Pulakesin I "made himself master of the town of Vatapi, the modern Badami ... about a. d. 550"
+- p.425 Pulakesin II "ascended the throne of Vatapi ... in a.d. 608"
+- p.425 Kubja Vishnuvardhana viceroy of Vengi "in a.d. 609, with his capital at the stronghold of Pishtapura"
+- p.425 "about a.d. 615, this prince set up as an independent sovereign"; Eastern Chalukyas "lasted until A.D. 1070, when it was absorbed into the Chola dynasty"
+- p.425-6 Harsha repulsed c.620: "the line of the Narmada as the frontier between the southern and northern empires"
+- p.426 Hiuen Tsang at Pulakesin's court "a. d. 641"; HQ identified "with Nasik"
+- p.427 "The Pallava king, Narasimhavarman, captured and plundered his capital" (642)
+- p.427 "for thirteen years the Chalukya power ... remained in abeyance"
+- p.427 "In A.D. 655, Vikramaditya I ... restored the fallen fortunes of his family"; Kanchi "captured"
+- p.427 Chalukya branch "establishing itself in Gujarat" (Vikramaditya I's reign)
+- p.427 Pallava capital "again taken by Vikramaditya II, about a. d. 740"
+- p.427 margin "A.D. 753" Dantidurga overthrew Kirtivarman II; Rashtrakuta rule "for nearly two centuries and a quarter"
+- p.428 Dantidurga deposed by "his uncle, Krishna I"; Rashtrakuta branch "founded a principality in Gujarat"
+- p.428 Govinda II acc. "between a.d. 770 and 779"
+- p.429 Govinda III (margin c.793-) "extended his power from the Vindhya mountains and Malwa on the north to Kanchi on the south"; viceroy of Lata
+- p.429 Amoghavarsha (c.815-) "transferred his capital from Nasik to Manyakheta ... now Malkhed" (OCR "Nc'isik")
+- p.429 "The brief reign of Indra III (a.d. 914-16)"
+- p.429 Chola king Rajaditya killed "on the field of battle in a.d. 949"
+- p.429-30 "The last of the Rashtrakuta kings was Kakka II, overthrown in A.D. 973 by Taila"
+- p.430 Sind "separated from India proper by the 'lost river', the Hakra or Wahindah"
+- p.431 Taila "reigned for twenty-four years"; Godavari "then formed the boundary between the two kingdoms"
+- p.431 Koppam battle "In A.D. 1052" (Fleet: shortly before 20 Jan 1060; Smith thinks Fleet wrong — show both)
+- p.431 Somesvara I drowned "In A.D. 1068"
+- p.432 Vikramaditya VI "came to the throne in a. d. 1076, reigned for half a century"
+- p.432 Hoysala "Vishnu, the Hoysala king of Dorasamudra in Mysore"
+
+## Ch. XV cont. (pp.432-437) — Kalyani, Hoysala, Yadava; dynastic tables
+- p.432 Kalyana "had been founded by Somesvara I"
+- p.432 "in the course of the years a.d. 1156-62 ... Bijjala or Vijjana, Kalachurya, revolted"; held "until A.D. 1183"
+- p.432 "The end of the Chalukya dynasty of Kalyana may be dated in a. d. 1190"
+- p.432 Bijjala's reign "terminated by abdication in a.d. 1167"
+- p.433 Hoysala Bittideva "(about A.D. 1111 to 1141), who established his capital at Dorasamudra, the modern Halebid"
+- p.434 Narasimha II "actually occupied Trichinopoly" about 1223
+- p.434 Vira-Ballala defeated Yadavas "in a.d. 1191-2"; Hoysalas "the dominant power in Southern India"
+- p.434 Hoysalas "powerful until a.d. 1310"; capital "finally destroyed by a Muslim force in a.d. 1326 or 1327"
+- p.434 Yadava territory "lying between Devagiri (Daulatabad) and Nasik, was known as Sevana or Seuna"
+- p.434 Bhillama "killed in battle by the Hoysala chief in a.d. 1191"; Singhana "(acc. a.d. 1210)"
+- p.435 Ala-ud-din "crossed the Narmada, the northern frontier of the Yadava kingdom, in 1294"
+- p.435 Malik Kafur "in A.D. 1309"; Ramachandra "the last independent Hindu sovereign of the Deccan"
+- p.435 "Vijayanagar, founded in a.d. 1336"; Harapala revolt "in 1318"
+- p.436 App. P Chalukyas of Vatapi 550-753: Vikramaditya I acc. 655; Vinayaditya 683; Vijayaditya 696; Vikramaditya II 733; Kirtivarman II 746 ("In 753 the Rashtrakuta conquest occurred")
+- p.437 Rashtrakuta table: Dantidurga 753; Krishna I 760; Govinda II 770; Dhruva 780; Govinda III 793; Amoghavarsha I 815; Krishna II 880; Indra III 914; Govinda IV 918; Krishna III 940; Khottiga 965; Kakka II 972 ("Restoration of Chalukyas by Taila in 973")
+- p.437 Kalyani table: Taila II 973; Satyasraya 997; Jayasimha II 1016; Somesvara I 1042; Vikramaditya VI 1075-6; Somesvara IV 1163-1189
+
+## Ch. XVI (pp.438-451) — Tamil kingdoms, frames
+- p.447 "in the seventh century, the Chola country, as known to Hiuen Tsang, was a small territory, nearly coincident with the Cuddapah District"
+- p.447 Pallava "capital was at Kanchi (Conjeeveram)"
+- p.447 Pallava "From about the fourth to the eighth century ... plays a great part"
+- p.446 Pandya kingdom "nearly co-extensive with the existing Districts of Madura and Tinnevelly"
+- p.450 capital "Madura or Kudal"
+
+## Ch. XVI cont. (pp.451-469) — Pandya, Chera, Chola
+- p.453 "When Hiuen Tsang visited Southern India, in a.d. 640"; Kanchi "then the capital of the Pallava king Narasimhavarman"
+- p.453 "It is probable that the Pandya Raja at that time was a tributary of the powerful Pallava king of Kanchi" (Smith's inference)
+- p.453 Pandya list "from about the middle of the eighth to the beginning of the tenth century"
+- p.454 Varaguna defeated at "Sri Purambiya" (Smith: accession 862-3) (OCR "Vanigunavarman", "Sri Purainbiya")
+- p.454 "From the beginning of the tenth century the Pandya kings were constrained to acknowledge the ever-growing power of the Cholas"
+- p.454 Pandya tributary to Rajaraja "about the year 994 ... for nearly two centuries"
+- p.454 "Some revival of the Pandya power took place in the first half of the thirteenth century"
+- p.455 Sinhalese invasion of Pandya land "in or about a. d. 1166"
+- p.456 "Jatavarman Sundara I, who reigned from a.d. 1251 to at least 1271"; master "from Nellore to Cape Comorin"
+- p.457 "The most ancient Chera capital is said to have been Vanji"; "Tiruvanji-kalam, near the mouth of the Periyar, was a later capital"
+- p.457 fn "Sthanu Ravi was contemporary and friendly with Aditya Chola"
+- p.458 Travancore royal family traced "to a.d. 1125"
+- p.459 Travancore "at the beginning of the twelfth century ... formed part of the Chola empire"
+- p.459 Kollam (Malabar) era "of a. d. 824-5"
+- p.460 "The most ancient historical capital was Uraiyur, or Old Trichi- nopoly"
+- p.463 Cuddapah: "stone inscriptions of local Chola rajas engraved in characters anterior to the eighth century"
+- p.463 "Vijayalaya, who came to the throne about the middle of the ninth century"
+- p.463-4 "His son Aditya (c. a.d. 880-907) conquered Aparajita Pallava"
+- p.464 Parantaka I acc. "in a.d. 907"; "captured the Pandya capital, Madura"; "Parantaka I died in a. d. 949"
+- p.464 Rajaditya "killed in battle at Takkola by the Rashtrakuta king, Krishnaraja III"
+- p.464 "The accession in 985 a.d. of a strong ruler, Rajaraja-deva the Great"
+- p.465 in his 14th year held "the Eastern Chalukya kingdom of Vengi ... Coorg, the Pandya country"; then "Quilon (Kollam)" and "Kalinga"
+- p.465 Ceylon "annexation of the island in the twentieth year of his reign"
+- p.465 "From 1011 his son Rajendra became his colleague"
+- p.465 "The magnificent temple at his capital Tanjore"
+- p.466 Pegu conquest "effected in the years a.d. 1025-7" (Smith's identifications of Kadaram = Prome/Pegu are now rejected by later scholarship — flag, do not use for territory)
+- p.466 Rajendra "brought his army to the banks of the Ganges"; new capital "Gangaikonda-Cholapuram"
+- p.467 Pandya "administered by his son as Viceroy, with the title of Chola-Pandya"
+- p.467 Rajadhiraja succeeded "in a. d. 1035"; fell at Koppam "in a.d. 1052 or 1053"; Tungabhadra "the frontier between the rival Chola and Chalukya empires"
+- p.467 "Kudal Sangamam, fought at the junction of the Krishna and Tungabhadra" — Virarajendra "(acc. A.D. 1062-3)"
+- p.467 "The death of Virarajendra (a.d. 1070)"
+- p.468 Adhirajendra made king 1072, "assassinated two years later (1074)" (Smith's dates; modern view differs — check)
+- p.468 Rajendra (Kulottunga I) "In 1070 ... crowned as lord of Vengi"; ruled "for forty-nine years"; "defeating the Eastern Ganga king, Anantavarman Choda"
+- p.468 revenue survey "in a.d. 1086"
+- p.469 Kulottunga III start year OCR reads "1287" — suspect OCR/print error (modern 1178); DO NOT USE
+- p.469 "until 1310, when the power of all the Hindu states in Southern India was broken"
+- p.469 "The extreme South passed under the rule of Vijayanagar about a.d. 1370"
+
+## Ch. XVI s.IV Pallavas (pp.469-477)
+- p.469 fn "coins of the Muhammadan Sultans of Madura range from A. D. 1329-30 to 1377-8"
+- p.471 Pallava/Chalukya: "until the overthrow of the Chalukya power by the Rashtrakutas, in a. d. 753"
+- p.472 "Simhavishnu (acc. c. a.d. 575)"; Mahendravarman I "(c. a. D. 600 to 625)"
+- p.472 Pulakesin II "annexed the province of Vengi, the northern portion of the Pallava dominions" (Smith; modern view: from Vishnukundins — see e0_AUDIT Problem A)
+- p.472 "it is certain that Mahendravarman held Trichinopoly"
+- p.473 Narasimhavarman I "(c. a. d. 625-45)"; "In A.D. 642 he enjoyed the satisfaction of taking Vatapi"
+- p.473 Pallava "extended his jurisdiction far into Mysore and the Deccan"
+- p.473 Dravida c.640 "corresponded ... with the traditional 'Chola country' between the Northern Pennar and the Southern Vellaru"
+- p.474 "In or about a.d. 655 Vikramaditya I Chalukya ... recovered his father's dominions"; Kanchi "taken and occupied for a time"
+- p.474 "In A.D. 740 Kanchi was captured once more by Vikramaditya II Chalukya"
+- p.474 Nandivarman "had succeeded Narasimha-varman II about a.d. 720"
+- p.475 Nandivarman "reigned for about half a century"; Aparajita "overcome by Aditya Chola about the close of the ninth century"
+- p.475 Dhruva "inflicted a defeat on the Pallavas about a. d. 775"; Govinda III "levied tribute from Dantiga, Raja of Kanchi, in a.d. 803"
+- p.475 Eastern Gangas "held court at Kalinganagaram, the modern Mukhalingam in the Ganjam District"
+- p.475 Anantavarman Chodaganga "reigned for seventy-one years from a.d. 1076 to 1147"; kingdom "from the Ganges to the Godavari"; "He built the temple of Jagannath at Puri"
+- p.476 later Pallavas "feudatory nobles"; local power "down to the thirteenth century"
+
+## Ch. XIII end (pp.352-359) — after Harsha, Sind, frames for 650
+- p.352 "King Harsha, who died either at the end of 646 or the beginning of 647"
+- p.353 Arjuna's capital: Wang-hiuen-tse stormed "the chief city of Tirhut"; Nepal "at that time being subject to Tibet"
+- p.353 "Tirhut apparently remained subject for some time to Tibet"
+- p.354 "Kashmir had become the pre- dominant power, and had reduced the kingdoms of Taxila and the Salt Range (Simhapura)" to dependencies
+- p.354 Tseh-kia kingdom: "The greater part of the Panjab between the Indus and the Bias rivers"; capital near "Sakala (Sialkot)"; Multan a dependency
+- p.354 "The Indus delta ... was a province of the king- dom of Sind"
+- p.355 Sind "occupied the whole valley of the Indus from the neighbourhood of the Salt Range to the sea"
+- p.355 Sind capital "Aror or Alor ... 5 miles to the south-east of Rohri"
+- p.355 "Makran was permanently occupied by the invaders late in a. d. 644"
+- p.355 "The sceptre then passed into the hands of a Brahman minister named Chach, who ruled for about forty years"
+- p.355 Muhammad b. Qasim "defeated and killed Dahir, the son of Chach, in June, A.D. 712"
+- p.356 Bhaskaravarman orders "issued from his head-quarters at Karna-suvarna in Bengal" (fn)
+- p.357 Mihira Bhoja "{c. a.d. 840-90)" nearest to "universal lord of Northern India"
+- p.358 Pala Buddhism "(c. a.d. 780-1193)"
+- p.359 chronology: "Death of Harsha" 647; "Defeat of Chinese by Tibetans" 670
+- p.360 Western Turks heirs of Ephthalites "as far as the Indus"; "Ki-pin ... ordinarily meant Kapisa" in 7th c.

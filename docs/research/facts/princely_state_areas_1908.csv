@@ -1,0 +1,106 @@
+polity_id,map_km2,igi_ref_km2,ratio,source,status
+wadhwan,4787,611,7.83,igi1908_v24 (236 sq mi),oversized-over-2.0x
+rajkot,5456,730,7.47,igi1908_v21 (282 sq mi),oversized-over-2.0x
+mudhol,6919,953,7.26,igi1908_v18 (368 sq mi),oversized-over-2.0x
+jawhar,3848,803,4.79,igi1908_v14 (310 sq mi),oversized-over-2.0x
+sarangarh,6009,1399,4.30,igi1908_v22 (540 sq mi),oversized-over-2.0x
+lunawada,4100,1005,4.08,igi1908_v16 (388 sq mi),oversized-over-2.0x
+radhanpur,11127,2978,3.74,"igi1908_v21 (1,150 sq mi)",oversized-over-2.0x
+nalagarh,2471,663,3.73,igi1908_v18 (256 sq mi),oversized-over-2.0x
+kawardha,7439,2067,3.60,igi1908_v15 (798 sq mi),oversized-over-2.0x
+nandgaon,7762,2256,3.44,igi1908_v18 (871 sq mi),oversized-over-2.0x
+nagod,4204,1298,3.24,igi1908_v18 (501 sq mi),oversized-over-2.0x
+morvi,5984,2129,2.81,igi1908_v18 (822 sq mi),oversized-over-2.0x
+nayagarh,3843,1523,2.52,igi1908_v18 (588 sq mi),oversized-over-2.0x
+narsinghgarh,4210,1919,2.19,igi1908_v18 (741 sq mi),oversized-over-2.0x
+rajgarh,5277,2435,2.17,igi1908_v21 (940 sq mi),oversized-over-2.0x
+dharampur,3695,1823,2.03,igi1908_v11 (704 sq mi),oversized-over-2.0x
+kutch,37303,19725,1.89,note,ok-0.5x-to-2.0x
+udaipur-cg,4766,2725,1.75,"igi1908_v24 (1,052 sq mi)",ok-0.5x-to-2.0x
+sangli,4990,2880,1.73,note,ok-0.5x-to-2.0x
+dhrangadhra,4937,2994,1.65,"igi1908_v11 (1,156 sq mi)",ok-0.5x-to-2.0x
+ajaigarh,3231,1997,1.62,igi1908_v05 (771 sq mi),ok-0.5x-to-2.0x
+korea,6407,4224,1.52,"igi1908_v15 (1,631 sq mi)",ok-0.5x-to-2.0x
+idar,7166,4921,1.46,note,ok-0.5x-to-2.0x
+orchha,7421,5387,1.38,note,ok-0.5x-to-2.0x
+palitana,995,749,1.33,igi1908_v19 (289 sq mi),ok-0.5x-to-2.0x
+junagadh,10586,8506,1.24,note,ok-0.5x-to-2.0x
+raigarh,4719,3849,1.23,note,ok-0.5x-to-2.0x
+bhavnagar,8878,7407,1.20,note,ok-0.5x-to-2.0x
+jhabua,4043,3460,1.17,"igi1908_v14 (1,336 sq mi)",ok-0.5x-to-2.0x
+nabha,2779,2404,1.16,note,ok-0.5x-to-2.0x
+bashahr,11158,9894,1.13,note,ok-0.5x-to-2.0x
+janjira,940,839,1.12,igi1908_v14 (324 sq mi),ok-0.5x-to-2.0x
+baghela,37516,33670,1.11,note,ok-0.5x-to-2.0x
+baroda,23181,20976,1.11,note,ok-0.5x-to-2.0x
+las-bela,17522,16682,1.05,note,ok-0.5x-to-2.0x
+savantvadi,2502,2396,1.04,igi1908_v22 (925 sq mi),ok-0.5x-to-2.0x
+kapurthala,1683,1632,1.03,note,ok-0.5x-to-2.0x
+mysore,78271,76260,1.03,note,ok-0.5x-to-2.0x
+patiala,14438,14017,1.03,note,ok-0.5x-to-2.0x
+banswara,5121,5040,1.02,note,ok-0.5x-to-2.0x
+cochin,3595,3528,1.02,note,ok-0.5x-to-2.0x
+patna-state,6310,6213,1.02,note,ok-0.5x-to-2.0x
+tripura,10789,10583,1.02,note,ok-0.5x-to-2.0x
+kahlur,1178,1160,1.02,igi1908_v08 (448 sq mi),ok-0.5x-to-2.0x
+bastar,34164,33830,1.01,note,ok-0.5x-to-2.0x
+bundi,5787,5750,1.01,note,ok-0.5x-to-2.0x
+gangpur,6616,6522,1.01,note,ok-0.5x-to-2.0x
+gondal,2682,2652,1.01,note,ok-0.5x-to-2.0x
+partabgarh,2314,2295,1.01,note,ok-0.5x-to-2.0x
+bahawalpur,39029,38850,1.00,note,ok-0.5x-to-2.0x
+chhatarpur,2891,2888,1.00,note,ok-0.5x-to-2.0x
+gwalior,65125,64856,1.00,note,ok-0.5x-to-2.0x
+jaora,1467,1471,1.00,note,ok-0.5x-to-2.0x
+jhalawar,2096,2098,1.00,note,ok-0.5x-to-2.0x
+jind,3260,3261,1.00,note,ok-0.5x-to-2.0x
+karauli,3223,3217,1.00,note,ok-0.5x-to-2.0x
+khairpur,15619,15669,1.00,note,ok-0.5x-to-2.0x
+marwar,90304,90554,1.00,note,ok-0.5x-to-2.0x
+nawanagar,9798,9819,1.00,note,ok-0.5x-to-2.0x
+panna,6480,6454,1.00,note,ok-0.5x-to-2.0x
+pudukkottai,2855,2849,1.00,note,ok-0.5x-to-2.0x
+tonk,6620,6612,1.00,note,ok-0.5x-to-2.0x
+bharatpur,5080,5133,0.99,note,ok-0.5x-to-2.0x
+cooch-behar,3368,3385,0.99,note,ok-0.5x-to-2.0x
+datia,2341,2359,0.99,note,ok-0.5x-to-2.0x
+dholpur,2955,2991,0.99,note,ok-0.5x-to-2.0x
+jaisalmer,41041,41600,0.99,note,ok-0.5x-to-2.0x
+kalahandi,9634,9700,0.99,note,ok-0.5x-to-2.0x
+kishangarh,2191,2222,0.99,note,ok-0.5x-to-2.0x
+kolhapur,7342,7394,0.99,note,ok-0.5x-to-2.0x
+palanpur,8141,8228,0.99,note,ok-0.5x-to-2.0x
+rampur,2301,2328,0.99,note,ok-0.5x-to-2.0x
+alwar,7957,8135,0.98,note,ok-0.5x-to-2.0x
+bhopal,17327,17765,0.98,note,ok-0.5x-to-2.0x
+dhenkanal,3714,3789,0.98,note,ok-0.5x-to-2.0x
+hyderabad,210698,214187,0.98,note,ok-0.5x-to-2.0x
+sirohi,4997,5087,0.98,note,ok-0.5x-to-2.0x
+surguja,15390,15682,0.98,note,ok-0.5x-to-2.0x
+dungarpur,3654,3748,0.97,note,ok-0.5x-to-2.0x
+mandi,3028,3108,0.97,note,ok-0.5x-to-2.0x
+sonpur,2279,2347,0.97,note,ok-0.5x-to-2.0x
+porbandar,1604,1647,0.97,igi1908_v20 (636 sq mi),ok-0.5x-to-2.0x
+cambay,876,906,0.97,igi1908_v09 (350 sq mi),ok-0.5x-to-2.0x
+indore,23611,24605,0.96,note,ok-0.5x-to-2.0x
+mayurbhanj,10512,10989,0.96,note,ok-0.5x-to-2.0x
+travancore,17463,18366,0.95,note,ok-0.5x-to-2.0x
+bikaner,56970,60375,0.94,note,ok-0.5x-to-2.0x
+jaipur,38066,40349,0.94,note,ok-0.5x-to-2.0x
+mewar,30232,32870,0.92,note,ok-0.5x-to-2.0x
+keonjhar,7267,8019,0.91,note,ok-0.5x-to-2.0x
+shahpura,959,1049,0.91,note,ok-0.5x-to-2.0x
+sirmur,2810,3103,0.91,note,ok-0.5x-to-2.0x
+garhwal,9687,10826,0.89,note,ok-0.5x-to-2.0x
+rajpipla,3498,3921,0.89,note,ok-0.5x-to-2.0x
+bamra,4536,5149,0.88,note,ok-0.5x-to-2.0x
+dhar,4042,4597,0.88,note,ok-0.5x-to-2.0x
+khasi-states,8937,10101,0.88,note,ok-0.5x-to-2.0x
+kota,12900,14722,0.88,note,ok-0.5x-to-2.0x
+jammu-and-kashmir,178829,209530,0.85,note,ok-0.5x-to-2.0x
+kalat,157064,185425,0.85,note,ok-0.5x-to-2.0x
+chamba,6050,8329,0.73,note,ok-0.5x-to-2.0x
+manipur,15605,21901,0.71,note,ok-0.5x-to-2.0x
+malerkotla,190,433,0.44,igi1908_v17 (167 sq mi),squeezed-under-0.5x
+faridkot,672,1663,0.40,note,squeezed-under-0.5x
+kanker,5670,3701,1.53,"igi1908_v14 (1,429 sq mi, OCR ""Ranker"")",ok-0.5x-to-2.0x

@@ -243,8 +243,8 @@ export function validate({ polities, sources, events, regions: R }) {
       for (const x of problems) errors.push(`${w}: "regions": ${x}`);
       for (const i of set) {
         const d = R.districts[i];
-        if (d.empty != null && t.to > d.empty) errors.push(`${w}: ${d.id} stays empty from ${d.empty} on (the frontier rule in docs/research/POLICY.md)`);
-        if (d.not?.[p.id] != null && t.to > d.not[p.id]) errors.push(`${w}: ${d.id} may not be shown as ${p.id} from ${d.not[p.id]} on (the frontier rule in docs/research/POLICY.md)`);
+        if (d.empty != null && t.to > d.empty) errors.push(`${w}: ${d.id} stays empty from ${d.empty} on (the frontier rule in docs/POLICY.md)`);
+        if (d.not?.[p.id] != null && t.to > d.not[p.id]) errors.push(`${w}: ${d.id} may not be shown as ${p.id} from ${d.not[p.id]} on (the frontier rule in docs/POLICY.md)`);
         held[i].push({ id: p.id, from: t.from, to: t.to, w });
       }
       if (isInt(t.from) && isInt(t.to)) (spansById.get(p.id) || spansById.set(p.id, []).get(p.id)).push([t.from, t.to]);

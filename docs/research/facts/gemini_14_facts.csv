@@ -1,0 +1,20 @@
+place,lat,lon,wikidata,year_from,year_to,holder,holder_wikidata,kind,source,page,confidence,note
+Bhutan Duars (Sinchula Treaty),26.4890,89.5270,Q548210,1865,1879,british-raj,Q129286,treaty,aitchison1929_v14,p. 88,high,Corroborates british-raj:1865-1879 (high-single-book igi1909); Duars annexed proclamation 4 Jul 1866.
+Cis-Sutlej Chiefs (Amritsar 1809),30.3408,76.4011,Q208162,1809,1858,patiala,Q917553,treaty,aitchison1909_v8,No. LIII/LXV,high,Corroborates Patiala/Jind/Nabha/Faridkot/Kapurthala->east-india-company vassalage from 1809.
+"Patiala State (5,412 sq mi)",30.3408,76.4011,Q208162,1858,1948,patiala,Q917553,treaty,aitchison1909_v8,Patiala narr.,high,Corroborates patiala:1858-1948 (high-single-book igi1909); 1858 request & 5 May 1860 sanad.
+Chamba (1846-47 transfer),32.1482,76.4186,Q1949346,1846,1847,chamba,Q1060520,treaty,aitchison1909_v8,Chamba narr.,high,Corroborates Chamba transfer from Kashmir to direct British suzerainty 1847.
+Kapurthala (1809 Amritsar),31.3800,75.3800,Q781354,1809,1858,kapurthala,Q1728782,overlord,aitchison1909_v8,Kapurthala narr.,high,Corroborates Kapurthala 1809 Cis-Sutlej engagement & 1858 Oudh reward.
+Bhopal (Treaty of 1818),23.2589,77.4125,Q80989,1818,1858,bhopal,Q855044,treaty,aitchison1909_v4,Treaty XCVII,high,"Corroborates bhopal->east-india-company vassalage 1818-1858 (26 Feb 1818, ratified 8 Mar)."
+Travancore (Treaty of 1795),8.5241,76.9366,Q167715,1795,1805,travancore,Q150058,treaty,aitchison1909_v10,No. XXVII,high,Corroborates travancore->east-india-company treaty alliance 1795.
+Travancore (Subsidy Treaty 1805),8.5241,76.9366,Q167715,1805,1858,travancore,Q150058,treaty,aitchison1909_v10,No. XXVIII,high,Corroborates Travancore 1805 subsidiary alliance.
+Cochin (Treaty of 1791),9.9312,76.2673,Q1800,1791,1809,cochin,Q150056,treaty,aitchison1909_v10,p. 158,high,Corroborates cochin->east-india-company tributary treaty 6 Jan 1791.
+Cochin (Treaty of 1809),9.9312,76.2673,Q1800,1809,1858,cochin,Q150056,treaty,aitchison1909_v10,p. 161-165,high,Corroborates Cochin 6 May 1809 subsidiary treaty (ratified 17 Oct 1809).
+Kalat (Treaty of 1839),29.0300,66.5890,Q2581527,1839,1841,kalat,Q139948,treaty,aitchison1909_v11,p. 209,high,Corroborates kalat->east-india-company treaty 28 Mar 1839 (1841 submission 6 Oct).
+Kalat (Subsidy Treaty 1854),29.0300,66.5890,Q2581527,1854,1876,kalat,Q139948,treaty,aitchison1909_v11,p. 212,high,"Corroborates Kalat 14 May 1854 treaty (Rs. 50,000 annual subsidy)."
+Kalat (Treaty of Jacobabad 1876),28.2769,68.4514,Q1017696,1876,1947,kalat,Q139948,treaty,aitchison1909_v11,p. 215,high,Corroborates Kalat 8 Dec 1876 Treaty of Jacobabad.
+Las Bela (1889 succession),26.2267,66.3113,Q815082,1889,1896,las-bela,Q1806438,overlord,aitchison1909_v11,p. 203,high,Corroborates British sanction of Las Bela chiefship (21 Jan 1889).
+Koch Hajo (Islam Khan invasion),26.2486,91.5256,Q12059365,1612,1613,mughal,Q33296,conquest,gait1906,p. 64,high,Corroborates mughal:1612-1615 (high-wiki-only); Islam Khan subdues Koch Hajo / Parikshit.
+Kathmandu Valley (Bhatgaon 1769),27.6764,85.3167,Q6647,1769,1774,nepal,Q1648546,conquest,igi1908_v19,Nepal art.,high,3rd PD source on valley conquest (IGI 1769 vs Oldfield Sept 1768 Kathmandu vs Hamilton 1767 Bhatgaon).
+Ranthambhor (Surjan Hara 1569),26.0203,76.4550,Q2724894,1569,1734,bundi,Q4997536,overlord,smith_akbar1917,Akbar 1569 ch.,high,2nd independent PD source (with IGI v9 p. 86) for bundi->mughal vassalage 1569.
+Jodhpur (Udai Singh succession),26.2800,73.0200,Q200019,1583,1595,marwar,Q6207845,succession,igi1908_v14,Jodhpur art.,medium,Corroborates Udai Singh context in Jodhpur (note exact Aug 1583 grant still checked).
+Baroda (1858),22.3000,73.2000,Q11909,1858,1948,baroda,Q808575,treaty,aitchison1909_v8,No. XXIII,high,Corroborates Baroda British Crown era & Rs. 3 lakh Horse remission (1858).

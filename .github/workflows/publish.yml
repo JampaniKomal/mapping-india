@@ -33,7 +33,7 @@ jobs:
       - run: npm run validate
       - run: npm run build
       - run: npm run build:web
-      # A page, preview image and poster per decade (PLAN 3.7, 3.8), photographed in the runner's
+      # A page, preview image and poster per decade, photographed in the runner's
       # own Google Chrome (installed on ubuntu-latest), so no browser download.
       - run: npm run build:share
       # Checked after the build, so the built page and bundle (site/index.html, site/assets/) are covered too.

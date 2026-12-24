@@ -2,14 +2,10 @@ node_modules/
 out/
 site/data/
 .DS_Store
-# spike outputs (regenerate with the spike scripts)
-spikes/*/shots/
-spikes/gl/e0.topo.json
 # local Claude settings
 .claude/settings.local.json
+# Natural Earth's raw files (site/basemap/README.md says which)
 raw/
-spikes/basemap/tiles/
-spikes/basemap/data/
 # the built site (npm run build:web): site/basemap/ and site/fonts/ are committed, the rest is built
 site/index.html
 site/assets/

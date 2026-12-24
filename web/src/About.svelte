@@ -1,5 +1,5 @@
 <script lang="ts">
-  // The About dialog. The wording is docs/research/POLICY.md part C.2; change it there first.
+  // The About dialog. This is the only copy of its text; the rules behind it are in docs/POLICY.md.
   import { REPO } from "./panels.ts";
   import Key from "./Key.svelte";
 
@@ -51,8 +51,8 @@
   <h3>Sources and corrections</h3>
   <p>
     Every border lists the sources it was drawn from. This is a first version. Nearly all borders cite older books that
-    are free to read, such as the Imperial Gazetteer of India (1907-1909), and most notes name the page. Paler land is
-    less certain. A border stays marked "draft" until a person has checked it against its sources, and so far all of them are drafts. The
+    are free to read, such as the Imperial Gazetteer of India (1907-1909), and most notes name the page. Most also use the state's article
+    in the English Wikipedia for facts and dates. Paler land is less certain. A border stays marked "draft" until a person has checked it against its sources, and so far all of them are drafts. The
     weakest parts are listed
     <a href="https://github.com/{REPO}/blob/main/docs/WEAK_SPOTS.md" target="_blank" rel="noopener">on GitHub</a>.
   </p>

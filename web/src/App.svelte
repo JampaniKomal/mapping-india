@@ -18,7 +18,7 @@
   // folder in data/, one an author built with `npm run build -- --out <name>` (AUTHORING_BRIEF).
   const dataUrl = new URL("data/", document.baseURI);
   const folder = /^[\w-]+$/.test(params.get("data") ?? "") ? params.get("data")! : "atlas";
-  // `npm run build:share` (PLAN 3.8) writes a page per decade, e.g. 400/ for 400–409 CE, so a shared
+  // `npm run build:share` writes a page per decade, e.g. 400/ for 400–409 CE, so a shared
   // link previews the right map. Those pages carry their year, and the address moves between them.
   const meta = (name: string) => document.querySelector<HTMLMetaElement>(`meta[name="${name}"]`)?.content;
   const pageYear = Number(meta("share-year")) || 1;
@@ -111,7 +111,7 @@
   }
 
   onMount(() => {
-    // The poster (a picture of this page's map, PLAN 3.7) shows while the code and the map load. It
+    // The poster (a picture of this page's map) shows while the code and the map load. It
     // moves into the map's box, under the title and panels, and fades once the map has drawn.
     const poster = document.querySelector<HTMLElement>(".poster");
     if (poster) container.append(poster);
@@ -357,7 +357,7 @@
         <h1>Mapping India</h1>
         <button class="about-btn" onclick={() => (aboutOpen = true)} aria-label="About this map" title="About this map">i</button>
       </div>
-      <!-- POLICY C.1: always on screen -->
+      <!-- docs/POLICY.md: always on screen -->
       <p class="disclaimer">
         Historical borders are approximate and drawn from cited sources. Not official boundaries. No present-day claim.
       </p>

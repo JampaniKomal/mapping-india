@@ -1,0 +1,8 @@
+place,lat,lon,wikidata,year_from,year_to,holder,holder_wikidata,kind,source,page,confidence,note
+Achalpur (Ellichpur),21.25722222,77.50861111,Q490886,1325,1346,Delhi Sultanate,Q229411,held,IGI1908,v15 leaf 242,medium,"""Under Muhammad bin Tughlak, from 1325 to 1346,""; ""Khandesh was administered from Ellichpur in Berar.""; point stands for the seat, not all Khandesh"
+Asirgarh Fort,21.471,76.2937,Q3630501,1370,1600,Farooqui dynasty (Khandesh),Q5436526,held,IGI1908,v15 leaf 243,medium,"""From 1370 to 1600 the Arab dynasty of the Farukis administered the District,""; same work family as the vol VIII row (1370-1599), so not high"
+Asirgarh Fort,21.471,76.2937,Q3630501,1370,1600,Farooqui dynasty (Khandesh),Q5436526,vassal_of,IGI1908,v15 leaf 243,low,"overlord=Gujarat Sultanate (Q507796); ""though nominally subject to the Sultans of Gujarat, were practically independent.""; nominal only"
+Asirgarh Fort,21.471,76.2937,Q3630501,1599,1599,Mughal Empire,Q33296,conquest,IGI1908,v15 leaf 243,medium,"""In that year Akbar in person overran Khandesh""; ""captured Asirgarh,""; the year printed is ""(1599)""; many later works date the fall of the fort to January 1601"
+Asirgarh Fort,21.471,76.2937,Q3630501,1600,1720,Mughal Empire,Q33296,held,IGI1908,v15 leaf 243,medium,"""Khandesh then became incorporated into the Delhi empire.""; end year from ""In 1720 Nizam-ul-mulk an- nexed Khandesh"""
+Asirgarh Fort,21.471,76.2937,Q3630501,1720,1760,Hyderabad State,Q1240096,held,IGI1908,v15 leaf 243,medium,"""In 1720 Nizam-ul-mulk an- nexed Khandesh""; ""His son was ousted by the Marathas in 1760."""
+Asirgarh Fort,21.471,76.2937,Q3630501,1760,1760,Maratha Confederacy,Q83618,conquest,IGI1908,v15 leaf 242,medium,"""the Marathas captured the stronghold of Asirgarh in 1760."""

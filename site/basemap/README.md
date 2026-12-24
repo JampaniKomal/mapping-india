@@ -1,6 +1,6 @@
 # Basemap
 
-Everything here comes from [Natural Earth](https://www.naturalearthdata.com/) 1:10m, which is in the public domain. Both sites load it from this folder, so no visitor's browser calls a tile server.
+Everything here comes from [Natural Earth](https://www.naturalearthdata.com/) 1:10m, which is in the public domain. The site loads it from this folder, so no visitor's browser calls a tile server.
 
 | Path | What | Made by |
 |---|---|---|
@@ -8,13 +8,13 @@ Everything here comes from [Natural Earth](https://www.naturalearthdata.com/) 1:
 | `rivers.json` | Rivers and lake centrelines (GeoJSON), with `name` and `scalerank` (0 is the biggest): all of them within 50–105°E, 2°S–45°N, only the big ones (scalerank 4 or less, simplified more) out to the map's edge | `scripts/basemap/water.mjs` from `ne_10m_rivers_lake_centerlines` |
 | `lakes.json` | Lakes, without reservoirs (GeoJSON), trimmed the same way | `scripts/basemap/water.mjs` from `ne_10m_lakes` |
 
-The coastline and land are in `data/basemap/land.geojson`; the build trims borders to it and writes it for the sites.
+The coastline and land are in `data/basemap/land.geojson`; the build trims borders to it and writes it for the site.
 
-The tiles are not a picture. Each pixel is dark brown (shadow) or cream (sunlit slope) with some transparency, and flat ground is fully transparent, so one tile set lies over the land colour and every state's colour. `docs/research/STACK_NOTES.md` (spike 3) has the measurements and why the tiles are lossless WebP.
+The tiles are not a picture. Each pixel is dark brown (shadow) or cream (sunlit slope) with some transparency, and flat ground is fully transparent, so one tile set lies over the land colour and every state's colour. They are lossless WebP with 32 steps of transparency, which came out at less than half the size of lossy pictures of the same tiles.
 
 The rivers follow their present-day courses. Several have moved since (the Brahmaputra and the Kosi, for example), and the About dialog says so.
 
-The water files end in `.json` rather than `.geojson` so they are served as plain JSON, like the era files, which servers compress (rivers about 100 KB gzipped).
+The water files end in `.json` rather than `.geojson` so they are served as plain JSON, which servers compress (rivers about 100 KB gzipped).
 
 ## Making them again
 

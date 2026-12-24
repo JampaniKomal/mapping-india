@@ -1,10 +1,11 @@
 # Impact
 
-Updated at each release. Only verified numbers are recorded here.
+Brought up to date at each release. Only numbers that can be checked.
 
-## Current status (23 December 2026)
-
-- **Visibility:** private pre-launch repository (`JampaniKomal/mapping-india`).
-- **Mapped so far:** the whole timeline, 1 to 1947 CE: 595 states, 2,160 borders (all drafts), 830 capitals, 1095 overlord periods and 210 events, on one map of 951 historical districts.
-- **Releases / DOI:** none yet (planned at v1.0.0 with Zenodo).
-- **External users, contributors and citations:** none yet (pre-launch).
+| | 24 December 2026 |
+|---|---|
+| On the map | 595 states, 2,160 borders, 210 events |
+| Borders checked by a person | none yet; all are drafts |
+| Releases | none yet; v1.0.0 will get a DOI from Zenodo |
+| Contributors besides the maintainer | none yet |
+| Known uses and citations | none yet |

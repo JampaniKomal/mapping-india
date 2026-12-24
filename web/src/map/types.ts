@@ -3,7 +3,7 @@
 export type Confidence = "low" | "medium" | "high";
 export type Precision = "exact" | "circa" | "decade" | "century";
 
-/** A dated period in which a state was a vassal or tributary of another (PLAN D7). */
+/** A dated period in which a state was a vassal or tributary of another. */
 export interface Overlord {
   overlord: string;
   relation: "vassal" | "tributary";

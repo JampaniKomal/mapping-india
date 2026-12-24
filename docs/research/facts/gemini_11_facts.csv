@@ -1,0 +1,26 @@
+place,lat,lon,wikidata,year_from,year_to,holder,holder_wikidata,kind,source,page,confidence,note
+Bhopal (Islamnagar),23.2589,77.4125,Q80989,1709,1723,bhopal,Q855044,founding,igi1908_v08,Bhopal State art.,high,Corroborates bhopal:1723-1809 (high-wiki-only); Dost Muhammad Khan obtained Berasia 1709 and founded Bhopal.
+Upper Assam (Purandar Singh),26.9889,94.6390,Q1284453,1833,1838,east-india-company,Q83164,treaty,igi1908_v06,Assam art.,high,Corroborates east-india-company:1833-1834 (high-single-book igi1909); resumed 1838.
+Arakan (Bodawpaya),20.5900,93.1925,Q1951490,1784,1819,konbaung,Q1062422,conquest,igi1908_v09,Burma art.,high,3rd PD source confirming 1784 (with OXF1923 + Phayre 1883) vs konbaung:1785-1819.
+Maharajpur and Panniar (Gwalior),26.2125,78.1775,Q158467,1843,1844,gwalior,Q1557792,battle,igi1908_v12,Gwalior art.,high,Corroborates gwalior:1844-1853 (high-single-book igi1909); 1844 treaty raised Gwalior Contingent.
+Mandla,22.5978,80.3714,Q605197,1799,1803,nagpur,Q4311709,border,igi1908_v17,Mandla Dist. art.,high,Corroborates nagpur:1799-1803 (high-single-book igi1909); per prior treaty with Peshwa.
+Orissa Tributary States,20.5236,85.7881,Q207324,1803,1818,orissa-garhjats,Q15630982,treaty,igi1908_v19,Orissa art.,high,Corroborates orissa-garhjats:1803-1818 (high-single-book igi1909); ten states entered treaties.
+Sonda (Sode),14.7264,74.7992,Q7553262,1764,1766,mysore,Q266923,conquest,igi1908_v23,Sonda art.,high,"Corroborates mysore:1764-1766 (high-single-book igi1909; OCR ""All"" = Ali)."
+Kabul (Mirza Hakim),34.5253,69.1783,Q5838,1585,1586,mughal,Q33296,annexation,smith_akbar1917,p. 230,high,"Corroborates mughal:1585-1586 (high-wiki-only); Akbar absorbed Kabul after Mirza Hakim died (OCR ""provin *"")."
+Asirgarh,21.4710,76.2937,Q3630501,1601,1610,mughal,Q33296,conquest,smith_akbar1917,Appendix A,high,Corroborates mughal:1601-1610 (high-wiki-only); 22 Rajab AH 1009.
+Kandahar (1622 loss),31.6200,65.7158,Q45604,1622,1631,safavid,Q18234383,conquest,oxf1923,Jahangir ch.,high,Corroborates mughal:1622-1631 (high-wiki-only) AND wiki-only medium #49 safavid:1622-1638.
+Kabul (Nadir Shah),34.5253,69.1783,Q5838,1738,1739,mughal,Q33296,conquest,irvine1922_v2,p. 327,high,Corroborates mughal:1738-1739 (high-single-book igi1909).
+Chittagong (Chatgaon),22.3350,91.8325,Q376749,1666,1667,mughal,Q33296,conquest,sarkar_aurangzib_v3,p. 218,high,Corroborates mughal:1666-1667 (high-wiki-only) AND wiki-only medium #57 arakan:1666-1760.
+Kathmandu (Indra Jatra),27.7100,85.3200,Q3037,1768,1774,nepal,Q1648546,conquest,oldfield1880_v1,vol. 1 history ch.,high,Corroborates nepal:1768-1774 (high-wiki-only); Gorkha entered Kathmandu during Indra Jatra Sept 1768.
+Satara,17.6880,74.0060,Q581562,1700,1706,mughal,Q33296,conquest,sarkar_aurangzib_v5,pp. 170-175,high,Corroborates wiki-only medium #9 (mughal:1700-1706) with day-exact capitulation date.
+Panhala,16.8089,74.1092,Q7131008,1701,1706,mughal,Q33296,conquest,sarkar_aurangzib_v5,p. 179,high,Corroborates wiki-only medium #9 (mughal:1700-1706) Panhala fall (28 May 1701).
+Rajmahal (Bengal),25.0500,87.8400,Q2355927,1576,1583,mughal,Q33296,battle,smith_akbar1917,p. 146,high,Addresses wiki-only medium #30 (mughal:1576-1583); Daud Karrani defeated at Rajmahal.
+Ghaghra (Bihar),25.5939,85.1375,Q80484,1529,1535,mughal,Q33296,battle,oxf1923,Babur ch.,high,Addresses wiki-only medium #59 (mughal:1529-1535); Battle of the Ghaghra.
+Lakhnauti / Bengal (Bughra Khan),24.8667,88.1333,Q1496277,1281,1287,delhi-sultanate,Q229411,conquest,haig1928,pp. 80-81,high,Addresses wiki-only medium #56 (delhi-sultanate:1281-1287) after Tughril rebellion.
+Bengal (Nasir-ud-din Mahmud),25.1400,88.1530,Q7130759,1436,1459,bengal,Q4083686,succession,haig1928,p. 267,medium,Addresses wiki-only medium #64 (bengal:1436-1459); return of Ilyas Shahi line.
+Vijayanagara (Deva Raya II),15.3344,76.4622,Q26732,1424,1443,vijayanagara,Q167639,succession,oxf1923,p. 303,medium,Addresses wiki-only medium #43 (vijayanagara:1424-1443); Deva Raya II reign.
+Talikota (Vijayanagara),16.4800,76.3200,Q17142285,1565,1565,vijayanagara,Q167639,battle,oxf1923,Vijayanagar ch.,high,Addresses end boundary of wiki-only medium #29 (vijayanagara:1532-1565).
+Malwa (Chaulukya Kumarapala),22.5972,75.3042,Q617987,1143,1172,chaulukya,Q18211496,conquest,igi1908_v02,Imperial Gaz. v.2,medium,"Addresses wiki-only medium #35 (chaulukya:1150-1178); text continues ""comjileted the conquest of Malwa""."
+Gangavadi (Western Ganga),12.2200,77.0300,Q3536427,350,550,western-ganga,Q2018662,polity,smith1914,Pallava ch.,medium,Addresses wiki-only medium #23 (western-ganga:350-550); confirms nomenclature & region.
+Kanauj (Gahadavala),27.0564,79.9190,Q614890,1146,1194,gahadavala,Q1147823,polity,smith1914,Mediaeval ch.,medium,"Addresses wiki-only medium #27 (gahadavala:1146-1194); OCR column-split ""be-longed""."
+Ghazni (Mahmud accession),33.5492,68.4233,Q173731,998,1002,ghaznavid,Q249578,succession,haig1928,chronology,high,Addresses wiki-only medium #26 (ghaznavid:994-1002); confirms Mahmud accession 998.
