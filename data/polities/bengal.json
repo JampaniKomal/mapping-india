@@ -5,7 +5,7 @@
   "color": "#1f9e89",
   "wikipedia": "https://en.wikipedia.org/wiki/Bengal_Sultanate",
   "wikidata": "Q4083686",
-  "summary": "Sultanate of the Ganges delta, independent of Delhi for most of these years.",
+  "summary": "Sultanate of the Ganga delta, independent of Delhi for most of these years.",
   "overlords": [
     {
       "overlord": "ghurid",
@@ -118,7 +118,7 @@
       "end_change": "conquest",
       "name": "Lakhnauti under Bughra Khan and his sons",
       "confidence": "medium",
-      "note": "Bughra Khan, son of Balban, and his successors rule Bengal as independent sultans. Ruled from Lakhnauti by sultans who no longer took orders from Delhi. (Imperial Gazetteer vol. 2 p.372)",
+      "note": "Bughra Khan, son of Balban, and his successors rule Bengal from Lakhnauti as independent sultans. (Imperial Gazetteer vol. 2 p.372)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

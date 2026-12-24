@@ -22,6 +22,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "name": "Princes of Rohana",
+      "short_name": "Rohana",
       "confidence": "low",
       "note": "Kassapa and then several short-lived kings hold the south-east against the Cholas. Vijayabahu I rules here from 1055. (Imperial Gazetteer vol. 2 p.340)",
       "method": "drawn from the sources' descriptions",
@@ -55,7 +56,7 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "name": "Divided kingdom of Polonnaruwa",
-      "confidence": "medium",
+      "confidence": "low",
       "note": "Rival branches of one family rule: kings at Polonnaruwa in the north, princes in the south-west and in Rohana. The map shows them together. (Codrington 1926 p.58)",
       "method": "drawn from the sources' descriptions",
       "sources": [
@@ -89,7 +90,7 @@
       "end_change": "conquest",
       "name": "Kalinga Magha at Polonnaruwa",
       "confidence": "medium",
-      "note": "Magha, from Kalinga, lands with soldiers from Kerala and takes the north; Sinhala kings move to the south-west. (Cambridge History vol. 3 p.559)",
+      "note": "Magha, from Kalinga, lands with soldiers from Kerala and takes the north; Sinhalese kings move to the south-west. (Cambridge History vol. 3 p.559)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1928",

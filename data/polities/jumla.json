@@ -8,15 +8,9 @@
   "summary": "Mountain kingdom of the Karnali basin, honoured as the head of the hill states around it.",
   "capitals": [
     {
-      "name": "Jumla",
+      "name": "Chhinasim (Jumla)",
       "coordinates": [82.18, 29.27],
       "from": 1404,
-      "to": 1526
-    },
-    {
-      "name": "Sinja",
-      "coordinates": [82, 29.4],
-      "from": 1526,
       "to": 1790
     }
   ],

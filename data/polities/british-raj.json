@@ -137,7 +137,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "The Maharaja of Benares gets a state of his own, and the capital moves from Calcutta to Delhi. Bengal, divided in 1905, is reunited in 1912.",
+      "note": "The Maharaja of Benares gets a state of his own, and the capital moves from Calcutta to Delhi. Bengal, divided in 1905, is reunited in 1912. The tribes of the north-west frontier govern themselves under British political agents. (Imperial Gazetteer vol. 2 p.525)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "iyb1936",
@@ -154,7 +154,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "The North-East Frontier Tracts, south of the line agreed with Tibet in 1914, are claimed but hardly administered.",
+      "note": "The North-East Frontier Tracts, south of a line that British and Tibetan envoys agreed on in 1914, are claimed but hardly administered. China did not sign the convention of that year. (Aitchison vol. 14 p.21) The tribes of the north-west frontier govern themselves under British political agents. (Imperial Gazetteer vol. 2 p.525)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1929",
@@ -171,7 +171,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Gilgit leased from Jammu and Kashmir for sixty years.",
+      "note": "Gilgit is leased from Jammu and Kashmir for sixty years. The North-East Frontier Tracts are claimed but hardly administered. The tribes of the north-west frontier govern themselves under British political agents. (Imperial Gazetteer vol. 2 p.525)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -187,7 +187,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Burma becomes a separate colony on 1 April 1937. Japan held the Andaman and Nicobar islands from 1942 to 1945.",
+      "note": "Burma becomes a separate colony on 1 April 1937. Japan held the Andaman and Nicobar islands from 1942 to 1945. The North-East Frontier Tracts are claimed but hardly administered. The tribes of the north-west frontier govern themselves under British political agents. (Imperial Gazetteer vol. 2 p.525)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "goia1935",
@@ -203,7 +203,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "The last map: British India on the eve of independence and partition on 15 August 1947. Gilgit was handed back to Jammu and Kashmir in July.",
+      "note": "The last map: British India on the eve of independence and partition on 15 August 1947. Gilgit has just been handed back to Jammu and Kashmir. The North-East Frontier Tracts are claimed but hardly administered. The tribes of the north-west frontier govern themselves under British political agents. (Imperial Gazetteer vol. 2 p.525)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "iia1947",

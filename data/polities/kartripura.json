@@ -1,0 +1,37 @@
+{
+  "id": "kartripura",
+  "name": "Kartripura",
+  "short_name": "Kartripura",
+  "color": "#a8743f",
+  "summary": "Mountain kingdom of the western Himalaya, known from Samudragupta's list.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 375,
+      "note": "A frontier kingdom paying tribute to Samudragupta. (Smith 1914 p.285)",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 350,
+      "to": 375,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "A mountain kingdom that paid tribute to Samudragupta. Smith takes it to be Kumaon, Garhwal and Kangra; Fleet thought of Kartarpur near Jalandhar. (Smith 1914 p.285)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914"
+      ],
+      "status": "draft",
+      "regions": "kumaon garhwal"
+    }
+  ]
+}

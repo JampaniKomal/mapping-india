@@ -3,6 +3,8 @@
   "name": "Chik-Ballapur",
   "short_name": "Chik-Ballapur",
   "color": "#f5b041",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chikkaballapur",
+  "wikidata": "Q1023689",
   "summary": "Chiefs of the Avati family in the hills around Nandi.",
   "overlords": [
     {

@@ -1,0 +1,40 @@
+{
+  "id": "samatata",
+  "name": "Samatata",
+  "short_name": "Samatata",
+  "color": "#8f6bb3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samatata",
+  "wikidata": "Q3470658",
+  "summary": "Kingdom in the delta of the Ganges and Brahmaputra, known from Samudragupta's list.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 401,
+      "note": "A frontier kingdom paying tribute to Samudragupta. (Smith 1914 p.285)",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 350,
+      "to": 401,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "A frontier kingdom that paid tribute to Samudragupta. How far it reached is not known; it is drawn with the land of the later Khadga kings. (Smith 1914 p.285)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "faridpur bakarganj dacca bhawal samatata"
+    }
+  ]
+}

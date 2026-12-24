@@ -5,7 +5,7 @@
   "color": "#922b21",
   "wikipedia": "https://en.wikipedia.org/wiki/Chola_Empire",
   "wikidata": "Q6806806",
-  "summary": "Tamil dynasty of the Kaveri delta.",
+  "summary": "Tamil dynasty of the Kaveri delta; in the 11th century it ruled most of the south and northern Ceylon.",
   "overlords": [
     {
       "overlord": "pallava",
@@ -207,7 +207,7 @@
       "end_change": "conquest",
       "name": "Chola Empire",
       "confidence": "medium",
-      "note": "Eastern Mysore, Nellore and the Cuddapah country added by Rajaraja's 14th year. (Oxford History 1923 p.211; Imperial Gazetteer vol. 2 p.333) Rajaraja I holds the Tamil country, the Pandya land and the north of Ceylon. (Smith 1914 p.465)",
+      "note": "Rajaraja I holds the Tamil country, the Pandya land and the north of Ceylon. (Smith 1914 p.465) Eastern Mysore, Nellore and the Cuddapah country are added by his 14th year. (Oxford History 1923 p.211; Imperial Gazetteer vol. 2 p.333)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",
@@ -335,7 +335,7 @@
       "end_change": "succession",
       "name": "Chola Empire",
       "confidence": "medium",
-      "note": "Vengi is recovered, but its Telugu governors rule more and more on their own. Kulottunga III (1178-1216) still leads the south. (Imperial Gazetteer vol. 2 p.340)",
+      "note": "Vengi is recovered, but its Telugu governors rule more and more on their own. (Imperial Gazetteer vol. 2 p.340)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -352,7 +352,7 @@
       "end_change": "conquest",
       "name": "Chola Empire",
       "confidence": "medium",
-      "note": "The Adigaimans of Tagadur rule the Dharmapuri country as vassals. (Sewell 1932 p.128, 322)",
+      "note": "The Adigaimans of Tagadur rule the Dharmapuri country as vassals. (Sewell 1932 p.128, 322) Kulottunga III (1178-1216) still leads the south. (Imperial Gazetteer vol. 2 p.340)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sewell1932",

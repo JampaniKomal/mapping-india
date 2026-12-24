@@ -5,7 +5,7 @@
   "color": "#d6a878",
   "wikipedia": "https://en.wikipedia.org/wiki/Travancore",
   "wikidata": "Q150058",
-  "summary": "Kingdom of southern Kerala at Quilon, from which Travancore later grew.",
+  "summary": "Kingdom of southern Kerala: first Venad, ruled from Kollam (Quilon), and from the 18th century Travancore.",
   "overlords": [
     {
       "overlord": "pandya",
@@ -129,7 +129,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "His minister Rama Ayyan takes Ambalapuzha and its raja. (Imperial Gazetteer vol. 5 p.288)",
+      "note": "Rama Ayyan, minister of Marthanda Varma, takes Ambalapuzha and its raja. (Imperial Gazetteer vol. 5 p.288)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

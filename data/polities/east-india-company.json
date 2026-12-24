@@ -11,19 +11,25 @@
       "name": "Madras",
       "coordinates": [80.29, 13.08],
       "from": 1640,
-      "to": 1707
+      "to": 1746
     },
     {
       "name": "Bombay",
       "coordinates": [72.84, 18.94],
       "from": 1687,
-      "to": 1707
+      "to": 1774
     },
     {
       "name": "Calcutta",
       "coordinates": [88.35, 22.57],
       "from": 1690,
       "to": 1858
+    },
+    {
+      "name": "Madras",
+      "coordinates": [80.29, 13.08],
+      "from": 1749,
+      "to": 1774
     }
   ],
   "territories": [
@@ -69,7 +75,7 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Job Charnock settled at Calcutta in August 1690. The districts are drawn far larger than the towns. (Imperial Gazetteer vol. 2 p.460) Three fortified trading towns: Bombay, Madras and Calcutta. (Imperial Gazetteer vol. 2 p.457-460)",
+      "note": "Job Charnock settles at Calcutta in August 1690. The Company now has three fortified trading towns: Bombay, Madras and Calcutta. The districts are drawn far larger than the towns. (Imperial Gazetteer vol. 2 p.457-460)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -375,7 +381,7 @@
       "begin_change": "founding",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Archibald Blair founds a small settlement in the Andamans, to stop piracy and the murder of shipwrecked crews. (Imperial Gazetteer vol. 20 p.192)",
+      "note": "Archibald Blair founds a small British settlement in the Andamans. (Imperial Gazetteer vol. 20 p.192)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -3,6 +3,8 @@
   "name": "Channapatna",
   "short_name": "Channapatna",
   "color": "#f5b041",
+  "wikipedia": "https://en.wikipedia.org/wiki/Channapatna",
+  "wikidata": "Q721354",
   "summary": "Chiefs from the Baramahal who were given Channapatna for saving Penukonda.",
   "overlords": [
     {

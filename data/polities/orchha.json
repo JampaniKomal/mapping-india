@@ -52,18 +52,6 @@
       "name": "Garh Kundar",
       "coordinates": [78.91, 25.49],
       "from": 1398,
-      "to": 1507
-    },
-    {
-      "name": "Orchha",
-      "coordinates": [78.64, 25.35],
-      "from": 1507,
-      "to": 1526
-    },
-    {
-      "name": "Garh Kundar",
-      "coordinates": [78.88, 25.49],
-      "from": 1526,
       "to": 1531
     },
     {
@@ -104,7 +92,7 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Rudra Pratap (from 1501) moves the capital to Orchha on the Betwa. The Bundela chiefs moved their seat to Orchha in 1531. (for Orchha: Imperial Gazetteer vol. 19 p.243)",
+      "note": "Rudra Pratap, chief from 1501, widens the state. The seat moves from Kundar to Orchha on the Betwa in 1531. (for Orchha: Imperial Gazetteer vol. 19 p.243, 247)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

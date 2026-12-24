@@ -46,15 +46,9 @@
       "to": 1810
     },
     {
-      "name": "Lashkar (Gwalior)",
+      "name": "Gwalior (Lashkar)",
       "coordinates": [78.15, 26.2],
       "from": 1810,
-      "to": 1858
-    },
-    {
-      "name": "Gwalior",
-      "coordinates": [78.18, 26.22],
-      "from": 1858,
       "to": 1948
     }
   ],

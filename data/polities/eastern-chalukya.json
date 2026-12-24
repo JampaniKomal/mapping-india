@@ -23,7 +23,7 @@
       "relation": "vassal",
       "from": 998,
       "to": 1070,
-      "note": "Rajaraja I puts Shaktivarman on the throne of Vengi. Rajaraja I set Shaktivarman on the throne; later kings married into the Chola family. (Imperial Gazetteer vol. 2 p.334)",
+      "note": "Rajaraja I puts Shaktivarman on the throne of Vengi; later kings married into the Chola family. (Imperial Gazetteer vol. 2 p.334)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -35,7 +35,7 @@
       "name": "Vengi",
       "coordinates": [81.12, 16.8],
       "from": 624,
-      "to": 1000
+      "to": 1022
     },
     {
       "name": "Rajahmundry",
@@ -101,7 +101,7 @@
       "begin_change": "succession",
       "end_change": "founding",
       "confidence": "medium",
-      "note": "Shaktivarman I returns with a Chola army. (Imperial Gazetteer vol. 2 p.334; Oxford History 1923 p.211) The Vengi kingdom under Chola protection; the Western Chalukyas tried several times to win it. (Imperial Gazetteer vol. 2 p.334-335)",
+      "note": "Shaktivarman I returns with a Chola army and rules under Chola protection. (Imperial Gazetteer vol. 2 p.334; Oxford History 1923 p.211) The Western Chalukyas try several times to win Vengi. (Imperial Gazetteer vol. 2 p.334-335)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

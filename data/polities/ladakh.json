@@ -22,7 +22,7 @@
       "relation": "tributary",
       "from": 1664,
       "to": 1752,
-      "note": "The king agreed to pay tribute and to build a mosque at Leh. Sent tribute to the Mughal governor of Kashmir.",
+      "note": "The king agreed to pay tribute to the Mughal governor of Kashmir and to build a mosque at Leh.",
       "sources": [
         "wikipedia"
       ]
@@ -63,7 +63,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Palgyigon, eldest son of Kyide Nyimagon, receives Maryul about 930; Zanskar, which went to a third son, is drawn with it. Bhagan removes the last king of the old line about 1460 and founds the Namgyal dynasty. The high plateau in the north-east was hardly settled. Francke puts this about 1000. (Francke 1907 p.62)",
+      "note": "Palgyigon, eldest son of Kyide Nyimagon, receives Maryul about 930 (Francke puts this about 1000); Zanskar, which went to a third son, is drawn with it. Bhagan removes the last king of the old line about 1460 and founds the Namgyal dynasty. The high plateau in the north-east was hardly settled. (Francke 1907 p.62)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "francke1907",
@@ -98,7 +98,7 @@
       "begin_change": "treaty",
       "end_change": "unknown",
       "confidence": "medium",
-      "note": "A war with Tibet and its allies ended with the treaty of Tingmosgang in 1684. Ladakh lost Guge and Rudok, and Spiti went to Kullu. The kingdom inside the limits agreed with Tibet in 1684. (Francke 1907 p.112)",
+      "note": "A war with Tibet and its allies ended with the treaty of Tingmosgang in 1684, which set these limits. Ladakh lost Guge and Rudok, and Spiti went to Kullu. (Francke 1907 p.112)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "francke1907",

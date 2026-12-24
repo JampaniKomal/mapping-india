@@ -8,7 +8,7 @@
   },
   {
     "year": 78,
-    "text": "Start of the Shaka era (still used in India's national calendar)",
+    "text": "Start of the Shaka era, still used in calendars today",
     "polities": [
       "western-satraps"
     ]
@@ -517,8 +517,8 @@
     ]
   },
   {
-    "year": 1025,
-    "text": "Mahmud of Ghazni marches across the desert and sacks the temple of Somnath",
+    "year": 1026,
+    "text": "Mahmud of Ghazni marches across the desert and sacks the temple of Somnath (January 1026)",
     "polities": [
       "ghaznavid",
       "chaulukya"
@@ -736,7 +736,7 @@
   },
   {
     "year": 1296,
-    "text": "Ala ud-Din Khalji attacks Devagiri, takes a large tribute and becomes sultan of Delhi",
+    "text": "Alauddin Khalji attacks Devagiri, takes a large tribute and becomes sultan of Delhi",
     "polities": [
       "seuna",
       "delhi-sultanate"
@@ -1380,7 +1380,7 @@
   },
   {
     "year": 1818,
-    "text": "The last Peshwa surrenders; Maratha power ends",
+    "text": "The last Peshwa surrenders; most of his lands go to the Company",
     "polities": [
       "maratha",
       "east-india-company"
@@ -1543,14 +1543,14 @@
   },
   {
     "year": 1914,
-    "text": "British and Tibetan envoys agree on a border line during the Simla conference",
+    "text": "British and Tibetan envoys agree on a border line at Simla; China does not sign",
     "polities": [
       "british-raj"
     ]
   },
   {
     "year": 1919,
-    "text": "Amritsar: troops fire on a crowd in the Jallianwala Bagh, killing hundreds",
+    "text": "Amritsar: British Indian troops fire on a crowd in the Jallianwala Bagh, killing hundreds",
     "polities": [
       "british-raj"
     ]

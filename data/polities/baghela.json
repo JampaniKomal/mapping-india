@@ -41,15 +41,9 @@
   ],
   "capitals": [
     {
-      "name": "Bandhavgarh",
-      "coordinates": [81.02, 23.72],
-      "from": 1250,
-      "to": 1300
-    },
-    {
       "name": "Bandhogarh",
       "coordinates": [81.03, 23.69],
-      "from": 1300,
+      "from": 1250,
       "to": 1597
     },
     {
@@ -69,7 +63,7 @@
       "name": "Baghelas of Bandhogarh",
       "short_name": "Baghela",
       "confidence": "low",
-      "note": "Baghela chiefs from Gujarat settle in these hills, by family tradition in the 13th century. No record of the time gives their limits. A line said to have come from Gujarat in the 13th century, with its main fort at Bandhogarh. (Imperial Gazetteer vol. 21 p.281)",
+      "note": "Baghela chiefs from Gujarat settle in these hills, by family tradition in the 13th century, with their main fort at Bandhogarh. No record of the time gives their limits. (Imperial Gazetteer vol. 21 p.281)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

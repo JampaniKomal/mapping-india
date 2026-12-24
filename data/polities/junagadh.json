@@ -53,7 +53,7 @@
       "begin_change": "independence",
       "end_change": "founding",
       "confidence": "medium",
-      "note": "Sher Khan Babi breaks with the Mughal governor (1730; the Gazetteer has 1738). (Imperial Gazetteer vol. 8 on Bombay) Area in 1909: 3,284 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "note": "Sher Khan Babi breaks with the Mughal governor (1730; the Gazetteer has 1738). (Imperial Gazetteer vol. 8 on Bombay)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -84,7 +84,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "confidence": "medium",
-      "note": "Jafarabad goes to the Siddis of Janjira. (Imperial Gazetteer vol. 13 p.374-375)",
+      "note": "Jafarabad goes to the Siddis of Janjira. (Imperial Gazetteer vol. 13 p.374-375) Area in 1909: 3,284 square miles. (Imperial Gazetteer vol. 4 p.97)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

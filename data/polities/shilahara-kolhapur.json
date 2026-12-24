@@ -22,7 +22,7 @@
       "relation": "vassal",
       "from": 973,
       "to": 1157,
-      "note": "Listed among the Western Chalukya vassals at the end of the century. Named among the Chalukya vassals. (Imperial Gazetteer vol. 2 p.335)",
+      "note": "Named among the vassals of the Western Chalukyas. (Imperial Gazetteer vol. 2 p.335)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -34,7 +34,7 @@
       "name": "Kolhapur",
       "coordinates": [74.24, 16.7],
       "from": 940,
-      "to": 1000
+      "to": 1026
     },
     {
       "name": "Karad",

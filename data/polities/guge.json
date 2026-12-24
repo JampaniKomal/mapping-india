@@ -20,21 +20,15 @@
   ],
   "capitals": [
     {
-      "name": "Tsaparang",
-      "coordinates": [79.67, 31.47],
-      "from": 930,
-      "to": 1000
-    },
-    {
       "name": "Tholing",
       "coordinates": [79.8, 31.48],
-      "from": 1000,
-      "to": 1300
+      "from": 930,
+      "to": 1412
     },
     {
       "name": "Tsaparang",
       "coordinates": [79.67, 31.47],
-      "from": 1300,
+      "from": 1412,
       "to": 1630
     }
   ],

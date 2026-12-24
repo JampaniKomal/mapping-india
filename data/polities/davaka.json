@@ -1,0 +1,40 @@
+{
+  "id": "davaka",
+  "name": "Davaka",
+  "short_name": "Davaka",
+  "color": "#4f9d8a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Davaka_kingdom",
+  "wikidata": "Q107463253",
+  "summary": "Small kingdom in the Kapili valley of Assam, known from Samudragupta's list.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 375,
+      "note": "A frontier kingdom paying tribute to Samudragupta. (Smith 1914 p.285)",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 350,
+      "to": 430,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "annexation",
+      "confidence": "low",
+      "note": "A frontier kingdom that paid tribute to Samudragupta. Writers today place it in the Kapili valley; Smith looked for it in north Bengal. Kamarupa takes it before the middle of the 5th century. (Smith 1914 p.285)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bardowa nowgong"
+    }
+  ]
+}

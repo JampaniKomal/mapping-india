@@ -5,7 +5,7 @@
   "color": "#b03a2e",
   "wikipedia": "https://en.wikipedia.org/wiki/Ahom_kingdom",
   "wikidata": "Q2308237",
-  "summary": "Kingdom of the Ahom kings in the Brahmaputra valley, 1228-1826.",
+  "summary": "Kingdom of the Ahom kings in the Brahmaputra valley, from 1228 until Burma took it in 1821.",
   "overlords": [
     {
       "overlord": "east-india-company",
@@ -109,7 +109,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Chutia kingdom is annexed in 1523 and Ahom families are settled at Sadiya. (Imperial Gazetteer vol. 6 Assam) Upper Assam, with Sadiya in the east, taken from the Chutiyas in 1523-24.",
+      "note": "The Chutia kingdom in upper Assam, with Sadiya in the east, is annexed in 1523-24, and Ahom families are settled at Sadiya. (Imperial Gazetteer vol. 6 Assam)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

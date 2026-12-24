@@ -1,0 +1,36 @@
+{
+  "id": "six-dravidians",
+  "name": "Tamil kings of Anuradhapura",
+  "short_name": "Tamil kings",
+  "color": "#c9762f",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Six_Dravidians",
+  "wikidata": "Q7764552",
+  "summary": "Six kings, one after the other, from the Pandya country who held the north of Ceylon in the 5th century.",
+  "overlords": [],
+  "capitals": [
+    {
+      "name": "Anuradhapura",
+      "coordinates": [80.4, 8.31],
+      "from": 436,
+      "to": 463
+    }
+  ],
+  "territories": [
+    {
+      "from": 436,
+      "to": 463,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Kings from the Pandya country at Anuradhapura, six by the chronicle. How far they ruled is not known. (Codrington 1926 p.29-30)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "codrington1926",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata"
+    }
+  ]
+}

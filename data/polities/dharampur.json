@@ -41,7 +41,7 @@
     {
       "name": "Dharampur",
       "coordinates": [73.17, 20.54],
-      "from": 1707,
+      "from": 1766,
       "to": 1948
     }
   ],
@@ -53,7 +53,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "low",
-      "note": "The family dates its state to 1262. Little else is known of it in these centuries. An old hill state between the coast and the Deccan. An old hill state; its capital was moved and named Dharampur in 1766. One of the smaller states; its land is approximate.",
+      "note": "An old hill state between the coast and the Deccan. The family dates its state to 1262; little else is known of it in these centuries, and its land is approximate.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -68,7 +68,7 @@
       "date_precision": "exact",
       "begin_change": "independence",
       "confidence": "low",
-      "note": "Bansda is drawn on its own from here.",
+      "note": "Bansda is drawn on its own from here. The capital was moved and named Dharampur in 1766.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

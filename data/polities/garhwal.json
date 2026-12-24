@@ -41,7 +41,7 @@
   ],
   "capitals": [
     {
-      "name": "Devalgarh, then Srinagar",
+      "name": "Srinagar (Garhwal)",
       "coordinates": [78.8, 30.22],
       "from": 1358,
       "to": 1804
@@ -84,7 +84,7 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Ajay Pal is said to have united the chiefs in 1358; the date comes from the family roll. The Panwar kings had joined the 52 small hill forts of Garhwal into one kingdom. (Atkinson 1884 p.446)",
+      "note": "Ajay Pal, of the Panwar family, is said to have joined the 52 small hill forts of Garhwal into one kingdom in 1358; the date comes from the family roll. (Atkinson 1884 p.446)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "atkinson1884",

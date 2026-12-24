@@ -5,7 +5,7 @@
   "color": "#5dade2",
   "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Dambadeniya",
   "wikidata": "Q3136869",
-  "summary": "Sinhala kingdom of south-western Ceylon after the fall of Polonnaruwa.",
+  "summary": "Sinhalese kingdom of south-western Ceylon after the fall of Polonnaruwa.",
   "capitals": [
     {
       "name": "Dambadeniya",
@@ -23,12 +23,12 @@
       "name": "Polonnaruwa",
       "coordinates": [81, 7.94],
       "from": 1287,
-      "to": 1300
+      "to": 1293
     },
     {
       "name": "Kurunegala",
       "coordinates": [80.36, 7.49],
-      "from": 1300,
+      "from": 1293,
       "to": 1341
     }
   ],
@@ -40,7 +40,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sinhala princes hold out in the south-west against Magha. Vijayabahu III makes the rock of Dambadeniya his seat about 1220. (Codrington 1926 p.76)",
+      "note": "Sinhalese princes hold out in the south-west against Magha. Vijayabahu III makes the rock of Dambadeniya his seat about 1220. (Codrington 1926 p.76)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "codrington1926",

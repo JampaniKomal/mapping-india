@@ -12,7 +12,7 @@
       "relation": "vassal",
       "from": 1510,
       "to": 1663,
-      "note": "Under Portuguese protection from 1503, when they built a fort at Cochin. (Imperial Gazetteer vol. 2 p.447) Its kings ruled under Portuguese protection.",
+      "note": "Under Portuguese protection from 1503, when they built a fort at Cochin. (Imperial Gazetteer vol. 2 p.447)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -23,7 +23,7 @@
       "relation": "vassal",
       "from": 1663,
       "to": 1773,
-      "note": "The Dutch took the fort in 1663. (Imperial Gazetteer vol. 17) Bound by treaty to the Dutch Company at Cochin",
+      "note": "The Dutch took the fort in 1663 and bound the kings by treaty. (Imperial Gazetteer vol. 17)",
       "sources": [
         "wikipedia",
         "igi1909"
@@ -62,19 +62,19 @@
     {
       "name": "Mahodayapuram (Kodungallur)",
       "coordinates": [76.2, 10.23],
-      "from": 1300,
+      "from": 1280,
       "to": 1341
     },
     {
       "name": "Cochin",
       "coordinates": [76.24, 9.97],
       "from": 1341,
-      "to": 1707
+      "to": 1840
     },
     {
       "name": "Tripunithura",
       "coordinates": [76.34, 9.95],
-      "from": 1707,
+      "from": 1840,
       "to": 1948
     }
   ],

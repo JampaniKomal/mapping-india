@@ -3,6 +3,8 @@
   "name": "Kempe Gowdas of Yelahanka",
   "short_name": "Yelahanka",
   "color": "#f0b27a",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kempe_Gowda_I",
+  "wikidata": "Q6387049",
   "summary": "Chiefs of Yelahanka and Magadi. The first Kempe Gowda founded Bangalore.",
   "overlords": [
     {
@@ -58,7 +60,7 @@
       "date_precision": "decade",
       "begin_change": "treaty",
       "confidence": "medium",
-      "note": "His son, also called Kempe Gowda, gets the Magadi country and the rock fort of Savandurga; the year is not known. (Rice 1909 p.165)",
+      "note": "The son of the first Kempe Gowda, who has the same name, gets the Magadi country and the rock fort of Savandurga; the year is not known. (Rice 1909 p.165)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "rice1909",

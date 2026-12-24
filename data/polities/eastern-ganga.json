@@ -17,12 +17,12 @@
       "name": "Kalinganagara (Mukhalingam)",
       "coordinates": [83.96, 18.6],
       "from": 560,
-      "to": 1133
+      "to": 1230
     },
     {
       "name": "Cuttack (Kataka)",
       "coordinates": [85.88, 20.47],
-      "from": 1300,
+      "from": 1230,
       "to": 1434
     }
   ],

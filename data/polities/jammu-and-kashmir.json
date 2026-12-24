@@ -98,7 +98,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Chilas and Yasin come under the Gilgit Agency. Area in 1909: 80,900 square miles, much of it high desert. (Imperial Gazetteer vol. 4 p.92)",
+      "note": "Chilas and Yasin come under the Gilgit Agency.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -113,8 +113,8 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "treaty",
-      "confidence": "high",
-      "note": "Yasin and Ghizr, under chiefs of their own, are counted to Kashmir by about 1900. They are drawn from the end of the fighting in Chitral in 1895; the year is an estimate. (Imperial Gazetteer vol. 10 p.302-303; vol. 15 p.73)",
+      "confidence": "medium",
+      "note": "Yasin and Ghizr, under chiefs of their own, are counted to Kashmir by about 1900. They are drawn from the end of the fighting in Chitral in 1895; the year is an estimate. How far they and Chilas belonged to the state was argued over between the British and the maharaja's government. (Imperial Gazetteer vol. 10 p.302-303; vol. 15 p.73) Area in 1909: 80,900 square miles, much of it high desert. (Imperial Gazetteer vol. 4 p.92)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -145,7 +145,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "The last map, the eve of 15 August 1947: the Gilgit lease has just ended (the sources give 1 or 30 July).",
+      "note": "The last map, the eve of 15 August 1947: the Gilgit lease has just ended (the sources give dates from 1 July to 1 August).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

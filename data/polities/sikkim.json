@@ -45,7 +45,7 @@
       "name": "Tumlong",
       "coordinates": [88.58, 27.42],
       "from": 1793,
-      "to": 1858
+      "to": 1894
     },
     {
       "name": "Gangtok",
@@ -81,7 +81,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bhutan took Kalimpong in a war of about 1700-06. With the Limbu country to the west. Bhutan had taken Kalimpong a few years before. (Aitchison vol. 2)",
+      "note": "Bhutan took Kalimpong in a war of about 1700-06. Sikkim still had the Limbu country to the west. (Aitchison vol. 2)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

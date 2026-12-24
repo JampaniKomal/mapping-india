@@ -44,7 +44,7 @@
       "relation": "vassal",
       "from": 1572,
       "to": 1752,
-      "note": "The rajas accepted Akbar as overlord; the first year is approximate. The fort had a Mughal garrison from November 1620. A Mughal governor held Kangra fort.",
+      "note": "The rajas accepted Akbar as overlord; the first year is approximate. A Mughal governor and garrison held the fort of Kangra from November 1620.",
       "sources": [
         "wikipedia"
       ]
@@ -66,7 +66,7 @@
     {
       "name": "Kangra",
       "coordinates": [76.27, 32.1],
-      "from": 1707,
+      "from": 1785,
       "to": 1809
     }
   ],

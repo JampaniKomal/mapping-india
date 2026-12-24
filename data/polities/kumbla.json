@@ -3,6 +3,8 @@
   "name": "Rajas of Kumbla",
   "short_name": "Kumbla",
   "color": "#ec7063",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kumbla",
+  "wikidata": "Q13111275",
   "summary": "Small kingdom on the coast between the Malayalam and the Tulu country.",
   "overlords": [
     {

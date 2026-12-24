@@ -1,0 +1,40 @@
+{
+  "id": "madraka",
+  "name": "Madrakas",
+  "short_name": "Madraka",
+  "color": "#5b84c4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madra_kingdom",
+  "wikidata": "Q6728459",
+  "summary": "People of the central Punjab, named among the tribes that paid tribute to Samudragupta.",
+  "overlords": [
+    {
+      "overlord": "gupta",
+      "relation": "tributary",
+      "from": 350,
+      "to": 375,
+      "note": "Named among the frontier tribes that paid tribute to Samudragupta. (Smith 1914 p.286)",
+      "sources": [
+        "smith1914"
+      ]
+    }
+  ],
+  "capitals": [],
+  "territories": [
+    {
+      "from": 350,
+      "to": 375,
+      "date_precision": "circa",
+      "begin_change": "unknown",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "The Madrakas held the central parts of the Punjab under institutions of their own and paid tribute to Samudragupta. (Smith 1914 p.286)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "sialkot gujranwala lahore"
+    }
+  ]
+}

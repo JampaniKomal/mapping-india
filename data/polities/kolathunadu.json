@@ -8,21 +8,9 @@
   "summary": "Kingdom of the Kolattiri rajas in northern Malabar.",
   "capitals": [
     {
-      "name": "Cannanore",
-      "coordinates": [75.37, 11.87],
-      "from": 1300,
-      "to": 1526
-    },
-    {
       "name": "Chirakkal",
       "coordinates": [75.37, 11.91],
-      "from": 1526,
-      "to": 1707
-    },
-    {
-      "name": "Cannanore",
-      "coordinates": [75.37, 11.87],
-      "from": 1707,
+      "from": 1124,
       "to": 1766
     }
   ],

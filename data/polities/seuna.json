@@ -33,7 +33,7 @@
       "relation": "tributary",
       "from": 1296,
       "to": 1300,
-      "note": "Ramachandra paid tribute after Ala ud-Din's attack, dated 1294 or 1296. (Imperial Gazetteer vol. 2 p.342)",
+      "note": "Ramachandra paid tribute after Alauddin's attack, dated 1294 or 1296. (Imperial Gazetteer vol. 2 p.342)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -56,7 +56,7 @@
       "name": "Seunapura (Sinnar)",
       "coordinates": [74, 19.85],
       "from": 880,
-      "to": 1000
+      "to": 1187
     },
     {
       "name": "Devagiri (Daulatabad)",
@@ -92,7 +92,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "A larger vassal state in Khandesh and the upper Godavari valley. Its exact limits before 1000 are not recorded. The Nasik and Devagiri country, ruled first from Seunapura (possibly Sinnar). (Bombay Gazetteer vol. 1.2 p.231)",
+      "note": "A larger vassal state in Khandesh, the upper Godavari valley and the Devagiri country, ruled first from Seunapura (possibly Sinnar). Its exact limits before 1000 are not recorded. (Bombay Gazetteer vol. 1.2 p.231)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "bombay1896",
@@ -205,7 +205,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "North Konkan annexed about 1265. Ramachandra (from 1271) rules from the Tapti to the Tungabhadra; Ellichpur was ceded to Ala ud-Din after his attack. Delhi takes direct control in 1313; a last king rose after 1316 and was killed in 1317 or 1318. (Imperial Gazetteer vol. 2 p.342-343; Smith 1914 p.435)",
+      "note": "North Konkan annexed about 1265. Ramachandra (from 1271) rules from the Tapti to the Tungabhadra. (Imperial Gazetteer vol. 2 p.342-343; Smith 1914 p.435)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -222,7 +222,7 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Raichur is lost to the Kakatiyas of Warangal. (Haig 1907 p.67)",
+      "note": "Raichur is lost to the Kakatiyas of Warangal. (Haig 1907 p.67) Ellichpur is ceded to Alauddin after his attack. Delhi takes direct control in 1313; a last king rose after 1316 and was killed in 1317 or 1318. (Imperial Gazetteer vol. 2 p.342-343; Smith 1914 p.435)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1907",

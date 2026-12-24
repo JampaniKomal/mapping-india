@@ -5,14 +5,14 @@
   "color": "#1e8449",
   "wikipedia": "https://en.wikipedia.org/wiki/Pandya_dynasty",
   "wikidata": "Q844910",
-  "summary": "Ancient Tamil dynasty of Madurai.",
+  "summary": "Tamil dynasty of Madurai, known since ancient times and strongest in the 13th century.",
   "overlords": [
     {
       "overlord": "pallava",
       "relation": "tributary",
       "from": 640,
       "to": 670,
-      "note": "Probably a tributary of the Pallavas. Probably a tributary of the Pallavas in the middle of the 7th century.",
+      "note": "Probably a tributary of the Pallavas in the middle of the 7th century.",
       "sources": [
         "smith1914",
         "oxford1923"
@@ -227,7 +227,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maravarman Kulasekhara ends Chola rule. Marco Polo visited the Pandya port of Kayal in 1288 and 1293. (Oxford History 1923 p.215) Two brothers fight for the throne after their father's death in 1310, and Malik Kafur plunders Madurai in 1311. (Imperial Gazetteer vol. 2 p.363)",
+      "note": "Maravarman Kulasekhara ends Chola rule. Marco Polo visited the Pandya port of Kayal in 1288 and 1293. (Oxford History 1923 p.215)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",
@@ -244,7 +244,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Kongu Cholas are not named after this, and the Kongu country is drawn with the kingdom. (Sewell 1932 p.362)",
+      "note": "The Kongu Cholas are not named after this, and the Kongu country is drawn with the kingdom. (Sewell 1932 p.362) Two brothers fight for the throne after their father's death in 1310, and Malik Kafur plunders Madurai in 1311. (Imperial Gazetteer vol. 2 p.363)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sewell1932",

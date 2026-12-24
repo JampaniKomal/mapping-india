@@ -51,19 +51,19 @@
     {
       "name": "Khukhra",
       "coordinates": [84.92, 23.33],
-      "from": 1526,
+      "from": 1400,
       "to": 1640
     },
     {
       "name": "Navratangarh",
       "coordinates": [84.78, 23.11],
       "from": 1640,
-      "to": 1707
+      "to": 1720
     },
     {
       "name": "Palkot",
       "coordinates": [84.64, 22.88],
-      "from": 1707,
+      "from": 1720,
       "to": 1771
     }
   ],

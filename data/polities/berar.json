@@ -11,18 +11,6 @@
       "name": "Ellichpur",
       "coordinates": [77.51, 21.26],
       "from": 1490,
-      "to": 1504
-    },
-    {
-      "name": "Gawilgarh",
-      "coordinates": [77.33, 21.37],
-      "from": 1504,
-      "to": 1526
-    },
-    {
-      "name": "Ellichpur",
-      "coordinates": [77.51, 21.26],
-      "from": 1526,
       "to": 1574
     }
   ],

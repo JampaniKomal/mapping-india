@@ -28,11 +28,12 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Vindhyashakti, founder of the line, in Vidarbha. (Smith 1914 ch. XI)",
+      "note": "Vindhyashakti, founder of the line, in Vidarbha. (Jouveau-Dubreuil 1920 p.70-76; Raychaudhuri 1923 p.276-277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "jouveau1920",
+        "raychaudhuri1923"
       ],
       "status": "draft",
       "regions": "berar nagpur wardha bhandara chanda"
@@ -44,11 +45,12 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "low",
-      "note": "Pravarasena I, the only Vakataka emperor, from the Narmada to the Godavari; after him the family splits into two branches. (Smith 1914 ch. XI)",
+      "note": "Pravarasena I, the only Vakataka emperor, from the Narmada to the Godavari; after him the family splits into two branches. (Jouveau-Dubreuil 1920 p.70-76; Raychaudhuri 1923 p.276-277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "jouveau1920",
+        "raychaudhuri1923"
       ],
       "status": "draft",
       "regions": "khandwa burhanpur dahala -saugor -damoh -katni -mandla nandgaon khairagarh jalgaon chalisgaon berar nagpur-region -aheri -sironcha marathwada indur adilabad"
@@ -60,11 +62,12 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Two branches side by side, at Nandivardhana and Vatsagulma. (Smith 1914 ch. XI)",
+      "note": "Two branches side by side, at Nandivardhana and Vatsagulma. (Jouveau-Dubreuil 1920 p.70-76; Raychaudhuri 1923 p.276-277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "jouveau1920",
+        "raychaudhuri1923"
       ],
       "status": "draft",
       "regions": "khandwa burhanpur dahala -saugor -damoh -jubbulpore -katni -mandla nandgaon khairagarh jalgaon chalisgaon berar nagpur-region -aheri -sironcha marathwada indur adilabad"
@@ -76,11 +79,12 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Harishena, patron of Ajanta; its inscription claims victories from Malwa to Andhra. (Smith 1914 ch. XI)",
+      "note": "Harishena, patron of Ajanta; its inscription claims victories from Malwa to Andhra. (Jouveau-Dubreuil 1920 p.70-76; Raychaudhuri 1923 p.276-277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "jouveau1920",
+        "raychaudhuri1923"
       ],
       "status": "draft",
       "regions": "khandwa burhanpur dahala -saugor -damoh -jubbulpore -katni -mandla nandgaon khairagarh khandesh berar nagpur-region marathwada ahmadnagar sangamner karmala indur adilabad"
@@ -92,11 +96,12 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "Harishena's last years with the Traikutaka lands; collapse soon after. The sources give the end as c. 500 or c. 510. (Smith 1914 ch. XI)",
+      "note": "Harishena's last years with the Traikutaka lands; collapse soon after. The sources give the end as c. 500 or c. 510. (Jouveau-Dubreuil 1920 p.70-76; Raychaudhuri 1923 p.276-277)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "jouveau1920",
+        "raychaudhuri1923"
       ],
       "status": "draft",
       "regions": "khandwa burhanpur seoni balaghat chhindwara hoshangabad harda betul nandgaon khairagarh khandesh berar nagpur-region marathwada nasik junnar ahmadnagar sangamner karmala north-konkan indur adilabad"

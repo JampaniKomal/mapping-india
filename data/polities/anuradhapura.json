@@ -5,31 +5,87 @@
   "color": "#6e2c00",
   "wikipedia": "https://en.wikipedia.org/wiki/Anuradhapura_kingdom",
   "wikidata": "Q1965597",
-  "summary": "Sinhala kingdom of Sri Lanka.",
+  "summary": "Sinhalese kingdom of Ceylon, in present-day Sri Lanka.",
   "capitals": [
     {
       "name": "Anuradhapura",
       "coordinates": [80.4, 8.31],
       "from": 1,
+      "to": 436
+    },
+    {
+      "name": "Anuradhapura",
+      "coordinates": [80.4, 8.31],
+      "from": 463,
+      "to": 479
+    },
+    {
+      "name": "Sigiriya",
+      "coordinates": [80.76, 7.957],
+      "from": 479,
+      "to": 497
+    },
+    {
+      "name": "Anuradhapura",
+      "coordinates": [80.4, 8.31],
+      "from": 497,
       "to": 993
     }
   ],
   "territories": [
     {
       "from": 1,
-      "to": 993,
+      "to": 436,
       "date_precision": {
         "from": "exact",
         "to": "circa"
       },
       "end_change": "conquest",
-      "confidence": "medium",
-      "note": "Sri Lanka. Ruhuna in the south often had princes of its own. (Smith 1914 p.287, 452) Pandya and Chola armies raided it in the 9th and 10th centuries; kings also lived at Polonnaruwa. (Imperial Gazetteer vol. 2 p.331-332)",
+      "confidence": "low",
+      "note": "Ruhuna, in the south of the island, often had princes of its own. (Smith 1914 p.287; Imperial Gazetteer vol. 2 p.331-332)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "wikipedia",
         "igi1909"
+      ],
+      "status": "draft",
+      "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
+    },
+    {
+      "from": 436,
+      "to": 463,
+      "date_precision": "circa",
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Princes of Ruhuna",
+      "short_name": "Ruhuna",
+      "confidence": "low",
+      "note": "An army from the Pandya country sets up foreign rule at Anuradhapura; the leading Sinhalese flee to Ruhuna. The chronicle gives the foreign kings 27 years, Codrington thinks perhaps more. (Codrington 1926 p.29-30)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "codrington1926",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kandy-region ruhuna"
+    },
+    {
+      "from": 463,
+      "to": 993,
+      "date_precision": {
+        "from": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Dhatusena drives the foreign kings out about 463. Kassapa I rules from the rock of Sigiriya, 479-497. Ruhuna often had princes of its own. Pandya and Chola armies raided the island in the 9th and 10th centuries; kings also lived at Polonnaruwa. (Codrington 1926 p.29-30; Smith 1914 p.452; Imperial Gazetteer vol. 2 p.331-332)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "smith1914",
+        "wikipedia",
+        "igi1909",
+        "codrington1926"
       ],
       "status": "draft",
       "regions": "jaffna-region rajarata maya-rata kandy-region ruhuna"
@@ -41,7 +97,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The north is a Chola province. Mahinda V holds out in Ruhuna. (Smith 1914 p.465) Mahinda V rules from Rohana after the Cholas take the north; they capture him in 1017.",
+      "note": "The north is a Chola province. Mahinda V holds out in Ruhuna, in the south, until the Cholas capture him in 1017. (Smith 1914 p.465)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",

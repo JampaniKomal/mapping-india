@@ -10,12 +10,6 @@
     {
       "name": "Goa (Old Goa)",
       "coordinates": [73.91, 15.5],
-      "from": 1510,
-      "to": 1526
-    },
-    {
-      "name": "Goa",
-      "coordinates": [73.91, 15.5],
       "from": 1530,
       "to": 1759
     },
@@ -216,7 +210,7 @@
       },
       "begin_change": "conquest",
       "confidence": "high",
-      "note": "The New Conquests, the hill country around Goa, are complete: taken between 1746 and 1788 from local chiefs. Goa with the New Conquests, Daman with Nagar Haveli, and Diu. (for Old Goa: Imperial Gazetteer vol. 2 p.448)",
+      "note": "Goa with the New Conquests (the hill country around it, taken between 1746 and 1788 from local chiefs), Daman with Nagar Haveli, and Diu. (for Old Goa: Imperial Gazetteer vol. 2 p.448)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

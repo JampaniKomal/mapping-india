@@ -30,7 +30,7 @@
   ],
   "capitals": [
     {
-      "name": "Dhara",
+      "name": "Dhara (Dhar)",
       "coordinates": [75.3, 22.6],
       "from": 950,
       "to": 1136
@@ -45,12 +45,6 @@
       "name": "Dhara (Dhar)",
       "coordinates": [75.3, 22.6],
       "from": 1190,
-      "to": 1300
-    },
-    {
-      "name": "Mandu",
-      "coordinates": [75.4, 22.35],
-      "from": 1300,
       "to": 1305
     }
   ],
@@ -110,7 +104,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Munja takes southern Marwar and divides it among princes of the family. Tailapa II kills him about 995. (Smith 1914 p.395) Sindhuraja and, from about 1010, Bhoja; Smith puts Bhoja's accession in 1018.",
+      "note": "Munja takes southern Marwar and divides it among princes of the family. Tailapa II kills him about 995. Sindhuraja follows and, from about 1010, Bhoja; Smith puts Bhoja's accession in 1018. (Smith 1914 p.395)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",

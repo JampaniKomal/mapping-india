@@ -61,7 +61,7 @@
       "date_precision": "decade",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Banavasi and Hangal. Ballala II besieged Hangal in 1196 and may have held it for some years. Mallikarjuna rules both places in records of 1231 to 1252. (Imperial Gazetteer vol. 13 p.24; Bombay Gazetteer vol. 1.2 p.563, 564)",
+      "note": "The Kadambas hold Banavasi and Hangal. (Imperial Gazetteer vol. 13 p.24; Bombay Gazetteer vol. 1.2 p.563, 564)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -95,7 +95,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Sindas of Belagutti rule the Honnali country as vassals. (Rice 1909 p.146-148)",
+      "note": "The Sindas of Belagutti rule the Honnali country as vassals. (Rice 1909 p.146-148) The Hoysala king Ballala II besieged Hangal in 1196 and may have held it for some years. (Bombay Gazetteer vol. 1.2 p.563, 564)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "rice1909",
@@ -113,7 +113,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Santaras have moved south to Kalasa; their old hills around Humcha are drawn with the Kadambas. (Rice 1909 p.140)",
+      "note": "The Santaras have moved south to Kalasa; their old hills around Humcha are drawn with the Kadambas. (Rice 1909 p.140) Mallikarjuna rules Hangal and Banavasi in records of 1231 to 1252. (Bombay Gazetteer vol. 1.2 p.563, 564)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "rice1909",

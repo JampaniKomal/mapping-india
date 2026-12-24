@@ -40,13 +40,13 @@
     {
       "name": "Bastar",
       "coordinates": [81.94, 19.21],
-      "from": 1526,
-      "to": 1707
+      "from": 1324,
+      "to": 1770
     },
     {
       "name": "Jagdalpur",
       "coordinates": [82.03, 19.07],
-      "from": 1707,
+      "from": 1770,
       "to": 1948
     }
   ],

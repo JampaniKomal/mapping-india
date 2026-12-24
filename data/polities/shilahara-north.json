@@ -5,7 +5,7 @@
   "color": "#e9c46a",
   "wikipedia": "https://en.wikipedia.org/wiki/Shilahara_dynasty",
   "wikidata": "Q1748614",
-  "summary": "Rulers of the north Konkan coast, at Thana.",
+  "summary": "Rulers of the north Konkan coast, at Thane.",
   "overlords": [
     {
       "overlord": "rashtrakuta",
@@ -44,7 +44,7 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "First set up as vassals of the Rashtrakutas. In 997 Aparajita still regretted their fall; historians differ on whether he obeyed the Chalukyas. The coast from Bassein to Janjira. Bhoja of Malwa held it for a few years around 1020. (Imperial Gazetteer vol. 23 p.292; Imperial Gazetteer vol. 8 p.281)",
+      "note": "The coast from Bassein to Janjira, first held as vassals of the Rashtrakutas. In 997 Aparajita still regretted their fall; historians differ on whether he obeyed the Chalukyas. Bhoja of Malwa held it for a few years around 1020. (Imperial Gazetteer vol. 23 p.292; Imperial Gazetteer vol. 8 p.281)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

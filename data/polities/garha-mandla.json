@@ -34,12 +34,12 @@
       "name": "Garha",
       "coordinates": [79.93, 23.16],
       "from": 1440,
-      "to": 1526
+      "to": 1510
     },
     {
       "name": "Singorgarh",
       "coordinates": [79.73, 23.55],
-      "from": 1526,
+      "from": 1510,
       "to": 1550
     },
     {
@@ -52,12 +52,12 @@
       "name": "Ramnagar",
       "coordinates": [80.52, 22.61],
       "from": 1650,
-      "to": 1707
+      "to": 1670
     },
     {
       "name": "Mandla",
       "coordinates": [80.38, 22.6],
-      "from": 1707,
+      "from": 1670,
       "to": 1781
     }
   ],

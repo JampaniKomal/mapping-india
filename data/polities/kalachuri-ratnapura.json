@@ -12,7 +12,7 @@
       "relation": "vassal",
       "from": 995,
       "to": 1114,
-      "note": "Younger branch, loyal to the kings of Tripuri. The branch began as governors for the kings of Tripuri.",
+      "note": "A younger branch, which began as governors for the kings of Tripuri.",
       "sources": [
         "wikipedia"
       ]
@@ -23,7 +23,7 @@
       "name": "Tummana",
       "coordinates": [82.42, 22.58],
       "from": 995,
-      "to": 1000
+      "to": 1050
     },
     {
       "name": "Ratnapura (Ratanpur)",
@@ -40,7 +40,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kalingaraja takes Dakshina Kosala about the year 1000, according to inscriptions of his descendants. Kalingaraja and his successors, first at Tummana, then at Ratnapura. (Smith 1914 p.390)",
+      "note": "Kalingaraja takes Dakshina Kosala about the year 1000, according to inscriptions of his descendants. He and his successors rule first at Tummana, then at Ratnapura. (Smith 1914 p.390)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

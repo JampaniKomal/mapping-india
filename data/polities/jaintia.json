@@ -30,13 +30,13 @@
     {
       "name": "Nartiang",
       "coordinates": [92.21, 25.57],
-      "from": 1526,
-      "to": 1707
+      "from": 1500,
+      "to": 1680
     },
     {
       "name": "Jaintiapur",
       "coordinates": [92.12, 25.13],
-      "from": 1707,
+      "from": 1680,
       "to": 1835
     }
   ],

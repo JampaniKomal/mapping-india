@@ -28,12 +28,13 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "name": "Western Satraps (Kshaharatas)",
-      "confidence": "medium",
-      "note": "Kshaharatas under Nahapana: Gujarat, Saurashtra, western Malwa, north Konkan, Nashik and Pune. Smith 1914 places the Kshaharata capital at Nasik. (Smith 1914 p.209-211, 291-292)",
+      "confidence": "low",
+      "note": "The Kshaharata satraps, Bhumaka and then Nahapana: Gujarat, Saurashtra, western Malwa, north Konkan, Nashik and Pune. Nahapana's years are disputed: about 119-124 if his inscriptions count in the Shaka era, some decades earlier in Smith. (Smith 1914 p.209-211, 291-292; Raychaudhuri 1923 p.257)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "raychaudhuri1923"
       ],
       "status": "draft",
       "regions": "vagad kutch kathiawar north-gujarat central-gujarat rewa-kantha lata malwa -rajgarh -khilchipur -narsinghgarh barwani dhulia nandurbar baglan nasik junnar sangamner poona bhor north-konkan mahad"

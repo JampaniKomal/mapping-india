@@ -5,7 +5,7 @@
   "color": "#a93226",
   "wikipedia": "https://en.wikipedia.org/wiki/History_of_Nepal",
   "wikidata": "Q1648546",
-  "summary": "Kingdom of the Kathmandu valley, under several dynasties.",
+  "summary": "Kingdom of the Kathmandu valley under several dynasties; from 1768, under the Gorkha kings, a large Himalayan state.",
   "overlords": [
     {
       "overlord": "gupta",
@@ -32,7 +32,7 @@
   ],
   "capitals": [
     {
-      "name": "Kathmandu valley",
+      "name": "Kathmandu",
       "coordinates": [85.32, 27.7],
       "from": 350,
       "to": 1300
@@ -41,19 +41,19 @@
       "name": "Bhaktapur",
       "coordinates": [85.43, 27.67],
       "from": 1300,
-      "to": 1707
+      "to": 1769
+    },
+    {
+      "name": "Patan",
+      "coordinates": [85.32, 27.67],
+      "from": 1482,
+      "to": 1768
     },
     {
       "name": "Kathmandu",
       "coordinates": [85.31, 27.7],
       "from": 1482,
       "to": 1948
-    },
-    {
-      "name": "Patan",
-      "coordinates": [85.32, 27.67],
-      "from": 1482,
-      "to": 1707
     }
   ],
   "territories": [
@@ -322,11 +322,12 @@
       "end_change": "treaty",
       "name": "Kingdom of Nepal (Shah dynasty)",
       "confidence": "high",
-      "note": "By the treaty of Sugauli, 4 March 1816, Nepal gives up its conquests in the west and in Sikkim and part of the plains. Jang Bahadur Rana takes power in 1846; his family rules as prime ministers for a century. (Imperial Gazetteer vol. 2 p.494)",
+      "note": "By the treaty of Sugauli, 4 March 1816, Nepal gives up its conquests in the west and in Sikkim and part of the plains. At the head of the Kali the British kept villages that Nepal also claimed. (Atkinson 1884 p.679-680) Jang Bahadur Rana takes power in 1846; his family rules as prime ministers for a century. (Imperial Gazetteer vol. 2 p.494)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "atkinson1884"
       ],
       "status": "draft",
       "regions": "nepal-valley gandaki karnali kirat nepal-tarai -naya-muluk"

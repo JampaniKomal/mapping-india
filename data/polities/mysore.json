@@ -169,7 +169,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "(for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
+      "note": "The Wodeyar kings hold the plateau around their capital. The land is drawn as before, and its limits in these years are approximate. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -223,7 +223,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. The kingdom built up by Chikka Devaraja Wodeyar, who had died in 1704. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
+      "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -239,7 +239,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Nayakas of Belur keep the hill country of Manjarabad. (Rice 1909 p.161)",
+      "note": "The Nayakas of Belur keep the hill country of Manjarabad. (Rice 1909 p.161) Chikka Devaraja Wodeyar, who had built up the kingdom, dies in 1704. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "rice1909",
