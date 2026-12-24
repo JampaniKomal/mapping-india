@@ -14,7 +14,7 @@ For a wrong date, name or sentence, use **Report a mistake** in the state's pane
 
 ## Ground rules
 
-1. **Cite it.** A new or changed border names a published source, with the page. (Of the 2,247 borders of the first version, 595 have no page for the whole border yet: a good place to start.) Cite only what you have read yourself. Blogs, videos, unsourced maps and AI-generated text are not sources. Wikipedia helps to find facts, but look for what it cites.
+1. **Cite it.** A new or changed border names a published source, with the page. (Of the 2,247 borders of the first version, 596 have no page for the whole border yet: a good place to start.) Cite only what you have read yourself. Blogs, videos, unsourced maps and AI-generated text are not sources. Wikipedia helps to find facts, but look for what it cites.
 2. **Be honest about doubt.** Use `low` confidence when historians disagree or the evidence is thin. The map shows it paler; that is a feature.
 3. **Show control, not claims.** Draw the land a state governed, not every king who once paid it tribute. A vassal keeps its own shape and gets its overlord's colour as a strip.
 4. **Neutral words.** Notes say what happened. No praise, no blame, no present-day claims. See [CONTENT_POLICY.md](CONTENT_POLICY.md).

@@ -112,11 +112,10 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Weakened by raids from Arab Sindh. The Saindhavas settle in the west of the peninsula. (for Valabhi: Smith 1914 p.314; for Vallabhi: Imperial Gazetteer vol. 2 p.312)",
+      "note": "Weakened by raids from Arab Sindh. The Saindhavas settle in the west of the peninsula. (for Valabhi: Smith 1914 p.314)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
-        "igi1909",
         "wikipedia"
       ],
       "status": "draft",
@@ -129,11 +128,10 @@
       "begin_change": "unknown",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "Shiladitya VI is the last known king. Valabhi was sacked from Sindh: about 770 in older books, about 776 in newer ones. (Smith 1914 p.314; Imperial Gazetteer vol. 2 p.312)",
+      "note": "Shiladitya VI is the last known king. Valabhi was sacked from Sindh: about 770 in older books, about 776 in newer ones. (Smith 1914 p.314)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
-        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

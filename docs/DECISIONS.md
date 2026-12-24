@@ -6,6 +6,43 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 24 Dec 2026, third part: the second score, and the repairs after it (Claude's calls, delegated)
+
+Three fresh copies of Claude scored the repository a second time. They are not people, and one of them came across the first scores by accident, so the numbers only show where work was left. The repairs below came after the second score; nobody has scored them.
+
+| Part | First score out of 10 | Second score |
+| --- | --- | --- |
+| README and first impression | 7 | 8 |
+| Guides and records | 5 | 7 |
+| How a suggestion becomes a change | 6 | 6.5 |
+| The code | 7 | 8 |
+| Tests and checks | 6.5 | 7 |
+| Security and privacy | 7 | 9 |
+| Licences and wording | 6.5 | 7 |
+| The data | 6.5 | 8 |
+| The history | 7.5 | 8.5 |
+| The site | 7 | 8 |
+
+### The way things work
+
+- **The site could not have been published.** The last browser check in `publish.yml` runs after the page for every decade is made, and there it always failed: a page in a folder of its own looked for its files in that folder. Every page now says where the site begins. The steps were then run here in the order of `publish.yml`, and all pass. On GitHub's own machine nothing has run yet.
+- **The robot that makes pull requests** no longer overwrites a branch that a person has worked on, finds its own pull request by number, and leaves the forks of others alone.
+- **The data check is stricter:** hidden signs in a text, a name with accents, longitude and latitude swapped, and a border more than two years newer than its newest book (unless it is `low`) are errors now. The layout check runs last and prints the line as it should read, so that somebody who edits on GitHub can paste it.
+- **`npm run numbers`** compares every count in the guides with the data and corrects it. On its first run 21 were out of date. An old count fails no pull request; a sentence rewritten without telling the command does.
+- **The forms** now explain high, medium and low as the [drawing standard](AUTHORING_BRIEF.md) does. Before, two books that agree were enough for `high`, whatever they said.
+- **A page that was read for one town only** stands apart from the sentence in the state's card: "Read for Daulatabad only: ...". Before, it looked like proof of the whole sentence.
+- Not chosen: a Content-Security-Policy, the browser's own list of what a page may load. A mistake in it would break the map in browsers we cannot try here.
+
+### The data
+
+- **45 princely states change at their treaty with the British.** Before, one border mostly ran from the 18th century, or even earlier, up to 1948, although much less is known from the time before the treaty. Now the first part is less certain than the second.
+- **Corrected:** the Raichur Doab is Bahmani until 1490; Rangpur passes from the Bhuyans to the Koch kings and only then to the Mughals, who held it from 1661 (the books say "annexed" for 1584, but only in name); Tenkasi belongs to the last Pandyas until 1617; Nawanagar comes under the British in 1807.
+- **One spelling for each place** in all notes (Benares, Poona, Dacca, Trichinopoly and others), as [POLICY.md](POLICY.md#names-and-words) asks.
+- **The line of 1914.** The caption says that China did not sign the Simla convention. The note now says that the treaty volume of 1929 does not print the line itself, and that the line rests on Wikipedia here.
+- **Page numbers.** A program compared 2,497 page references with the texts of the books. For 206 it found none of the note's names on the page or beside it. 48 of these cite one long table that the scan garbles. For the others I looked at what the cited page is about, and read the passage where it did not seem to fit: most pages were right and only badly scanned. 22 borders got a better page. All other references were compared by the program only. (The message of commit `da94d27` says that the 170 worst were "looked at one by one". At that moment it was 44; the rest followed after it.)
+
+---
+
 ## 24 Dec 2026: the check before going public, second half (Claude's calls, delegated)
 
 ### Documents: fewer, shorter, and only what a reader needs
