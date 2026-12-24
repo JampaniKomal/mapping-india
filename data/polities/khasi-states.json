@@ -32,14 +32,29 @@
   "territories": [
     {
       "from": 1765,
-      "to": 1948,
+      "to": 1833,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "unknown",
       "confidence": "low",
-      "note": "Known from British accounts after the Company took over Sylhet; how far back each chiefdom goes is uncertain. Area in 1909: 3,900 square miles (Imperial Gazetteer vol. 4 p.103). Twenty-five small states of the Khasi hills, drawn together.",
+      "note": "Known from British accounts after the Company took over Sylhet; how far back each chiefdom goes is uncertain. Twenty-five small states of the Khasi hills, drawn together.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "khasi-hills"
+    },
+    {
+      "from": 1833,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "The hills are conquered in 1833, but the chiefs keep their states. Area in 1909: 3,900 square miles for the twenty-five states together. (Imperial Gazetteer vol. 4 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

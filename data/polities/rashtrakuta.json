@@ -161,11 +161,11 @@
       "begin_change": "annexation",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Krishna II takes Gujarat back from his cousins. Indra III raids as far as Kannauj in 916. (Imperial Gazetteer vol. 2 p.331)",
+      "note": "Krishna II takes Gujarat back from his cousins. Indra III takes Kannauj in 916 but cannot hold it. (Smith 1914 p.380)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "smith1914"
       ],
       "status": "draft",
       "regions": "ahmedabad kaira cambay baroda rajpipla lata nimar chhindwara hoshangabad harda betul khandesh berar nagpur-region -aheri -sironcha marathwada desh -nasik -sangamner south-maratha gulbarga-region raichur-doab telangana -indur -elgandal -warangal -khammam -bhadrachalam kurnool banganapalle adoni gooty cuddapah bellary-region -rayadrug banavasi-region -bednur chikmagalur tarikere"
@@ -177,10 +177,9 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Krishna III comes to the throne. Kolhapur is held by a Shilahara vassal. (for Manyakheta: Imperial Gazetteer vol. 2 p.202; Smith 1914 p.429)",
+      "note": "Krishna III comes to the throne. Kolhapur is held by a Shilahara vassal. (for Manyakheta: Smith 1914 p.429)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
         "smith1914",
         "wikipedia"
       ],

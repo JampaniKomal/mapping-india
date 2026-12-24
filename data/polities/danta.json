@@ -58,14 +58,28 @@
   "territories": [
     {
       "from": 1731,
-      "to": 1948,
+      "to": 1820,
       "date_precision": {
-        "from": "decade",
-        "to": "exact"
+        "from": "decade"
       },
       "begin_change": "independence",
       "confidence": "low",
-      "note": "Said to have been founded in 809. What is recorded of it is mainly a long struggle with Idar. Area in 1909: 347 square miles. (Imperial Gazetteer vol. 17 pp.13, 16)",
+      "note": "Said to have been founded in 809. What is recorded of it is mainly a long struggle with Idar. (Imperial Gazetteer vol. 17 p.13, 16)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "danta"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1820. Area in 1909: 347 square miles. (Imperial Gazetteer vol. 17 p.13)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

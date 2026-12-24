@@ -48,14 +48,28 @@
   "territories": [
     {
       "from": 1784,
-      "to": 1948,
+      "to": 1806,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Ghazi-ud-din, once chief minister at Delhi and a grandson of the first Nizam, receives 52 villages from the Peshwa. (Imperial Gazetteer vol. 6 p.413)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baoni"
+    },
+    {
+      "from": 1806,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Ghazi-ud-din, once chief minister at Delhi and a grandson of the first Nizam, receives 52 villages from the Peshwa. Area in 1909: 122 square miles. (Imperial Gazetteer vol. 6 pp.413-414)",
+      "note": "Under British protection from 1806. Area in 1909: 122 square miles. (Imperial Gazetteer vol. 6 p.413-414)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

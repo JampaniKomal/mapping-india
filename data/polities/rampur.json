@@ -48,11 +48,29 @@
   "territories": [
     {
       "from": 1774,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1801,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Left to Faizullah Khan, a son of the first Rohilla nawab, when Awadh annexes the rest.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rampur"
+    },
+    {
+      "from": 1801,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Left to Faizullah Khan, a son of the first Rohilla nawab, when Awadh annexes the rest. Area in 1909: 899 square miles (Imperial Gazetteer vol. 4 p.99).",
+      "note": "Under the British from 1801, when Awadh cedes the country around it. Area in 1909: 899 square miles. (Imperial Gazetteer vol. 4 p.99)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

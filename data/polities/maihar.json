@@ -5,7 +5,7 @@
   "color": "#d0a04b",
   "wikipedia": "https://en.wikipedia.org/wiki/Maihar_State",
   "wikidata": "Q999297",
-  "summary": "Small state on the road from Jabalpur to Allahabad.",
+  "summary": "Small state on the road from Jubbulpore to Allahabad.",
   "overlords": [
     {
       "overlord": "panna",
@@ -48,14 +48,28 @@
   "territories": [
     {
       "from": 1770,
-      "to": 1948,
+      "to": 1806,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Hindupat of Panna gives land that was once part of Rewa to his minister Beni Singh. (Imperial Gazetteer vol. 17 p.27-28)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "maihar"
+    },
+    {
+      "from": 1806,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Hindupat of Panna gives land that was once part of Rewah to his minister Beni Singh. Area in 1909: 407 square miles. (Imperial Gazetteer vol. 17 pp.27-28)",
+      "note": "Under British protection from 1806. Area in 1909: 407 square miles. (Imperial Gazetteer vol. 17 p.27)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

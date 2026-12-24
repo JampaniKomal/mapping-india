@@ -38,14 +38,29 @@
   "territories": [
     {
       "from": 1732,
-      "to": 1948,
+      "to": 1818,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "independence",
       "confidence": "low",
       "note": "An old hill state that lost its best land to the Marathas but paid no tribute. Its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "barwani"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1818. Area in 1909: 1,178 square miles. (Imperial Gazetteer vol. 7 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

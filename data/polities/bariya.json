@@ -47,14 +47,29 @@
   "territories": [
     {
       "from": 1730,
-      "to": 1948,
+      "to": 1803,
       "date_precision": {
-        "from": "decade",
-        "to": "exact"
+        "from": "decade"
       },
       "begin_change": "independence",
       "confidence": "low",
       "note": "Held by another branch of the old rajas of Champaner. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bariya"
+    },
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1803. Area in 1909: about 813 square miles. (Imperial Gazetteer vol. 7 p.20)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

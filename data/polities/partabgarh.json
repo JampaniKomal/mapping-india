@@ -64,14 +64,30 @@
   "territories": [
     {
       "from": 1425,
-      "to": 1948,
+      "to": 1818,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "founding",
       "confidence": "low",
-      "note": "Kshem Karn, a brother of the rana of Mewar, was driven out and settled in this country, called Kanthal, from about 1425. His family ruled at Deolia from 1514 and founded the town of Partabgarh in 1698. Area in 1909: 886 square miles (Imperial Gazetteer vol. 21 p.106).",
+      "note": "Kshem Karn, a brother of the rana of Mewar, was driven out and settled in this country, called Kanthal, from about 1425. His family ruled at Deolia from 1514 and founded the town of Partabgarh in 1698.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "aitchison1909",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "partabgarh"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1818. Area in 1909: 886 square miles. (Imperial Gazetteer vol. 21 p.106)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

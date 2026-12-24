@@ -21,7 +21,7 @@
       "overlord": "baroda",
       "relation": "tributary",
       "from": 1761,
-      "to": 1812,
+      "to": 1807,
       "sources": [
         "wikipedia"
       ]
@@ -29,7 +29,7 @@
     {
       "overlord": "east-india-company",
       "relation": "vassal",
-      "from": 1812,
+      "from": 1807,
       "to": 1858,
       "sources": [
         "igi1909",
@@ -58,7 +58,7 @@
   "territories": [
     {
       "from": 1540,
-      "to": 1812,
+      "to": 1807,
       "date_precision": {
         "from": "exact"
       },
@@ -74,13 +74,13 @@
       "regions": "nawanagar"
     },
     {
-      "from": 1812,
+      "from": 1807,
       "to": 1948,
       "date_precision": {
         "to": "exact"
       },
       "confidence": "medium",
-      "note": "Under British protection from 1812. Area in 1909: 3,791 square miles (Imperial Gazetteer vol. 4 p.97).",
+      "note": "Under British protection from 1807; Wikipedia has 1812. Area in 1909: 3,791 square miles. (Imperial Gazetteer vol. 18 p.420; vol. 4 p.97)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

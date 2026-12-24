@@ -74,11 +74,29 @@
     },
     {
       "from": 1762,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1834,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "treaty",
-      "confidence": "high",
+      "confidence": "medium",
       "note": "The port of Jafarabad in Kathiawar comes to Janjira in 1762. Siddi Hilal, a man of the same family, had bought it from its commanders. (Imperial Gazetteer vol. 13 p.374-375)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "jafarabad janjira"
+    },
+    {
+      "from": 1834,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "high",
+      "note": "Under British protection from 1834. Area in 1909: 324 square miles without Jafarabad. (Imperial Gazetteer vol. 14 p.57)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

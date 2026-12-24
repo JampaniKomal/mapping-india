@@ -5,10 +5,10 @@
   "color": "#74b3d8",
   "wikipedia": "https://en.wikipedia.org/wiki/Gahadavala_dynasty",
   "wikidata": "Q1147823",
-  "summary": "Kings of Varanasi and Kannauj in the 11th and 12th centuries.",
+  "summary": "Kings of Benares and Kannauj in the 11th and 12th centuries.",
   "capitals": [
     {
-      "name": "Varanasi",
+      "name": "Benares",
       "coordinates": [83.01, 25.31],
       "from": 1089,
       "to": 1198
@@ -28,7 +28,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chandradeva takes Kannauj a little before 1090; his grants name Varanasi, Kannauj and Ayodhya. (Smith 1914 p.384)",
+      "note": "Chandradeva takes Kannauj a little before 1090; his grants name Benares, Kannauj and Ayodhya. (Smith 1914 p.384)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
@@ -63,7 +63,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Patna and Monghyr return to the Palas. Vijayachandra and Jayachandra rule from the Ganga plain to the Son river. (for Kannauj: Oxford History 1923 p.195; for Kanauj: Smith 1914 p.37)",
+      "note": "Patna and Monghyr return to the Palas. Vijayachandra and Jayachandra rule from the Ganga plain to the Son river. (for Kannauj: Oxford History 1923 p.195; Smith 1914 p.377)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",

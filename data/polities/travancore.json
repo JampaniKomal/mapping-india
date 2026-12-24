@@ -5,7 +5,7 @@
   "color": "#d6a878",
   "wikipedia": "https://en.wikipedia.org/wiki/Travancore",
   "wikidata": "Q150058",
-  "summary": "Kingdom of southern Kerala: first Venad, ruled from Kollam (Quilon), and from the 18th century Travancore.",
+  "summary": "Kingdom of southern Kerala: first Venad, ruled from Quilon (Kollam), and from the 18th century Travancore.",
   "overlords": [
     {
       "overlord": "pandya",
@@ -50,7 +50,7 @@
   ],
   "capitals": [
     {
-      "name": "Kollam",
+      "name": "Quilon",
       "coordinates": [76.6, 8.89],
       "from": 1124,
       "to": 1500
@@ -78,7 +78,7 @@
       "name": "Venad",
       "short_name": "Venad",
       "confidence": "low",
-      "note": "The chiefs of Venad rule from Kollam (Quilon) after the Chera kingdom breaks up, on the coast down to Cape Comorin with the hills behind. Ravi Varma Kulasekhara (from 1299) raided the Tamil country as far as Kanchi but did not hold it. (for Thiruvananthapuram: Imperial Gazetteer vol. 24 p.6)",
+      "note": "The chiefs of Venad rule from Quilon (Kollam) after the Chera kingdom breaks up, on the coast down to Cape Comorin with the hills behind. Ravi Varma Kulasekhara (from 1299) raided the Tamil country as far as Kanchi but did not hold it. (for Thiruvananthapuram: Imperial Gazetteer vol. 24 p.6)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -156,11 +156,30 @@
     },
     {
       "from": 1754,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1795,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "With Vadakkumkur the kingdom reaches the land of Cochin. An attack by Tipu Sultan on its wall in 1789 starts the third Mysore war. (Logan 1887 p.403; Imperial Gazetteer vol. 24 p.6-7)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "logan1887",
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "travancore-region"
+    },
+    {
+      "from": 1795,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "With Vadakkumkur the kingdom reaches the land of Cochin. An attack by Tipu Sultan on its wall in 1789 starts the third Mysore war. Never annexed; under British protection from 1795. Area in 1909: 7,091 square miles. (Logan 1887 p.403; Imperial Gazetteer vol. 24 p.6-7; vol. 4 p.96)",
+      "note": "Under British protection from 1795; never annexed. Area in 1909: 7,091 square miles. (Imperial Gazetteer vol. 4 p.96)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "logan1887",

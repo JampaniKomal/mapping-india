@@ -5,7 +5,7 @@
   "color": "#e2b257",
   "wikipedia": "https://en.wikipedia.org/wiki/Pudukkottai_Kingdom",
   "wikidata": "Q3535371",
-  "summary": "Kingdom of the Tondaimans between Tiruchirappalli and Thanjavur.",
+  "summary": "Kingdom of the Tondaimans between Trichinopoly and Thanjavur.",
   "overlords": [
     {
       "overlord": "ramnad",
@@ -80,7 +80,7 @@
         "to": "exact"
       },
       "confidence": "medium",
-      "note": "Under British protection from 1800. Area in 1909: 1,100 square miles (Imperial Gazetteer vol. 4 p.96).",
+      "note": "No treaty was made: the raja had been an ally of the Company since 1752. The British Resident at Tanjore dealt with the state, by Wikipedia's account from 1800. Area in 1909: 1,100 square miles. (Imperial Gazetteer vol. 20 p.231-232)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

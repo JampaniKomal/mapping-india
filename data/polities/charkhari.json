@@ -48,11 +48,28 @@
   "territories": [
     {
       "from": 1765,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1804,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "succession",
+      "confidence": "medium",
+      "note": "In a family settlement Khuman Singh, a grandson of Jagat Raj of Jaitpur, gets Charkhari and his brother Guman Singh gets Banda. (Imperial Gazetteer vol. 10 p.176-177)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "charkhari"
+    },
+    {
+      "from": 1804,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "In a family settlement Khuman Singh, a grandson of Jagat Raj of Jaitpur, gets Charkhari and his brother Guman Singh gets Banda. Area in 1909: 745 square miles. (Imperial Gazetteer vol. 10 pp.176-177)",
+      "note": "Under British protection from 1804. Area in 1909: 745 square miles. (Imperial Gazetteer vol. 10 p.176)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

@@ -63,11 +63,29 @@
     },
     {
       "from": 1761,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1807,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "independence",
+      "confidence": "medium",
+      "note": "Small chiefs around it are drawn on their own from here.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bhavnagar"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Small chiefs around it are drawn on their own from here. Area in 1909: 2,860 square miles. (Imperial Gazetteer vol. 4 p.97)",
+      "note": "Under British protection from 1807. Area in 1909: 2,860 square miles. (Imperial Gazetteer vol. 4 p.97)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

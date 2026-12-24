@@ -5,7 +5,7 @@
   "color": "#b56576",
   "wikipedia": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty",
   "wikidata": "Q1530838",
-  "summary": "Dynasty that ruled the far south of the Tamil country from Madurai and Tiruchirappalli.",
+  "summary": "Dynasty that ruled the far south of the Tamil country from Madurai and Trichinopoly.",
   "overlords": [
     {
       "overlord": "vijayanagara",
@@ -35,7 +35,7 @@
       "to": 1616
     },
     {
-      "name": "Tiruchirappalli",
+      "name": "Trichinopoly",
       "coordinates": [78.69, 10.8],
       "from": 1616,
       "to": 1634
@@ -47,7 +47,7 @@
       "to": 1665
     },
     {
-      "name": "Tiruchirappalli",
+      "name": "Trichinopoly",
       "coordinates": [78.69, 10.8],
       "from": 1665,
       "to": 1736
@@ -61,17 +61,33 @@
       "begin_change": "founding",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Viswanatha Nayak governed Madurai, Tiruchirappalli and the Coimbatore country. (Imperial Gazetteer vol. 16 lists these lands, and dates the line from about 1550)",
+      "note": "Viswanatha Nayak governed Madurai, Trichinopoly and the Coimbatore country. (Imperial Gazetteer vol. 16 lists these lands, and dates the line from about 1550)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
         "igi1909"
       ],
       "status": "draft",
-      "regions": "kongu -dharmapuri -krishnagiri -nilgiri uraiyur ariyalur pudukkottai pandya-nadu"
+      "regions": "kongu -dharmapuri -krishnagiri -nilgiri uraiyur ariyalur pudukkottai pandya-nadu -tenkasi"
     },
     {
       "from": 1604,
+      "to": 1617,
+      "date_precision": "circa",
+      "begin_change": "succession",
+      "confidence": "medium",
+      "note": "The Sethupati chiefs were set over the Ramnad coast about 1604-05. (for Trichinopoly: Imperial Gazetteer vol. 16 p.405)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia",
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "kongu -dharmapuri -krishnagiri -nilgiri uraiyur ariyalur pandya-nadu -sivaganga -ramnad -tenkasi"
+    },
+    {
+      "from": 1617,
       "to": 1673,
       "date_precision": {
         "from": "circa",
@@ -80,11 +96,12 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Sethupati chiefs were set over the Ramnad coast about 1604-05. (for Tiruchirappalli: Imperial Gazetteer vol. 16 p.405)",
+      "note": "The last Pandya king named at Tenkasi is of about 1615; the country below the hills is under Madurai directly from here. (Sewell 1932 p.272)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "sewell1932"
       ],
       "status": "draft",
       "regions": "kongu -dharmapuri -krishnagiri -nilgiri uraiyur ariyalur pandya-nadu -sivaganga -ramnad"

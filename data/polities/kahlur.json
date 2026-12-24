@@ -66,15 +66,31 @@
   "territories": [
     {
       "from": 1100,
-      "to": 1948,
+      "to": 1815,
       "date_precision": {
-        "from": "century",
-        "to": "exact"
+        "from": "century"
       },
       "begin_change": "founding",
       "short_name": "Kahlur",
       "confidence": "low",
-      "note": "Its family roll goes back much further, but nothing of the time confirms it. The rajas held both banks of the Sutlej where it leaves the hills. Dip Chand moved the seat to Bilaspur about 1663; the British confirmed the state in 1815. Its land is approximate.",
+      "note": "Its family roll goes back much further, but nothing of the time confirms it. The rajas held both banks of the Sutlej where it leaves the hills. Dip Chand moved the seat to Bilaspur about 1663. Its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "kahlur"
+    },
+    {
+      "from": 1815,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "short_name": "Kahlur",
+      "confidence": "medium",
+      "note": "Under British protection from 1815. Area in 1909: 448 square miles. (Imperial Gazetteer vol. 8 p.233)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

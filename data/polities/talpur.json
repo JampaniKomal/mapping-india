@@ -16,6 +16,16 @@
       "sources": [
         "wikipedia"
       ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1839,
+      "to": 1843,
+      "note": "By the treaty of 1839 the Mirs take in a British force and pay part of its cost. (Imperial Gazetteer vol. 22 p.401)",
+      "sources": [
+        "igi1909"
+      ]
     }
   ],
   "capitals": [

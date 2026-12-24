@@ -30,10 +30,7 @@
     {
       "from": 1178,
       "to": 1527,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "date_precision": "circa",
       "begin_change": "founding",
       "end_change": "succession",
       "confidence": "low",

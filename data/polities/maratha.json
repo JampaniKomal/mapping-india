@@ -513,28 +513,12 @@
     },
     {
       "from": 1747,
-      "to": 1750,
-      "date_precision": "circa",
-      "begin_change": "conquest",
-      "end_change": "conquest",
-      "confidence": "medium",
-      "note": "Gained Belgaum from Savanur.",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
-        "igi1909",
-        "wikipedia"
-      ],
-      "status": "draft",
-      "regions": "amreli jetpur baroda champaner dohad navsari songadh nagar-haveli ujjain indore dewas dhar jaora mandsaur neemuch shajapur agar bhilsa sironj khargone jhansi kalpi baoni dahala -jubbulpore -katni -narsinghpur -mandla -hoshangabad chhattisgarh -surguja -jashpur -korea -chang-bhakar -dharamjaigarh nagpur wardha bhandara junnar poona bhor satara phaltan aundh sangli belgaum bassein thana salsette mahad dabhol ratnagiri rajapur"
-    },
-    {
-      "from": 1750,
       "to": 1751,
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Two brothers of the house of Gondal take Kotda from the Kathis. (Imperial Gazetteer vol. 16 p.1)",
+      "note": "Gained Belgaum from Savanur.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

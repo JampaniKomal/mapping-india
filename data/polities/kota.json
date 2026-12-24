@@ -67,15 +67,31 @@
   "territories": [
     {
       "from": 1631,
-      "to": 1838,
+      "to": 1817,
       "date_precision": {
-        "from": "exact",
-        "to": "circa"
+        "from": "exact"
       },
       "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Kota with Baran and the Jhalawar country. A branch of Bundi since the 17th century; the Gazetteer has it begin about 1625. Its minister Zalim Singh kept it safe from about 1771 by paying every side. (Imperial Gazetteer vol. 15 p.412)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia",
+        "aitchison1909"
+      ],
+      "status": "draft",
+      "regions": "hadoti -bundi"
+    },
+    {
+      "from": 1817,
+      "to": 1838,
+      "date_precision": {
+        "to": "circa"
+      },
       "end_change": "succession",
       "confidence": "high",
-      "note": "Kota with Baran and the Jhalawar country, which was part of Kota until 1838. A branch of Bundi since the 17th century. Its minister Zalim Singh kept it safe from about 1771 by paying every side. The Gazetteer has it begin about 1625. (Imperial Gazetteer vol. 15 p.412)",
+      "note": "Under British protection by the treaty of 1817. The Jhalawar country is part of Kota until 1838. (Imperial Gazetteer vol. 15 p.415)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

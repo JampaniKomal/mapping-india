@@ -170,11 +170,29 @@
     },
     {
       "from": 1770,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1812,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "conquest",
       "confidence": "low",
-      "note": "Maihar, once part of the kingdom, is given to a minister of Panna. (Imperial Gazetteer vol. 17 p.28) Area in 1909: 13,000 square miles (Imperial Gazetteer vol. 4 p.93).",
+      "note": "Maihar, once part of the kingdom, is given to a minister of Panna. (Imperial Gazetteer vol. 17 p.28)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "baghelkhand -maihar -nagod"
+    },
+    {
+      "from": 1812,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1812. Area in 1909: 13,000 square miles, about a seventh less than is drawn. (Imperial Gazetteer vol. 4 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

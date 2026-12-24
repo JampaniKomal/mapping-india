@@ -20,11 +20,12 @@
     {
       "overlord": "east-india-company",
       "relation": "vassal",
-      "from": 1843,
+      "from": 1839,
       "to": 1858,
-      "note": "Kept by Ali Murad after the conquest of Sindh.",
+      "note": "A treaty like that of Hyderabad in 1839. Ali Murad keeps the state after the conquest of Sindh in 1843. (Imperial Gazetteer vol. 22 p.401)",
       "sources": [
-        "aitchison1909"
+        "aitchison1909",
+        "igi1909"
       ]
     },
     {

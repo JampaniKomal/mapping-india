@@ -148,38 +148,22 @@
     },
     {
       "from": 1425,
-      "to": 1443,
+      "to": 1451,
       "date_precision": "exact",
       "begin_change": "founding",
-      "end_change": "conquest",
+      "end_change": "succession",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Kings of the Changalva family are named again at Piriyapatna and in northern Coorg. (Sewell 1932 p.339)",
+      "note": "Kings of the Changalva family are named again at Piriyapatna and in northern Coorg. (Sewell 1932 p.339) Deva Raya II overruns the Raichur Doab in 1443, but the peace leaves it with the Bahmanis. (Imperial Gazetteer vol. 2 p.345; Ferishta vol. 2 p.434)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sewell1932",
         "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "ferishta1829"
       ],
       "status": "draft",
       "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -piriyapatna tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
-    },
-    {
-      "from": 1443,
-      "to": 1451,
-      "date_precision": "exact",
-      "begin_change": "conquest",
-      "end_change": "succession",
-      "name": "Vijayanagara (Sangama dynasty)",
-      "confidence": "medium",
-      "note": "The Raichur Doab gained (Imperial Gazetteer vol. 2 p.345); other writers say part of it was lost in the same war.",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
-        "igi1909",
-        "wikipedia"
-      ],
-      "status": "draft",
-      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -piriyapatna tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1451,
@@ -197,7 +181,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1454,
@@ -207,14 +191,15 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Kondavidu lost to Orissa. On the west coast the old Alupa family has gone and governors rule alone. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
+      "note": "Kondavidu is lost to Orissa, whose king rules the country around Kondapalli in 1455. On the west coast the old Alupa family has gone and governors rule alone. (Sewell 1932 p.222)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "sewell1932"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1463,
@@ -224,14 +209,15 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Udayagiri and Chandragiri lost to Orissa. Chiefs beyond the Kaveri stop obeying from 1463 until about 1497; their lands are still drawn here. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
+      "note": "Udayagiri and Chandragiri are lost to Orissa, which has a viceroy there in 1464. Chiefs beyond the Kaveri stop obeying from 1463 until about 1497; their lands are still drawn here. (Sewell 1932 p.224)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
-        "wikipedia"
+        "wikipedia",
+        "sewell1932"
       ],
       "status": "draft",
-      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests raichur-doab -shorapur rayalaseema -chandragiri bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna barkur tondaimandalam -pulicat nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "belgaum dharwar savanur guttal gadag badami goa goa-new-conquests koppal rayalaseema -chandragiri bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna barkur tondaimandalam -pulicat nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1470,
@@ -248,7 +234,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "dharwar savanur guttal gadag badami koppal nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1479,
@@ -265,7 +251,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "dharwar savanur guttal gadag badami koppal nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1485,
@@ -278,24 +264,48 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Saluva dynasty)",
       "confidence": "medium",
-      "note": "Saluva Narasimha takes the throne in 1485 or 1486. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
+      "note": "Saluva Narasimha takes the throne in 1485 or 1486; the Imperial Gazetteer has about 1490. (Imperial Gazetteer vol. 2 p.346)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag badami raichur-doab -shorapur nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+      "regions": "dharwar savanur guttal gadag badami koppal nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
     },
     {
       "from": 1489,
+      "to": 1490,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "conquest",
+      "name": "Vijayanagara (Saluva dynasty)",
+      "confidence": "medium",
+      "note": "Udayagiri is lost to Orissa. (Sewell 1932 p.239)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia",
+        "sewell1932"
+      ],
+      "status": "draft",
+      "regions": "dharwar savanur guttal gadag badami koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa gangavadi -kolar -piriyapatna -chik-ballapur barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tinnevelly -korkai -tenkasi"
+    },
+    {
+      "from": 1490,
       "to": 1491,
-      "date_precision": "exact",
+      "date_precision": {
+        "from": "circa",
+        "to": "exact"
+      },
       "begin_change": "conquest",
       "end_change": "independence",
       "name": "Vijayanagara (Saluva dynasty)",
       "confidence": "medium",
-      "note": "Udayagiri lost to Orissa. (for Raichur: Imperial Gazetteer vol. 2 p.345)",
+      "note": "Saluva Narasimha seizes the Raichur Doab about 1490. (Imperial Gazetteer vol. 2 p.346)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -350,14 +360,14 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Saluva, then Tuluva dynasty)",
       "confidence": "medium",
-      "note": "The Pandya rulers of Tenkasi submit. Narasa's family takes the crown about 1505, and Krishnadevaraya comes to the throne in 1509. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
+      "note": "The Pandya rulers of Tenkasi submit. Narasa's family takes the crown about 1505, and Krishnadevaraya comes to the throne in 1509. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore bangalore magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore bangalore magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tenkasi"
     },
     {
       "from": 1510,
@@ -375,7 +385,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag koppal venkatagiri rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tenkasi"
     },
     {
       "from": 1513,
@@ -393,7 +403,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag koppal nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag koppal nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tenkasi"
     },
     {
       "from": 1515,
@@ -411,7 +421,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag koppal guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag koppal guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu -nilgiri cholamandalam pandya-nadu -tenkasi"
     },
     {
       "from": 1520,
@@ -432,7 +442,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "dharwar savanur guttal gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -belur -manjarabad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu cholamandalam pandya-nadu"
+      "regions": "dharwar savanur guttal gadag raichur-doab -shorapur guntur-region nellore-region rayalaseema bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -belur -manjarabad -kalasa mysore channapatna magadi barkur tondaimandalam nadu-naadu kongu cholamandalam pandya-nadu -tenkasi"
     },
     {
       "from": 1529,
@@ -462,7 +472,7 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Tuluva dynasty)",
       "confidence": "medium",
-      "note": "Thanjavur and Gingee also became hereditary nayak lands. All of them still paid the emperor. (for Seringapatam: Imperial Gazetteer vol. 22 p.179)",
+      "note": "Thanjavur and Gingee also became hereditary nayak lands. All of them still paid the emperor. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

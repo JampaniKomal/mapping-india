@@ -47,14 +47,29 @@
   "territories": [
     {
       "from": 1797,
-      "to": 1948,
+      "to": 1853,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "treaty",
+      "confidence": "medium",
+      "note": "Pays tribute to Nagpur directly once Sambalpur has fallen.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "kalahandi"
+    },
+    {
+      "from": 1853,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Pays tribute to Nagpur directly once Sambalpur has fallen. Area in 1909: 3,745 square miles (Imperial Gazetteer vol. 4 p.102).",
+      "note": "Under the British from 1853, when Nagpur is annexed. Area in 1909: 3,745 square miles. (Imperial Gazetteer vol. 4 p.102)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -48,14 +48,30 @@
   "territories": [
     {
       "from": 1775,
-      "to": 1948,
+      "to": 1803,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Pratap Singh of Macheri, once a vassal of Jaipur, takes Alwar from Bharatpur.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "alwar"
+    },
+    {
+      "from": 1803,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Pratap Singh of Macheri, once a vassal of Jaipur, takes Alwar from Bharatpur. Area in 1909: 3,141 square miles (Imperial Gazetteer vol. 4 p.95).",
+      "note": "Under British protection from 1803. Area in 1909: 3,141 square miles. (Imperial Gazetteer vol. 4 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

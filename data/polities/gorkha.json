@@ -40,11 +40,11 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
-      "confidence": "high",
-      "note": "Prithvi Narayan Shah takes Nuwakot, the first step of his conquests. (Imperial Gazetteer vol. 19 p.33)",
+      "confidence": "medium",
+      "note": "Prithvi Narayan Shah takes Nuwakot, the first step of his conquests. (Kirkpatrick 1811 p.116)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
+        "kirkpatrick1811",
         "wikipedia"
       ],
       "status": "draft",

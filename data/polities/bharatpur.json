@@ -137,14 +137,29 @@
     },
     {
       "from": 1775,
-      "to": 1948,
+      "to": 1805,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "independence",
+      "confidence": "medium",
+      "note": "Alwar is lost.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "bharatpur"
+    },
+    {
+      "from": 1805,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Alwar is lost. The fort of Bharatpur beats off four British assaults in 1805. Area in 1909: 1,982 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "note": "The fort of Bharatpur beats off four British assaults in 1805, and a treaty follows. Area in 1909: 1,982 square miles. (Imperial Gazetteer vol. 4 p.94)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -47,14 +47,28 @@
   "territories": [
     {
       "from": 1720,
-      "to": 1948,
+      "to": 1802,
       "date_precision": {
-        "from": "decade",
-        "to": "exact"
+        "from": "decade"
       },
       "begin_change": "independence",
       "confidence": "low",
-      "note": "How old the state is is not known. The Marathas were the first to make it pay tribute. Area in 1909: 215 square miles. (Imperial Gazetteer vol. 6 p.404)",
+      "note": "How old the state is is not known. The Marathas were the first to make it pay tribute. (Imperial Gazetteer vol. 6 p.404)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bansda"
+    },
+    {
+      "from": 1802,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1802. Area in 1909: 215 square miles. (Imperial Gazetteer vol. 6 p.404)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

@@ -29,14 +29,15 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "confidence": "low",
-      "note": "The chiefs push Bengal's garrison out of Kamata and share the country until Biswa Singha of the Koch overcomes them. They had no tie with the Bhuyans further east. (Gait 1906 p.38, 46-47)",
+      "note": "The chiefs push Bengal's garrison out of Kamata and share the country until Biswa Singha of the Koch overcomes them. They had no tie with the Bhuyans further east. (Gait 1906 p.38, 46-47) In Rangpur too a time of disorder follows. (Imperial Gazetteer vol. 21 p.224)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "gait1906",
-        "wikipedia"
+        "wikipedia",
+        "igi1909"
       ],
       "status": "draft",
-      "regions": "cooch-behar jalpaiguri goalpara gauhati dimarua darrang"
+      "regions": "rangpur cooch-behar jalpaiguri goalpara gauhati dimarua darrang"
     }
   ]
 }

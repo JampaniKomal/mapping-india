@@ -70,10 +70,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mughal troops pushed them out of Kannauj, Lucknow and Jaunpur in 1527. (Imperial Gazetteer vol. 7 p.212)",
+      "note": "Mughal troops push them out of Kannauj, Lucknow and Jaunpur in 1527, and Bihar is left. (for Bihar: Ferishta vol. 2 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
+        "ferishta1829",
         "wikipedia"
       ],
       "status": "draft",
@@ -89,10 +89,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Babur beat them on the Ghaghra in May 1529. A young Lohani prince kept Bihar as a tributary, with Sher Khan as his guardian. (Imperial Gazetteer vol. 7 p.212)",
+      "note": "Babur beats them on the Ghaghra in May 1529. A young Lohani prince keeps Bihar as a tributary, with Sher Khan as his guardian. (Ferishta vol. 2 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
+        "ferishta1829",
         "wikipedia"
       ],
       "status": "draft",

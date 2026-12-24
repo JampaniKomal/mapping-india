@@ -51,11 +51,28 @@
   "territories": [
     {
       "from": 1731,
-      "to": 1948,
-      "date_precision": "decade",
+      "to": 1820,
+      "date_precision": {
+        "from": "decade"
+      },
       "begin_change": "independence",
       "confidence": "low",
       "note": "Mansa, Ranasan, Pethapur, Katosan and many more, each on its own. (Imperial Gazetteer vol. 17 p.13)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "ambliara"
+    },
+    {
+      "from": 1820,
+      "to": 1948,
+      "date_precision": {
+        "to": "decade"
+      },
+      "confidence": "medium",
+      "note": "Under British management from 1820. Mansa, Ranasan, Pethapur, Katosan and many more are drawn together. (Imperial Gazetteer vol. 17 p.13, 16)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

@@ -50,14 +50,29 @@
   "territories": [
     {
       "from": 1748,
-      "to": 1948,
+      "to": 1833,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "founding",
+      "confidence": "medium",
+      "note": "Founded by Bahawal Khan I, whose family came from Shikarpur in Sindh.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bahawalpur-region"
+    },
+    {
+      "from": 1833,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Founded by Bahawal Khan I, whose family came from Shikarpur in Sindh. Area in 1909: 15,000 square miles (Imperial Gazetteer vol. 4 p.100).",
+      "note": "Under British protection from 1833. Area in 1909: 15,000 square miles. (Imperial Gazetteer vol. 4 p.100)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

@@ -162,7 +162,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Guhila kingdom around Ahar, independent under Allata and his successors. Munja of Malwa plundered Ahar later in the century. Chittor may already have been in Paramara hands. (for Chittorgarh: Imperial Gazetteer vol. 2 p.312)",
+      "note": "The Guhila kingdom around Ahar, independent under Allata and his successors. Munja of Malwa plundered Ahar later in the century. Chittor may already have been in Paramara hands. (for Chittor: Imperial Gazetteer vol. 2 p.312)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -322,26 +322,13 @@
     },
     {
       "from": 1470,
-      "to": 1505,
-      "confidence": "medium",
-      "note": "Ajmer passes to Malwa about 1470. (Imperial Gazetteer vol. 5 p.141)",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
-        "igi1909",
-        "wikipedia"
-      ],
-      "status": "draft",
-      "regions": "godwar bali tonk kishangarh mewar-region"
-    },
-    {
-      "from": 1505,
       "to": 1519,
       "date_precision": {
         "to": "exact"
       },
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mandore goes back to Rao Jodha. Malwa twice took Mandalgarh and for a time the country up to Ajmer; the two sides' accounts disagree. (Imperial Gazetteer vol. 2 p.380; vol. 24 Udaipur)",
+      "note": "Ajmer passes to Malwa about 1470. (Imperial Gazetteer vol. 5 p.141)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -511,18 +498,34 @@
     },
     {
       "from": 1770,
-      "to": 1948,
+      "to": 1818,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "treaty",
-      "confidence": "high",
-      "note": "Godwar, the rich country west of the hills, is lent to Marwar during a civil war and never comes back. (Tod vol. 1 ch. 16) Area in 1909: 12,691 square miles (Imperial Gazetteer vol. 4 p.94). Accepted British protection in 1818.",
+      "confidence": "medium",
+      "note": "Godwar, the rich country west of the hills, is lent to Marwar during a civil war and never comes back. (Tod vol. 1 ch. 16)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",
         "tod1829",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "mewar-region -shahpura"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "high",
+      "note": "Under British protection from 1818. Area in 1909: 12,691 square miles. (Imperial Gazetteer vol. 4 p.94)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
         "wikipedia",
         "igi1909"
       ],

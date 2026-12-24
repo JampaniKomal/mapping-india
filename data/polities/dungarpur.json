@@ -60,7 +60,7 @@
       "from": 1527,
       "to": 1818,
       "date_precision": {
-        "from": "exact"
+        "from": "circa"
       },
       "begin_change": "succession",
       "confidence": "low",

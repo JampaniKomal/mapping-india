@@ -38,7 +38,7 @@
       "to": 1117
     },
     {
-      "name": "Kollam",
+      "name": "Quilon",
       "coordinates": [76.6, 8.89],
       "from": 1117,
       "to": 1124
@@ -70,7 +70,7 @@
       "begin_change": "unknown",
       "end_change": "succession",
       "confidence": "low",
-      "note": "A poorly documented period on the Kerala coast. The Kollam era, still used in Kerala, starts in 825. (Smith 1914 p.447, 456-459)",
+      "note": "A poorly documented period on the Kerala coast. The Quilon era, still used in Kerala, starts in 825. (Smith 1914 p.447, 456-459)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
@@ -104,7 +104,7 @@
       "end_change": "conquest",
       "name": "Chera Perumals of Kerala",
       "confidence": "low",
-      "note": "Chera kings under Chola pressure; Rajaraja I took Kollam. (Oxford History 1923 p.211)",
+      "note": "Chera kings under Chola pressure; Rajaraja I took Quilon. (Oxford History 1923 p.211)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "oxford1923",
@@ -121,7 +121,7 @@
       "end_change": "collapse",
       "name": "Chera Perumals of Kerala",
       "confidence": "low",
-      "note": "Rama Kulashekhara, the last king, lives at Kollam. Kerala then divides into several kingdoms. The far south had been Chola until about this time. (Smith 1914 p.459)",
+      "note": "Rama Kulashekhara, the last king, lives at Quilon. Kerala then divides into several kingdoms. The far south had been Chola until about this time. (Smith 1914 p.459)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",

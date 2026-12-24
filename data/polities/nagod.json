@@ -47,11 +47,29 @@
   "territories": [
     {
       "from": 1720,
-      "to": 1948,
-      "date_precision": "circa",
+      "to": 1809,
+      "date_precision": {
+        "from": "circa"
+      },
       "begin_change": "founding",
       "confidence": "low",
-      "note": "The chiefs of Unchahara move their seat to Nagod about 1720. Area in 1909: about 501 square miles. (Imperial Gazetteer vol. 18 p.300)",
+      "note": "The chiefs of Unchahara move their seat to Nagod about 1720. (Imperial Gazetteer vol. 18 p.300)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "nagod"
+    },
+    {
+      "from": 1809,
+      "to": 1948,
+      "date_precision": {
+        "to": "circa"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1809. Area in 1909: about 501 square miles. (Imperial Gazetteer vol. 18 p.300)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

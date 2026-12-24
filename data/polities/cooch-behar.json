@@ -78,15 +78,32 @@
   "territories": [
     {
       "from": 1581,
+      "to": 1661,
+      "date_precision": "exact",
+      "begin_change": "succession",
+      "end_change": "conquest",
+      "confidence": "low",
+      "note": "Nara Narayan's lands are divided at the Sankosh river in 1581. The Mughals annex Rangpur in name in 1584 but hold all of it only from 1661. (Imperial Gazetteer vol. 10 p.381; vol. 21 p.225; Gait 1906 p.55, 62)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909",
+        "gait1906",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "rangpur cooch-behar jalpaiguri western-duars"
+    },
+    {
+      "from": 1661,
       "to": 1680,
       "date_precision": {
         "from": "exact",
         "to": "decade"
       },
-      "begin_change": "succession",
+      "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nara Narayan's lands were divided at the Sankosh river in 1581. Mir Jumla annexed Cooch Behar in 1661, but its king was back by 1664. (Imperial Gazetteer vol. 10 p.381; Gait 1906 p.55)",
+      "note": "Rangpur is lost to the Mughals for good. Mir Jumla annexed Cooch Behar too in 1661, but its king was back by 1664. (Imperial Gazetteer vol. 10 p.381; vol. 21 p.225)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

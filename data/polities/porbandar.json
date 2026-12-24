@@ -48,14 +48,29 @@
   "territories": [
     {
       "from": 1730,
-      "to": 1948,
+      "to": 1809,
       "date_precision": {
-        "from": "decade",
-        "to": "exact"
+        "from": "decade"
       },
       "begin_change": "independence",
       "confidence": "low",
       "note": "An old chiefship, on its own once Mughal rule in Gujarat faded. One of the smaller states; its land is approximate.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "porbandar"
+    },
+    {
+      "from": 1809,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1809. Area in 1909: 636 square miles. (Imperial Gazetteer vol. 20 p.188)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

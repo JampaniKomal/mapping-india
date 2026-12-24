@@ -102,7 +102,7 @@
       "to": 1341,
       "date_precision": {
         "from": "decade",
-        "to": "exact"
+        "to": "circa"
       },
       "begin_change": "conquest",
       "end_change": "succession",
@@ -121,7 +121,7 @@
       "from": 1341,
       "to": 1791,
       "date_precision": {
-        "from": "exact"
+        "from": "circa"
       },
       "begin_change": "succession",
       "confidence": "low",

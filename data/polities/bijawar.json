@@ -49,11 +49,28 @@
   "territories": [
     {
       "from": 1769,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1811,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Guman Singh gives Bijawar to his uncle Bir Singh Deo, who widens it by force of arms and is killed fighting Ali Bahadur in 1793. (Imperial Gazetteer vol. 8 p.188-189)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "bijawar"
+    },
+    {
+      "from": 1811,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Guman Singh gives Bijawar to his uncle Bir Singh Deo, who widens it by force of arms and is killed fighting Ali Bahadur in 1793. Area in 1909: 973 square miles. (Imperial Gazetteer vol. 8 pp.188-189)",
+      "note": "Under British protection from 1811. Area in 1909: 973 square miles. (Imperial Gazetteer vol. 8 p.188)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

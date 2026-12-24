@@ -49,14 +49,28 @@
   "territories": [
     {
       "from": 1731,
-      "to": 1948,
+      "to": 1807,
       "date_precision": {
-        "from": "decade",
-        "to": "exact"
+        "from": "decade"
       },
       "begin_change": "treaty",
       "confidence": "low",
-      "note": "An old family whose early history is very obscure; it held its land by a grant from Hirde Sah of Panna. Area in 1909: 218 square miles. (Imperial Gazetteer vol. 6 p.430)",
+      "note": "An old family whose early history is very obscure; it held its land by a grant from Hirde Sah of Panna. (Imperial Gazetteer vol. 6 p.430)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "baraundha"
+    },
+    {
+      "from": 1807,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
+      "confidence": "medium",
+      "note": "Under British protection from 1807. Area in 1909: 218 square miles. (Imperial Gazetteer vol. 6 p.430)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

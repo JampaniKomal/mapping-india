@@ -21,8 +21,18 @@
       "overlord": "east-india-company",
       "relation": "vassal",
       "from": 1815,
-      "to": 1858,
+      "to": 1832,
       "note": "The British drove out the Gurkhas in 1815 and gave the chief his land back. (Imperial Gazetteer vol. 2 p.494; vol. 14 p.204)",
+      "sources": [
+        "igi1909"
+      ]
+    },
+    {
+      "overlord": "east-india-company",
+      "relation": "vassal",
+      "from": 1840,
+      "to": 1858,
+      "note": "Given back to the chief's family in 1840.",
       "sources": [
         "igi1909"
       ]

@@ -57,11 +57,28 @@
   "territories": [
     {
       "from": 1732,
-      "to": 1948,
-      "date_precision": "exact",
+      "to": 1819,
+      "date_precision": {
+        "from": "exact"
+      },
       "begin_change": "succession",
+      "confidence": "medium",
+      "note": "Jai Singh, of the Ratlam family, sets up his own state in 1730; he builds Sailana in 1736. (Imperial Gazetteer vol. 21 p.385)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "sailana"
+    },
+    {
+      "from": 1819,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Jai Singh, of the Ratlam family, sets up his own state in 1730; he builds Sailana in 1736. Its land lay mixed with Ratlam's. (Imperial Gazetteer vol. 21 p.385)",
+      "note": "Under British protection from 1819. Area in 1909: about 450 square miles; its land lay mixed with Ratlam's. (Imperial Gazetteer vol. 21 p.385)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

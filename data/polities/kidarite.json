@@ -28,10 +28,9 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kidarites in Bactria. (Smith 1914 p.274, 310)",
+      "note": "The Kidarites, who came from the steppe, hold Bactria. The years are not certain.",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "smith1914",
         "wikipedia"
       ],
       "status": "draft",

@@ -8,7 +8,7 @@
   "summary": "Saka rulers (Kshatrapas) of Gujarat and Malwa for nearly four centuries.",
   "capitals": [
     {
-      "name": "Bharukaccha (Bharuch)",
+      "name": "Bharukaccha (Broach)",
       "coordinates": [72.98, 21.7],
       "from": 35,
       "to": 124
@@ -29,7 +29,7 @@
       "end_change": "conquest",
       "name": "Western Satraps (Kshaharatas)",
       "confidence": "low",
-      "note": "The Kshaharata satraps, Bhumaka and then Nahapana: Gujarat, Saurashtra, western Malwa, north Konkan, Nashik and Pune. Nahapana's years are disputed: about 119-124 if his inscriptions count in the Shaka era, some decades earlier in Smith. (Smith 1914 p.209-211, 291-292; Raychaudhuri 1923 p.257)",
+      "note": "The Kshaharata satraps, Bhumaka and then Nahapana: Gujarat, Saurashtra, western Malwa, north Konkan, Nashik and Poona. Nahapana's years are disputed: about 119-124 if his inscriptions count in the Shaka era, some decades earlier in Smith. (Smith 1914 p.209-211, 291-292; Raychaudhuri 1923 p.257)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",

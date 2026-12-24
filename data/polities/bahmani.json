@@ -93,42 +93,21 @@
     },
     {
       "from": 1435,
-      "to": 1443,
-      "date_precision": {
-        "from": "circa",
-        "to": "exact"
-      },
+      "to": 1470,
+      "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rachakonda taken from the Recherla chiefs. (for Bidar: Imperial Gazetteer vol. 8 p.170; for Warangal: Haig 1907 p.79-84)",
+      "note": "Rachakonda is taken from the Recherla chiefs. Vijayanagara overruns the Raichur Doab in 1443 but gives it back at the peace. An army is destroyed in the Konkan hills near Vishalgad about 1453. (Ferishta vol. 2 p.434; Imperial Gazetteer vol. 2 p.345; vol. 24 on Vishalgarh; for Warangal: Haig 1907 p.79-84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
         "haig1907",
-        "wikipedia"
+        "wikipedia",
+        "ferishta1829"
       ],
       "status": "draft",
       "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol jamkhandi bijapur kolaba janjira mahad dabhol gulbarga-region raichur-doab -koppal telangana -bhadrachalam"
-    },
-    {
-      "from": 1443,
-      "to": 1470,
-      "date_precision": {
-        "from": "exact",
-        "to": "circa"
-      },
-      "begin_change": "conquest",
-      "end_change": "conquest",
-      "confidence": "medium",
-      "note": "The Raichur Doab goes to Vijayanagara (Imperial Gazetteer vol. 2 p.345); other writers have the Bahmanis keep part of it. An army was destroyed in the Konkan hills near Vishalgad about 1453. (Imperial Gazetteer vol. 24 Vishalgarh)",
-      "method": "drawn from the sources' descriptions",
-      "sources": [
-        "igi1909",
-        "wikipedia"
-      ],
-      "status": "draft",
-      "regions": "berar nagpur wardha marathwada desh kolhapur sangli jath mudhol jamkhandi bijapur kolaba janjira mahad dabhol gulbarga-region shorapur telangana -bhadrachalam"
     },
     {
       "from": 1470,
@@ -144,7 +123,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada desh south-maratha -dharwar -savanur -guttal -gadag -badami kolaba janjira south-konkan gulbarga-region shorapur telangana -bhadrachalam vengi guntur-region"
+      "regions": "berar nagpur wardha marathwada desh south-maratha -dharwar -savanur -guttal -gadag -badami kolaba janjira south-konkan gulbarga-region raichur-doab -koppal telangana -bhadrachalam vengi guntur-region"
     },
     {
       "from": 1484,
@@ -160,7 +139,7 @@
         "wikipedia"
       ],
       "status": "draft",
-      "regions": "berar nagpur wardha marathwada desh south-maratha -dharwar -savanur -guttal -gadag -badami kolaba janjira south-konkan gulbarga-region shorapur telangana -bhadrachalam"
+      "regions": "berar nagpur wardha marathwada desh south-maratha -dharwar -savanur -guttal -gadag -badami kolaba janjira south-konkan gulbarga-region raichur-doab -koppal telangana -bhadrachalam"
     },
     {
       "from": 1490,

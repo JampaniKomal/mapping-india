@@ -505,14 +505,30 @@
     },
     {
       "from": 1791,
-      "to": 1948,
+      "to": 1818,
       "date_precision": {
-        "from": "circa",
-        "to": "exact"
+        "from": "circa"
       },
       "begin_change": "conquest",
+      "confidence": "medium",
+      "note": "Sindhia's trained battalions beat the Rathors at Merta in 1790 and take Ajmer again.",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "aitchison1909",
+        "wikipedia",
+        "igi1909"
+      ],
+      "status": "draft",
+      "regions": "marwar-region -sirohi"
+    },
+    {
+      "from": 1818,
+      "to": 1948,
+      "date_precision": {
+        "to": "exact"
+      },
       "confidence": "high",
-      "note": "Sindhia's trained battalions beat the Rathors at Merta in 1790 and take Ajmer again. Area in 1909: 34,963 square miles (Imperial Gazetteer vol. 4 p.94).",
+      "note": "Under British protection from 1818. Area in 1909: 34,963 square miles. (Imperial Gazetteer vol. 4 p.94)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

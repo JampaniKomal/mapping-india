@@ -38,6 +38,26 @@
       "sources": [
         "wikipedia"
       ]
+    },
+    {
+      "overlord": "vijayanagara",
+      "relation": "vassal",
+      "from": 1499,
+      "to": 1529,
+      "note": "Under Vijayanagara's governor of the far south.",
+      "sources": [
+        "sewell1932"
+      ]
+    },
+    {
+      "overlord": "madurai-nayak",
+      "relation": "vassal",
+      "from": 1529,
+      "to": 1617,
+      "note": "Under the nayaks of Madurai; Achyuta Raya of Vijayanagara had helped the king who came to the throne in 1534. (Sewell 1932 p.247)",
+      "sources": [
+        "sewell1932"
+      ]
     }
   ],
   "capitals": [
@@ -69,7 +89,7 @@
       "name": "Tenkasi",
       "coordinates": [77.31, 8.96],
       "from": 1422,
-      "to": 1499
+      "to": 1617
     }
   ],
   "territories": [
@@ -111,10 +131,11 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Varaguna I and Shrimara reach the Kaveri and beyond. Shrimara also sacks Anuradhapura. (for Madurai: Imperial Gazetteer vol. 2 p.214)",
+      "note": "Varaguna I and Shrimara reach the Kaveri and beyond. Shrimara also sacks Anuradhapura. (Sewell 1932 p.34; Codrington 1926 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
+        "sewell1932",
+        "codrington1926",
         "wikipedia"
       ],
       "status": "draft",
@@ -127,10 +148,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Beaten at Tellaru. Sena II of Ceylon then plunders Madurai. (Imperial Gazetteer vol. 2 p.331)",
+      "note": "Beaten at Tellaru. Sena II of Ceylon then plunders Madurai. (Codrington 1926 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909",
+        "codrington1926",
         "wikipedia"
       ],
       "status": "draft",
@@ -302,7 +323,7 @@
       "end_change": "conquest",
       "name": "Pandyas of Tenkasi",
       "confidence": "medium",
-      "note": "A line at Tenkasi, independent for much of the century. It lived on under Vijayanagara for another hundred years. (Sewell 1932 p.213)",
+      "note": "A line at Tenkasi, independent for much of the century. (Sewell 1932 p.213)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sewell1932",
@@ -310,6 +331,25 @@
       ],
       "status": "draft",
       "regions": "tinnevelly korkai tenkasi"
+    },
+    {
+      "from": 1499,
+      "to": 1617,
+      "date_precision": {
+        "from": "exact",
+        "to": "circa"
+      },
+      "begin_change": "conquest",
+      "end_change": "unknown",
+      "confidence": "low",
+      "note": "A governor of Vijayanagara takes the lowlands of Tinnevelly. Inscriptions at Tenkasi go on naming Pandya kings: in 1534, 1553, 1563, 1590 and about 1615. (Sewell 1932 p.247, 253, 256, 265, 272)",
+      "method": "drawn from the sources' descriptions",
+      "sources": [
+        "sewell1932",
+        "wikipedia"
+      ],
+      "status": "draft",
+      "regions": "tenkasi"
     }
   ]
 }
