@@ -30,7 +30,6 @@ WEST, EAST, SOUTH, NORTH = 56, 102, -2, 43
 W, H = (EAST - WEST) * STEP, (NORTH - SOUTH) * STEP
 KM = 111.32 / STEP  # north-south size of a cell
 
-FLAT = None            # the relief's value on flat ground, measured below
 HILL = 7.0             # how much slower the steepest ground is than a plain
 SEA = 7.0              # crossing water, so islands join the nearest shore and gulfs stay apart
 SEA_REACH_KM = 45      # districts run this far out to sea; clip.mjs cuts them to the coast

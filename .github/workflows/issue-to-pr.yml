@@ -2,6 +2,8 @@
 # It runs when someone with triage rights puts the label "approved" on an issue made with the form
 # "Propose a border" or "Add a state". scripts/issue.mjs changes the data and runs every data check;
 # the pull request still needs a person's review. If the issue cannot be used, a comment says why.
+# Taking the label off and putting it on again makes the pull request anew, from the main branch as it is
+# then and the issue as it reads then: after an edit of the issue, or when another change got in the way.
 # Repo setting needed: Actions -> General -> "Allow GitHub Actions to create and approve pull requests".
 name: Issue to pull request
 
@@ -9,11 +11,7 @@ on:
   issues:
     types: [labeled]
 
-permissions:
-  contents: write
-  pull-requests: write
-  issues: write
-  actions: write
+permissions: {} # the job below asks for what it needs
 
 concurrency:
   group: issue-${{ github.event.issue.number }}
@@ -22,39 +20,74 @@ jobs:
   make:
     if: github.event.label.name == 'approved'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # the branch
+      pull-requests: write
+      issues: write # the comment
+      actions: write # to start the checks
+    defaults:
+      run:
+        shell: bash
     env:
-      GH_TOKEN: ${{ github.token }}
       N: ${{ github.event.issue.number }}
-      AUTHOR: ${{ github.event.issue.user.login }}
-      AUTHOR_ID: ${{ github.event.issue.user.id }}
+      RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # No step gets the token unless it needs it, and no cache is used here.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
       # The issue's text is a stranger's: the script reads it from the event file, and it never becomes
-      # part of a command.
+      # part of a command. The answer goes to files and to the summary page, not to the log, where a line can
+      # give the runner orders.
       - name: Change the data
         id: data
         run: |
-          if node scripts/issue.mjs "$GITHUB_EVENT_PATH" > /tmp/result.md; then echo "ok=yes" >> "$GITHUB_OUTPUT"; else echo "ok=no" >> "$GITHUB_OUTPUT"; fi
-          cat /tmp/result.md
+          code=0
+          node scripts/issue.mjs "$GITHUB_EVENT_PATH" > "$RUNNER_TEMP/result.md" || code=$?
+          cat "$RUNNER_TEMP/result.md" >> "$GITHUB_STEP_SUMMARY"
+          case $code in
+            0) echo "ok=yes" >> "$GITHUB_OUTPUT" ;;
+            2) echo "ok=no" >> "$GITHUB_OUTPUT" ;; # the issue cannot be used, and the file says why
+            *) exit $code ;;
+          esac
       - name: Say why it cannot be used
         if: steps.data.outputs.ok == 'no'
-        run: gh issue comment "$N" --body-file /tmp/result.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/result.md"
       - name: Open the pull request
         if: steps.data.outputs.ok == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          AUTHOR_ID: ${{ github.event.issue.user.id }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "issue-$N"
           git add data
-          title=$(head -n 1 /tmp/result.md)
+          title=$(head -n 1 "$RUNNER_TEMP/result.md")
           git commit -m "$title" -m "Closes #$N" -m "Co-authored-by: $AUTHOR <$AUTHOR_ID+$AUTHOR@users.noreply.github.com>"
-          git push --force origin "issue-$N"
-          { tail -n +3 /tmp/result.md; echo; echo "Closes #$N. Proposed by @$AUTHOR."; } > /tmp/body.md
-          gh pr create --title "$title" --body-file /tmp/body.md --head "issue-$N" || gh pr edit "issue-$N" --title "$title" --body-file /tmp/body.md
+          git push --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "issue-$N"
+          { tail -n +3 "$RUNNER_TEMP/result.md"; echo; echo "Closes #$N. Proposed by @$AUTHOR."; } > "$RUNNER_TEMP/body.md"
+          # the pull request may be there already, from the first time the label was put on
+          if [ -n "$(gh pr list --head "issue-$N" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "issue-$N" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base main --head "issue-$N" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          fi
           # a pull request made by a workflow does not start the checks by itself
           gh workflow run check.yml --ref "issue-$N" -f base=main
+      - name: Say that something else went wrong
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body "Something went wrong while making the pull request; the proposal itself may be fine. A maintainer can see what in [the log of this run]($RUN). To try again, take the label \`approved\` off and put it on again."

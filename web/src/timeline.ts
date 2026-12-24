@@ -1,7 +1,7 @@
 // The timeline's arithmetic, kept out of the Svelte files so the tests can run it in Node.
 import type { HistEvent } from "./map/types.ts";
 
-/** Years per second while playing (spike 1: fast enough to watch borders move, slow enough to read). */
+/** Years per second while playing (tried out: fast enough to watch borders move, slow enough to read). */
 export const PLAY_SPEED = 25;
 
 /** Events that fall on the timeline. */

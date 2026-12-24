@@ -16,6 +16,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { startServer } from "./serve.mjs";
 import { idle, launchChrome, settle } from "./lib/browser.mjs";
+import { isMain } from "./lib/main.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(root, "site");
@@ -127,8 +128,15 @@ export async function webp(p, png, quality) {
 
 // WebP quality of the posters. With the bold relief (21 Dec 2026) the biggest was 109 KB at 0.7, which
 // broke the 250 KB app budget; at 0.55 it was 94 KB. With the whole timeline (22 Dec) the fullest map was 105 KB, so
-// 0.42 now. A poster shows only until the map has drawn.
+// 0.42 now. A poster shows only until the map has drawn, so the fullest maps go lower still, down to POSTER_MAX.
 const POSTER_QUALITY = 0.42;
+const POSTER_MAX = 80 * 1024;
+async function squeeze(p, png) {
+  for (let quality = POSTER_QUALITY; ; quality -= 0.06) {
+    const file = await webp(p, png, quality);
+    if (file.length <= POSTER_MAX || quality < 0.2) return file;
+  }
+}
 
 // The panels away, and no fades: a picture can be taken as soon as the map is idle.
 const HIDE = `#app > :not(.map), .poster, .maplibregl-control-container { display: none !important; }
@@ -154,7 +162,7 @@ export async function setYear(p, year) {
   await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r())))); // the labels
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+if (isMain(import.meta.url)) {
   const atlasFile = join(site, "data", "atlas", "borders.json");
   if (!existsSync(join(site, "index.html")) || !existsSync(atlasFile)) {
     console.error("Build first: `npm run build` and `npm run build:web`.");
@@ -200,8 +208,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
       if (!posters.has(poster)) {
         posters.add(poster);
         await setYear(tall, year);
-        files[`${poster}-wide.webp`] = await webp(wide, await picture(wide), POSTER_QUALITY);
-        files[`${poster}-tall.webp`] = await webp(tall, await picture(tall), POSTER_QUALITY);
+        files[`${poster}-wide.webp`] = await squeeze(wide, await picture(wide));
+        files[`${poster}-tall.webp`] = await squeeze(tall, await picture(tall));
       }
       for (const [name, buf] of Object.entries(files)) {
         writeFileSync(join(shareDir, name), buf);

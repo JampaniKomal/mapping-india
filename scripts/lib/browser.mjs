@@ -1,11 +1,21 @@
-// What every script that photographs the site shares (screenshots, snapshot, share pages): the
-// browser and how to wait until the map has finished drawing.
+// What every script that opens the site in a browser shares (smoke, screenshots, snapshot, share pages):
+// the browser, how to wait until the map has finished drawing, and what went wrong on the way.
 import { chromium } from "playwright";
 
 /** The installed Chrome (Playwright's own Chromium would need a download), with software WebGL
  * (SwiftShader), so the map draws the same whatever the graphics card. */
 export function launchChrome() {
   return chromium.launch({ channel: "chrome", args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
+}
+
+/** What goes wrong in a page from now on, one line each: errors in the code, files that do not come. */
+export function faultsOf(page) {
+  const faults = [];
+  page.on("pageerror", (e) => faults.push(String(e)));
+  page.on("console", (m) => m.type() === "error" && !/Failed to load resource/.test(m.text()) && faults.push(m.text()));
+  page.on("response", (r) => r.status() >= 400 && faults.push(`${r.status()} ${r.url()}`));
+  page.on("requestfailed", (r) => faults.push(`failed: ${r.url()}`));
+  return faults;
 }
 
 /** Waits for the app, its fonts, the map and its tiles, then the fades (300 ms) and the panel's

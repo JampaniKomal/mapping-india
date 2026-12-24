@@ -12,7 +12,7 @@ Mapping India is a small project with one maintainer, **Jampani Komal** (`Jampan
 
 1. An issue or a pull request, with a published source.
 2. The checks run by themselves: the data is valid, no two states hold the same land, the site builds. The pull request says in words what changes on the map.
-3. A reviewer, or the maintainer, checks the source and the wording. For a proposal made as an issue, the label `approved` turns it into a pull request.
+3. A reviewer, or the maintainer, checks the source and the wording. For a proposal made as an issue, the label `approved` turns it into a pull request: the border keeps its note and its sources, and gets the new land and the new source. After an edit of the issue, or if another change got in the way, taking the label off and putting it on again makes the pull request anew.
 4. The maintainer merges it. The contributor is credited in the commit.
 
 A border stays `draft` until a person has checked it against its source; only then does it become `reviewed`. The first version was drawn by AI assistants under the maintainer's direction, before these steps were in use, and all of it is still `draft`.

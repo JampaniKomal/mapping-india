@@ -24,10 +24,10 @@ function distance(a, b) {
   }
   return row[b.length];
 }
-export function suggest(word, R) {
-  const all = [...R.groups.keys(), ...R.index.keys()];
-  const near = all.map((id) => [id.includes(word) || word.includes(id) ? 1 : distance(word, id), id]).sort((a, b) => a[0] - b[0]);
-  return near.filter(([d]) => d <= Math.max(2, word.length / 3)).slice(0, 3).map(([, id]) => id);
+/** The names in a list that come closest to a word, best first, three at most. */
+export function near(word, all) {
+  const by = all.map((id) => [id.includes(word) || word.includes(id) ? 1 : distance(word, id), id]).sort((a, b) => a[0] - b[0]);
+  return by.filter(([d]) => d <= Math.max(2, word.length / 3)).slice(0, 3).map(([, id]) => id);
 }
 
 /** The districts a list of words names, in order, and what is wrong with the words (as text). */
@@ -48,8 +48,8 @@ export function expand(words, R) {
       if (minus) problems.push(`"${w}": leave out districts, not a whole region`);
       else for (const i of R.groups.get(id).members) add.add(i);
     } else {
-      const near = suggest(id, R);
-      problems.push(`there is no district or region "${id}"${near.length ? ` (did you mean ${near.join(", ")}?)` : ""}`);
+      const like = near(id, [...R.groups.keys(), ...R.index.keys()]);
+      problems.push(`there is no district or region "${id}"${like.length ? ` (did you mean ${like.join(", ")}?)` : ""}`);
     }
   }
   for (const id of drop) if (!add.delete(R.index.get(id))) problems.push(`"-${id}" takes away a district that is not in the list`);

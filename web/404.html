@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>No page here · Mapping India</title>
+  <!-- GitHub Pages shows this for every address of the site that has no page, so it needs no other file.
+       Only whole decades have a page (/1520/), so a single year in the address opens the map at that year. -->
+  <script>
+    const at = location.pathname.match(/^(.*\/)(\d{1,4})\/?$/);
+    if (at && Number(at[2]) >= 1 && Number(at[2]) <= 1947) location.replace(`${at[1]}?year=${Number(at[2])}`);
+  </script>
+  <style>
+    body { max-width: 34em; margin: 14vh auto; padding: 0 20px; background: #efe4cc; color: #3b2c20; font: 17px/1.5 Georgia, serif; }
+    a { color: #8c2f17; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>There is no page at this address</h1>
+  <p>Mapping India shows which states held which land in the Indian subcontinent, for every year from 1 CE to 1947.</p>
+  <p><a href="__HOME__">Open the map</a></p>
+</body>
+</html>

@@ -1,6 +1,9 @@
-# Runs on every pull request: checks the data, tests the code, and makes sure the site builds. A mistake
-# in a border gets a red X with the exact error. The Checks page says in words what changes on the map,
-# and pictures of the years that change (before and after) are attached as "map-pictures".
+# Runs on every pull request: checks the data, tests the code, builds the site and opens it in a browser. A
+# mistake in a border gets a red X with the exact error. The run's summary page says in words what changes
+# on the map, and pictures of the years that change (before and after) are attached as "map-pictures".
+#
+# In all three workflows every action is named by the exact commit of a release (the comment says which), so
+# nobody can change what runs here by moving a tag; and packages install without their own scripts, which none needs.
 name: Check data
 
 on:
@@ -10,7 +13,7 @@ on:
   workflow_dispatch: # issue-to-pr.yml starts it for the pull requests it makes
     inputs:
       base:
-        description: Base branch or commit to compare the map against (leave empty to skip map diff and pictures)
+        description: Branch or commit to compare the map with (empty = no comparison and no pictures)
         required: false
         type: string
         default: ""
@@ -18,20 +21,32 @@ on:
 permissions:
   contents: read
 
+env:
+  # what to compare with; empty on a push to main
+  BASE: ${{ github.event.pull_request.base.sha || inputs.base }}
+
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash # stops at the first error, inside a pipe too
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: 22
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - name: Data files in the one layout (fix with "npm run format")
         run: npm run format -- --check
       - name: Check the data
-        run: npm run validate
+        run: |
+          printf '## The data check\n\n' >> "$GITHUB_STEP_SUMMARY"
+          npm run --silent validate | sed 's/^/    /' | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Unit tests
         run: npm test
       - name: Build the data
@@ -42,29 +57,32 @@ jobs:
         run: npm run build:web
       - name: Size budgets
         run: npm run budgets
+      - name: Open the site in a browser
+        run: npm run smoke
       # Screenshots (npm run screenshots) join once the runner has its own Linux baselines, since text
       # is drawn by the operating system.
 
-      - uses: actions/checkout@v4
-        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: env.BASE != ''
         with:
-          ref: ${{ github.event.pull_request.base.sha || inputs.base }}
+          ref: ${{ env.BASE }}
           path: base
+          persist-credentials: false
       - name: What changes on the map
-        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
+        if: env.BASE != ''
         run: node scripts/diff.mjs base | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pictures of the years that change
-        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
+        if: env.BASE != ''
         run: |
           years=$(node scripts/diff.mjs base --years)
           if [ -n "$years" ]; then
-            (cd base && node scripts/build.mjs)
+            (cd base && node scripts/build.mjs) # with its own scripts, and the packages of the folder above
             cp -r base/site/data/atlas site/data/before
             node scripts/snapshot.mjs --data before --tag before --map-only --years "$years"
             node scripts/snapshot.mjs --tag after --map-only --years "$years"
           fi
-      - uses: actions/upload-artifact@v4
-        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.base != '')
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: env.BASE != ''
         with:
           name: map-pictures
           path: out/snapshots

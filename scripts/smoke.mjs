@@ -1,0 +1,126 @@
+// npm run smoke — opens the built site in the installed Chrome and looks that a visit works: the map, the
+// names and the list on a desktop, a tap on a phone, a state's card with its sources, a link with rubbish in it, an
+// address without a page, and the map without a network. Run it after `npm run build` and `npm run build:web`.
+// Pictures are compared by scripts/screenshots.mjs, not here. Exits 1 if a check fails.
+import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { startServer } from "./serve.mjs";
+import { faultsOf, launchChrome, settle } from "./lib/browser.mjs";
+import { isMain } from "./lib/main.mjs";
+
+const DESK = { viewport: { width: 1280, height: 800 } };
+const PHONE = { viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true };
+
+/** The average red, green and blue of the 12 by 12 pixels around a place on the map. */
+async function colorAt(page, lonLat) {
+  const at = await page.evaluate((p) => window.atlas.map.project(p), lonLat);
+  const png = await page.screenshot({ clip: { x: at.x - 6, y: at.y - 6, width: 12, height: 12 } });
+  return page.evaluate(async (b64) => {
+    const image = await createImageBitmap(await (await fetch(`data:image/png;base64,${b64}`)).blob());
+    const c = new OffscreenCanvas(image.width, image.height).getContext("2d");
+    c.drawImage(image, 0, 0);
+    const { data } = c.getImageData(0, 0, image.width, image.height), sum = [0, 0, 0];
+    for (let i = 0; i < data.length; i++) if (i % 4 < 3) sum[i % 4] += data[i];
+    return sum.map((v) => v / (data.length / 4));
+  }, png.toString("base64"));
+}
+
+/** Each check gets `visit(address, context)`, which opens a page and waits until its map stands still. */
+const CHECKS = {
+  "a desktop: the map, the names, the list, and another year": async (visit) => {
+    const { page, faults } = await visit("?year=1700", DESK);
+    const { states, labels } = await page.evaluate(() => window.atlas.debug());
+    assert.ok(states > 50 && labels > 10, `${states} states and ${labels} names`);
+    assert.equal(await page.locator(".panel [data-state]").count(), Math.min(states, 40));
+    const before = await colorAt(page, [79.1, 20.6]); // Nagpur: Mughal in 1700, Maratha in 1760
+    await page.evaluate(() => window.atlas.setYear(1760, false));
+    await settle(page);
+    const after = await colorAt(page, [79.1, 20.6]);
+    assert.ok(Math.hypot(...before.map((v, i) => v - after[i])) > 12, `the land kept its colour: ${before.map(Math.round)} and ${after.map(Math.round)}`);
+    return faults;
+  },
+  "a phone: a tap on the map says who held the place": async (visit) => {
+    const { page, faults } = await visit("?year=1700", PHONE);
+    assert.equal(await page.locator(".panel .fold").getAttribute("aria-expanded"), "false");
+    const { x, y } = await page.evaluate(() => window.atlas.map.project([77.2, 28.6]));
+    await page.touchscreen.tap(x, y);
+    await page.locator("#info-mughal").waitFor();
+    await page.locator("#place-delhi").waitFor();
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0, "nothing hangs over the side");
+    return faults;
+  },
+  "a state's card: its note and its sources": async (visit) => {
+    const { page, faults } = await visit("?year=1700&state=mughal", DESK);
+    await page.getByRole("heading", { name: "Sources" }).waitFor();
+    assert.ok((await page.locator(".info li").count()) > 0);
+    return faults;
+  },
+  "a link with rubbish in it opens the map all the same": async (visit) => {
+    const { page, faults } = await visit("?year=abc&view=1,2,x&state=nobody&place=nowhere", DESK);
+    assert.ok((await page.evaluate(() => window.atlas.debug().states)) > 0);
+    return faults;
+  },
+  "an address without a page: a year opens the map, the rest says so": async (visit, { base, browser }) => {
+    const { page } = await visit("1526/", DESK);
+    assert.equal(await page.evaluate(() => window.atlas.now().year), 1526);
+    const other = await browser.newPage();
+    const answer = await other.goto(`${base}/nothing/here/`);
+    assert.equal(answer.status(), 404);
+    await other.getByRole("link", { name: "Open the map" }).waitFor();
+    await other.close();
+    return [];
+  },
+  "without a network, after one visit": async (visit) => {
+    const { page, context, faults } = await visit("?year=1526", { ...DESK, serviceWorkers: "allow" });
+    await page.waitForFunction(async () => (await caches.match("data/atlas/borders.json")) && (await caches.match("data/atlas/notes.json")) && (await caches.match(location.href.split("?")[0])), null, { timeout: 30_000, polling: 500 });
+    const online = faults.splice(0);
+    await context.setOffline(true);
+    await page.reload();
+    await settle(page);
+    assert.ok((await page.evaluate(() => window.atlas.debug().labels)) > 10);
+    return online;
+  },
+};
+
+if (isMain(import.meta.url)) {
+  const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
+  if (!existsSync(join(site, "index.html")) || !existsSync(join(site, "data", "atlas", "borders.json"))) {
+    console.error("Build first: `npm run build` and `npm run build:web`.");
+    process.exit(1);
+  }
+  const server = await startServer(site, 0), base = `http://localhost:${server.address().port}`;
+  const browser = await launchChrome();
+  const run = async ([name, check]) => {
+    const contexts = [];
+    const visit = async (address, options) => {
+      const context = await browser.newContext({ reducedMotion: "reduce", serviceWorkers: "block", ...options });
+      contexts.push(context);
+      const page = await context.newPage(), faults = faultsOf(page);
+      await page.goto(`${base}/${address}`);
+      await settle(page);
+      return { page, context, faults };
+    };
+    try {
+      const faults = await check(visit, { base, browser });
+      if (faults.length) throw new Error(faults.join(" | "));
+      console.log(`ok   ${name}`);
+      return true;
+    } catch (e) {
+      console.log(`FAIL ${name}: ${e.message}`);
+      return false;
+    } finally {
+      for (const c of contexts) await c.close();
+    }
+  };
+  try {
+    // three at a time: they share the processor for drawing
+    const waiting = Object.entries(CHECKS), results = [];
+    await Promise.all([0, 1, 2].map(async () => { while (waiting.length) results.push(await run(waiting.shift())); }));
+    process.exitCode = results.every(Boolean) ? 0 : 1;
+  } finally {
+    await browser.close();
+    server.close();
+  }
+}

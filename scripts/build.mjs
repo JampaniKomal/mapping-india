@@ -18,6 +18,7 @@ import { topology } from "topojson-server";
 import { loadData, validate } from "./lib/validate.mjs";
 import { compress, expand, km2Of, outline } from "./lib/regions.mjs";
 import { labelPoint, sparePoints } from "./lib/label.mjs";
+import { isMain } from "./lib/main.mjs";
 
 const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
 
@@ -61,7 +62,7 @@ export function buildAtlas({ polities, events, sources, regions: R }) {
   return { atlas, notes };
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+if (isMain(import.meta.url)) {
   const root = join(dirname(fileURLToPath(import.meta.url)), "..");
   const args = process.argv.slice(2);
   const opt = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);

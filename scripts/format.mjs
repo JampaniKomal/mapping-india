@@ -3,7 +3,7 @@
 // Extra arguments name single files instead of every file under data/.
 import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { dirname, join, relative } from "node:path";
+import { dirname, join, relative, resolve } from "node:path";
 import { formatData, kindOf } from "./lib/format.mjs";
 import { readRegions } from "./lib/regions.mjs";
 
@@ -21,7 +21,7 @@ function walk(dir) {
   });
 }
 
-const files = named.length ? named.map((f) => join(process.cwd(), f)) : walk(join(root, "data"));
+const files = named.length ? named.map((f) => resolve(f)) : walk(join(root, "data"));
 let bad = 0, changed = 0;
 for (const file of files) {
   const rel = relative(root, file).replace(/\\/g, "/");

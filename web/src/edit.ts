@@ -75,7 +75,7 @@ export function changes(atlas: Atlas, draft: Draft, before: Border | null): Chan
   return { added, removed, taken, own, km2: km2Of([...draft.set], atlas.regions) };
 }
 
-/** Return a reason if the draft breaks the Himalayan frontier rule (POLICY.md B.1), or null. */
+/** Return a reason if the draft breaks the Himalayan frontier rule (docs/POLICY.md), or null. */
 export function frontierProblem(atlas: Atlas, draft: Draft): string | null {
   const id =
     draft.state !== null

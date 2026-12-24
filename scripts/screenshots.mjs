@@ -13,7 +13,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { startServer } from "./serve.mjs";
-import { launchChrome, settle } from "./lib/browser.mjs";
+import { faultsOf, launchChrome, settle } from "./lib/browser.mjs";
+import { isMain } from "./lib/main.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(root, "site");
@@ -94,12 +95,7 @@ async function shoot(browser, base, c) {
   // no service worker: every run starts from the network, as the baselines did
   const ctx = await browser.newContext({ ...c.context, deviceScaleFactor: 1, reducedMotion: "reduce", serviceWorkers: "block" });
   const page = await ctx.newPage();
-  const errors = [];
-  page.on("pageerror", (e) => errors.push(String(e)));
-  // the browser's own favicon request is not the site's (it has no icon yet)
-  page.on("console", (m) => m.type() === "error" && !/status of 404/.test(m.text()) && errors.push(m.text()));
-  page.on("response", (r) => r.status() >= 400 && !r.url().endsWith("/favicon.ico") && errors.push(`${r.status()} ${r.url()}`));
-  page.on("requestfailed", (r) => errors.push(`failed: ${r.url()}`));
+  const errors = faultsOf(page);
   await page.goto(`${base}/?${c.query}`);
   await settle(page);
   const png = await page.screenshot();
@@ -107,7 +103,7 @@ async function shoot(browser, base, c) {
   return { png, errors };
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+if (isMain(import.meta.url)) {
   const args = process.argv.slice(2);
   const update = args.includes("--update");
   const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;

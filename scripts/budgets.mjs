@@ -11,6 +11,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
+import { isMain } from "./lib/main.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(root, "site");
@@ -56,7 +57,7 @@ export function checkBudgets(siteDir) {
   return results.map((r) => ({ ...r, ok: r.kb <= r.limit }));
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+if (isMain(import.meta.url)) {
   if (!existsSync(join(site, "index.html"))) {
     console.error("site/index.html is missing: run `npm run build` and `npm run build:web` first.");
     process.exit(1);
@@ -81,7 +82,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   info("  the map engine (MapLibre JS + CSS)", engine.filter((f) => !/worker/.test(f)));
   info("  its worker", engine.filter((f) => /worker/.test(f)));
   info("  rivers and lakes", ["rivers.json", "lakes.json"].map((f) => join(site, "basemap", f)));
-  console.log("  relief tiles: about 250 KB on a phone, 360 KB on a desktop (spike 3)");
+  console.log("  relief tiles: about 250 KB on a phone, 360 KB on a desktop");
 
   const over = results.filter((r) => !r.ok);
   if (over.length) {

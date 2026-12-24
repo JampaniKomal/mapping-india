@@ -1,8 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { cpSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { loadData, validate } from "../scripts/lib/validate.mjs";
+import { booksIn, loadData, validate } from "../scripts/lib/validate.mjs";
 import { miniRegions, polity } from "./helpers.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -35,6 +37,15 @@ test("a book named in a note must be in the sources", () => {
   assert.match(errs("x. (Stein vol. 2 p.433)", "s1"), /must list "stein1900" or "stein1907"/);
   assert.equal(errs("x. (Stein vol. 2 p.433)", "stein1900"), "");
   assert.equal(errs("Taken in 1887. (Unknown 1900 p.4)", "s1"), "", "a year or an unknown book names no source");
+});
+
+test("the ways a note may name a book", () => {
+  const books = Object.fromEntries(["smith1914", "smith1917", "ray1931", "igi1909"].map((k) => [k, {}]));
+  const keys = (text) => booksIn(text, books).join();
+  for (const text of ["Smith 1914 p.395", "Smith (1914), p. 395", "See Smith, 1914, pp. 395-396", "as in Smith 1914, p. 3"]) assert.equal(keys(text), "smith1914", text);
+  assert.equal(keys("In Ray vol. 1 p.3 and Imperial Gazetteer, vol. 2, p. 4"), "ray1931,igi1909");
+  assert.equal(keys("Smith 1920 p.4; taken in 1914; Ray says so"), "", "another year, or no page, is no reference");
+  assert.equal(keys(undefined), "");
 });
 
 test("the list of districts must make sense", () => {
@@ -114,6 +125,92 @@ test("source url must be https or null", () => {
   assert.equal(errs(null), "");
 });
 
+// One wrong value at a time: [what to break in a good state, what the check must say]
+test("every rule of a state's file answers a wrong value", () => {
+  const t = (over) => [{}, over];
+  const cases = [
+    [{ color: "red" }, /"color" must look like/],
+    [{ color: undefined }, /"color" must look like/],
+    [{ name: " " }, /missing "name"/],
+    [{ id: "Test" }, /"id" must be lowercase-with-dashes/],
+    [{ id: "con" }, /a file cannot be called "con" on Windows/],
+    [{ id: "a".repeat(61) }, /"id" has 61 letters; 60 is the most/],
+    [{ wikipedia: "http://en.wikipedia.org/wiki/X" }, /"wikipedia" must be/],
+    [{ wikipedia: 7 }, /"wikipedia" must be/],
+    [{ colour: "#123456" }, /unknown field "colour" \(did you mean "color"\?\)/],
+    [{ capitals: ["Delhi"] }, /capital 0: must be an object/],
+    [{ capitals: [{ name: "C", coordinates: [80.5, 24.5], from: 100, to: 200, until: 3 }] }, /capital 0.*unknown field "until"/],
+    [{ overlords: [null] }, /overlord 0.*must be an object/],
+    [{ territories: [null] }, /territory 0: must be an object/],
+    [{ territories: [] }, /territories/],
+    [...t({ confidence: "sure" }), /"confidence" must be one of high, medium, low/],
+    [...t({ status: "done" }), /"status" must be/],
+    [...t({ note: "" }), /missing "note"/],
+    [...t({ notes: "x" }), /unknown field "notes" \(did you mean "note"\?\)/],
+    [...t({ sources: "s1" }), /at least one source/],
+    [...t({ from: 100, to: 100 }), /"from" \(100\) must be before "to" \(100\)/],
+    [...t({ from: 100.5 }), /must be whole years/],
+    [...t({ from: "100" }), /must be whole years/],
+    [...t({ from: 0 }), /the map runs from 1 to 1947/],
+    [...t({ to: 1949 }), /the map runs from 1 to 1947/],
+  ].map((c) => (c.length === 3 ? c : [c[0], {}, c[1]]));
+  for (const [over, terr, expected] of cases) assert.match(run([polity(over, terr)]).errors.join("\n"), expected, JSON.stringify([over, terr]));
+  assert.deepEqual(run([polity({}, { from: 1, to: 1948, regions: "n1" })]).errors, [], "the first and the last year are fine");
+});
+
+test("every rule of the events and the sources answers a wrong value", () => {
+  const events = (...list) => run([polity()], list).errors.join("\n");
+  assert.equal(events({ year: 1, text: "x" }, { year: 1947, text: "x", polities: ["test"] }), "");
+  assert.match(events({ year: 0, text: "x" }), /"year" must be a whole year from 1 to 1947/);
+  assert.match(events({ year: 1948, text: "x" }), /"year" must be a whole year from 1 to 1947/);
+  assert.match(events({ year: 150 }), /missing "text"/);
+  assert.match(events({ year: 150, text: "x" }, { year: 150, text: "x" }), /item 1: the same event as item 0/);
+  assert.match(events({ year: 150, text: "x", polities: "test" }), /"polities" must be a list/);
+  assert.match(events({ year: 150, text: "x", polity: ["test"] }), /unknown field "polity"/);
+  assert.match(events(null), /item 0: must be an object/);
+  assert.match(run([polity()], [{ year: 150, text: "x".repeat(101) }]).warnings.join(), /101 characters/);
+  assert.match(run([polity()], { year: 150 }).errors.join(), /events\.json: must be a list/);
+  const source = (s) => validate({ polities: [polity()], sources: { s1: s }, events: [], regions }).errors.join("\n");
+  assert.match(source({}), /missing "citation"/);
+  assert.match(source("Some atlas"), /"s1": must be an object/);
+  assert.match(source({ citation: "x", link: "https://example.org" }), /unknown field "link"/);
+});
+
+test("a file that cannot be read is named once, and nothing else is blamed on it", () => {
+  const dir = mkdtempSync(join(tmpdir(), "mapping-india-"));
+  try {
+    cpSync(join(root, "data"), join(dir, "data"), { recursive: true });
+    const broken = (...path) => writeFileSync(join(dir, "data", ...path), '{ "id": "mughal" "name": 3 }');
+    broken("polities", "mughal.json"); // an overlord of many, and named by many events
+    let { errors } = validate(loadData(dir));
+    assert.equal(errors.length, 1, errors.join("\n"));
+    assert.match(errors[0], /mughal\.json: not valid JSON/);
+    cpSync(join(root, "data", "polities", "mughal.json"), join(dir, "data", "polities", "mughal.json"));
+    broken("sources.json");
+    broken("events.json");
+    ({ errors } = validate(loadData(dir)));
+    assert.equal(errors.length, 2, errors.join("\n"));
+    assert.match(errors.join("\n"), /sources\.json: not valid JSON[^]*events\.json: not valid JSON/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("neighbours in colours that look the same give a warning", () => {
+  const next = (color, terr = {}) => run([polity({ color: "#8a6d3b" }), polity({ id: "other", name: "Other", color }, { regions: "n3", ...terr })]).warnings.join();
+  assert.match(next("#8c6f3d"), /other and test are neighbours in 100, and their colours look the same/);
+  assert.equal(next("#3b6d8a"), "");
+  assert.equal(next("#8c6f3d", { from: 200, to: 300 }), "", "not in the same year");
+  assert.equal(next("#8c6f3d", { regions: "s4", to: 180 }), "", "not next to each other");
+});
+
+test("nobody stands under a state that stands under them", () => {
+  const state = (id, regions, overlord, from = 100, to = 200) => polity({ id, name: id, overlords: overlord ? [{ overlord, relation: "vassal", from, to, sources: ["s1"] }] : undefined }, { regions });
+  const { errors } = run([state("a", "n1", "b"), state("b", "n2", "c", 150), state("c", "n3", "a", 100, 160)]);
+  assert.deepEqual(errors.map((e) => e.replace(/^.*?: /, "")), ["a circle of overlords in 150: a under b under c under a"]);
+  assert.deepEqual(run([state("a", "n1", "b"), state("b", "n2", "c", 150), state("c", "n3", "a", 100, 150)]).errors, [], "never all in one year");
+});
+
 test("events must point at real polities", () => {
   assert.match(run([polity()], [{ year: 150, text: "x", polities: ["ghost"] }]).errors.join(), /unknown polity/);
 });
@@ -124,7 +221,7 @@ test("short_name is required and short", () => {
   assert.deepEqual(errors, []);
   assert.match(warnings.join(), /short_name" is 27 characters/);
   // a border can have a map label of its own
-  assert.match(run([polity({}, { short_name: "" })]).errors.join(), /"short_name" \(optional map label/);
+  assert.match(run([polity({}, { short_name: "" })]).errors.join(), /"short_name" \(optional: another map label/);
   assert.match(run([polity({}, { short_name: "A Very Long State Name Here" })]).warnings.join(), /territory 0 .*"short_name" is 27 characters/);
 });
 

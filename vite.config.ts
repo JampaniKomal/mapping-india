@@ -53,7 +53,7 @@ function clearLastBuild(): Plugin {
     name: "clear-last-build",
     apply: "build",
     async buildStart() {
-      for (const f of ["assets", "share", "index.html", "sw.js", "sitemap.xml"]) await rm(join(site, f), { recursive: true, force: true });
+      for (const f of ["assets", "share", "index.html", "404.html", "sw.js", "sitemap.xml"]) await rm(join(site, f), { recursive: true, force: true });
       for (const f of await readdir(site)) if (/^\d+$/.test(f)) await rm(join(site, f), { recursive: true, force: true });
     },
   };
@@ -90,10 +90,23 @@ function serviceWorker(): Plugin {
   };
 }
 
+// The page for addresses that do not exist (web/404.html), with the site's address filled in.
+function notFoundPage(): Plugin {
+  return {
+    name: "not-found-page",
+    apply: "build",
+    async generateBundle() {
+      const { homepage } = JSON.parse(await readFile(fileURLToPath(new URL("./package.json", import.meta.url)), "utf8"));
+      const page = await readFile(fileURLToPath(new URL("./web/404.html", import.meta.url)), "utf8");
+      this.emitFile({ type: "asset", fileName: "404.html", source: page.replace("__HOME__", homepage) });
+    },
+  };
+}
+
 export default defineConfig({
   root: fileURLToPath(new URL("./web/", import.meta.url)), // so it runs from any folder
   base: "./",
-  plugins: [svelte(), serveSiteFolders(), clearLastBuild(), serviceWorker()],
+  plugins: [svelte(), serveSiteFolders(), clearLastBuild(), serviceWorker(), notFoundPage()],
   server: { port: 5175, strictPort: true },
   build: {
     outDir: "../site",

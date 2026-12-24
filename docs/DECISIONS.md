@@ -19,6 +19,20 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 - **Said truthfully:** most borders also use the English Wikipedia for facts and dates, not only the books. No outside review stood behind the first version, so every border is a draft.
 - Not chosen: keeping every working paper in view. Openness is this file and the sources of each border; a stranger should not have to dig through two hundred files to find them.
 
+### How a suggestion becomes a change
+
+- **An approved suggestion no longer wipes what the border said.** Until today the new border replaced the old one, with its note, its sources, its name and its dating. Now the old border keeps all of that and only its land changes; the new source and what it says are added. Years without a border get a new one.
+- **The pull request says what a reviewer has to look at:** what stays, what is new, who loses land, what has to be added by hand (for a new state: summary, capital, overlord), and three boxes to tick before merging. The proposer's own words stand there between backticks, so they can call nobody and pass for nobody's.
+- **Told apart:** a proposal that cannot be used gets the reason as a comment; a fault of ours gets another comment, with a link to the log. Taking the label `approved` off and putting it on again makes the pull request anew.
+- **The three workflows** name every action by the exact commit of its release, install packages without running their scripts, and give the token only to the steps that need it. They have been tried on a copy with a stand-in for GitHub, not on GitHub itself, where Actions are still off.
+
+### The data check
+
+- Stricter: years outside 1 to 1947, a field nobody knows ("did you mean"), the same event twice, a border without a note, a circle of overlords, and names that Windows cannot store are now errors; two neighbours in nearly the same colour give a warning. A file that cannot be read is named once, and nothing else is blamed on it. In the real data none of this was wrong.
+- Every rule has a test with a wrong value. The new tests found a fault in the new circle check itself before it was used.
+- **A small browser check** (`npm run smoke`) opens the built site and tries what a visitor does, also on a phone and without a network. It runs on every pull request, before the pictures.
+- A wrong address now shows a page of our own; a single year in the address (`/1526/`) opens the map at that year.
+
 ---
 
 ## 23 Dec 2026, tenth part: the check before going public, first half (Claude's calls, delegated)

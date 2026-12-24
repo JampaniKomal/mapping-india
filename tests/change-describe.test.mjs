@@ -17,7 +17,7 @@ const fixture = () => ({
 
 test("describe: splitting a neighbour does not falsely flag its details as changed", () => {
   const before = fixture(), after = fixture();
-  applyBorder(after.polities, regions, "a", { from: 120, to: 180, confidence: "low", note: "new note", sources: ["s1"], status: "draft", regions: "north m1" });
+  applyBorder(after.polities, regions, "a", { from: 120, to: 180, confidence: "low", note: "new note", sources: ["s1"], status: "draft", regions: "north m1" }, () => ({ note: "new note" }));
   const { lines } = describe(before, after, regions);
   const detailsLine = lines.find((l) => l.startsWith("- Notes, dates, sources or other details changed:"));
   assert.ok(detailsLine, "A Empire's new border has a different note");

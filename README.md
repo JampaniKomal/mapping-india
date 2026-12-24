@@ -56,6 +56,7 @@ To work on the site itself, run `npm run dev` after the data build: http://local
 | `npm run check:web` | Type-checks the site |
 | `npm run build:share` | After both builds: a page, a preview picture and a poster for every decade, photographed in Chrome (a few minutes) |
 | `npm run budgets` | Checks the download sizes: the site before the map engine at most 250 KB, the whole timeline 300 KB, the notes 300 KB |
+| `npm run smoke` | Opens the built site in Chrome and tries it: a desktop, a phone, a state's card, a broken link, no network |
 | `npm run screenshots` | Photographs the site at fixed years and compares with `tests/screenshots/`; `-- --update` saves new pictures once you have looked at them |
 
 Keys: `←` `→` step a year (with Shift, ten), `Home` and `End` go to the first and last, `Space` plays or pauses, `Escape` closes what is open.
