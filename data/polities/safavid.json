@@ -49,9 +49,10 @@
       },
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Uzbeks hold Herat from 1588. Kandahar is Persian until 1595.",
+      "note": "The Uzbeks hold Herat from 1588. Kandahar is Persian until 1595. (Sykes 1915 vol. 2 p.258; Oxford History 1923 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sykes1915",
         "oxford1923",
         "wikipedia"
       ],
