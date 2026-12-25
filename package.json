@@ -1,6 +1,6 @@
 {
   "name": "mapping-india",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Who held which land in the Indian subcontinent, for every year from 1 CE to 1947: an open map with a source for every border.",
   "type": "module",

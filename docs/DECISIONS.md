@@ -6,6 +6,13 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 25 Dec 2026, third part: version 1.0, without Zenodo
+
+- **Version 1.0.0 is a plain GitHub release.** Until now the plan was to connect Zenodo first, for a DOI (a lasting number that scholars cite). That needs an account at one more site. GitHub's **Cite this repository** gives a citation without it, and a later release can still get a DOI.
+- **Komal looked at the map on a real phone:** fine.
+
+---
+
 ## 25 Dec 2026, second part: the map is public
 
 Komal left the decision to Claude, and Claude decided to open it the same day.

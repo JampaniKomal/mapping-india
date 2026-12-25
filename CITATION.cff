@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use Mapping India data or code, please cite it using the metadata below."
 title: "Mapping India"
 type: dataset
+version: "1.0.0"
+date-released: "2026-12-25"
 authors:
   - family-names: "Jampani"
     given-names: "Komal"

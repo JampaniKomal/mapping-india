@@ -10,10 +10,11 @@
 
 ## Still to do from the opening
 
-1. A look on a real phone, and in Firefox and Safari.
+1. A look in Firefox and Safari. (Komal has looked on a real phone: fine.)
 2. **Add a state,** sent once from the live map. (A border was sent and merged that way on the first day.)
 3. A preview picture for the repository, in its settings on GitHub.
-4. Connect Zenodo, and only then make release v1.0.0, so that the release gets a DOI. The DOI goes into `CITATION.cff` and the README.
+
+Version 1.0.0 was released on 25 December 2026. A DOI from Zenodo can come with any later release, if scholars ask for one.
 
 ## After that
 
