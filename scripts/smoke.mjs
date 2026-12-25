@@ -69,6 +69,12 @@ const CHECKS = {
     await page.getByLabel("Or by its name").fill("Goa");
     await page.keyboard.press("Enter");
     assert.match(await page.locator(".edit .plus").innerText(), /Goa/);
+    await page.getByLabel("Or by its name").fill("Patna"); // two places: the city, and a state in Orissa
+    await page.keyboard.press("Enter");
+    assert.doesNotMatch(await page.locator(".edit").innerText(), /Patna|Pataliputra/);
+    await page.getByLabel("Or by its name").fill("Patna (Bihar)");
+    await page.keyboard.press("Enter");
+    assert.match(await page.locator(".edit").innerText(), /Pataliputra/);
     await page.getByLabel("Source, with the page").fill("Smith 1914 p.1");
     const to = new URL(await page.locator(".edit .send").getAttribute("href"));
     assert.equal(to.origin + to.pathname, "https://github.com/JampaniKomal/mapping-india/issues/new");

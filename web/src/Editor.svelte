@@ -4,6 +4,7 @@
   import type { Atlas } from "./map/atlas.ts";
   import type { Border } from "./map/types.ts";
   import { changes, draftIssue, missing, type Draft } from "./edit.ts";
+  import { pieceNames } from "./find.ts";
   import { fmtArea } from "./panels.ts";
 
   interface Props {
@@ -24,17 +25,17 @@
   const s = $derived(draft.state === null ? null : data.states[draft.state]!);
   const c = $derived(changes(data, draft, before));
   const todo = $derived(missing(draft, c, data));
-  // by name: a few names are there twice, and those carry their id
-  const pieces = $derived.by(() => {
-    const all = data.regions.districts, seen = new Map<string, number>();
-    for (const d of all) seen.set(d.name, (seen.get(d.name) ?? 0) + 1);
-    return all.map((d) => (seen.get(d.name)! > 1 ? `${d.name} (${d.id})` : d.name));
-  });
+  const pieces = $derived(pieceNames(data));
   function byName(e: Event & { currentTarget: HTMLInputElement }) {
-    const k = pieces.findIndex((n) => n.toLowerCase() === e.currentTarget.value.trim().toLowerCase());
-    if (k < 0) return;
-    onpick(k);
-    e.currentTarget.value = "";
+    const box = e.currentTarget, typed = box.value.trim().toLowerCase();
+    if (!typed) return;
+    const hit = [...pieces].find(([n]) => n.toLowerCase() === typed);
+    if (!hit) {
+      box.setCustomValidity("Choose a name from the list"); // unknown, or shared by two places
+      return box.reportValidity();
+    }
+    onpick(hit[1]);
+    box.value = "";
   }
   const names = (ids: number[]) => {
     const all = ids.map((i) => data.regions.districts[i]!.name);
@@ -49,8 +50,8 @@
     Click a piece of land on the map to add it or take it away.
     <label><input type="checkbox" bind:checked={whole} /> Whole regions at once</label>
   </p>
-  <label class="field">Or by its name<input type="text" list="pieces" onchange={byName} placeholder="A town or region, then Enter" /></label>
-  <datalist id="pieces">{#each pieces as name (name)}<option value={name}></option>{/each}</datalist>
+  <label class="field">Or by its name<input type="text" list="pieces" onchange={byName} oninput={(e) => e.currentTarget.setCustomValidity("")} placeholder="A town or region, then Enter" /></label>
+  <datalist id="pieces">{#each pieces.keys() as name (name)}<option value={name}></option>{/each}</datalist>
 
   {#if !s}
     <label class="field">Name<input type="text" bind:value={draft.name} placeholder="Its usual English name" maxlength="80" /></label>

@@ -6,6 +6,13 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 25 Dec 2026, fourth part: which Patna?
+
+- **The editor's name field knew only the map's own names.** "Patna" gave Patna State in Orissa, not the city in Bihar, which the map calls Pataliputra. Now the list also has the names of today (Mumbai, Patna), and where two places share a name each carries its region: "Patna (Bihar)", "Hyderabad (Deccan)". A name that could be two places picks neither and asks to choose from the list.
+- **"Add a state" was tried on the live map** up to GitHub's filled-in form. It was not sent, so that no test stands among the real suggestions.
+
+---
+
 ## 25 Dec 2026, third part: version 1.0, without Zenodo
 
 - **Version 1.0.0 is a plain GitHub release.** Until now the plan was to connect Zenodo first, for a DOI (a lasting number that scholars cite). That needs an account at one more site. GitHub's **Cite this repository** gives a citation without it, and a later release can still get a DOI.

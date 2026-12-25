@@ -21,6 +21,21 @@ function fit(name: string, q: string): number {
   return n === q ? 0 : n.startsWith(q) ? 1 : n.split(/[^a-z0-9]+/).some((w) => w.startsWith(q)) || n.includes(` ${q}`) ? 2 : -1;
 }
 
+const regionOf = ({ regions }: Atlas, piece: number) => regions.groups.get(regions.districts[piece]!.group)!.name;
+
+/** Every name that a piece of land goes by, of old and of today, each only once: where two pieces share a name, or an
+ * old name is a big town of today elsewhere ("Patna (Bihar)"), the region is added. For the editor's list. */
+export function pieceNames(atlas: Atlas): Map<string, number> {
+  const all = atlas.regions.districts, seen = new Map<string, number>();
+  const bare = (name: string) => plain(name).replace(/ \(.*/, "");
+  for (const d of all) for (const n of new Set([d.name, ...(d.today ?? [])].map(bare))) seen.set(n, (seen.get(n) ?? 0) + 1);
+  const out = new Map<string, number>();
+  all.forEach((d, i) => {
+    for (const n of [d.name, ...(d.today ?? [])]) out.set(seen.get(bare(n))! > 1 && !n.includes("(") ? `${n} (${regionOf(atlas, i)})` : n, i);
+  });
+  return out;
+}
+
 /** The best matches for what the reader typed, two letters or more. */
 export function find(atlas: Atlas, text: string, max = 12): Found[] {
   const q = plain(text).trim();
@@ -28,7 +43,7 @@ export function find(atlas: Atlas, text: string, max = 12): Found[] {
   const out: (Found & { rank: number })[] = [];
   atlas.regions.districts.forEach((d, id) => {
     const rank = fit(d.name, q);
-    if (rank >= 0) out.push({ rank, kind: "place", id, name: d.name, about: "place through time" });
+    if (rank >= 0) out.push({ rank, kind: "place", id, name: d.name, about: `place in ${regionOf(atlas, id)}` });
     for (const name of d.today ?? []) {
       const r = fit(name, q);
       if (r >= 0) out.push({ rank: r + 0.1, kind: "place", id, name, about: `today; on this map: ${d.name}` });

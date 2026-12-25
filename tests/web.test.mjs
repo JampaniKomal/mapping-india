@@ -12,7 +12,7 @@ import { ALPHA, boxOf, boxOfBorder, decode, districtUnder, edgesOf, frameAt, his
 import { Fader } from "../web/src/map/fade.ts";
 import { dotMesh, edgeMesh, flat, landMesh } from "../web/src/map/mesh.ts";
 import { REPO, changeText, editUrl, fmtArea, fmtSpan, formatView, issueUrl, parseView, parseYear, recentEvent, splitNote } from "../web/src/panels.ts";
-import { find, nearestYear } from "../web/src/find.ts";
+import { find, nearestYear, pieceNames } from "../web/src/find.ts";
 import { changes, draftFrom, missing, paint } from "../web/src/edit.ts";
 import { place } from "../web/src/map/collide.ts";
 import { ticks, keyYear, advance } from "../web/src/timeline.ts";
@@ -347,6 +347,18 @@ test("web: the search finds states, places and old capitals, and goes to a year 
   const [old] = find(A, "Old");
   assert.deepEqual([old.kind, old.id, old.year], ["state", a, 0]); // a capital leads to its state, in its own time
   assert.deepEqual([3, 12, 99].map((y) => nearestYear(A, b, y)), [10, 12, 29]);
+});
+
+test("web: the editor's list knows the names of today, and names two places of one name apart", () => {
+  const data = loadData(root), A = decode(data.regions.topo, JSON.parse(JSON.stringify(buildAtlas(data).atlas)));
+  for (const [id, today] of Object.entries(data.names)) A.regions.districts[A.regions.index.get(id)].today = today;
+  const names = pieceNames(A), at = (name) => A.regions.districts[names.get(name)]?.id;
+  assert.equal(at("Patna"), undefined, "which of the two?");
+  assert.equal(at("Patna (Bihar)"), "pataliputra");
+  assert.equal(at("Mumbai"), at("Bombay"));
+  assert.equal(new Set(names.values()).size, A.regions.districts.length, "every piece of land can be found by a name");
+  const all = A.regions.districts.reduce((n, d) => n + new Set([d.name, ...(d.today ?? [])]).size, 0);
+  assert.equal(names.size, all, "no two names are the same");
 });
 
 test("web: the editor names the state's own other borders a draft would replace, and refuses a link GitHub would lose", () => {
