@@ -64,14 +64,13 @@
       "date_precision": "circa",
       "begin_change": "conquest",
       "end_change": "unknown",
-      "confidence": "low",
-      "note": "Shah Abbas takes Herat back from the Uzbeks in 1598. In 1606 the shah had governors at Herat, Farah and Seistan (Beni Prasad 1922 p.160). He had beaten the Uzbeks near Herat a few years before (Sykes 1915 vol. 2 p.258).",
+      "confidence": "medium",
+      "note": "Shah Abbas takes Herat back from the Uzbeks in 1598. In 1606 he had governors at Herat, Farah and Seistan. (Beni Prasad 1922 p.160; Sykes 1915 vol. 2 p.258)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "wikipedia",
         "beniprasad1922",
         "sykes1915",
-        "issue-1"
+        "wikipedia"
       ],
       "status": "draft",
       "regions": "sistan herat-region"
