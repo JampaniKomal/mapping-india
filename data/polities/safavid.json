@@ -49,13 +49,12 @@
       },
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Uzbeks hold Herat from 1588. Kandahar is Persian until 1595. Herat fell to the Uzbeks after a siege of nine months, early in the reign of Shah Abbas (Sykes 1915 vol. 2 p.258). Persia lost Kandahar in April 1595 (Oxford History 1923 p.401).",
+      "note": "The Uzbeks hold Herat from 1588. Kandahar is Persian until 1595. (Sykes 1915 vol. 2 p.258; Oxford History 1923 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "oxford1923",
-        "wikipedia",
         "sykes1915",
-        "issue-3"
+        "oxford1923",
+        "wikipedia"
       ],
       "status": "draft",
       "regions": "kandahar-region sistan quetta pishin"
