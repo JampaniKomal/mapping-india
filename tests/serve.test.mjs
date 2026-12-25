@@ -34,4 +34,6 @@ test("serve returns 200, 400 for bad percent-encoding, 403 for traversal, and 40
 test("the browser scripts know their own addresses from those of another company", () => {
   for (const url of ["http://127.0.0.1:5173/?year=1", "http://localhost:5173/", "data:image/png;base64,AA", "blob:http://localhost:1/x"]) assert.ok(isOwn(url), url);
   for (const url of ["https://fonts.googleapis.com/css", "http://localhost.example.com/", "http://127.0.0.1.example.com/", "//cdn.example.com/x.js"]) assert.ok(!isOwn(url), url);
+  const live = "https://a.github.io/map/";
+  assert.ok(isOwn(`${live}data/x.json`, live) && !isOwn("https://a.github.io/other/", live) && !isOwn(live));
 });

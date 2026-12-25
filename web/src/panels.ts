@@ -59,7 +59,9 @@ export function changeText(t: Pick<BorderNotes, "begin_change" | "end_change">):
 /** A data file, opened for editing on GitHub. */
 export const editUrl = (file: string): string => `https://github.com/${REPO}/edit/${BRANCH}/${file}`;
 
-/** A new GitHub issue using the "Report a mistake" form, filled in; `link` is the page as the reader sees it. */
+/** A new GitHub issue using the "Report a mistake" form, filled in; `link` is the page as the reader sees it.
+ * Only one-line fields: what somebody types into a large box that a link has filled in jumps back on
+ * GitHub's page, without a word (tried on 25 Dec 2026). */
 export function issueUrl(state: State, border: Pick<Border, "from" | "to"> | undefined, year: number, link: string): string {
   const years = border ? `${border.from}-${border.to - 1}` : String(year);
   const q = new URLSearchParams({
@@ -68,7 +70,7 @@ export function issueUrl(state: State, border: Pick<Border, "from" | "to"> | und
     state_id: state.id,
     state_name: state.name,
     years,
-    whats_wrong: `Viewed year ${year}: ${link}\n\n`,
+    link,
   });
   return `https://github.com/${REPO}/issues/new?${q}`;
 }

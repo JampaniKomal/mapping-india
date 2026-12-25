@@ -82,7 +82,7 @@
     <p class="todo">{todo}</p>
   {:else}
     <a class="send" href={draftIssue(data, draft, c)} target="_blank" rel="noopener">Send on GitHub</a>
-    <p class="how">Opens a filled-in form on GitHub, where you can read it once more before sending. You need a free GitHub account.</p>
+    <p class="how">Opens a filled-in form on GitHub, to read and send. If something is wrong there, change it here and open it again. You need a free GitHub account.</p>
   {/if}
 </section>
 

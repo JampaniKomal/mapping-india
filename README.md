@@ -106,7 +106,7 @@ On GitHub, [`check.yml`](.github/workflows/check.yml) tests every pull request a
 
 ## How this is built
 
-Mapping India is created and led by **Jampani Komal**, who decides what the map covers, which sources count, how doubt is shown, what the site looks like and when it goes public.
+Mapping India is created and led by **Jampani Komal**, who decides what the map covers, which sources count, how doubt is shown, what the site looks like and when it went public.
 
 It is built together with **[Claude](https://www.anthropic.com/claude)**, an AI model by Anthropic. Under Komal's direction Claude wrote most of the code, read the sources and drew the borders from them; a second Claude collected facts from old books. Google's **Gemini**, through Antigravity, prepared part of the early data, mended five things in the code, and checked sources, capitals, sizes and colours. The facts they collected are in [docs/research](docs/research/README.md). [docs/DECISIONS.md](docs/DECISIONS.md) records every choice, who made it, and what was not chosen. Many choices of detail were delegated to Claude; the log marks each one.
 

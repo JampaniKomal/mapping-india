@@ -109,7 +109,7 @@ export function missing(draft: Draft, c: Changes, atlas?: Atlas): string | null 
   const rule = atlas ? frontierProblem(atlas, draft) : null;
   if (rule) return rule;
   if (draft.source.trim().length < 8) return "Name a published source, with the page.";
-  if (atlas && draftIssue(atlas, draft, c).length > MAX_LINK) return "This is too long for GitHub's form. Please shorten what the source says; you can add more on GitHub.";
+  if (atlas && draftIssue(atlas, draft, c).length > MAX_LINK) return "This is too long for GitHub's form. Please shorten what the source says; you can add more in a comment, once it is sent.";
   return null;
 }
 

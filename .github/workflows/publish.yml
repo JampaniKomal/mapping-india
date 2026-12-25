@@ -1,14 +1,13 @@
 # Checks the data, rebuilds the site and deploys it to GitHub Pages.
 # Repo settings needed: Pages -> Source: GitHub Actions.
 #
-# Until the launch (docs/PLAN.md) this runs only when started by hand, so nothing goes live by accident.
-# At the launch, add this under `on:` so that every change of the site that is merged into main is published:
-#   push:
-#     branches: [main]
-#     paths: ["data/**", "site/**", "scripts/**", "web/**", "package.json", "package-lock.json", "vite.config.ts", ".github/workflows/publish.yml"]
+# Every change of the site that is merged into main is published, a few minutes later.
 name: Publish site
 
 on:
+  push:
+    branches: [main]
+    paths: ["data/**", "site/**", "scripts/**", "web/**", "package.json", "package-lock.json", "vite.config.ts", ".github/workflows/publish.yml"]
   workflow_dispatch:
 
 permissions: {} # each job asks for what it needs

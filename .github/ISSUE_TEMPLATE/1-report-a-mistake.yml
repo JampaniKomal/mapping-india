@@ -27,6 +27,11 @@ body:
       placeholder: 450-500
     validations:
       required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the map
+      description: The map as you saw it. The "Report a mistake" link fills it in.
   - type: dropdown
     id: part
     attributes:

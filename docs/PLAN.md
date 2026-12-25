@@ -6,27 +6,14 @@
 
 - **The whole timeline is drawn,** 1 to 1947 CE. Every border is still a draft: no person has checked it against its sources yet.
 - **The site is complete for a first version:** the map, the tape, search, a place through time, the border editor, and a page to share for every decade.
-- **The repository is private** until Komal decides to open it.
+- **The map is public** since 25 December 2026: [jampanikomal.github.io/mapping-india](https://jampanikomal.github.io/mapping-india/). Every change of the site that is merged is published by itself.
 
-## Before the map goes public
+## Still to do from the opening
 
-While the repository is still private:
-
-1. ~~Two-factor sign-in on the owner's GitHub account.~~ On.
-2. ~~The seven labels, which the forms and the robots use.~~ Made on 25 December 2026.
-3. ~~*Settings → Actions → General:* Actions on, the default permission read-only, Actions may create pull requests.~~ Done.
-4. ~~A rehearsal of one suggestion from the issue to the merge, and of **Publish site**.~~ Done on 25 December 2026; [DECISIONS.md](DECISIONS.md) says what it showed.
-5. The push trigger back in `publish.yml`, so that every merge rebuilds the site. It goes in on the day itself: before that, every merge would start a run that must fail.
-
-Then, in this order:
-
-6. Make the repository public.
-7. *Settings → Pages → Source:* GitHub Actions. Run **Publish site** by hand. Open the address, one decade page, and the map again without a network.
-8. A rule for `main`: no force push, no deletion, and a pull request with green checks. The owner may pass it.
-9. Turn on private vulnerability reporting ([SECURITY.md](../SECURITY.md) points to it), and the Dependabot alerts.
-10. The site's address, topics and a preview picture in the repository's settings.
-11. One test suggestion from the editor on the live map, and a look on a real phone.
-12. Connect Zenodo, and only then make release v1.0.0, so that the release gets a DOI. The DOI goes into `CITATION.cff` and the README.
+1. A look on a real phone, and in Firefox and Safari.
+2. **Add a state,** sent once from the live map. (A border was sent and merged that way on the first day.)
+3. A preview picture for the repository, in its settings on GitHub.
+4. Connect Zenodo, and only then make release v1.0.0, so that the release gets a DOI. The DOI goes into `CITATION.cff` and the README.
 
 ## After that
 

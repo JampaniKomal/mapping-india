@@ -6,6 +6,18 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 25 Dec 2026, second part: the map is public
+
+Komal left the decision to Claude, and Claude decided to open it the same day.
+
+- **Why now:** all that could be tested in private had been tested, and what was left (the address, the forms, a phone) can only be tested on the open map. A last search through every old version, every commit message and the robots' logs found nothing private.
+- **Set up:** the site publishes itself after each merge; `main` takes no force push and no deletion, and changes come as pull requests with green checks (the owner may pass this); private reports of weaknesses, alerts for unsafe packages, and a guard against secrets in a push are on.
+- **Tested on the live address:** the same seven visits as before each publishing (`npm run smoke -- https://jampanikomal.github.io/mapping-india`), and one suggestion from the editor on the map to the merge, a real one again: the pages for Herat and Kandahar, 1588 to 1594.
+- **Found and mended: words that vanish.** When a link fills in a large box of a GitHub form, what a person then types into that box jumps back to the old text, without a word. Small fields and empty boxes are fine. "Report a mistake" did just this with the box for what is wrong, so every report would have lost its text. It now fills one-line fields only, a test holds it to that, and the editor and the forms say where to make a change.
+- **Not done yet:** a real phone, Firefox and Safari, "Add a state" from the live map, and version 1.0 with its Zenodo number ([PLAN.md](PLAN.md)).
+
+---
+
 ## 25 Dec 2026: the rehearsal on GitHub
 
 Komal turned the key for a trial run while the repository is private: Actions on, seven labels, one suggestion from the issue to the merge, one run of **Publish site**.
@@ -15,7 +27,7 @@ Komal turned the key for a trial run while the repository is private: Actions on
 - **What did not:** the check that the robot started itself was green, but the pull request said "no checks". GitHub does not count such a run there. It now holds back the pull request's own check until a maintainer lets it start, and that one counts. So the robot no longer starts a second one, and it needs one permission less.
 - **Publish site** built, tested and packed everything in six minutes. Only the last job failed, as expected: a private repository has no address.
 - **No test pictures made on GitHub's machine, for now.** They would add about 13 MB to the history at each renewal, a day after it was cleaned of them. The browser visits and the pictures of each pull request cover the same ground.
-- **Not rehearsed:** the form filled in on GitHub's own page (the issue was sent with the same text by command), "Add a state" on GitHub, the robot after this repair, and the address itself. Step 11 of the [plan](PLAN.md) does this on the live map.
+- **Not rehearsed:** the form filled in on GitHub's own page (the issue was sent with the same text by command), "Add a state" on GitHub, the robot after this repair, and the address itself. The entry above says how that went on the live map.
 
 ---
 

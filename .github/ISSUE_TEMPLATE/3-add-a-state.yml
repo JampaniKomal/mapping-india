@@ -8,6 +8,7 @@ body:
       value: |
         The easiest way: open the map in a year the state existed, choose **Add a missing state** under the list of states, and click the land it held.
         Please use the standard English name that scholars use, without accents: see the [naming rules](https://github.com/JampaniKomal/mapping-india/blob/main/docs/POLICY.md#names-and-words).
+        If the map filled in this form, change the large boxes there, not here: this page forgets such changes. After sending, you can edit everything.
         Issues are public, so please don't include personal details.
   - type: input
     id: name

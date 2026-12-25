@@ -8,6 +8,7 @@ body:
       value: |
         The easiest way: open the map, select the state, choose **Suggest a border change** and click the land it held. That fills in this form for you.
         Borders before modern surveys were often zones, not lines, so every border here is a list of whole pieces of land (districts), taken from what sources say a state held. Nothing is traced from a copyrighted map.
+        If the map filled in this form, change the large boxes there, not here: this page forgets such changes. After sending, you can edit everything.
         Issues are public, so please don't include personal details.
   - type: input
     id: state_id

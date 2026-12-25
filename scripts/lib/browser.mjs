@@ -8,17 +8,18 @@ export function launchChrome() {
   return chromium.launch({ channel: "chrome", args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
 }
 
-/** Whether an address belongs to the page itself: the scripts serve the site under either name of this computer. */
-export const isOwn = (url) => /^(data:|blob:|http:\/\/(localhost|127\.0\.0\.1):)/.test(url);
+/** Whether an address belongs to the page itself: the scripts serve the site under either name of this computer,
+ * and `npm run smoke` can also visit the published map (`live`, its address). */
+export const isOwn = (url, live) => /^(data:|blob:|http:\/\/(localhost|127\.0\.0\.1):)/.test(url) || (!!live && url.startsWith(live));
 
 /** What goes wrong in a page from now on, one line each: errors in the code, files that do not come, and
  * anything asked of another host (the site promises that nothing is). */
-export function faultsOf(page) {
+export function faultsOf(page, live) {
   const faults = [];
   page.on("pageerror", (e) => faults.push(String(e)));
   page.on("console", (m) => m.type() === "error" && !/Failed to load resource/.test(m.text()) && faults.push(m.text()));
   page.on("response", (r) => r.status() >= 400 && faults.push(`${r.status()} ${r.url()}`));
-  page.on("request", (r) => isOwn(r.url()) || faults.push(`another host: ${r.url()}`));
+  page.on("request", (r) => isOwn(r.url(), live) || faults.push(`another host: ${r.url()}`));
   page.on("requestfailed", (r) => faults.push(`failed: ${r.url()}`));
   return faults;
 }

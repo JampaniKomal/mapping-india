@@ -2,7 +2,7 @@
 // edge looks, label placement, the timeline and the panels' text. Node strips the TypeScript types.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { feature } from "topojson-client";
@@ -375,7 +375,11 @@ test("web: 'Data file' and 'Report a mistake' open the right page on GitHub", ()
   assert.equal(issue.searchParams.get("state_id"), "gupta");
   assert.equal(issue.searchParams.get("state_name"), "Gupta Empire");
   assert.equal(issue.searchParams.get("years"), "335-499");
-  assert.match(issue.searchParams.get("whats_wrong"), /Viewed year 400: https:\/\/x\.test\/\?year=400/);
+  assert.equal(issue.searchParams.get("link"), "https://x.test/?year=400");
+  // GitHub forgets what a reader types into a large box that a link has filled in
+  const form = readFileSync(new URL("../.github/ISSUE_TEMPLATE/1-report-a-mistake.yml", import.meta.url), "utf8").replace(/\r/g, "");
+  const lines = [...form.matchAll(/type: input\n {4}id: (\w+)/g)].map((m) => m[1]);
+  for (const k of issue.searchParams.keys()) assert.ok(["template", "title", ...lines].includes(k), `${k} is a one-line field of the form`);
   // the build passes each state's file on; every one must exist, with / separators
   for (const { file } of buildAtlas(loadData(root)).notes.states) {
     assert.ok(existsSync(join(root, file)), file);

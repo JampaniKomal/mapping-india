@@ -1,6 +1,7 @@
 // npm run smoke — opens the built site in the installed Chrome and looks that a visit works: the map, the
 // names and the list on a desktop, a tap on a phone, a state's card with its sources, the border editor, a link with
 // rubbish in it, an address without a page, and the map without a network. Run it after `npm run build` and `npm run build:web`.
+// With an address (`npm run smoke -- https://jampanikomal.github.io/mapping-india`) it visits the published map.
 // Pictures are compared by scripts/screenshots.mjs, not here. Exits 1 if a check fails.
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
@@ -106,19 +107,20 @@ const CHECKS = {
 };
 
 if (isMain(import.meta.url)) {
+  const live = process.argv[2]?.replace(/\/*$/, "");
   const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-  if (!existsSync(join(site, "index.html")) || !existsSync(join(site, "data", "atlas", "borders.json"))) {
+  if (!live && !(existsSync(join(site, "index.html")) && existsSync(join(site, "data", "atlas", "borders.json")))) {
     console.error("Build first: `npm run build` and `npm run build:web`.");
     process.exit(1);
   }
-  const server = await startServer(site, 0), base = `http://localhost:${server.address().port}`;
+  const server = live ? null : await startServer(site, 0), base = live ?? `http://localhost:${server.address().port}`;
   const browser = await launchChrome();
   const run = async ([name, check]) => {
     const contexts = [];
     const visit = async (address, options) => {
       const context = await browser.newContext({ reducedMotion: "reduce", serviceWorkers: "block", ...options });
       contexts.push(context);
-      const page = await context.newPage(), faults = faultsOf(page);
+      const page = await context.newPage(), faults = faultsOf(page, live && `${live}/`);
       await page.goto(`${base}/${address}`);
       await settle(page);
       return { page, context, faults };
@@ -142,6 +144,6 @@ if (isMain(import.meta.url)) {
     process.exitCode = results.every(Boolean) ? 0 : 1;
   } finally {
     await browser.close();
-    server.close();
+    server?.close();
   }
 }
