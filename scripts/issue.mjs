@@ -130,7 +130,7 @@ export function applyIssue(data, { kind, number, fields: f }) {
     title: `${kind === "new-state" ? "Add" : "Change"} ${name}, ${span(from, to)}`,
     text: [
       `From issue #${number}.`, "", ...text, "", "In the proposer's words:", "", ...said.map(([what, v]) => `- ${what}: ${quote(v)}`), "",
-      "Before merging:", "", "- [ ] I looked the source up, and it says this", "- [ ] The note says what the land shows, in neutral words", "- [ ] The confidence fits the evidence", "",
+      "Before merging:", "", "- [ ] The checks ran and are green (the button on this page lets them start)", "- [ ] I looked the source up, and it says this", "- [ ] The note says what the land shows, in neutral words", "- [ ] The confidence fits the evidence", "",
       "If GitHub reports a conflict in `data/sources.json` (another suggestion was merged first): press **Resolve conflicts** and keep both entries, with a comma between them.",
     ].join("\n"),
   };

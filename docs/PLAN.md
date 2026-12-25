@@ -1,6 +1,6 @@
 # The plan
 
-*24 December 2026.* What comes next for Mapping India. Why things are the way they are stands in [DECISIONS.md](DECISIONS.md).
+*25 December 2026.* What comes next for Mapping India. Why things are the way they are stands in [DECISIONS.md](DECISIONS.md).
 
 ## Where we are
 
@@ -12,11 +12,11 @@
 
 While the repository is still private:
 
-1. Two-factor sign-in on the owner's GitHub account.
-2. Seven labels, which the forms and the robots use: `mistake`, `border`, `new-state`, `event`, `concern`, `contested`, `approved`.
-3. *Settings → Actions → General:* turn Actions on, keep the default permission read-only, and allow Actions to create pull requests.
-4. A rehearsal: one suggestion sent as an issue, the label `approved`, the pull request it makes, the **Checks** page with the words and the attached pictures, the merge. Then **Publish site** once by hand: while the repository is private its last job fails, because there is no address yet, but the job before it shows whether everything builds on GitHub's own machine.
-5. The push trigger back in `publish.yml`, so that every merge rebuilds the site. The pictures for the screenshot test, made on GitHub's own machine.
+1. ~~Two-factor sign-in on the owner's GitHub account.~~ On.
+2. ~~The seven labels, which the forms and the robots use.~~ Made on 25 December 2026.
+3. ~~*Settings → Actions → General:* Actions on, the default permission read-only, Actions may create pull requests.~~ Done.
+4. ~~A rehearsal of one suggestion from the issue to the merge, and of **Publish site**.~~ Done on 25 December 2026; [DECISIONS.md](DECISIONS.md) says what it showed.
+5. The push trigger back in `publish.yml`, so that every merge rebuilds the site. It goes in on the day itself: before that, every merge would start a run that must fail.
 
 Then, in this order:
 

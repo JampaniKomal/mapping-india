@@ -10,7 +10,7 @@ on:
   pull_request:
   push:
     branches: [main]
-  workflow_dispatch: # issue-to-pr.yml starts it for the pull requests it makes
+  workflow_dispatch: # by hand, to compare main with an older map
     inputs:
       base:
         description: Branch or commit to compare the map with (empty = no comparison and no pictures)
@@ -57,8 +57,7 @@ jobs:
         run: npm run budgets
       - name: Open the site in a browser
         run: npm run smoke
-      # Screenshots (npm run screenshots) join once the runner has its own Linux baselines, since text
-      # is drawn by the operating system.
+      # Not here: npm run screenshots. Its pictures are made on Windows, and text is drawn by the operating system.
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: env.BASE != ''

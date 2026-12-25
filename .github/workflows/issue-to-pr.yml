@@ -1,7 +1,8 @@
 # Turns an approved proposal into a pull request, so nobody has to edit data files by hand.
 # It runs when someone with triage rights puts the label "approved" on an issue made with the form
 # "Propose a border" or "Add a state". scripts/issue.mjs changes the data and runs every data check;
-# the pull request still needs a person's review. If the issue cannot be used, a comment says why.
+# the pull request still needs a person's review. GitHub holds back the checks of a pull request that a robot
+# made until a maintainer lets them start, on the pull request's page. If the issue cannot be used, a comment says why.
 # Taking the label off and putting it on again makes the pull request anew, from the main branch as it is
 # then and the issue as it reads then: after an edit of the issue. It never overwrites what a person has added to
 # the branch. When another suggestion was merged first, both are kept with GitHub's "Resolve conflicts" button.
@@ -26,7 +27,6 @@ jobs:
       contents: write # the branch
       pull-requests: write
       issues: write # the comment
-      actions: write # to start the checks
     defaults:
       run:
         shell: bash
@@ -91,8 +91,6 @@ jobs:
           else
             gh pr create --base main --head "issue-$N" --title "$title" --body-file "$RUNNER_TEMP/body.md"
           fi
-          # a pull request made by a workflow does not start the checks by itself
-          gh workflow run check.yml --ref "issue-$N" -f base=main
       - name: Say that something else went wrong
         if: failure()
         env:

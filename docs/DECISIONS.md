@@ -6,6 +6,19 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 25 Dec 2026: the rehearsal on GitHub
+
+Komal turned the key for a trial run while the repository is private: Actions on, seven labels, one suggestion from the issue to the merge, one run of **Publish site**.
+
+- **The suggestion was a real one,** so that nothing invented stays in the history: Persia at Herat, 1598 to 1621, rested on Wikipedia alone. Beni Prasad (1922, p.160) names the shah's governors at Herat, Farah and Seistan in 1606, and Sykes (1915, vol. 2 p.258) has the victory near Herat. The land stays; the border goes from `low` to `medium`.
+- **What worked:** a mistake in the list of land got a comment that says what is wrong; the corrected issue became a pull request in half a minute; a person's work on its branch was not overwritten when the label was put on again; the merge closed the issue. All checks pass on GitHub's machines in about two minutes, and the pictures before and after are drawn as they are here.
+- **What did not:** the check that the robot started itself was green, but the pull request said "no checks". GitHub does not count such a run there. It now holds back the pull request's own check until a maintainer lets it start, and that one counts. So the robot no longer starts a second one, and it needs one permission less.
+- **Publish site** built, tested and packed everything in six minutes. Only the last job failed, as expected: a private repository has no address.
+- **No test pictures made on GitHub's machine, for now.** They would add about 13 MB to the history at each renewal, a day after it was cleaned of them. The browser visits and the pictures of each pull request cover the same ground.
+- **Not rehearsed:** the form filled in on GitHub's own page (the issue was sent with the same text by command), "Add a state" on GitHub, the robot after this repair, and the address itself. Step 11 of the [plan](PLAN.md) does this on the live map.
+
+---
+
 ## 24 Dec 2026, fourth part: a clean history (Komal's call)
 
 Before going public, Komal asked for a backup with everything in it and a cleaned repository.
