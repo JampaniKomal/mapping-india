@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 730,
       "to": 897,
-      "note": "Under Pandya overlords for much of the 8th and 9th centuries.",
+      "note": "Pandyan rulers Sadaiyan Ranadhira (680-710), Arikesari Maravarman (710-740) and Nedunjadaiyan (740-770) subdued Kongu, and Parantaka Viranarayana (880-900) fought there before Aditya I's conquest. (Arokiaswami 1956 p.160-161, 191)",
       "sources": [
+        "arokiaswami1956",
         "wikipedia"
       ]
     }
@@ -43,9 +44,10 @@
       "begin_change": "unknown",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Known from inscriptions in the Karur and Erode country. How they were related to the Cheras of the coast is not clear.",
+      "note": "Known from inscriptions in the Karur and Erode country; western Kongu stayed under Chera kings until Aditya I conquered Kongu (870-894) with Chera aid. How they were related to the Cheras of the coast is not clear. (Arokiaswami 1956 p.63, 188-192)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "arokiaswami1956",
         "wikipedia"
       ],
       "status": "draft",
@@ -58,9 +60,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Local rule again while the Cholas are weak.",
+      "note": "Local rule again while the Cholas are weak after Takkolam (949); Arokiaswami notes Kongu submitted to the Rashtrakutas after 949 before Chola reconquest culminating under Rajaraja I (c. 990). (Arokiaswami 1956 p.197-204)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "arokiaswami1956",
         "wikipedia"
       ],
       "status": "draft",

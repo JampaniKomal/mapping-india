@@ -100,9 +100,10 @@
       "begin_change": "unknown",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Kandahar is in Mughal hands; Herat and Sistan stay Persian.",
+      "note": "Ali Mardan Khan surrendered Kandahar to Shah Jahan in 1638, and Shah Abbas II retook it on 11 February 1649. In 1649 Aurangzeb's detachment raided Khunshi in Sistan while the Shah withdrew to Herat. (Saksena 1958 p.218, 224-229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "saksena1958",
         "wikipedia"
       ],
       "status": "draft",

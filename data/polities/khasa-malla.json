@@ -91,9 +91,10 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "Purang and Mustang are gone. After the last king the land splits into many small states, later called the Baise and Chaubise.",
+      "note": "South-western Tibet had broken away under Chang-Chub Gyaltsen (c. 1350). Abhayamalla ruled Sinja until 1391 before Malayavarma took it; in 1404 Baliraja became co-ruler of Sinja with Medinivarma and founded Jumla, ending the Khasa kingdom. (Adhikary 1988 p.55-59)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "adhikary1988",
         "wikipedia"
       ],
       "status": "draft",

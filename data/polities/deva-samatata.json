@@ -22,9 +22,10 @@
       "begin_change": "founding",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Builders of the great monasteries at Mainamati. Their relation to the Palas is not known.",
+      "note": "Buddhist Deva dynasty (Santi Deva, Vira Deva, Ananda Deva, Bhava Deva) known from Salban Vihara copper plates at Mainamati in Samatata, bearing imperial titles and contemporary with the early Palas; Khan provisionally dates them late 7th to mid-8th century. Their relation to the Palas is not known. (Khan 1963 p.2, 18-19)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "khan1963",
         "wikipedia"
       ],
       "status": "draft",

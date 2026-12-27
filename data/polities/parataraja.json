@@ -13,9 +13,10 @@
       "to": 300,
       "date_precision": "circa",
       "confidence": "low",
-      "note": "\"Kings of Parata\", known from coins found mostly around Loralai; their limits are a guess.",
+      "note": "\"Kings of Parata\", known from coins found mostly around Loralai (corroborated by Sten Konow's reading of Shahi Yolamira on Tor Dherai potsherds, CII vol. 2 pt. 1 p.173-176) and dated c. 125-300 CE from eleven kings across seven generations and overstrikes on Hormizd I. Their limits are a guess. (Tandon 2010 p.3-4, 17-18)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "tandon2010",
         "wikipedia"
       ],
       "status": "draft",

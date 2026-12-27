@@ -30,7 +30,7 @@ export function count({ polities, events, regions, sources }) {
 
 /** Where a guide quotes counts: the words around them, with {name} for each count. */
 export const QUOTES = {
-  "README.md": ["{states} states, {borders} borders and {events} events", "{book} of the {borders} borders cite a book", "For {page} borders the note names the page", "The other {wiki} rest on Wikipedia alone", "**{pieces} pieces**"],
+  "README.md": ["{states} states, {borders} borders and {events} events", "{book} of the {borders} borders cite a book", "For {page} borders the note names the page", "{wiki} rest on Wikipedia alone", "**{pieces} pieces**"],
   "IMPACT.md": ["{states} states, {borders} borders, {events} events"],
   "CONTRIBUTING.md": ["Of the {borders} borders of the first version, {noPage} have no page"],
   "data/README.md": ["One file per state, {states} in all", "The {events} captions", "The {sources} books and other works", "The {pieces} pieces of land"],

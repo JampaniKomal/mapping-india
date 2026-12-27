@@ -6,7 +6,7 @@ Everything on the map is in this folder, as plain text. The licence is in LICENS
 | --- | --- |
 | `polities/*.json` | One file per state, 602 in all |
 | `events.json` | The 213 captions: year, text, ids of the states; `date_precision: "circa"` where the year is rough |
-| `sources.json` | The 63 books and other works that borders cite, and Wikipedia: citation, address, and for some an address for each volume (`volumes`) |
+| `sources.json` | The 70 books and other works that borders cite, and Wikipedia: citation, address, and for some an address for each volume (`volumes`) |
 | `regions/regions.txt` | The 951 pieces of land: name, and the place each is grown from |
 | `regions/regions.topo.json` | Their shapes: TopoJSON in degrees, one object `regions`, with `id`, `name`, `group`, `km2` |
 | `regions/names.json` | Today's names, for the search: `"bombay": ["Mumbai"]` |
