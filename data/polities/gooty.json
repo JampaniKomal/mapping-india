@@ -12,7 +12,9 @@
       "relation": "vassal",
       "from": 1746,
       "to": 1776,
+      "note": "The Maratha general Morari Rao held the fort from about 1746 until Haidar Ali of Mysore took it after a long siege. (Imperial Gazetteer vol. 12 p.329)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     }

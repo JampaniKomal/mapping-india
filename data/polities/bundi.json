@@ -52,7 +52,9 @@
       "relation": "tributary",
       "from": 1734,
       "to": 1761,
+      "note": "Umed Singh got Bundi back in 1748 with Holkar's help and gave up the district of Patan for it. (Imperial Gazetteer vol. 9 p.81)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -61,7 +63,9 @@
       "relation": "tributary",
       "from": 1761,
       "to": 1818,
+      "note": "Bundi paid tribute to Sindhia, and also to Holkar; the first year is approximate. By the treaty of 1818 Sindhia's tribute went to the British. (Imperial Gazetteer vol. 9 p.81)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

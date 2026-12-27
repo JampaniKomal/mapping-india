@@ -9,10 +9,13 @@
   "overlords": [
     {
       "overlord": "baroda",
-      "relation": "tributary",
+      "relation": "vassal",
       "from": 1766,
       "to": 1820,
+      "note": "By an agreement of 1756 the nawab held his land from the Peshwa and owed him 300 horse and 500 foot. The Gaikwar then took much of it and gave a grant for the rest. From 1813 he had charge of the state's outside affairs. (Aitchison vol. 6 p.236; Imperial Gazetteer vol. 21 p.23-24)",
       "sources": [
+        "aitchison1909",
+        "igi1909",
         "wikipedia"
       ]
     },

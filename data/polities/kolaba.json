@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1713,
       "to": 1818,
-      "note": "Admirals of the Maratha fleet.",
+      "note": "Admirals of the Maratha fleet. The Gazetteer tells 1713 in two ways: Kanhoji Angre got his forts for joining Shahu, or he broke with Shahu and ruled alone. (Imperial Gazetteer vol. 15 p.225, 358)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

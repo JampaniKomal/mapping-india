@@ -32,7 +32,9 @@
       "relation": "tributary",
       "from": 1761,
       "to": 1787,
+      "note": "About 1756 the Marathas took Ajmer and the promise of a tribute every three years. The Rajputs beat Sindhia at Tonga in 1787. (Imperial Gazetteer vol. 14 p.185-186)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -41,7 +43,9 @@
       "relation": "tributary",
       "from": 1791,
       "to": 1818,
+      "note": "Sindhia's army won at Patan and Merta in 1790, laid a fine of 60 lakhs on Jodhpur and took Ajmer back. British treaty in January 1818. (Imperial Gazetteer vol. 14 p.186)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

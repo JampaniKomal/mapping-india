@@ -21,7 +21,10 @@
       "relation": "tributary",
       "from": 1761,
       "to": 1817,
+      "note": "The Gazetteer dates Maratha power here from 1757 to 1819. An agreement of 1809 fixed the tribute to the Gaikwar. (Imperial Gazetteer vol. 19 p.347; Aitchison vol. 6 p.233)",
       "sources": [
+        "igi1909",
+        "aitchison1909",
         "wikipedia"
       ]
     },

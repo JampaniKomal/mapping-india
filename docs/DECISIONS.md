@@ -6,6 +6,21 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 27 Dec 2026: books in place of Wikipedia
+
+Two helpers brought work on the same day: Antigravity a branch with books for the last nine borders that had only Wikipedia, and a second Claude a pack with pages of the *Imperial Gazetteer* for 37 links between a state and its overlord. Claude read both against the books before anything went in.
+
+- **The nine borders: taken, with corrections.** The seven works are real and say what the notes say, but for three things. The founding of the Kidarite state was given to the wrong scholars. For the Kongu Cheras the note left out that the book gives most of Kongu to the Gangas. And the plain sentences for a visitor (Herat stays Persian, Mustang is gone) had been lost among the details. All nine stay `low`: one book is not enough for more.
+- **Where the book and the map differ, the note says so.** Khan dates the Devas from the late 7th century; the map keeps 750 to 850, and gives his dates beside it.
+- **The pack: better pages where there were any.** It used one general page on Kathiawar for 14 states. Most of them have an article of their own that names the tribute, so the notes cite that too. With the books open, more links of the same kind were done: 60 in all.
+- **Not used:** the pack's pages for Shahpura, Jaitpur and the first years of Sailana. They do not name an overlord of that state. Those links still rest on Wikipedia.
+- **Cambay:** the Peshwa's claim to tribute passed to the British by the treaty of Bassein in 1802, so his part now ends then, not in 1818.
+- **Radhanpur** held its land for service with horse and foot, not for tribute, so it is now a vassal of Baroda. The pack would have it begin in 1813; Aitchison shows the tie is older, and 1766 stays.
+- **Kolaba, 1713:** one volume of the Gazetteer says that Kanhoji Angre joined Shahu and, elsewhere, that he broke with him. The map keeps the first, as before, and the note tells both.
+- **Links to books:** Adhikary (1988) has no link, because the scan online does not look like the publisher's own; the UNESCO history links to UNESCO.
+
+---
+
 ## 25 Dec 2026, fourth part: which Patna?
 
 - **The editor's name field knew only the map's own names.** "Patna" gave Patna State in Orissa, not the city in Bihar, which the map calls Pataliputra. Now the list also has the names of today (Mumbai, Patna), and where two places share a name each carries its region: "Patna (Bihar)", "Hyderabad (Deccan)". A name that could be two places picks neither and asks to choose from the list.

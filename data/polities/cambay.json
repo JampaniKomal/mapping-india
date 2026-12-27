@@ -11,15 +11,17 @@
       "overlord": "maratha",
       "relation": "tributary",
       "from": 1753,
-      "to": 1818,
+      "to": 1802,
+      "note": "The nawab fought the Peshwa's claim to tribute. The claim went to the British by the treaty of Bassein (1802). (Imperial Gazetteer vol. 9 p.293)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
     {
       "overlord": "east-india-company",
       "relation": "vassal",
-      "from": 1818,
+      "from": 1802,
       "to": 1858,
       "sources": [
         "igi1909"

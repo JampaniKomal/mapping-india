@@ -53,7 +53,9 @@
       "relation": "tributary",
       "from": 1736,
       "to": 1761,
+      "note": "By a treaty of 1736 the Rana agreed to pay the Peshwa a yearly sum. (Imperial Gazetteer vol. 24 p.91)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -62,7 +64,9 @@
       "relation": "tributary",
       "from": 1761,
       "to": 1818,
+      "note": "Sindhia besieged Udaipur in 1769 and took districts for a sum left unpaid; the first year is approximate. The treaty of 1818 ended it. (Imperial Gazetteer vol. 24 p.91-92)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

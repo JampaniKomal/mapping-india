@@ -12,7 +12,9 @@
       "relation": "tributary",
       "from": 1732,
       "to": 1761,
+      "note": "The Marathas came in 1722, and the state was put under Holkar's care while its chief was a child. (Imperial Gazetteer vol. 14 p.105)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -21,7 +23,9 @@
       "relation": "tributary",
       "from": 1761,
       "to": 1817,
+      "note": "A fourth of the revenue was due to Holkar, who left the state to collect it. (Imperial Gazetteer vol. 14 p.105)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
