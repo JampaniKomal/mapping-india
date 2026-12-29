@@ -20,10 +20,13 @@
     {
       "overlord": "mughal",
       "relation": "tributary",
-      "from": 1664,
+      "from": 1665,
       "to": 1752,
-      "note": "The king agreed to pay tribute to the Mughal governor of Kashmir and to build a mosque at Leh.",
+      "note": "In December 1665 Aurangzeb heard that the king accepted him as overlord; a mosque was built in his capital. After Mughal troops drove out invaders in the 1680s, a small yearly tribute went to Kashmir. (Sarkar, Aurangzib vol. 3 p.391; vol. 5 p.421; Francke 1907 p.109-112)",
       "sources": [
+        "sarkar1928",
+        "sarkar1924",
+        "francke1907",
         "wikipedia"
       ]
     },

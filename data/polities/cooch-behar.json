@@ -24,8 +24,9 @@
       "relation": "vassal",
       "from": 1664,
       "to": 1707,
-      "note": "By the peace of 1664.",
+      "note": "The raja submitted in 1664 when the new governor of Bengal planned to conquer him. He offered a payment, which reached the emperor in December 1665. (Sarkar, Aurangzib vol. 3 p.192)",
       "sources": [
+        "sarkar1928",
         "wikipedia"
       ]
     },
@@ -34,7 +35,9 @@
       "relation": "tributary",
       "from": 1711,
       "to": 1757,
+      "note": "By a treaty of 1711 the raja accepted the loss of the land the Mughals had taken in the south and east. (Sarkar, Aurangzib vol. 3 p.192)",
       "sources": [
+        "sarkar1928",
         "wikipedia"
       ]
     },

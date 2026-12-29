@@ -12,8 +12,9 @@
       "relation": "tributary",
       "from": 1414,
       "to": 1421,
-      "note": "Khizr Khan took no royal title at Delhi and ruled in the name of Timur's son Shah Rukh.",
+      "note": "Khizr Khan took no royal title at Delhi. He ruled as viceroy of Timur's son Shah Rukh, and is said to have sent him tribute. (Haig 1928 p.206)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

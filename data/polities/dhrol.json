@@ -12,7 +12,9 @@
       "relation": "tributary",
       "from": 1592,
       "to": 1730,
+      "note": "The Mughals won Kathiawar in a battle near Dhrol in 1591 and put it under a commander at Junagadh in 1592. The book tells this of the whole region, not of Dhrol alone. (Wilberforce-Bell 1916 p.107-109, 113)",
       "sources": [
+        "wilberforce1916",
         "wikipedia"
       ]
     },

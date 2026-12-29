@@ -10,10 +10,11 @@
     {
       "overlord": "mughal",
       "relation": "tributary",
-      "from": 1616,
+      "from": 1637,
       "to": 1669,
-      "note": "Jatba visited Jahangir in 1616; tribute came with gaps, and Nagpur was besieged in 1637.",
+      "note": "The raja had refused tribute until a Mughal army stormed Nagpur in 1637; then he agreed to a yearly sum. It fell behind, and armies came again in 1655 and 1667. (Sarkar, Aurangzib vol. 5 p.401-404)",
       "sources": [
+        "sarkar1924",
         "wikipedia"
       ]
     },
@@ -25,15 +26,6 @@
       "note": "Aurangzeb put Bakht Buland on the throne in 1686 and removed him in 1691. Bakht Buland went back and was in revolt by 1698. (Sarkar, Aurangzib vol. 5 p.406-411)",
       "sources": [
         "sarkar1924",
-        "wikipedia"
-      ]
-    },
-    {
-      "overlord": "mughal",
-      "relation": "tributary",
-      "from": 1707,
-      "to": 1724,
-      "sources": [
         "wikipedia"
       ]
     }

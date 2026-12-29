@@ -22,8 +22,10 @@
       "relation": "tributary",
       "from": 1588,
       "to": 1740,
-      "note": "Rudra Chand visited Akbar, and later kings sent gifts.",
+      "note": "Rudra Chand came to Akbar at Lahore in 1587 or 1588. Baz Bahadur visited Shah Jahan, and from 1672 sent a poll tax to Delhi as tribute. (Atkinson 1884 p.546, 566; Imperial Gazetteer vol. 5 p.245; vol. 18 p.324-325)",
       "sources": [
+        "atkinson1884",
+        "igi1909",
         "wikipedia"
       ]
     }

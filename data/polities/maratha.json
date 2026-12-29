@@ -23,8 +23,9 @@
       "relation": "vassal",
       "from": 1665,
       "to": 1670,
-      "note": "By the treaty of Purandar, until he took the forts back.",
+      "note": "By the treaty of Purandar Shivaji gave up 23 forts and kept 12, on condition of loyal service to the emperor. He took most of them back in 1670. (Sarkar 1920 p.139-140, 187-188)",
       "sources": [
+        "sarkar1920",
         "wikipedia"
       ]
     },

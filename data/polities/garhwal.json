@@ -12,8 +12,10 @@
       "relation": "tributary",
       "from": 1655,
       "to": 1740,
-      "note": "Sent tribute after campaigns by Shah Jahan's army.",
+      "note": "Shah Jahan sent an army in 1654, and in 1656 the raja's son came to court to submit for his father. (Saksena 1958 p.123; Imperial Gazetteer vol. 12 p.165)",
       "sources": [
+        "saksena1958",
+        "igi1909",
         "wikipedia"
       ]
     },

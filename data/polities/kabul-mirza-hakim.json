@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1556,
       "to": 1585,
-      "note": "Under Akbar in name; he marched into the Punjab in 1566 and 1581.",
+      "note": "Kabul counted as part of the empire, but Akbar's half-brother was independent in practice. He marched into the Punjab in 1566 and 1581. (Smith 1917 p.33, 77, 190, 201)",
       "sources": [
+        "smith1917",
         "wikipedia"
       ]
     }

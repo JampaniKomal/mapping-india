@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1717,
       "to": 1757,
-      "note": "They ruled in the emperor's name and sent tribute to Delhi until the 1740s.",
+      "note": "They ruled in the emperor's name. Bengal's yearly treasure still went to Delhi in 1712 and 1720, but the emperor's power there was soon little more than a name. (Irvine 1922 vol. 1 p.207; vol. 2 p.15-16; Imperial Gazetteer vol. 7 p.214)",
       "sources": [
+        "irvine1922",
+        "igi1909",
         "wikipedia"
       ]
     },

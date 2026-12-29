@@ -22,8 +22,9 @@
       "relation": "vassal",
       "from": 1637,
       "to": 1707,
-      "note": "Shah Jahan's governor of Kashmir took Skardu in 1637.",
+      "note": "The ruler first accepted Shah Jahan in 1634, then broke his word. The governor of Kashmir marched in during the spring of 1637-38 and made him submit and pay. (Saksena 1958 p.113-114)",
       "sources": [
+        "saksena1958",
         "wikipedia"
       ]
     }

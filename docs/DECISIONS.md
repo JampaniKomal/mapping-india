@@ -6,6 +6,22 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 29 Dec 2026, second part: the last Mughal links
+
+Claude looked in the old books for the states that stood under the Mughals on Wikipedia's word alone, and for Delhi under Timur's son. Nineteen links now name a book page, one is gone, and three stay as they were.
+
+- **Three first years moved.** Deogarh paid from 1637, not 1616: Sarkar says it had sent nothing to Delhi before a Mughal army stormed Nagpur. Chanda's yearly tribute was fixed in 1667; nothing we could read supports 1596. Ladakh is under the Mughals from 1665, when Aurangzeb heard that its king accepted him.
+- **One link removed:** Deogarh under the Mughals, 1707-1724. Sarkar says Aurangzeb could not subdue Bakht Buland, and his heirs still less. From 1700 the map shows Deogarh as free.
+- **Ladakh: the books disagree on when the tribute began.** Francke puts the war and the treaty under Shah Jahan, Cunningham in 1686-88. Sarkar, from the Persian chronicles, has the king submit by 1665 and Mughal troops help him in 1683. The map follows Sarkar.
+- **Savantvadi, 1689-1707:** the Gazetteer has its chief helping the Mughals, Grant Duff has the family on the Maratha side whenever it could be. The link stays, and the note tells both.
+- **Dhrol:** the book speaks of the whole of Kathiawar, not of Dhrol alone, and the note says so.
+- **Cooch Behar, 1711:** the book has a treaty over land and does not speak of tribute. The link stays as it was, and the note says only what the book does.
+- **Still on Wikipedia alone:** Banswara (1577), Madurai (1707) and the Lohanis of Bihar (1529). The books we have say nothing clear on them.
+- **One more work in the list:** volume 3 of Sarkar's *History of Aurangzib*, free online.
+- **Now 212 of 1,098 links rest on Wikipedia alone,** down from 232.
+
+---
+
 ## 29 Dec 2026: 41 more overlords from books
 
 The second Claude's last pack named pages for 41 links between a state and its overlord, most of them states under the Mughals. Claude looked each one up in the old books before anything went in. All 41 links stay, and each now names a book page beside Wikipedia.

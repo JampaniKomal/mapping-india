@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1710,
       "to": 1724,
-      "note": "Deputies of the Mughal governor of the Deccan.",
+      "note": "Sadatullah Khan was left in the Carnatic as deputy in 1706. In 1724 he was still the Mughal commander there. (Grant Duff vol. 1 p.308, 415; Irvine 1922 vol. 2 p.140)",
       "sources": [
+        "grantduff1921",
+        "irvine1922",
         "wikipedia"
       ]
     },

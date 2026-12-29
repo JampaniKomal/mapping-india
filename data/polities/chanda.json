@@ -10,10 +10,11 @@
     {
       "overlord": "mughal",
       "relation": "tributary",
-      "from": 1596,
+      "from": 1667,
       "to": 1724,
-      "note": "Tribute through the province of Berar.",
+      "note": "The raja submitted to Aurangzeb's army in 1667, and a yearly tribute was fixed. His heir paid the same in 1696; in 1700 it was late. (Sarkar, Aurangzib vol. 5 p.402-403, 407)",
       "sources": [
+        "sarkar1924",
         "wikipedia"
       ]
     },
