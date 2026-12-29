@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1133,
       "to": 1216,
-      "note": "Governors for the Cholas.",
+      "note": "Tammu Siddhi was a vassal of Kulottunga III. (Sewell 1932 p.127, 130)",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1250,
       "to": 1258,
-      "note": "Under Kakatiya overlordship in Ganapati's later years.",
+      "note": "Inscriptions of the Kakatiya king Ganapati stand in Nellore from 1255 and 1260. (Sewell 1932 p.151, 154)",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ]
     },
@@ -32,8 +34,10 @@
       "relation": "vassal",
       "from": 1258,
       "to": 1282,
-      "note": "After Jatavarman Sundara Pandya took Kanchi and Nellore.",
+      "note": "Sundara Pandya was master of the coast up to Nellore. Sewell doubts that he went so far north. (Smith 1914 p.456; Sewell 1932 p.154-155)",
       "sources": [
+        "smith1914",
+        "sewell1932",
         "wikipedia"
       ]
     }

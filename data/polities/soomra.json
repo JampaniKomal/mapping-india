@@ -32,8 +32,9 @@
       "relation": "vassal",
       "from": 1206,
       "to": 1228,
-      "note": "Qabacha is said to have controlled the coast of Sindh as well as Sehwan and Multan.",
+      "note": "Qabacha governed Sindh. How far his power reached over the Soomras is not clear. (Haig 1928 p.54, 500)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     },
@@ -42,8 +43,9 @@
       "relation": "vassal",
       "from": 1228,
       "to": 1236,
-      "note": "The Soomra ruler submitted to Iltutmish when Uch and Multan fell.",
+      "note": "Iltutmish took Sindh from Qabacha. Haig says that little is known of how far Delhi's authority went there. (Haig 1928 p.54, 500)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

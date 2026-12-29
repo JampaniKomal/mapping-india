@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 973,
       "to": 1000,
-      "note": "Barappa was a general of Tailapa II.",
+      "note": "Barappa is sometimes called a general of Tailapa II. Fleet doubts it. (Ray vol. 2 p.765, 937; Bombay Gazetteer vol. 1.2 p.430-431)",
       "sources": [
+        "ray1931",
+        "bombay1896",
         "wikipedia"
       ]
     },
@@ -22,8 +24,9 @@
       "relation": "vassal",
       "from": 1007,
       "to": 1018,
-      "note": "Kirtiraja's family began as governors for the Western Chalukyas.",
+      "note": "Kirtiraja, a grandson of Barappa, bore a feudatory's title in 1018. (Ray vol. 2 p.851-852, 938)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     },

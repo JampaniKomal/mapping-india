@@ -8,12 +8,23 @@
   "summary": "Small Gond state at the fort of Kherla in the Satpura hills.",
   "overlords": [
     {
+      "overlord": "bahmani",
+      "relation": "tributary",
+      "from": 1399,
+      "to": 1422,
+      "note": "Raja Narsingh lost to the army of Firuz Shah Bahmani in 1399 and submitted to him. (Haig 1928 p.390, 399)",
+      "sources": [
+        "haig1928"
+      ]
+    },
+    {
       "overlord": "malwa-sultanate",
       "relation": "vassal",
-      "from": 1433,
+      "from": 1422,
       "to": 1467,
-      "note": "Taken by Hoshang Shah in 1433, and fought over by Malwa and the Bahmanis afterwards.",
+      "note": "Hoshang Shah made the raja swear allegiance in 1422. The Bahmanis helped the raja in 1428; then Hoshang took the fort, and a treaty made it Malwa's. (Haig 1928 p.399-402)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

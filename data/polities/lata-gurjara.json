@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 580,
       "to": 620,
-      "note": "Feudatories of the Kalachuris.",
+      "note": "Dadda I must have been a vassal of the Kalachuri king Buddha. (Bombay Gazetteer vol. 1.2 p.315)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 620,
       "to": 740,
-      "note": "Feudatories of the Chalukyas; Maitraka influence is also possible.",
+      "note": "Their records name no overlord. The Gazetteer says that they either accepted the Chalukyas or withstood them. (Bombay Gazetteer vol. 1.1 p.108; Bombay Gazetteer vol. 1.2 p.315-316)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     }

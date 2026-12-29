@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 816,
       "to": 942,
-      "note": "Probably feudatories of the Gurjara-Pratiharas.",
+      "note": "Probably never more than feudatories of the Gurjara kings. (Bombay Gazetteer vol. 1.1 p.155; Ray vol. 2 p.936)",
       "sources": [
+        "bombay1896",
+        "ray1931",
         "wikipedia"
       ]
     }

@@ -6,6 +6,19 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 29 Dec 2026, fifth part: the links before 1526
+
+Claude looked in the old books for the 128 links before 1526 that rested on Wikipedia's word alone. For 91 of them the note now names a book page. No border moved, and one state's links got new years.
+
+- **Kherla: new years.** Haig says its raja submitted to the Bahmanis in 1399, and that Malwa made him swear allegiance in 1422. The map had only Malwa, from 1433. It now has the Bahmanis 1399-1422 and Malwa 1422-1467.
+- **A book page is not always a yes.** Some links are kept on Wikipedia's word although the book is in doubt, says less, or says otherwise, and the note tells it. The clearest cases: Jammu under the Khokhars, Sirohi under Mewar, Tirhut's Oiniwar family under Delhi, Guge under Ladakh, the Banas under the Rashtrakutas, the Takka ruler and the Kalachuris of Tripuri under the Pratiharas, and Barappa of Lata under the Western Chalukyas.
+- **Years that differ, and stay:** Gujarat is free of Delhi from 1396 in Haig; the map waits for the title of sultan in 1407. The Velanati Chodas are back with the Cholas by 1127 in Sewell; the map says 1133. Sturrock puts Vijayanagara on the Canara coast by 1336; the map says 1346. Ahmadnagar's hold on Baglan was short in the Gazetteer; the map gives it 1499-1526.
+- **The Gurjaras of Lata:** their own records name no overlord. The link to the Chalukyas stays, and the note says so.
+- **Looked up and left on Wikipedia alone: 37.** Among them are Arakan under Bengal, Ladakh and Baltistan under Kashmir, Kashmir under the Mongols, the Alupas under the Hoysalas, and the Pandyas under Vijayanagara. Claude found no passage in the books at hand that is clear enough to name.
+- **Now 102 of 1,099 links rest on Wikipedia alone,** down from 193 of 1,098.
+
+---
+
 ## 29 Dec 2026, fourth part: the Maratha links
 
 Claude looked in the old books for the 13 states that stood under the Marathas on Wikipedia's word alone, and for a few beside them under Nagpur and Satara. Nineteen links now name a book page. No year and no border moved.

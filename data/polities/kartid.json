@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1245,
       "to": 1262,
-      "note": "The first ruler was confirmed by the Great Khan.",
+      "note": "The Karts held Herat under the Mongols from 1245. (Sykes 1915 vol. 2 p.195)",
       "sources": [
+        "sykes1915",
         "wikipedia"
       ]
     }

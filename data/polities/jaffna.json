@@ -12,8 +12,9 @@
       "relation": "tributary",
       "from": 1258,
       "to": 1300,
-      "note": "Jatavarman Sundara Pandya's brother made the ruler of the north pay tribute.",
+      "note": "A Pandya invasion about 1254-1256 killed one king of Ceylon and made the other pay tribute. The book does not say which of them held the north. (Codrington 1926 p.77)",
       "sources": [
+        "codrington1926",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1440,
       "to": 1449,
-      "note": "Paid homage to Vijayanagara in the 1440s.",
+      "note": "A Portuguese writer says the kingdom paid tribute to Vijayanagara, whose emperor was styled the one who took taxes from Ceylon. (Codrington 1926 p.91)",
       "sources": [
+        "codrington1926",
         "wikipedia"
       ]
     },

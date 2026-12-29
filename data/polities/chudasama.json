@@ -12,8 +12,10 @@
       "relation": "tributary",
       "from": 1350,
       "to": 1394,
-      "note": "At times under Delhi; the years are a guess.",
+      "note": "Muhammad Tughluq took Girnar about 1349 and the raja had to bow. The years after are a guess; he seems mostly to have been free. (Haig 1928 p.171, 519; Wilberforce-Bell 1916 p.71-72)",
       "sources": [
+        "haig1928",
+        "wilberforce1916",
         "wikipedia"
       ]
     },
@@ -22,8 +24,9 @@
       "relation": "tributary",
       "from": 1414,
       "to": 1472,
-      "note": "Paid tribute after Ahmad Shah's campaign of 1414.",
+      "note": "The raja bought peace from Ahmad Shah with a promise of tribute, and was made to promise it again in 1466. He paid irregularly, and only when forced. (Haig 1928 p.296, 305, 519)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

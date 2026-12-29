@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1394,
       "to": 1407,
-      "note": "Zafar Khan was still governor in name until he took the title of sultan.",
+      "note": "Zafar Khan was sent as governor. Haig has him independent from 1396; the map waits for 1407, when he took the title of sultan. (Haig 1928 p.294-295)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

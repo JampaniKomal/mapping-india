@@ -23,8 +23,9 @@
       "relation": "vassal",
       "from": 850,
       "to": 890,
-      "note": "An inscription of a son of Kokalla I suggests that he served Bhoja.",
+      "note": "The sources differ. An inscription suggests that a son of Kokalla I served Bhoja; later Kalachuri inscriptions say that Kokalla gave Bhoja freedom from fear. (Ray vol. 2 p.752-754)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     }

@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 700,
       "to": 874,
-      "note": "Feudatories of the Pallavas.",
+      "note": "Inscriptions show Bana chiefs as feudatories of the Pallava kings, two of them as late as 880-900. (Sewell 1932 p.34, 39)",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 880,
       "to": 910,
-      "note": "Krishna II led them as his feudatories against the Cholas.",
+      "note": "The Banas claimed the friendship of King Krishna, the enemy of the Cholas. The book speaks of friendship, not of service. (Rice 1909 p.20)",
       "sources": [
+        "rice1909",
         "wikipedia"
       ]
     }

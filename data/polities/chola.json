@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 848,
       "to": 890,
-      "note": "Vijayalaya and Aditya I began as feudatories of the Pallavas.",
+      "note": "About 862 the Chola chiefs held their land under the Pallavas; Aditya I then crushed the last Pallava king. (Sewell 1932 p.36, 39)",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ]
     },
@@ -22,8 +23,10 @@
       "relation": "vassal",
       "from": 1258,
       "to": 1279,
-      "note": "Rajendra III paid tribute to the Pandyas.",
+      "note": "Sundara Pandya was master of the coast from Nellore to Cape Comorin. An inscription of 1259 still names Rajendra III as king. (Smith 1914 p.456; Sewell 1932 p.154)",
       "sources": [
+        "smith1914",
+        "sewell1932",
         "wikipedia"
       ]
     }

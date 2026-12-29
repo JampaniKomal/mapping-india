@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 525,
       "to": 550,
-      "note": "First kings as Gupta feudatories.",
+      "note": "The first kings bore a lesser title and were probably feudatories. (Raychaudhuri 1923 p.304)",
       "sources": [
+        "raychaudhuri1923",
         "wikipedia"
       ]
     }

@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 885,
       "to": 950,
-      "note": "A Tomara is named under Mahendrapala I in an inscription at Pehowa.",
+      "note": "Tomaras are named in an inscription at Pehowa, as feudatories or officials of the Pratiharas. (Ray vol. 2 p.1146-1148)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1152,
       "to": 1192,
-      "note": "The Tomara chief of Delhi stayed on under the Chahamana king.",
+      "note": "Vigraharaja IV took Delhi from the Tomaras before 1164. (Ray vol. 2 p.1077, 1145-1146)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     }

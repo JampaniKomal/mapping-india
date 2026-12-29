@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1326,
       "to": 1436,
-      "note": "The Hadas were vassals of Mewar for about two centuries, though they often fought it.",
+      "note": "Largely vassals of the Ranas for some 200 years, but with a good deal of freedom. One chief paid homage at two festivals and refused all other service; the Haras themselves deny they were vassals. (Imperial Gazetteer vol. 9 p.79-80; Tod vol. 3 p.1470-1471)",
       "sources": [
+        "igi1909",
+        "tod1829",
         "wikipedia"
       ]
     },
@@ -32,8 +34,9 @@
       "relation": "vassal",
       "from": 1469,
       "to": 1569,
-      "note": "Under Mewar again after Mahmud Khalji's death. The Hadas served Mewar until Ranthambore was given up.",
+      "note": "Under Mewar again after Mahmud Khalji's death. The Gazetteer calls the chiefs largely vassals of the Ranas until 1554. (Imperial Gazetteer vol. 9 p.79-80)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

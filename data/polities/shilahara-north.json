@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 800,
       "to": 973,
-      "note": "Set up under Govinda III.",
+      "note": "Inscriptions of about 850-877 show the family holding the Konkan under Amoghavarsha. The first year is approximate. (Bombay Gazetteer vol. 1.2 p.200, 404-405)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1000,
       "to": 1157,
-      "note": "Under the Western Chalukyas for most of this time.",
+      "note": "A grant of 997 still mourns the fall of the Rashtrakutas; Fleet takes it that Chalukya rule was then accepted. (Bombay Gazetteer vol. 1.2 p.426, 430)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     }

@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1394,
       "to": 1399,
-      "note": "Malik Sarwar was Delhi's governor of the east and never took the title of sultan.",
+      "note": "Malik Sarwar was sent as Delhi's governor of the east and never took the title of sultan. (Haig 1928 p.193, 250-251)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

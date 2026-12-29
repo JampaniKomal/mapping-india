@@ -22,8 +22,9 @@
       "relation": "tributary",
       "from": 1382,
       "to": 1400,
-      "note": "The raja was first made to pay by Malik Raja in 1370.",
+      "note": "When Malik Raja settled in Khandesh, in 1371, he made the chief pay tribute to Delhi. The map counts it for Khandesh from the year that state begins. (Imperial Gazetteer vol. 6 p.191)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -32,8 +33,10 @@
       "relation": "tributary",
       "from": 1407,
       "to": 1499,
-      "note": "Protected by Gujarat; the Bahmanis laid it waste in 1431.",
+      "note": "In name a vassal of Gujarat through the 15th century. The Bahmanis laid it waste in 1429. (Imperial Gazetteer vol. 6 p.191; Haig 1928 p.299, 401)",
       "sources": [
+        "igi1909",
+        "haig1928",
         "wikipedia"
       ]
     },
@@ -42,8 +45,9 @@
       "relation": "tributary",
       "from": 1499,
       "to": 1526,
-      "note": "Ahmad Nizam Shah made the raja pay tribute in 1499.",
+      "note": "Made to accept Ahmadnagar in 1499. The Gazetteer says this lasted only a short time. (Imperial Gazetteer vol. 6 p.191)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

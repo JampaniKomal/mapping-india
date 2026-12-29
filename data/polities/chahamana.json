@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 784,
       "to": 944,
-      "note": "Feudatories of the Pratiharas until Simharaja took the title of great king.",
+      "note": "Guvaka I was a feudatory of Nagabhata II about 815. By Simharaja's time the overlord had to come in person to ask for prisoners. (Ray vol. 2 p.1054, 1060, 1064-1065)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1192,
       "to": 1193,
-      "note": "Prithviraja's son kept Ajmer as a dependant of the Ghurids.",
+      "note": "A son of Prithviraja was made governor of Ajmer on a promise of tribute. (Haig 1928 p.41, 43)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

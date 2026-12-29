@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1324,
       "to": 1394,
-      "note": "Set up after Delhi's conquest of Tirhut.",
+      "note": "Tughluq brought the raja of Tirhut under Delhi in 1324. The book does not name this family. (Haig 1928 p.134, 176)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

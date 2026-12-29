@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 700,
       "to": 850,
-      "note": "Chamba tradition says Meru Varman and his heirs held Kullu for six generations.",
+      "note": "Chamba and Kullu traditions tell of a war in which the raja of Kullu was killed; his son and five heirs did not reign, so Kullu seems to have stayed under Chamba for a long time. (Hutchison and Vogel vol. 1 p.279-280)",
       "sources": [
+        "hutchison1933",
         "wikipedia"
       ]
     },

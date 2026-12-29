@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1100,
       "to": 1150,
-      "note": "King Utpala of Ladakh claims tribute from Guge and Purang.",
+      "note": "King Utpala of Ladakh, about 1125-1150, made all the vassal chiefs pay tribute and took land east of Purang. The book does not name Guge. (Francke 1907 p.64-65)",
       "sources": [
+        "francke1907",
         "wikipedia"
       ]
     }

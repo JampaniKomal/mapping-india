@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1194,
       "to": 1206,
-      "note": "Govindaraja held Ranthambore under the Ghurids.",
+      "note": "Govindaraja kept Ranthambore as a feudatory after Aibak took Ajmer again. (Ray vol. 2 p.1093-1094)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1206,
       "to": 1215,
-      "note": "An inscription of 1215 names the sultan of Delhi as overlord.",
+      "note": "A stone inscription of 1215 names Balhana as a feudatory of Iltutmish. (Ray vol. 2 p.1094)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     }

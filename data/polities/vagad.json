@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1185,
       "to": 1240,
-      "note": "Inscriptions name the kings of Gujarat as overlords.",
+      "note": "An inscription of 1196 at Diwra in Dungarpur names Bhima II of Gujarat as king. (Ray vol. 2 p.1006)",
       "sources": [
+        "ray1931",
         "wikipedia"
       ]
     }

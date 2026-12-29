@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 757,
       "to": 788,
-      "note": "Feudatories of the Gangas under Shripurusha and Shivamara II.",
+      "note": "Singapota served the Ganga king Shivamara, who sent him against his own brother. (Rice 1909 p.55)",
       "sources": [
+        "rice1909",
         "wikipedia"
       ]
     },
@@ -22,8 +23,10 @@
       "relation": "vassal",
       "from": 788,
       "to": 970,
-      "note": "Direct vassals of the Rashtrakutas.",
+      "note": "When the Rashtrakutas had put Shivamara in prison, Singapota's son and grandson ruled under them; still their vassals in 961. (Rice 1909 p.55; Sewell 1932 p.49)",
       "sources": [
+        "rice1909",
+        "sewell1932",
         "wikipedia"
       ]
     },
@@ -32,8 +35,9 @@
       "relation": "vassal",
       "from": 977,
       "to": 998,
-      "note": "Restored under Tailapa II.",
+      "note": "Restored under Tailapa II; the line lived on under the Cholas and the Western Chalukyas. (Rice 1909 p.57)",
       "sources": [
+        "rice1909",
         "wikipedia"
       ]
     }

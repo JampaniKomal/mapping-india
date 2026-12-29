@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1070,
       "to": 1117,
-      "note": "Gonka I and his son governed for Kulottunga I.",
+      "note": "Gonka I and his son governed for Kulottunga I. (Sewell 1932 p.90, 93)",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1117,
       "to": 1133,
-      "note": "Under the Chalukya governors of Vengi.",
+      "note": "Left the Cholas for Vikramaditya VI after the death of Kulottunga I. Sewell has them back with the Cholas by 1127. (Sewell 1932 p.96-97, 100)",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ]
     },
@@ -32,8 +34,9 @@
       "relation": "vassal",
       "from": 1133,
       "to": 1163,
-      "note": "Governors of Vengi for the Cholas, more and more on their own.",
+      "note": "Gonka II names Kulottunga II as his king in 1136 and 1144. (Sewell 1932 p.102, 105)",
       "sources": [
+        "sewell1932",
         "wikipedia"
       ]
     }

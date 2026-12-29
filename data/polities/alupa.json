@@ -22,8 +22,9 @@
       "relation": "vassal",
       "from": 566,
       "to": 650,
-      "note": "Submitted to the Chalukyas of Badami.",
+      "note": "King Kirtivarman I is said to have conquered the Alukas, probably the Alupas, and Pulakeshin II subdued them about 608. (Bombay Gazetteer vol. 1.2 p.309)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     },
@@ -32,8 +33,9 @@
       "relation": "vassal",
       "from": 655,
       "to": 757,
-      "note": "Feudatories of the Chalukyas of Badami.",
+      "note": "A grant of 694 calls the Alupas and the Gangas hereditary servants of the Chalukya kings. (Bombay Gazetteer vol. 1.2 p.300, 309)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     },
@@ -42,8 +44,9 @@
       "relation": "vassal",
       "from": 765,
       "to": 973,
-      "note": "Passed to the Rashtrakutas with the rest of Karnataka.",
+      "note": "About 800 a chief named Chitravahana, of the Alupa line, ruled the Alupa country under Govinda III. (Rice 1909 p.137-138)",
       "sources": [
+        "rice1909",
         "wikipedia"
       ]
     },
@@ -52,8 +55,9 @@
       "relation": "vassal",
       "from": 973,
       "to": 1157,
-      "note": "Feudatories of the Western Chalukyas.",
+      "note": "An Alupa king is said to have bowed to Vikramaditya VI. Other records name the Alupas among the foes of the Chalukyas. (Bombay Gazetteer vol. 1.2 p.216, 309)",
       "sources": [
+        "bombay1896",
         "wikipedia"
       ]
     },
@@ -82,8 +86,9 @@
       "relation": "vassal",
       "from": 1346,
       "to": 1454,
-      "note": "Governors of Vijayanagara ruled beside the old family.",
+      "note": "Governors of Vijayanagara sat at Barkur and Mangalore; the rest was left to local Jain chiefs. The book puts the start at 1336. (Sturrock 1894 p.55, 64)",
       "sources": [
+        "sturrock1894",
         "wikipedia"
       ]
     }

@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1392,
       "to": 1401,
-      "note": "Dilawar Khan was still governor in name.",
+      "note": "Dilawar Khan was governor by 1392. He received the sultan of Delhi, who had fled to him, as his lord, and used no royal title until 1401. (Haig 1928 p.201, 349)",
       "sources": [
+        "haig1928",
         "wikipedia"
       ]
     }

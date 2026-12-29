@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1469,
       "to": 1521,
-      "note": "Owed loyalty to Kotte in name, until that kingdom was divided.",
+      "note": "The kings of Kotte claimed to be overlords of the hill country. (Codrington 1926 p.96-97)",
       "sources": [
+        "codrington1926",
         "wikipedia"
       ]
     }
