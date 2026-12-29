@@ -35,8 +35,10 @@
       "relation": "tributary",
       "from": 1752,
       "to": 1819,
-      "note": "Sent tribute to the Afghan governors of Kashmir.",
+      "note": "Ladakh paid a small yearly tribute or present to the governor of Kashmir from the late 17th century on. The books do not speak of the Afghan governors by name; the years are those of Afghan rule in Kashmir. (Imperial Gazetteer vol. 16 p.90; Cunningham 1854 p.329)",
       "sources": [
+        "igi1909",
+        "cunningham1854",
         "wikipedia"
       ]
     }

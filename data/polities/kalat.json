@@ -22,8 +22,10 @@
       "relation": "vassal",
       "from": 1747,
       "to": 1818,
-      "note": "Owed troops, not tribute, after a treaty of 1758.",
+      "note": "The khans sent soldiers when ordered, and the Afghan kings gave them their titles. Nasir Khan rebelled in 1758 and Ahmad Shah marched on Kalat. Kalat still owned the rulers of Afghanistan as overlords as late as 1838; the map stops when the Durranis lost Kandahar. (Imperial Gazetteer vol. 6 p.277; Imperial Gazetteer vol. 22 p.99; Aitchison vol. 11 p.185)",
       "sources": [
+        "igi1909",
+        "aitchison1909",
         "wikipedia"
       ]
     },

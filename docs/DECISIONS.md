@@ -6,6 +6,17 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 29 Dec 2026, sixth part: the states under the Durranis
+
+The last five links to the Durrani kings of Kabul that rested on Wikipedia's word alone now name a book page: Bahawalpur, Kalat, Khairpur, Sindh under the Talpurs, and Ladakh. No border moved.
+
+- **Sindh and Khairpur: 1813, not 1809.** The Gazetteer says the Mirs paid tribute, not very regularly, until about 1813, when the troubles in Kabul let them hold it back. Another volume (5, p.36) says Sindh was lost to the Durranis before 1793; the map follows the account of Sindh itself.
+- **Kalat stays at 1747-1818,** though the Gazetteer has it own the rulers of Afghanistan as overlords as late as 1838. From 1818 Afghanistan was split between several rulers, and the book does not say which of them Kalat owned. The note tells of 1838.
+- **Ladakh:** the books speak of tribute to the governor of Kashmir from the late 17th century on, and not of the Afghan governors by name. The note says so.
+- **Now 97 of 1,099 links rest on Wikipedia alone,** down from 102.
+
+---
+
 ## 29 Dec 2026, fifth part: the links before 1526
 
 Claude looked in the old books for the 128 links before 1526 that rested on Wikipedia's word alone. For 91 of them the note now names a book page. No border moved, and one state's links got new years.
