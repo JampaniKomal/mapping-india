@@ -22,8 +22,10 @@
       "relation": "vassal",
       "from": 1526,
       "to": 1540,
-      "note": "Shah Husain Arghun acknowledged Babur and then Humayun.",
+      "note": "Shah Husain Arghun acknowledged Babur, who gave Multan into his care, and then Humayun. He ruled Sindh as he liked and gave Humayun no help in 1541. (Duff 1899 p.272; Haig 1928 p.501-502)",
       "sources": [
+        "duff1899",
+        "haig1928",
         "wikipedia"
       ]
     }

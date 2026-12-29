@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1708,
       "to": 1739,
-      "note": "Governors for the Mughals.",
+      "note": "About 1701 Aurangzeb gave Yar Muhammad Kalhora land and a title. (Imperial Gazetteer vol. 22 p.398)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -32,8 +33,9 @@
       "relation": "vassal",
       "from": 1748,
       "to": 1783,
-      "note": "Tributary of Ahmad Shah and Timur Shah.",
+      "note": "Sindh paid tribute to Ahmad Shah from 1748. He marched against it in 1754 because the tribute was late, and an Afghan army came again in 1781. (Imperial Gazetteer vol. 22 p.398-399)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     }

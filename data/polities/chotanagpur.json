@@ -12,8 +12,9 @@
       "relation": "tributary",
       "from": 1585,
       "to": 1615,
-      "note": "Tribute after an attack in 1585.",
+      "note": "An army sent by Akbar in 1585 subdued the raja. After that the Mughals only took a small tribute now and then, mostly diamonds. (Imperial Gazetteer vol. 21 p.200)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "tributary",
       "from": 1615,
       "to": 1733,
-      "note": "The raja was taken in 1615 and let go for a yearly tribute; later he paid when Mughal governors sent troops.",
+      "note": "Raja Durjan Sal was taken in 1615 and held for twelve years, then put back for a fixed tribute. (Imperial Gazetteer vol. 21 p.200)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

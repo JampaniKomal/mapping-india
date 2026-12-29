@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1631,
       "to": 1738,
-      "note": "Created by an order of Shah Jahan.",
+      "note": "Madho Singh was given Kota under Jahangir, to hold straight from the emperor, and Shah Jahan confirmed it. (Tod vol. 3 p.1487; Imperial Gazetteer vol. 15 p.412)",
       "sources": [
+        "tod1829",
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -22,7 +24,10 @@
       "relation": "tributary",
       "from": 1738,
       "to": 1761,
+      "note": "Holkar beat the raja of Kota that winter, when he marched to help the emperor's army at Bhopal. Tod has the tribute begin only about 1749. (Irvine 1922 vol. 2 p.304; Tod vol. 3 p.1530)",
       "sources": [
+        "irvine1922",
+        "tod1829",
         "wikipedia"
       ]
     },

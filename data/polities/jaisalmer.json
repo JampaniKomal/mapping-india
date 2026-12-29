@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1570,
       "to": 1740,
-      "note": "Rawal Harraj (1562-78) gave a daughter in marriage to Akbar; the first year is approximate.",
+      "note": "Rawal Harraj (1562-78) gave a daughter in marriage to Akbar; the first year is approximate. Tod and the Gazetteer call Sabal Singh, about 1651, the first to hold Jaisalmer as a fief of the empire. (Tod vol. 2 p.1225; Imperial Gazetteer vol. 14 p.3)",
       "sources": [
+        "tod1829",
+        "igi1909",
         "wikipedia"
       ]
     },

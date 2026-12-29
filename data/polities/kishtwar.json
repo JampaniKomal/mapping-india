@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1620,
       "to": 1752,
-      "note": "Conquered under Jahangir in 1620, then left to its rajas. Tributary of the Mughals.",
+      "note": "Conquered under Jahangir in 1620; the raja was brought before him that March. Two revolts were put down in the next years. Then it was left to its rajas, who paid tribute. (for the conquest: Beni Prasad 1922 p.308-313)",
       "sources": [
+        "beniprasad1922",
         "wikipedia"
       ]
     }

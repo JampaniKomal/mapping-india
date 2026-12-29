@@ -44,8 +44,10 @@
       "relation": "vassal",
       "from": 1572,
       "to": 1752,
-      "note": "The rajas accepted Akbar as overlord; the first year is approximate. A Mughal governor and garrison held the fort of Kangra from November 1620.",
+      "note": "The raja agreed to pay tribute and accept Akbar as overlord; the first year is approximate. A Mughal governor and garrison held the fort of Kangra from November 1620. In 1752 the hill states passed in name to Ahmad Shah Durrani. (Smith 1917 p.116-117; Imperial Gazetteer vol. 14 p.384)",
       "sources": [
+        "smith1917",
+        "igi1909",
         "wikipedia"
       ]
     }

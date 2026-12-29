@@ -6,6 +6,20 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 29 Dec 2026: 41 more overlords from books
+
+The second Claude's last pack named pages for 41 links between a state and its overlord, most of them states under the Mughals. Claude looked each one up in the old books before anything went in. All 41 links stay, and each now names a book page beside Wikipedia.
+
+- **Seven that the pack called unsupported are real.** It had looked mostly in the Gazetteer. Fuller histories tell of them: Irvine for Panna and Kota, Banerji and Beni Prasad for Khurda, Beni Prasad for Kishtwar, Sarkar for Savantvadi under Bijapur, Duff and Haig for the Arghuns. For Dholpur it had looked at the wrong place: before 1784 that family ruled Gohad.
+- **Two first years moved.** Cooch Behar accepted the Mughals in 1596, not 1609 (Gait). Partabgarh was recognised by Shah Jahan about 1634; nothing we could read supports 1577.
+- **Kept, though the pack or a book has another year:** Awadh from 1722 (Irvine gives the month; the Gazetteer's 1724 is late), Kota under the Marathas from 1738 (Tod has the tribute begin about 1749), Jaisalmer from about 1570 (Tod calls the ruler of about 1651 the first to hold it as a fief). The notes on Kota and Jaisalmer tell both. Kalhora's link starts with its first border in 1708, and the note gives the Gazetteer's 1701.
+- **Savantvadi under Bijapur:** Sarkar calls its chief a loyal vassal about 1660, the Gazetteer says the land was free by 1640. The map follows Sarkar, and the note tells both.
+- **First years still without a book:** Dungarpur (1577) and Khandesh (1577). The books prove the tie, not the year, and the Dungarpur note says so.
+- **Two new works in the list:** Irvine's *Later Mughals* and Grant Duff's *History of the Mahrattas*, both free online.
+- **Now 232 of 1,099 links rest on Wikipedia alone,** down from 273.
+
+---
+
 ## 27 Dec 2026: books in place of Wikipedia
 
 Two helpers brought work on the same day: Antigravity a branch with books for the last nine borders that had only Wikipedia, and a second Claude a pack with pages of the *Imperial Gazetteer* for 37 links between a state and its overlord. Claude read both against the books before anything went in.

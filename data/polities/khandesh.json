@@ -23,8 +23,9 @@
       "relation": "vassal",
       "from": 1577,
       "to": 1601,
-      "note": "Raja Ali Khan accepted Akbar as overlord in 1577.",
+      "note": "An army sent against Khandesh in 1576 was called away in 1577. By 1591 Raja Ali Khan recognised Akbar's power, and he died fighting on the Mughal side in 1597. (Smith 1917 p.155-156, 246, 270)",
       "sources": [
+        "smith1917",
         "wikipedia"
       ]
     }

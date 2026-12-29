@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1636,
       "to": 1670,
-      "note": "The Siddis served Bijapur after Ahmadnagar fell.",
+      "note": "When Bijapur got the coast in 1636 it made the Siddi its governor there. (Sarkar 1920 p.293-294)",
       "sources": [
+        "sarkar1920",
         "wikipedia"
       ]
     },
@@ -22,8 +23,9 @@
       "relation": "vassal",
       "from": 1670,
       "to": 1759,
-      "note": "They then served as admirals of the Mughals; the year is approximate.",
+      "note": "Bijapur could not help him against Shivaji, so the Siddi admiral offered his service to Aurangzeb in 1670. (Imperial Gazetteer vol. 14 p.58)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

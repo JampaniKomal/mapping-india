@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1627,
       "to": 1662,
-      "note": "Held its lands from Bijapur.",
+      "note": "Sarkar calls the Savant a loyal vassal of Bijapur about 1660. The Gazetteer says that Khem Savant (1627-40) had already made the land free. (Sarkar 1920 p.296; Imperial Gazetteer vol. 22 p.151)",
       "sources": [
+        "sarkar1920",
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -22,8 +24,9 @@
       "relation": "vassal",
       "from": 1662,
       "to": 1680,
-      "note": "Lakham Sawant came to terms with Shivaji after some years of war.",
+      "note": "Shivaji took much of the Savant's land by the middle of 1663, after a long struggle. (Sarkar 1920 p.236)",
       "sources": [
+        "sarkar1920",
         "wikipedia"
       ]
     },

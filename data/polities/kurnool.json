@@ -12,7 +12,10 @@
       "relation": "vassal",
       "from": 1724,
       "to": 1800,
+      "note": "The nawabs were almost independent at times. The Nizam's army stormed Kurnool in 1751; he gave his rights to the British in 1800. (Imperial Gazetteer vol. 16 p.33-34; Grant Duff vol. 1 p.416)",
       "sources": [
+        "igi1909",
+        "grantduff1921",
         "wikipedia"
       ]
     },

@@ -10,7 +10,7 @@ Facts from old books, gathered in December 2026 to draw the borders and to test 
   - By time: `e0` 1-650, `e1` 650-1000, `e2` 1000-1300, `e3` 1300-1526, `e4` 1526-1707, `e5` 1707-1858, `e6` 1858-1947.
   - `round4` to `round49` cover places all over the subcontinent, mostly from the *Imperial Gazetteer* of 1908. The others are named after their book or subject.
 - **`facts/`, the rest:** lists of the princely states with their areas in 1909, disputed dates with what each book says, and `events_sources.csv`: for most events a page that a program found for the same state and about the same year. Nobody has read those pages one by one, and some of them do not tell of the event itself.
-- **`facts/overlord_link_pages.csv`:** 39 rows from the 1908 *Imperial Gazetteer* on who paid tribute to whom between 1713 and 1822. Its `page` is the number of the scan, not the printed page; the notes on the map give the printed one.
+- **`facts/overlord_link_pages.csv`:** 80 rows, nearly all from the 1908 *Imperial Gazetteer*, on who stood under whom between 1343 and 1822. Some verdicts were too harsh or too kind; what the map took is in [DECISIONS.md](../DECISIONS.md), 27 and 29 December. Its `page` is the number of the scan, not the printed page; the notes on the map give the printed one.
 - **`quotes/`:** the lines as they stand in each book, with its address, so that a fact can be found again.
 
 ## Whose words they are

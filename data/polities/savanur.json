@@ -12,7 +12,9 @@
       "relation": "vassal",
       "from": 1724,
       "to": 1756,
+      "note": "The nawabs were deputies of the Nizam and got more land as such in 1730. (Imperial Gazetteer vol. 22 p.155)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -21,7 +23,9 @@
       "relation": "tributary",
       "from": 1756,
       "to": 1786,
+      "note": "The Peshwa and the Nizam's army besieged Savanur in 1756. The nawab gave up part of his land and submitted to both. (Grant Duff vol. 1 p.485-486)",
       "sources": [
+        "grantduff1921",
         "wikipedia"
       ]
     }

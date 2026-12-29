@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1647,
       "to": 1659,
-      "note": "Shivaji's father Shahji served Bijapur, and Shivaji did so in name.",
+      "note": "Shivaji's father Shahji served Bijapur and held the Pune estate from it. Shivaji ran the estate himself from 1647, still a subject of Bijapur in name. (Sarkar 1920 p.21-22, 31)",
       "sources": [
+        "sarkar1920",
         "wikipedia"
       ]
     },

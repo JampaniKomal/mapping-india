@@ -10,10 +10,11 @@
     {
       "overlord": "mughal",
       "relation": "vassal",
-      "from": 1577,
+      "from": 1634,
       "to": 1730,
-      "note": "Served the Mughal emperors and governors of Malwa.",
+      "note": "Hari Singh went to Delhi about 1634, and Shah Jahan recognised him as a chief apart from Mewar for Rs. 15,000 a year. (Imperial Gazetteer vol. 20 p.9)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },

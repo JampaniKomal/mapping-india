@@ -10,10 +10,12 @@
     {
       "overlord": "mughal",
       "relation": "vassal",
-      "from": 1609,
+      "from": 1596,
       "to": 1657,
-      "note": "King Lakshmi Narayan accepted Mughal overlordship.",
+      "note": "King Lakshmi Narayan declared himself a vassal of the Mughals in 1596. (Gait 1906 p.63; Imperial Gazetteer vol. 10 p.381-382)",
       "sources": [
+        "gait1906",
+        "igi1909",
         "wikipedia"
       ]
     },

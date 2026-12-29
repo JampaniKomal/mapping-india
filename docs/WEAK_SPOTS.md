@@ -15,7 +15,7 @@ As of 24 December 2026: 602 states, 2,247 borders. **All of them are drafts**: n
 - **A border is made of whole pieces of land** ([REGIONS.md](REGIONS.md)), so a state smaller than a piece cannot be drawn, and a line can be off by half a piece.
 - **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason. If nothing changes for 250 years or more, the border is `low`.
 - **Captions and capitals carry no source of their own.** Where a book names only one seat of a state, that seat is shown for the whole time of the state. The years of some moves are rough: those of the Alupas, Bashahr, Bastar and Chotanagpur.
-- **Who stood under whom** rests on Wikipedia alone for 273 of 1,099 periods. Where a book is named for a tributary of the 18th century, it often proves the tribute but not its first year: 1761 stands in many places for "after the battle of Panipat".
+- **Who stood under whom** rests on Wikipedia alone for 232 of 1,099 periods. Where a book is named for a tributary of the 18th century, it often proves the tribute but not its first year: 1761 stands in many places for "after the battle of Panipat".
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
 - **Empty land** means one of three things:
   - We know of no state there, or not well enough.
