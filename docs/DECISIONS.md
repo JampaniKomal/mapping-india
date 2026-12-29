@@ -6,6 +6,12 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 29 Dec 2026, third part: the fonts, kept for a visit without a network
+
+- **GitHub's check failed once on the visit without a network:** on a slow machine the network went before the text font was saved. Such a visitor would have read the map in a plain system font. The two fonts and their style sheet are now on the list of files the first visit keeps. Every visit fetches them anyway, so it costs next to nothing.
+
+---
+
 ## 29 Dec 2026, second part: the last Mughal links
 
 Claude looked in the old books for the states that stood under the Mughals on Wikipedia's word alone, and for Delhi under Timur's son. Nineteen links now name a book page, one is gone, and three stay as they were.

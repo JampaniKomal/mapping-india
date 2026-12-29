@@ -14,7 +14,7 @@ const FILES = `${OURS}files-__FILES_VERSION__`;
 const DATA = `${OURS}data`;
 const SHARE = `${OURS}share`;
 const KEEP = [APP, FILES, DATA, SHARE];
-// What the map cannot open without: our code, MapLibre and its worker, the borders, rivers and lakes. The
+// What the map cannot open without: our code, MapLibre and its worker, the borders, rivers and lakes, the fonts. The
 // build writes the list.
 const NEEDED = /* __NEEDED__ */ [];
 

@@ -87,6 +87,7 @@ function serviceWorker(): Plugin {
         ...Object.keys(bundle).filter((f) => /\.(m?js|css)$/.test(f)).sort(),
         ...["borders.json", "land.topo.json", "notes.json", "regions.topo.json"].map((f) => `data/atlas/${f}`),
         ...["basemap/lakes.json", "basemap/rivers.json"],
+        ...["fonts.css", "fraunces-latin-opsz-normal.woff2", "inter-latin-wght-normal.woff2"].map((f) => `fonts/${f}`), // the two every visit reads
       ];
       const source = (await readFile(fileURLToPath(new URL("./web/sw.js", import.meta.url)), "utf8"))
         .replace("__APP_VERSION__", hash(Object.keys(bundle).sort()))
