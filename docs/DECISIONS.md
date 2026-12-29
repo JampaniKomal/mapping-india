@@ -6,6 +6,24 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 29 Dec 2026, fourth part: the Maratha links
+
+Claude looked in the old books for the 13 states that stood under the Marathas on Wikipedia's word alone, and for a few beside them under Nagpur and Satara. Nineteen links now name a book page. No year and no border moved.
+
+- **Twelve of the 13 Maratha links have a book:** Banda, Baroda, Chanda, Gwalior, Jaitpur, Khurda, Nagpur, Narsinghgarh, Rajgarh, Ratlam, Sailana and Savantvadi. **Datia (1735) has none.** The Gazetteer says only that the Marathas began to invade Bundelkhand in those years.
+- **Also done:** Khurda under Nagpur and under the British; Kanker, Kawardha and Nandgaon under Nagpur; Jath and Phaltan under Satara.
+- **Jaitpur:** the books call its raja a sworn ally of the Peshwa and name no tribute. The link stays, on Wikipedia's word, and the note says so.
+- **Rajgarh and Narsinghgarh:** Aitchison puts their submission at about 1770. The Peshwa's generals took dues in Malwa from 1724 and had shared out nearly all of it by 1745, so the map keeps 1732, and the notes tell both.
+- **Sailana:** the book speaks of Malwa as a whole, not of Sailana alone, and the note says so.
+- **Gwalior:** the treaty of 1782 names Sindhia as an independent chief and not as the Peshwa's vassal. That was the British view of him; the map keeps the link to 1802, and the note tells of the treaty.
+- **Savantvadi, 1707:** the Gazetteer has its chief on King Shahu's side, Grant Duff on the side of Shahu's rival. The note tells both.
+- **Kanker** paid Nagpur only from 1818 to 1823. The link runs to 1853, since the state still stood under Nagpur.
+- **Looked up and left on Wikipedia alone:** Datia, and under Sindhia Alwar, Bariya, Chanderi and Shahpura. Claude found no tribute from them named in the books at hand.
+- **Aitchison's volume 4** now has its link in the list of works.
+- **Now 193 of 1,098 links rest on Wikipedia alone,** down from 212.
+
+---
+
 ## 29 Dec 2026, third part: the fonts, kept for a visit without a network
 
 - **GitHub's check failed once on the visit without a network:** on a slow machine the network went before the text font was saved. Such a visitor would have read the map in a plain system font. The two fonts and their style sheet are now on the list of files the first visit keeps. Every visit fetches them anyway, so it costs next to nothing.

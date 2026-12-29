@@ -33,7 +33,9 @@
       "relation": "vassal",
       "from": 1751,
       "to": 1761,
+      "note": "The Marathas took a good part of the raja's land but left him nearly free within his own fort. (Imperial Gazetteer vol. 20 p.400)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -42,7 +44,9 @@
       "relation": "vassal",
       "from": 1761,
       "to": 1803,
+      "note": "The Marathas took a good part of the raja's land but left him nearly free within his own fort. (Imperial Gazetteer vol. 20 p.400)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -51,7 +55,9 @@
       "relation": "vassal",
       "from": 1803,
       "to": 1804,
+      "note": "The raja took the British side in 1803 and rose against them in 1804. His land was then taken. (Imperial Gazetteer vol. 20 p.400-401)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     }

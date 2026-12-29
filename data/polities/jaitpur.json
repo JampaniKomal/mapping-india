@@ -12,7 +12,10 @@
       "relation": "tributary",
       "from": 1731,
       "to": 1790,
+      "note": "Chhatarsal left the Peshwa a third of his lands. His son Jagat Raj swore to march with the Peshwa in his wars. The books call him an ally and name no tribute. (Imperial Gazetteer vol. 9 p.71; vol. 13 p.15; Grant Duff vol. 1 p.406-407)",
       "sources": [
+        "igi1909",
+        "grantduff1921",
         "wikipedia"
       ]
     }

@@ -47,7 +47,10 @@
       "relation": "vassal",
       "from": 1707,
       "to": 1787,
+      "note": "The Gazetteer says that Khem Savant II backed King Shahu and was confirmed in his lands. Grant Duff has the family on the side of Shahu's rival at first. From 1755 it often fought the Peshwa. (Imperial Gazetteer vol. 22 p.151-152; Grant Duff vol. 1 p.314, 320)",
       "sources": [
+        "igi1909",
+        "grantduff1921",
         "wikipedia"
       ]
     },

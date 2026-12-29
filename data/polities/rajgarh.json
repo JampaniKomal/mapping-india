@@ -12,7 +12,10 @@
       "relation": "tributary",
       "from": 1732,
       "to": 1761,
+      "note": "The Peshwa's generals took dues in Malwa from 1724. The chief gave in to them in the 18th century; one book says about 1770. (Imperial Gazetteer vol. 9 p.340; vol. 21 p.69; Aitchison vol. 4 p.316-317)",
       "sources": [
+        "igi1909",
+        "aitchison1909",
         "wikipedia"
       ]
     },

@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1761,
       "to": 1802,
-      "note": "Gave the Peshwa troops when it suited them.",
+      "note": "Janoji Bhonsle promised 10,000 horsemen and nine lakhs of rupees a year. He turned against the Peshwa, who burnt Nagpur with the Nizam's help in 1765. (Grant Duff vol. 1 p.472; Imperial Gazetteer vol. 18 p.307)",
       "sources": [
+        "grantduff1921",
+        "igi1909",
         "wikipedia"
       ]
     },
