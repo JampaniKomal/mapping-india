@@ -24,7 +24,7 @@
       "relation": "vassal",
       "from": 1812,
       "to": 1858,
-      "note": "Treaty of 5 October 1812.",
+      "note": "Treaty of 5 October 1812. Another followed in 1813. (Imperial Gazetteer vol. 21 p.282)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -145,7 +145,7 @@
       "end_change": "succession",
       "short_name": "Baghela",
       "confidence": "medium",
-      "note": "Kalinjar was handed to Akbar in 1569. Bandhogarh was destroyed in 1597 and Rewa became the seat in 1617. The kingdom of Rewa, as large as Belgium but thinly peopled.",
+      "note": "Kalinjar was handed to Akbar in 1569. Bandhogarh was destroyed in 1597 (Imperial Gazetteer vol. 21 p.282), and Rewa became the seat in 1617. The kingdom of Rewa, as large as Belgium but thinly peopled.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

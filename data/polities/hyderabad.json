@@ -77,7 +77,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sandur is seized by the Maratha chief Siddoji Ghorpade.",
+      "note": "Sandur is seized by the Maratha chief Siddoji Ghorpade. (Imperial Gazetteer vol. 22 p.43)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -110,7 +110,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost Gooty and Penukonda to Gooty.",
+      "note": "Lost Gooty and Penukonda to Morari Rao of Gooty. (Imperial Gazetteer vol. 12 p.329; vol. 20 p.105)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -158,7 +158,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost Sira and Kolar to the Marathas.",
+      "note": "Lost Sira and Kolar to the Marathas. The Gazetteer has Kolar pass from the Marathas to the nawab of Cuddapah and then to a brother of the Nizam, until Haidar Ali got it in 1761. (Imperial Gazetteer vol. 15 p.371)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -189,7 +189,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Ahmadnagar, Bijapur and Burhanpur are lost to the Marathas after Udgir.",
+      "note": "Ahmadnagar, Bijapur and Burhanpur are lost to the Marathas after Udgir. (Imperial Gazetteer vol. 5 p.113; vol. 8 p.291; vol. 9 p.105)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -221,7 +221,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Haidar Ali of Mysore takes Bellary. Nagpur and Hyderabad share the revenue of Berar.",
+      "note": "Haidar Ali of Mysore takes Bellary (Imperial Gazetteer vol. 7 p.162). Nagpur and Hyderabad share the revenue of Berar (Imperial Gazetteer vol. 7 p.104).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -237,7 +237,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost Guntur to the East India Company.",
+      "note": "Lost Guntur to the East India Company. (Imperial Gazetteer vol. 12 p.390)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

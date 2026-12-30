@@ -274,7 +274,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Karur from the Nayaks of Madurai.",
+      "note": "Gained Karur from the Nayaks of Madurai. The Gazetteer has Mysore take it towards the end of the 17th century. (Imperial Gazetteer vol. 15 p.62-63)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -500,7 +500,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Savanur (until then a state of its own).",
+      "note": "Gained Savanur (until then a state of its own). (Imperial Gazetteer vol. 22 p.155)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -532,7 +532,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost Coorg (now a state of its own).",
+      "note": "Lost Coorg (now a state of its own). (Imperial Gazetteer vol. 11 p.13-14)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -169,7 +169,7 @@
       "end_change": "conquest",
       "short_name": "Amber",
       "confidence": "medium",
-      "note": "Maldeo of Marwar took Sambhar in the 1530s. Later rajas held great offices, but the home lands stayed much the same. The kingdom of Amber and the Shekhawat chiefs.",
+      "note": "Maldeo of Marwar took Sambhar in the 1530s; the Gazetteer has it in the emperors' hands until about 1750 (Imperial Gazetteer vol. 22 p.20). Later rajas held great offices, but the home lands stayed much the same. The kingdom of Amber and the Shekhawat chiefs (Imperial Gazetteer vol. 13 p.385).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -218,7 +218,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Jai Singh II, the builder of Jaipur, spreads his power to Tonk and Narnaul in the last years of Mughal rule.",
+      "note": "Jai Singh II, the builder of Jaipur, spreads his power to Tonk and Narnaul in the last years of Mughal rule. (Imperial Gazetteer vol. 18 p.381) The Gazetteer has him retake Tonk in 1707. (Imperial Gazetteer vol. 23 p.417)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -266,7 +266,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "low",
-      "note": "Narnaul passes to Sindhia.",
+      "note": "Narnaul passes to Sindhia. By 1795 one of his general De Boigne's officers held it. (Imperial Gazetteer vol. 18 p.381)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

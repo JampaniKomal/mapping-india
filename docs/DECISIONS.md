@@ -6,6 +6,35 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 30 Dec 2026, second part: pages for the rest of the Gazetteer notes
+
+After Claude Duet's 406 notes, 161 were left that name the *Imperial Gazetteer* without a page and should have one. Claude looked them all up in the book texts on the laptop. **151 now name the page, and 10 stay without one.** No border and no year moved; only notes changed.
+
+- **274 borders are now without a page for the whole border,** down from 403.
+- **The page stands next to what the book says.** Where a note says more than the book, the extra words stand outside the reference.
+- **Notes that claimed too much, reworded:**
+  - Western Ganga under the Western Chalukyas: the note said the Gazetteer counts them "as always under the kings of the western Deccan". It does not say how far they obeyed the new dynasty.
+  - Ratanpur: the loss of its eastern lands to Orissa is not in the Gazetteer's article on Bilaspur, and the note no longer says so.
+- **The Gazetteer differs, and the map stays as it is; the note tells it:**
+  - Quetta: the map has most of it lost to Nadir Shah about 1740; the book has Nadir Shah giving it to the Brahuis, the khan's people.
+  - Karur goes to Mysore late in the 17th century (map 1736).
+  - Cawnpore is under the nawab of Farrukhabad from 1738 to 1754, and with Awadh from 1773 (map: Awadh from 1736).
+  - Benares is with the nawab of Awadh about 1722 (map 1728).
+  - The Raipur branch splits off about the year 1000 (map 1400).
+  - Sindhia's Marathas take Champaner and Dohad in the middle of the 18th century (map 1723).
+  - Tonk goes to Jaipur in 1707 (map 1740), and Sambhar is in the emperors' hands until about 1750 (map 1535).
+  - Alwar goes to Bharatpur in 1761 (map 1756). Mathura was already among the lands of Suraj Mal's father (map 1753).
+  - Marwar rules Ajmer from 1731 (map 1743).
+  - Satara falls to the Mughals in 1700, and Panhala is lost again in 1701 (map: the Marathas have both back in 1706).
+  - Kolar passes through two more hands before Haidar Ali gets it in 1761 (map: Marathas from 1757).
+  - Partabgarh begins with Bika, who left Mewar in 1553 (map 1425).
+  - The Mughals invade Tripura in 1620 and annex its plains only in 1733 (the note has 1618 and the 17th century).
+  - Akbar took ten forts from the Gond kings of Garha-Mandla; the book says so of the country that later became Bhopal.
+- **Why the map stays:** one short line in an article about a town is not enough to move a border that rests on other books or articles too. The differences are listed here so that somebody with a newer book can settle them.
+- **Looked for and not found, 10:** Chilas and Yasin (1893), Jawhar (1818), eastern Kathiawar (1414), Basavapatna (1724), Nagar Haveli (1740 and 1783), the Gwalior country (two notes, 1755), Kalat-i-Ghilzai (1709), Gadag and Badami (1787). Another 18 notes need no page: they only say how a state is drawn.
+
+---
+
 ## 30 Dec 2026: Claude Duet's page numbers, and the links from 1526 on
 
 A second Claude, Claude Duet, left four branches on GitHub. One added page numbers to 406 notes that named the *Imperial Gazetteer* without a page. The other three proposed book pages for 51 of the links that rested on Wikipedia's word alone. Claude looked the pages up in the book texts on the laptop before taking anything. No border moved.

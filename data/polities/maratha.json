@@ -345,7 +345,7 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "The Mughals recognise the home lands around Poona and the right to a quarter of the Deccan's revenue. The Gaekwads settle at Songadh. (Imperial Gazetteer vol. 8 on Bombay)",
+      "note": "The Mughals recognise the home lands around Poona and the right to a quarter of the Deccan's revenue (Imperial Gazetteer vol. 8 p.290). The Gaekwads settle at Songadh. (Imperial Gazetteer vol. 7 p.32; vol. 23 p.83)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -361,7 +361,7 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Gained Champaner and Dohad from the Mughals.",
+      "note": "Gained Champaner and Dohad from the Mughals. The Gazetteer has Sindhia's Marathas take them in the middle of the 18th century. (Imperial Gazetteer vol. 19 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -409,7 +409,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Baroda and Navsari from the Mughals.",
+      "note": "Gained Baroda (Imperial Gazetteer vol. 7 p.33) and Navsari from the Mughals.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -488,7 +488,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Jhansi from Orchha; Harda from the Mughals.",
+      "note": "Gained Jhansi from Orchha (Imperial Gazetteer vol. 14 p.138); Harda from the Mughals (Imperial Gazetteer vol. 13 p.182).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -520,7 +520,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Belgaum from Savanur.",
+      "note": "Gained Belgaum from Savanur. (Imperial Gazetteer vol. 7 p.148; vol. 22 p.155)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -584,7 +584,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Bhanpura from Jaipur.",
+      "note": "Gained Bhanpura from Jaipur. (Imperial Gazetteer vol. 8 p.72)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -632,7 +632,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Sira and Kolar from Hyderabad.",
+      "note": "Gained Sira and Kolar from Hyderabad. The Gazetteer has Kolar pass on to the nawab of Cuddapah and then to a brother of the Nizam, until Haidar Ali got it in 1761. (Imperial Gazetteer vol. 15 p.371)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -808,7 +808,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Baoni is granted to Ghazi-ud-din.",
+      "note": "Baoni is granted to Ghazi-ud-din. (Imperial Gazetteer vol. 6 p.414)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

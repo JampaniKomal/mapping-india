@@ -35,7 +35,7 @@
       "relation": "vassal",
       "from": 1765,
       "to": 1801,
-      "note": "Put on his throne by British arms, and in debt to the British ever after.",
+      "note": "Put on his throne by British arms (Imperial Gazetteer vol. 5 p.406; vol. 16 p.252), and in debt to the British ever after.",
       "sources": [
         "igi1909"
       ]
@@ -105,7 +105,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost Dindigul to Mysore.",
+      "note": "Lost Dindigul to Mysore. In these years Mysore, the Marathas and Chanda Sahib held the fort in turn; the Gazetteer gives no dates. (Imperial Gazetteer vol. 11 p.357)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -232,7 +232,7 @@
       "begin_change": "succession",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Mysore armies overrun much of the country between 1780 and 1784. In 1801 the Company takes over the government; the family keeps its title until 1855.",
+      "note": "Mysore armies overrun much of the country between 1780 and 1784. In 1801 the Company takes over the government; the family keeps its title until 1855. (Imperial Gazetteer vol. 16 p.253-254)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

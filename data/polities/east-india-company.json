@@ -429,7 +429,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Company takes part of Western Orissa from Jeypore.",
+      "note": "The Company takes part of Western Orissa from Jeypore. In 1794 it gave the raja a grant of his own. (Imperial Gazetteer vol. 14 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -461,7 +461,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The settlement in the Andamans is given up.",
+      "note": "The settlement in the Andamans is given up. Too many people there fell ill. (Imperial Gazetteer vol. 20 p.192)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -558,7 +558,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Banda and the east of Bundelkhand.",
+      "note": "Banda and the east of Bundelkhand. The Peshwa had ceded Banda by a treaty of 1803. (Imperial Gazetteer vol. 6 p.349)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

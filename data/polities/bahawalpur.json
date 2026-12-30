@@ -23,7 +23,7 @@
       "relation": "vassal",
       "from": 1833,
       "to": 1858,
-      "note": "Subsidiary alliance of February 1833.",
+      "note": "Subsidiary alliance of February 1833. (Imperial Gazetteer vol. 6 p.196)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -57,7 +57,7 @@
       },
       "begin_change": "founding",
       "confidence": "medium",
-      "note": "Founded by Bahawal Khan I, whose family came from Shikarpur in Sindh.",
+      "note": "Founded by Bahawal Khan I, whose family came from Shikarpur in Sindh. (Imperial Gazetteer vol. 6 p.196)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

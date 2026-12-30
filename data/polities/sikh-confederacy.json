@@ -86,7 +86,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost Mailsi and Multan to the Durranis.",
+      "note": "Lost Mailsi and Multan to the Durranis. (Imperial Gazetteer vol. 18 p.27)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -118,7 +118,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost Amritsar to the Sikh Empire.",
+      "note": "Lost Amritsar to the Sikh Empire. (Imperial Gazetteer vol. 5 p.328)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -134,7 +134,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost Karnal to the East India Company.",
+      "note": "Lost Karnal to the East India Company. (Imperial Gazetteer vol. 15 p.50)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

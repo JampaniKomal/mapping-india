@@ -83,7 +83,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Cawnpore from the Mughals.",
+      "note": "Gained Cawnpore from the Mughals. The Gazetteer has it under the nawab of Farrukhabad from 1738 to 1754, and with Awadh from 1773. (Imperial Gazetteer vol. 9 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -147,7 +147,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Allahabad is bought back from the Company.",
+      "note": "Allahabad is bought back from the Company for 50 lakhs of rupees. (Imperial Gazetteer vol. 5 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

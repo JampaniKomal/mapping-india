@@ -1166,7 +1166,7 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sitamau is granted to a branch of the Ratlam family.",
+      "note": "Sitamau is granted to a branch of the Ratlam family. (Imperial Gazetteer vol. 23 p.52)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1221,7 +1221,7 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "The Marathas took back Satara, Panhala and other forts. (Imperial Gazetteer vol. 23)",
+      "note": "The Marathas took back Satara, Panhala and other forts. The Gazetteer has the Mughals take Satara in 1700, and Panhala lost again as early as 1701. (Imperial Gazetteer vol. 19 p.396; vol. 22 p.119)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1285,7 +1285,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Palnad, Ongole, Nellore, Chandragiri, Chittoor and other districts to the Carnatic.",
+      "note": "Lost Palnad, Ongole, Nellore, Chandragiri, Chittoor and other districts to the Carnatic. The nawab moved his seat to Arcot in 1712. (Imperial Gazetteer vol. 5 p.419)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1301,7 +1301,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost part of Braj and Kannauj to the nawabs of Farrukhabad.",
+      "note": "Lost part of Braj and Kannauj to the nawabs of Farrukhabad. (Imperial Gazetteer vol. 12 p.74-75)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1317,7 +1317,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Palanpur (now a state of its own).",
+      "note": "Lost Palanpur (now a state of its own). Its family had held the country since about 1600. (Imperial Gazetteer vol. 19 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1365,7 +1365,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Bareilly and Budaun to Rohilkhand.",
+      "note": "Lost Bareilly and Budaun to Rohilkhand. (Imperial Gazetteer vol. 7 p.4; vol. 9 p.35)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1429,7 +1429,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost most of Benares to Awadh.",
+      "note": "Lost most of Benares to Awadh. The Gazetteer has it with the nawab of Awadh about 1722. (Imperial Gazetteer vol. 7 p.180)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1445,7 +1445,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Bhanpura to Jaipur.",
+      "note": "Lost Bhanpura to Jaipur. (Imperial Gazetteer vol. 8 p.72)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1461,7 +1461,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Kishangarh, Shahpura, Porbandar, Palitana, Wadhwan, Dhrangadhra, Morvi, Gondal, Rajpipla, Bariya and Lunawada (now states of their own); Junagadh and Somnath to Junagadh.",
+      "note": "Lost Kishangarh, Shahpura, Porbandar, Palitana, Wadhwan, Dhrangadhra, Morvi, Gondal, Rajpipla, Bariya and Lunawada (now states of their own); Junagadh and Somnath to Junagadh (Imperial Gazetteer vol. 14 p.236-237). The Gazetteer tells how each state began, but does not date its freedom to this year. (Imperial Gazetteer vol. 7 p.20; vol. 11 p.333; vol. 12 p.319; vol. 15 p.311; vol. 16 p.210; vol. 18 p.3; vol. 19 p.360; vol. 20 p.189; vol. 21 p.80; vol. 22 p.223; vol. 24 p.346)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1477,7 +1477,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost Idar (now a state of its own); Kalpi to the Marathas.",
+      "note": "Lost Idar (now a state of its own); Kalpi to the Marathas. (Imperial Gazetteer vol. 13 p.325; vol. 14 p.19)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1493,7 +1493,7 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "The Marathas hold most of Malwa, and its Rajput chiefs pay them. The formal grant followed in 1741.",
+      "note": "The Marathas hold most of Malwa, and its Rajput chiefs pay them. The formal grant followed in 1741. (Imperial Gazetteer vol. 17 p.105)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -1509,7 +1509,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Surat (now a state of its own); Magadha, Tirhut, Anga and part of Jharkhand to Bengal.",
+      "note": "Lost Surat, now a state of its own (Imperial Gazetteer vol. 23 p.156); Magadha, Tirhut, Anga and part of Jharkhand to Bengal.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1525,7 +1525,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Baroda and Navsari to the Marathas.",
+      "note": "Lost Baroda (Imperial Gazetteer vol. 7 p.33) and Navsari to the Marathas.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1541,7 +1541,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Broach (now a state of its own); Cawnpore to Awadh.",
+      "note": "Lost Broach, now a state of its own (Imperial Gazetteer vol. 9 p.20); Cawnpore to Awadh. The Gazetteer has Cawnpore under the nawab of Farrukhabad from 1738, and with Awadh from 1773. (Imperial Gazetteer vol. 9 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1604,7 +1604,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Narnaul and Tonk to Jaipur; Bhind to Dholpur.",
+      "note": "Lost Narnaul (Imperial Gazetteer vol. 18 p.381) and Tonk to Jaipur; Bhind to Dholpur. The Gazetteer has Tonk with Jaipur from 1707. (Imperial Gazetteer vol. 23 p.417)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1620,7 +1620,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Harda to the Marathas; most of Rohilkhand to Rohilkhand.",
+      "note": "Lost Harda to the Marathas (Imperial Gazetteer vol. 13 p.182); most of Rohilkhand to Rohilkhand (Imperial Gazetteer vol. 21 p.306-307).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1636,7 +1636,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Chhota Udaipur (now a state of its own); Ajmer to Marwar; Amreli to the Marathas.",
+      "note": "Lost Chhota Udaipur (now a state of its own); Ajmer to Marwar; Amreli to the Marathas. The Gazetteer has the princes of Marwar rule Ajmer from 1731 to 1750. (Imperial Gazetteer vol. 5 p.142)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1652,7 +1652,7 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost Cambay (now a state of its own); Bahawalpur to Bahawalpur; Fatehpur and Allahabad to Awadh; Bijnor to Rohilkhand.",
+      "note": "Lost Cambay (now a state of its own); Bahawalpur to Bahawalpur; Fatehpur and Allahabad to Awadh; Bijnor to Rohilkhand. (Imperial Gazetteer vol. 5 p.229; vol. 6 p.196; vol. 8 p.194; vol. 9 p.293; vol. 12 p.77)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1716,7 +1716,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost Alwar to Bharatpur.",
+      "note": "Lost Alwar to Bharatpur. The Gazetteer has this in 1761. (Imperial Gazetteer vol. 8 p.76)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1764,7 +1764,7 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost Karnal to the Sikh chiefs.",
+      "note": "Lost Karnal to the Sikh chiefs. (Imperial Gazetteer vol. 15 p.50)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
