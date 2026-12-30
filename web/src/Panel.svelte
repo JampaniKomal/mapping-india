@@ -30,8 +30,8 @@
     onhover: (state: number | null) => void;
     /** close the place's card */
     onleave: () => void;
-    /** open the border editor on a state, or on a new one (null) */
-    onedit: (state: number | null) => void;
+    /** open the border editor on a state, or on a new one (null), which may start with a piece of land */
+    onedit: (state: number | null, piece?: number) => void;
     ongo: (year: number) => void;
   }
   let { data, now, notes, notesFailed, onretry, address, onfind, selected, place, open = $bindable(), tab = $bindable(), onselect, onhover, onleave, onedit, ongo }: Props = $props();
@@ -145,7 +145,7 @@
           <StateInfo state={selected} {data} {now} {notes} {notesFailed} {onretry} {address} onclose={() => onselect(null)} {onselect} {onedit} {ongo} />
         {/if}
         {#if place !== null}
-          <PlaceInfo {place} {data} {now} onclose={onleave} {ongo} />
+          <PlaceInfo {place} {data} {now} onclose={onleave} {ongo} onadd={() => onedit(null, place!)} />
         {/if}
         <details class="signs">
           <summary>What the signs mean</summary>

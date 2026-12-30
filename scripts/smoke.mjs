@@ -97,6 +97,15 @@ const CHECKS = {
     assert.deepEqual(["template", "name", "year_from", "districts"].map((k) => q.get(k)), ["3-add-a-state.yml", "Trial State", "1450", "delhi"]);
     return faults;
   },
+  "a phone: a tap on empty land leads to the editor, with that land in it": async (visit) => {
+    const { page, faults } = await visit("?year=1750", PHONE);
+    const { x, y } = await page.evaluate(() => window.atlas.map.project([72.35, 34.8])); // Swat, which had no state then
+    await page.touchscreen.tap(x, y);
+    await page.locator(".place").getByRole("button", { name: "Add a missing state" }).tap();
+    assert.match(await page.locator(".edit .plus").innerText(), /Swat/);
+    assert.equal(await page.getByLabel("From year").inputValue(), "1750");
+    return faults;
+  },
   "a link with rubbish in it opens the map all the same": async (visit) => {
     const { page, faults } = await visit("?year=abc&view=1,2,x&state=nobody&place=nowhere", DESK);
     assert.ok((await page.evaluate(() => window.atlas.debug().states)) > 0);

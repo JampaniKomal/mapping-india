@@ -2,6 +2,7 @@
   // The place the reader clicked: every state that held it, year by year. Tap one to go there.
   import type { Now } from "./map/index.ts";
   import { historyOf, type Atlas } from "./map/atlas.ts";
+  import { mayAdd } from "./edit.ts";
   import { fmtYear } from "./panels.ts";
 
   interface Props {
@@ -10,8 +11,10 @@
     now: Now;
     onclose: () => void;
     ongo: (year: number) => void;
+    /** open the border editor for a state that is missing here */
+    onadd: () => void;
   }
-  let { place, data, now, onclose, ongo }: Props = $props();
+  let { place, data, now, onclose, ongo, onadd }: Props = $props();
 
   const d = $derived(data.regions.districts[place]!);
   const region = $derived(data.regions.groups.get(d.group)!.name);
@@ -22,7 +25,12 @@
 <section class="place" aria-labelledby="place-{d.id}">
   <button class="close" onclick={onclose} aria-label="Close this place">×</button>
   <h3 id="place-{d.id}" tabindex="-1">{d.name} through time <span class="muted">{region === d.name ? "" : region}</span></h3>
-  {#if !holder}<p class="muted">No state is mapped here in {fmtYear(now.year)}.</p>{/if}
+  {#if !holder}
+    <p class="muted">
+      No state is mapped here in {fmtYear(now.year)}.
+      {#if mayAdd(data, place, now.year)}<button class="link" onclick={onadd}>Add a missing state</button>{/if}
+    </p>
+  {/if}
   {#if spans.length}
     <ol>
       {#each spans as s (s.from)}
@@ -64,6 +72,15 @@
   }
   p {
     margin: 0 16px 6px;
+  }
+  .link {
+    all: unset;
+    cursor: pointer;
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  .link:focus-visible {
+    outline: 2px solid var(--accent);
   }
   ol {
     list-style: none;
@@ -107,6 +124,9 @@
   @media (pointer: coarse) {
     li button {
       padding-block: 8px;
+    }
+    .link {
+      padding-block: 6px;
     }
   }
 </style>

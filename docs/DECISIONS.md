@@ -6,6 +6,17 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 30 Dec 2026, fifth part: "Add a missing state" on empty land
+
+The button stood only at the end of the list of states: in 1450 that is after 114 names. Claude proposed to show it on empty land too, and Komal said yes. How it works was delegated.
+
+- **Click land where no state is drawn:** the card of the place says "No state is mapped here in 1750 CE", and now **Add a missing state** stands next to it. The editor opens with that piece of land already in, and the year filled in.
+- **Not where the frontier rule speaks:** Aksai Chin and the Shaksgam valley from 1800, land that may not be shown under Tibet or Nepal, and Chumbi from 1792. The card there says only that no state is mapped.
+- **Not beyond the subcontinent:** Khurasan, Transoxiana, eastern Persia, the Tarim basin, Tibet, Siam and Yunnan. The map shows only the states that reached out of the subcontinent or into it, and does not follow who else held these lands.
+- **The end of the list keeps its button,** for a state that is missing where the map shows another one.
+- **The browser check has a ninth visit:** a tap on Swat in 1750 on a phone, from the card to the editor.
+- **The test picture of 1605 was saved again:** it still had the overlords as they were before 29 December (Cooch Behar, Partabgarh, Chanda).
+
 ## 30 Dec 2026, fourth part: "Add a state" followed to the end
 
 The way from **Add a missing state** on the map to the finished state was tried from one end to the other, with an invented state on a copy of the data. Nothing of it was sent to GitHub, so that no test stands among the real suggestions.

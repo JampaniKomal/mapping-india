@@ -99,6 +99,18 @@ export function frontierProblem(atlas: Atlas, draft: Draft): string | null {
   return null;
 }
 
+/** Regions beyond the subcontinent: they are on the map only for the states that reached out of it or into it, and
+ * the map does not follow who else held them (docs/POLICY.md says so of Tibet). */
+export const BEYOND = new Set(["khurasan", "transoxiana", "persia-east", "tarim", "tibet", "siam-yunnan"]);
+
+/** Whether to ask the reader for the state that is missing on a piece of land that nobody holds this year: not
+ * beyond the subcontinent, and not where the frontier rule leaves land empty or bars a state. */
+export function mayAdd(atlas: Atlas, district: number, year: number): boolean {
+  const d = atlas.regions.districts[district]!;
+  const tibetan = d.id === "chumbi" ? 1792 : undefined; // from then on left empty as Tibet is, says the policy
+  return !BEYOND.has(d.group) && ![d.empty, tibetan, ...Object.values(d.not ?? {})].some((from) => from !== undefined && year >= from);
+}
+
 /** What still keeps a draft from being sent, in words, or null when it is ready. */
 export function missing(draft: Draft, c: Changes, atlas?: Atlas): string | null {
   if (draft.state === null && !draft.name.trim()) return "Give the state a name.";

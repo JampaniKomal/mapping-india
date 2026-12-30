@@ -5,7 +5,7 @@ The map is only as good as its sources. Anyone can improve it, and most changes 
 ## The easy way: the editor on the map
 
 1. Open the map, go to the year, and select the state.
-2. Choose **Suggest a border change**. The map now shows the pieces of land it is made of. Click the ones the state held, or didn't. For a state the map doesn't have, use **Add a missing state** under the list.
+2. Choose **Suggest a border change**. The map now shows the pieces of land it is made of. Click the ones the state held, or didn't. For a state the map doesn't have, click land where no state is drawn and choose **Add a missing state**. It also stands at the end of the list of states.
 3. Name your source, with the page, and choose **Send on GitHub**. A filled-in form opens; read it and send it. If something is wrong, change it on the map and open the form again: GitHub's page forgets what you change in a large box that came filled in. You need a free GitHub account.
 
 If a maintainer approves it, a pull request is made for you, with your name in the commit.

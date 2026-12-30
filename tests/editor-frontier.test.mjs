@@ -1,8 +1,12 @@
 // Checks that the border editor warns before sending a draft that breaks the frontier rule.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { changes, frontierProblem, missing } from "../web/src/edit.ts";
+import { fileURLToPath } from "node:url";
+import { BEYOND, changes, frontierProblem, mayAdd, missing } from "../web/src/edit.ts";
+import { loadData } from "../scripts/lib/validate.mjs";
 import { miniRegions } from "./helpers.mjs";
+
+const root = fileURLToPath(new URL("..", import.meta.url));
 
 function miniAtlas() {
   const regions = miniRegions();
@@ -40,4 +44,16 @@ test("frontierProblem blocks not-rule districts only for the forbidden state", (
   assert.equal(frontierProblem(a, { ...tibetDraft, last: 1799 }), null);
   assert.equal(frontierProblem(a, { ...tibetDraft, state: 1 }), null);
   assert.match(frontierProblem(a, { ...tibetDraft, state: null, name: "Tibet" }) ?? "", /from 1800 CE/);
+});
+
+test("mayAdd asks for a missing state inside the subcontinent, and not where the frontier rule speaks", () => {
+  const { regions } = loadData(root), at = (id, year) => mayAdd({ regions }, regions.index.get(id), year);
+  assert.equal(at("swat", 1750), true);
+  assert.equal(at("aksai-chin", 1799), true);
+  assert.equal(at("aksai-chin", 1800), false, "stays empty");
+  const barred = regions.districts.find((d) => d.not?.tibet);
+  assert.equal(at(barred.id, 1850), false, "no state is shown there before 1914");
+  assert.deepEqual([at("chumbi", 1791), at("chumbi", 1792)], [true, false], "left empty as Tibet is");
+  assert.equal(at("samarkand", 1450), false, "beyond the subcontinent");
+  for (const group of BEYOND) assert.ok(regions.groups.has(group), `there is no region "${group}"`);
 });

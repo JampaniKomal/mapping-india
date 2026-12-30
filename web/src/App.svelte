@@ -196,12 +196,14 @@
       atlas.fit(state, freePadding());
     }
   }
-  /** Open the editor on a state's border this year, or on an empty map for a state that is missing. */
-  function edit(state: number | null) {
+  /** Open the editor on a state's border this year, or for a state that is missing: with nothing, or with the piece of
+   * land where the reader missed it. */
+  function edit(state: number | null, piece?: number) {
     if (!atlas || !now) return;
     playing = false;
     before = state === null ? null : (now.borders.find((b) => b.state === state) ?? null);
     draft = { ...draftFrom(atlas.data, before, year), state };
+    if (piece !== undefined) draft.set = new Set([piece]);
     steps = [];
     panelOpen = true;
     if (state !== null) tick().then(() => atlas?.fit(state, freePadding()));
