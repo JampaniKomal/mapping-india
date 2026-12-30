@@ -397,7 +397,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "From the war with Tipu Sultan: Malabar, Salem, Baramahal and Dindigul. (Imperial Gazetteer vol. 17 on Malabar)",
+      "note": "From the war with Tipu Sultan: Malabar, Salem, Baramahal and Dindigul. (Imperial Gazetteer vol. 17 p.58)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -670,7 +670,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Burmese are driven from Assam. (Imperial Gazetteer vol. 6 on Assam)",
+      "note": "The Burmese are driven from Assam. (Imperial Gazetteer vol. 6 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -703,7 +703,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Company annexes the plains of Cachar, with Khaspur, two years after the last raja was murdered. (Aitchison vol. 2)",
+      "note": "The Company annexes the plains of Cachar, with Khaspur, two years after the last raja was murdered. (Aitchison vol. 2; Imperial Gazetteer vol. 6 p.34)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",
@@ -720,7 +720,7 @@
       "begin_change": "treaty",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Upper Assam is given back to an Ahom prince for five years. (Imperial Gazetteer vol. 6 on Assam)",
+      "note": "Upper Assam is given back to an Ahom prince for five years. (Imperial Gazetteer vol. 6 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
@@ -979,7 +979,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Company annexes the northern hills of the Kacharis, with Dimapur and Maibang. (Aitchison vol. 2)",
+      "note": "The Company annexes the northern hills of the Kacharis, with Dimapur and Maibang. (Aitchison vol. 2; Imperial Gazetteer vol. 6 p.34)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

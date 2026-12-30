@@ -23,7 +23,7 @@
       "relation": "tributary",
       "from": 1739,
       "to": 1747,
-      "note": "Paid 20 lakh rupees a year to Nadir Shah. (Imperial Gazetteer vol. 22 on Sindh)",
+      "note": "Paid 20 lakh rupees a year to Nadir Shah. (Imperial Gazetteer vol. 22 p.398)",
       "sources": [
         "igi1909"
       ]
@@ -62,7 +62,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Yar Muhammad Kalhora governs the country around Larkana for the Mughals.",
+      "note": "Yar Muhammad Kalhora governs the country around Larkana for the Mughals. (Imperial Gazetteer vol. 22 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -78,7 +78,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Shikarpur and most of upper Sindh are won. (Imperial Gazetteer vol. 22 on Sindh)",
+      "note": "Shikarpur and most of upper Sindh are won. (Imperial Gazetteer vol. 22 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
@@ -93,7 +93,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nur Muhammad governs Thatta and the delta too: all Sindh.",
+      "note": "Nur Muhammad governs Thatta and the delta too: all Sindh. (Imperial Gazetteer vol. 22 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -109,7 +109,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shikarpur is lost when Nadir Shah invades Sindh. Ghulam Shah founds Hyderabad in 1768. (Imperial Gazetteer vol. 22 on Sindh)",
+      "note": "Shikarpur is lost when Nadir Shah invades Sindh. Ghulam Shah founds Hyderabad in 1768. (Imperial Gazetteer vol. 22 pp.398-399)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

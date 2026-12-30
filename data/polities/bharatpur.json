@@ -44,7 +44,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 8 p.72)",
       "sources": [
         "igi1909"
       ]
@@ -147,7 +147,7 @@
       },
       "begin_change": "independence",
       "confidence": "medium",
-      "note": "Alwar is lost.",
+      "note": "Alwar is lost. (Imperial Gazetteer vol. 5 p.257; vol. 8 p.76)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

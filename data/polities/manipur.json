@@ -12,7 +12,9 @@
       "relation": "tributary",
       "from": 1764,
       "to": 1819,
+      "note": "The Burmese invaded in 1765 and again and again after that, and in 1812 they put a Raja on the throne. From 1782 to 1799 they left the country in peace. (Gait 1906 p.265-266)",
       "sources": [
+        "gait1906",
         "wikipedia"
       ]
     },
@@ -21,7 +23,9 @@
       "relation": "vassal",
       "from": 1826,
       "to": 1858,
+      "note": "The British helped Gambhir Singh back to Manipur, and the treaty of Yandabo in 1826 confirmed him. (Gait 1906 p.267, 283)",
       "sources": [
+        "gait1906",
         "wikipedia"
       ]
     },

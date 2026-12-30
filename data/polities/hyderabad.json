@@ -32,7 +32,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 13 p.227)",
       "sources": [
         "igi1909"
       ]
@@ -126,7 +126,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "After the first Nizam's death in 1748 his sons fight for the throne with French and Maratha help; Khandesh goes to the Marathas.",
+      "note": "After the first Nizam's death in 1748 his sons fight for the throne with French and Maratha help (Imperial Gazetteer vol. 13 p.240). Khandesh goes to the Marathas.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

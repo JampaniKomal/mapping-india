@@ -22,7 +22,7 @@
       "relation": "vassal",
       "from": 1562,
       "to": 1707,
-      "note": "Bharmal submitted to Akbar in 1562. (Imperial Gazetteer vol. 13)",
+      "note": "Bharmal submitted to Akbar in 1562. (Imperial Gazetteer vol. 13 p.385)",
       "sources": [
         "wikipedia",
         "igi1909"
@@ -53,7 +53,7 @@
       "relation": "vassal",
       "from": 1818,
       "to": 1858,
-      "note": "Treaty of 2 April 1818; an earlier alliance of 1803 was dissolved in 1805. (Aitchison vol. 3)",
+      "note": "Treaty of 2 April 1818; an earlier alliance of 1803 was dissolved in 1805. (Aitchison vol. 3; Imperial Gazetteer vol. 13 p.386)",
       "sources": [
         "aitchison1909",
         "igi1909"
@@ -64,7 +64,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 13 p.382)",
       "sources": [
         "igi1909"
       ]
@@ -100,7 +100,7 @@
       "name": "Kachhwahas of Dausa",
       "short_name": "Amber",
       "confidence": "low",
-      "note": "Dulha Rai, a Kachhwaha from Narwar or Gwalior, settles at Dausa. Tradition gives 1028 or about 1128; the later date is used. (Imperial Gazetteer vol. 13, Jaipur State)",
+      "note": "Dulha Rai, a Kachhwaha from Narwar or Gwalior, settles at Dausa. Tradition gives 1028 or about 1128; the later date is used. (Imperial Gazetteer vol. 13 p.384)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -118,7 +118,7 @@
       "name": "Kachhwahas of Amber",
       "short_name": "Amber",
       "confidence": "low",
-      "note": "Amber is taken from Mina chiefs about 1150 and made the capital. The later rulers of this small hill state lived in the shadow of Delhi. (Imperial Gazetteer vol. 13 on Jaipur State)",
+      "note": "Amber is taken from Mina chiefs about 1150 and made the capital. The later rulers of this small hill state lived in the shadow of Delhi. (Imperial Gazetteer vol. 13 p.385)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -186,7 +186,7 @@
       "end_change": "succession",
       "short_name": "Amber",
       "confidence": "medium",
-      "note": "Sambhar and its salt lake are taken from the Mughals and held jointly with Marwar. (Imperial Gazetteer vol. 22 on Sambhar)",
+      "note": "Sambhar and its salt lake are taken from the Mughals and held jointly with Marwar. (Imperial Gazetteer vol. 22 p.22)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -202,7 +202,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Sawai Jai Singh II's son Madho Singh receives Rampura in Malwa from his uncle, the Rana of Mewar. (Imperial Gazetteer vol. 8 on Bhanpura)",
+      "note": "Sawai Jai Singh II's son Madho Singh receives Rampura in Malwa from his uncle, the Rana of Mewar. (Imperial Gazetteer vol. 8 p.72, Bhanpura)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -234,7 +234,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "low",
-      "note": "Rampura and Bhanpura go to Holkar for his help in putting Madho Singh on the throne. (Imperial Gazetteer vol. 8 on Bhanpura)",
+      "note": "Rampura and Bhanpura go to Holkar for his help in putting Madho Singh on the throne. (Imperial Gazetteer vol. 8 p.72, Bhanpura)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -300,7 +300,7 @@
       },
       "begin_change": "conquest",
       "confidence": "high",
-      "note": "Tonk, taken and retaken, is given by Holkar to his general Amir Khan. (Imperial Gazetteer vol. 23 on Tonk) Area in 1909: 15,579 square miles (Imperial Gazetteer vol. 4 p.94). Includes Shekhawati, whose chiefs were under Jaipur.",
+      "note": "Tonk, taken and retaken, is given by Holkar to his general Amir Khan. (Imperial Gazetteer vol. 23 p.409) Area in 1909: 15,579 square miles (Imperial Gazetteer vol. 4 p.94). Includes Shekhawati, whose chiefs were under Jaipur.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

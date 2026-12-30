@@ -119,7 +119,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Yanam from the Mughals.",
+      "note": "Gained Yanam from the Mughals. The Gazetteer has it taken in 1750 and ceded two years later. (Imperial Gazetteer vol. 12 p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -135,7 +135,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gained Mahe from Kolathunadu.",
+      "note": "Gained Mahe from Kolathunadu. (Imperial Gazetteer vol. 12 p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -151,7 +151,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Karaikal from Thanjavur.",
+      "note": "Gained Karaikal from Thanjavur. (Imperial Gazetteer vol. 12 p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

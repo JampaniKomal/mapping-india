@@ -12,7 +12,9 @@
       "relation": "vassal",
       "from": 1733,
       "to": 1761,
+      "note": "The plains were annexed in 1733. The hill state paid no land revenue, but the government of Bengal usually had a say in who became Raja. (Imperial Gazetteer vol. 13 p.118)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -21,7 +23,9 @@
       "relation": "vassal",
       "from": 1761,
       "to": 1858,
+      "note": "The Company put a Raja on the throne after it took over Bengal's revenues in 1765, and from 1808 it installed every new one. The book does not speak of 1761. (Imperial Gazetteer vol. 13 p.118)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -30,7 +34,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 13 p.116)",
       "sources": [
         "igi1909"
       ]
@@ -76,7 +80,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Dhanya Manikya takes Chittagong from Bengal in 1512 or 1513. (Imperial Gazetteer vol. 10 Chittagong)",
+      "note": "Dhanya Manikya takes Chittagong from Bengal in 1512 or 1513. (Imperial Gazetteer vol. 10 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

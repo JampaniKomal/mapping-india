@@ -99,7 +99,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Attock is won from the Afghans, and Rawalpindi the next year. (Imperial Gazetteer vol. 21 on Rawalpindi)",
+      "note": "Attock is won from the Afghans, and Rawalpindi the next year. (Imperial Gazetteer vol. 21 p.265)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -132,7 +132,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Multan is stormed and Hazara annexed. (Imperial Gazetteer vol. 13 on Hazara)",
+      "note": "Multan is stormed and Hazara annexed. (Imperial Gazetteer vol. 13 p.77)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -148,7 +148,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kashmir conquered after a battle at Shopian. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "note": "Kashmir conquered after a battle at Shopian. (Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -228,7 +228,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "A garrison at Gilgit. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "note": "A garrison at Gilgit. (Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

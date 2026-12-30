@@ -46,8 +46,9 @@
       "relation": "vassal",
       "from": 1765,
       "to": 1773,
-      "note": "Bhutan chose its kings.",
+      "note": "In 1772 one side at court had the help of the Bhutanese. The Company drove them out, and its treaty with Cooch Behar is of April 1773. (Imperial Gazetteer vol. 10 p.382) By then Bhutan had been choosing the kings.",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -66,7 +67,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 10 p.379)",
       "sources": [
         "igi1909"
       ]

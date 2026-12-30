@@ -31,7 +31,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 5 p.254)",
       "sources": [
         "igi1909"
       ]
@@ -54,7 +54,7 @@
       },
       "begin_change": "founding",
       "confidence": "medium",
-      "note": "Pratap Singh of Macheri, once a vassal of Jaipur, takes Alwar from Bharatpur.",
+      "note": "Pratap Singh of Macheri, once a vassal of Jaipur, takes Alwar from Bharatpur. (Imperial Gazetteer vol. 5 pp.256-257)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

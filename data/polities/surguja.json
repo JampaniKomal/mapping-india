@@ -12,7 +12,7 @@
       "relation": "tributary",
       "from": 1758,
       "to": 1761,
-      "note": "A Maratha army made it pay in 1758. (Imperial Gazetteer vol. 23 on Surguja)",
+      "note": "A Maratha army made it pay in 1758. (Imperial Gazetteer vol. 23 p.171)",
       "sources": [
         "igi1909"
       ]
@@ -22,7 +22,7 @@
       "relation": "tributary",
       "from": 1761,
       "to": 1818,
-      "note": "A Maratha army made it pay in 1758. (Imperial Gazetteer vol. 23 on Surguja)",
+      "note": "A Maratha army made it pay in 1758. (Imperial Gazetteer vol. 23 p.171)",
       "sources": [
         "igi1909"
       ]
@@ -41,7 +41,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 23 p.170)",
       "sources": [
         "igi1909"
       ]
@@ -97,7 +97,7 @@
       "date_precision": "exact",
       "begin_change": "treaty",
       "confidence": "high",
-      "note": "Ceded to the British by Nagpur; its former dependants are treated as separate states. (Imperial Gazetteer vol. 23 on Surguja) Area in 1909: 6,055 square miles (Imperial Gazetteer vol. 4 p.98).",
+      "note": "Ceded to the British by Nagpur; its former dependants are treated as separate states. (Imperial Gazetteer vol. 23 p.171) Area in 1909: 6,055 square miles (Imperial Gazetteer vol. 4 p.98).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

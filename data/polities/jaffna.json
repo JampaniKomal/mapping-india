@@ -34,8 +34,10 @@
       "relation": "vassal",
       "from": 1591,
       "to": 1619,
-      "note": "A Portuguese army put a new king on the throne in 1591.",
+      "note": "A Portuguese army killed the king in 1591 and put his younger son on the throne. In 1617 another took the city. (Danvers 1894 vol. 2 p.85-86; Tennent 1859 vol. 2 p.31)",
       "sources": [
+        "danvers1894",
+        "tennent1859",
         "wikipedia"
       ]
     }

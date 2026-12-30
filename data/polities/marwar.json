@@ -66,7 +66,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 14 p.179)",
       "sources": [
         "igi1909"
       ]
@@ -420,7 +420,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ajit Singh takes Jodhpur back from the Mughals as soon as Aurangzeb is dead.",
+      "note": "Ajit Singh takes Jodhpur back from the Mughals as soon as Aurangzeb is dead. (Imperial Gazetteer vol. 14 p.185)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -517,7 +517,7 @@
       },
       "begin_change": "conquest",
       "confidence": "medium",
-      "note": "Sindhia's trained battalions beat the Rathors at Merta in 1790 and take Ajmer again.",
+      "note": "Sindhia's trained battalions beat the Rathors at Merta in 1790 and take Ajmer again. (Imperial Gazetteer vol. 14 p.186)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

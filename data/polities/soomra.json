@@ -12,7 +12,7 @@
       "relation": "vassal",
       "from": 1026,
       "to": 1053,
-      "note": "Lower Sindh was subject to Ghazni until the Soomras ended their allegiance in 1053. (Imperial Gazetteer vol. 22, Sind)",
+      "note": "Lower Sindh was subject to Ghazni until the Soomras ended their allegiance in 1053. (Imperial Gazetteer vol. 22 p.395, Sind)",
       "sources": [
         "igi1909"
       ]
@@ -59,7 +59,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Soomra chiefs in lower Sindh, first under Ghazni, on their own from about 1053. Written sources for them are few. (Imperial Gazetteer vol. 22, Sind)",
+      "note": "Soomra chiefs in lower Sindh, first under Ghazni, on their own from about 1053. Written sources for them are few. (Imperial Gazetteer vol. 22 p.395, Sind)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

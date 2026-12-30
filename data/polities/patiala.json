@@ -33,7 +33,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 20 p.31)",
       "sources": [
         "igi1909"
       ]
@@ -71,7 +71,7 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "Hissar and Sirsa are held for nine years. (Imperial Gazetteer vol. 13 on Hissar)",
+      "note": "Hissar and Sirsa are held for nine years. (Imperial Gazetteer vol. 13 p.146)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -87,7 +87,7 @@
       "begin_change": "collapse",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The famine of 1783 empties Hissar and the Sikhs withdraw. (Imperial Gazetteer vol. 13 on Hissar)",
+      "note": "The famine of 1783 empties Hissar and the Sikhs withdraw. (Imperial Gazetteer vol. 13 p.146)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

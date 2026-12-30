@@ -12,7 +12,7 @@
       "relation": "vassal",
       "from": 1577,
       "to": 1735,
-      "note": "Submitted after the invasion of 1577; Bir Singh Deo was made raja by Jahangir in 1605. (Imperial Gazetteer vol. 19)",
+      "note": "Submitted after the invasion of 1577; Bir Singh Deo was made raja by Jahangir in 1605. (Imperial Gazetteer vol. 19 p.243)",
       "sources": [
         "wikipedia",
         "igi1909"
@@ -43,7 +43,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 19 p.241)",
       "sources": [
         "igi1909"
       ]
@@ -111,7 +111,7 @@
       },
       "begin_change": "succession",
       "confidence": "medium",
-      "note": "Datia was split off for a son of Bir Singh Deo, who died in 1627. (Imperial Gazetteer vol. 19) The senior Bundela state.",
+      "note": "Datia was split off for a son of Bir Singh Deo, who died in 1627. (Imperial Gazetteer vol. 19 p.243; vol. 11 p.195) The senior Bundela state.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

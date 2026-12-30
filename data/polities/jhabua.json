@@ -44,7 +44,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 14 p.104)",
       "sources": [
         "igi1909"
       ]
@@ -68,7 +68,7 @@
       },
       "begin_change": "independence",
       "confidence": "medium",
-      "note": "Founded in 1584; it kept its land by paying the Marathas. Its land is approximate.",
+      "note": "Founded in 1584 (Imperial Gazetteer vol. 14 p.104); it kept its land by paying the Marathas. Its land is approximate.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

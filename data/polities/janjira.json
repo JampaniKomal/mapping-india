@@ -43,7 +43,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 14 p.57)",
       "sources": [
         "igi1909"
       ]
@@ -65,7 +65,7 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Siddis had held the island for Ahmadnagar since 1489 or later, and are drawn on their own from its end in 1636. Shivaji and Sambhaji failed to take it. They served as admirals for the Mughals and lost part of the mainland to the Marathas and the Angres in 1733.",
+      "note": "The Siddis had held the island for Ahmadnagar since 1489 or later, and are drawn on their own from its end in 1636. Shivaji and Sambhaji failed to take it. They served as admirals for the Mughals and lost part of the mainland to the Marathas and the Angres in 1733. (Imperial Gazetteer vol. 14 p.58)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

@@ -132,7 +132,7 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "The Andhra coast goes back to Orissa, and the provincial governors stop obeying the king.",
+      "note": "The provincial governors stop obeying the king (Imperial Gazetteer vol. 13 p.237), and the Andhra coast goes back to Orissa.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -165,7 +165,7 @@
       "end_change": "conquest",
       "name": "Bahmani (outer provinces)",
       "confidence": "low",
-      "note": "The king is in the hands of his minister Qasim Barid at Bidar, whose own district is shown apart. The revolt on the coast was put down about 1494.",
+      "note": "The king is in the hands of his minister Qasim Barid at Bidar, whose own district is shown apart. The revolt on the coast was put down about 1494. (Imperial Gazetteer vol. 13 pp.237-238)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -224,7 +224,7 @@
       "end_change": "independence",
       "name": "Bahmani (Telangana)",
       "confidence": "low",
-      "note": "Only Sultan Quli's province is left, until he too rules in his own name. The last Bahmani king left Bidar in 1527.",
+      "note": "Only Sultan Quli's province is left, until he too rules in his own name. The last Bahmani king left Bidar in 1527. (Imperial Gazetteer vol. 13 p.238)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1907",

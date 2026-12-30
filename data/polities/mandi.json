@@ -22,8 +22,10 @@
       "relation": "tributary",
       "from": 1809,
       "to": 1846,
-      "note": "Paid tribute to Lahore.",
+      "note": "Paid tribute to Lahore: 30,000 rupees a year at first, a lakh in 1815. (Hutchison and Vogel vol. 2 p.395; Imperial Gazetteer vol. 17 p.154)",
       "sources": [
+        "hutchison1933",
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -43,7 +45,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 17 p.152)",
       "sources": [
         "igi1909"
       ]

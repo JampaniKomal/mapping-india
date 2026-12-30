@@ -62,7 +62,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sambalpur is conquered. (Imperial Gazetteer vol. 22 on Sambalpur)",
+      "note": "Sambalpur is conquered. (Imperial Gazetteer vol. 22 p.7)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -78,7 +78,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Mandla and Jubbulpore are taken over from the Marathas of Saugor. (Imperial Gazetteer vol. 17 on Mandla)",
+      "note": "Mandla and Jubbulpore are taken over from the Marathas of Saugor. (Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

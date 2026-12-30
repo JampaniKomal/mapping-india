@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1839,
       "to": 1842,
-      "note": "Shah Shuja was put back on the throne by a British army.",
+      "note": "Shah Shuja was put back on the throne by a British army in 1839. He was killed in April 1842, and the British left that year. (Imperial Gazetteer vol. 5 p.38-39)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     }
@@ -78,7 +79,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Punjab, Multan and Kashmir are won from the Mughals; Balkh is taken in the north. (Imperial Gazetteer vol. 15 on Kashmir; vol. 13 on Hazara)",
+      "note": "The Punjab, Multan and Kashmir are won from the Mughals; Balkh is taken in the north. (Imperial Gazetteer vol. 15 p.93; vol. 13 p.77)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -158,7 +159,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Sikhs hold Lahore and most of the Punjab; Multan, Kashmir and Peshawar stay Afghan. (Imperial Gazetteer vol. 16 on Lahore)",
+      "note": "The Sikhs hold Lahore and most of the Punjab; Multan, Kashmir and Peshawar stay Afghan. (Imperial Gazetteer vol. 16 p.111, Lahore City)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -238,7 +239,7 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Barakzai brothers rise; Herat and Kandahar go their own way and the Sikhs take Multan.",
+      "note": "The Barakzai brothers rise; Herat and Kandahar go their own way and the Sikhs take Multan. (Imperial Gazetteer vol. 5 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -254,7 +255,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kashmir is lost to the Sikhs. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "note": "Kashmir is lost to the Sikhs. (Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -303,7 +304,7 @@
       "end_change": "conquest",
       "name": "Durrani Empire (Shah Shuja restored)",
       "confidence": "medium",
-      "note": "A British army puts Shah Shuja back at Kabul. The revolt of 1841 destroys the garrison, Shah Shuja is killed, and the British leave in 1842.",
+      "note": "A British army puts Shah Shuja back at Kabul. The revolt of 1841 destroys the garrison, Shah Shuja is killed, and the British leave in 1842. (Imperial Gazetteer vol. 5 pp.38-39)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -33,7 +33,7 @@
       "relation": "tributary",
       "from": 1809,
       "to": 1840,
-      "note": "Ranjit Singh levied tribute. (Imperial Gazetteer vol. 16 on Kulu)",
+      "note": "Ranjit Singh levied tribute. (Imperial Gazetteer vol. 16 p.16, Kulu Tahsil)",
       "sources": [
         "igi1909"
       ]
@@ -83,7 +83,7 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Bidhi Singh won Spiti from Ladakh in the late 1600s, when Ladakh was at war with Tibet, and Lahaul at about the same time (about 1700 in the Imperial Gazetteer). The Sikhs annexed the kingdom about 1840. (Imperial Gazetteer vol. 16 on Kulu and Lahul)",
+      "note": "Bidhi Singh won Spiti from Ladakh in the late 1600s, when Ladakh was at war with Tibet, and Lahaul at about the same time (about 1700 in the Imperial Gazetteer, vol. 16 p.116). The Sikhs annexed the kingdom about 1840. (Imperial Gazetteer vol. 16 on Kulu and Lahul)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

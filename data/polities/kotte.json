@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1551,
       "to": 1597,
-      "note": "King Dharmapala ruled under Portuguese protection and willed them the kingdom in 1580.",
+      "note": "The Portuguese held Colombo for King Dharmapala against his rivals. He had willed them the kingdom, and they took it over when he died in 1597. (Danvers 1894 vol. 2 p.98-100)",
       "sources": [
+        "danvers1894",
         "wikipedia"
       ]
     }

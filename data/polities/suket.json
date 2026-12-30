@@ -32,7 +32,7 @@
       "relation": "vassal",
       "from": 1846,
       "to": 1858,
-      "note": "Full rights granted to Raja Ugar Sen in 1846.",
+      "note": "Full rights granted to Raja Ugar Sen in 1846. (Imperial Gazetteer vol. 23 p.118)",
       "sources": [
         "igi1909"
       ]
@@ -42,7 +42,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 23 p.118)",
       "sources": [
         "igi1909"
       ]
@@ -80,7 +80,7 @@
       },
       "begin_change": "succession",
       "confidence": "low",
-      "note": "Mandi becomes a state of its own; frequent wars between the two follow.",
+      "note": "Mandi becomes a state of its own; frequent wars between the two follow. (Imperial Gazetteer vol. 23 p.118)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"

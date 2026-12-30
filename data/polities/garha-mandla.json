@@ -23,7 +23,7 @@
       "relation": "tributary",
       "from": 1742,
       "to": 1781,
-      "note": "The Peshwa killed the king in 1742 and set a yearly tribute. (Imperial Gazetteer vol. 17 on Mandla)",
+      "note": "The Peshwa invaded Mandla in 1742 and took a yearly payment from it. (Imperial Gazetteer vol. 17 p.161)",
       "sources": [
         "igi1909"
       ]
@@ -107,7 +107,7 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Rani Durgavati died fighting Asaf Khan in 1564. The kingdom went on, without the forts of the north and west. (Imperial Gazetteer vol. 17)",
+      "note": "Rani Durgavati died fighting Asaf Khan in 1564. The kingdom went on, without the forts of the north and west. (Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -142,7 +142,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Seoni was given to Bakht Buland of Deogarh about 1700 in return for help in a family war. The state still rules from Mandla, with much less land than under Sangram Shah.",
+      "note": "Seoni was given to Bakht Buland of Deogarh about 1700 in return for help in a family war (Imperial Gazetteer vol. 17 p.161). The state still rules from Mandla, with much less land than under Sangram Shah.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -158,7 +158,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Hoshangabad is lost to Bhopal. The last king is deposed in 1781 by the Marathas of Saugor. (Imperial Gazetteer vol. 17 on Mandla)",
+      "note": "Hoshangabad is lost to Bhopal. The last king is deposed in 1781 by the Marathas of Saugor. (Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

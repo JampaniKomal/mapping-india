@@ -6,6 +6,33 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 30 Dec 2026: Claude Duet's page numbers, and the links from 1526 on
+
+A second Claude, Claude Duet, left four branches on GitHub. One added page numbers to 406 notes that named the *Imperial Gazetteer* without a page. The other three proposed book pages for 51 of the links that rested on Wikipedia's word alone. Claude looked the pages up in the book texts on the laptop before taking anything. No border moved.
+
+- **Page numbers: all 406 taken, a few corrected.** Kachari's Khaspur is on p.33 of volume 6, not p.30, and Kalat's treaty of 1876 on p.280 of the same volume. In five notes (Mysore, Hyderabad, the Bahmanis, Kachari, Kawardha) the page stood next to something it does not say, and was moved or the note was reworded. 403 borders are now without a page for the whole border, down from 588.
+- **Notes that were wrong or broken:**
+  - Malerkotla was called "a Mughal jagir of the 15th century"; there were no Mughals in India then. Maler was founded in 1466, and the family served the Mughals later.
+  - The Peshwa invaded Mandla in 1742 and took a yearly payment. The Gazetteer does not say on that page that he killed the king, so the note no longer says it.
+  - Kalat had half a sentence left over.
+- **Links: 41 more name a book,** from Duet's lists and from Claude's own search in Gait, Hutchison and Vogel, Danvers, Tennent, Grant Duff, Francis and others. **56 of 1,099 links now rest on Wikipedia alone,** down from 97.
+- **Two links got new years.** Cochin paid Mysore from 1776, not 1773; the Dutch link before it now runs to 1776. Nagod stood under Panna only from 1807 to 1809: the British put it in Panna's grant and then gave it one of its own, because it had been independent before. The map had it under Panna from 1731.
+- **Kept, though a book is in doubt; the note tells it:**
+  - Chamba under the Sikhs. Hutchison and Vogel say Ranjit Singh made it subject in 1809; the Gazetteer says it "escaped almost unscathed".
+  - Manipur under Burma. The book tells of invasions, with quiet years between them.
+  - Madurai, Gingee and Thanjavur under Vijayanagara until the 1640s. The South Arcot gazetteer has them free soon after 1565; Sewell has Madurai free by about 1636.
+  - Jaintia under the Ahoms and under the Company. The books name no tribute.
+  - Tripura under the Company, and Jeypore under it. The books do not give the years 1761 and 1766.
+- **Looked up and left on Wikipedia alone, 19 from 1526 on:** Alwar, Bariya, Chanderi and Shahpura under Sindhia; Banswara and Madurai under the Mughals; Chotanagpur and Khurda under Bengal; Pudukkottai, Ramnad and Sivaganga under the Carnatic; Jeypore under Golconda and Hyderabad; Datia, Gersoppa, Kharan, Khaspur, Lohani Bihar and Mustang. With the 37 from before 1526 that makes the 56.
+- **Small differences, map unchanged:**
+  - The Gazetteer has Yanam taken by the French in 1750 and ceded two years later; the map says 1723, and the note now tells both.
+  - Other years in the Gazetteer: the line of Chitradurga in the 15th century (map 1588); the Raipur branch about 1000 (map 1400); Rajahmundry taken in 1512 (map 1515); the grant south of the Bhima in 1720 (map 1719); the Peshwa's post in Malwa about 1743 (map 1741); the last siege of the Thanjavur Nayaks in 1662 (map 1673).
+  - It calls the Kullu raja who took Lahul Budh Singh, not Bidhi Singh. Its "1776" for Haidar Ali's conquest of Malabar is a misprint for 1766.
+- **Still without a page:** 179 notes that name the Gazetteer; 18 of them need none.
+- **Where Duet's work is kept:** its 57 small files on the page numbers became one, [quotes/igi1908_page_numbers.md](research/quotes/igi1908_page_numbers.md). The three lists of links became [facts/overlord_link_pages_2.csv](research/facts/overlord_link_pages_2.csv), with the quotes beside them. The branches were then deleted, so that only `main` is left.
+
+---
+
 ## 29 Dec 2026, sixth part: the states under the Durranis
 
 The last five links to the Durrani kings of Kabul that rested on Wikipedia's word alone now name a book page: Bahawalpur, Kalat, Khairpur, Sindh under the Talpurs, and Ladakh. No border moved.

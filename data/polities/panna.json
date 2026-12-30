@@ -34,7 +34,7 @@
       "relation": "vassal",
       "from": 1807,
       "to": 1858,
-      "note": "Confirmed by grants of 1807 and 1811. (Imperial Gazetteer vol. 19 on Panna)",
+      "note": "Confirmed by grants of 1807 and 1811. (Imperial Gazetteer vol. 19 p.401)",
       "sources": [
         "igi1909"
       ]
@@ -44,7 +44,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 19 p.398)",
       "sources": [
         "igi1909"
       ]
@@ -69,7 +69,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chhatrasal rose in 1671 and made Panna his seat in 1675. (Imperial Gazetteer vol. 19)",
+      "note": "Chhatrasal rose in 1671 and made Panna his seat in 1675. (Imperial Gazetteer vol. 19 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -101,7 +101,7 @@
       "begin_change": "succession",
       "end_change": "independence",
       "confidence": "high",
-      "note": "Chhatrasal's lands are divided: Panna for his eldest son, Jaitpur for the third, and a share for the Peshwa, who had saved him in 1729. Kalinjar went with Panna. (Imperial Gazetteer vol. 19 on Panna; vol. 14 p.312)",
+      "note": "Chhatrasal's lands are divided: Panna for his eldest son, Jaitpur for the third, and a share for the Peshwa, who had saved him in 1729. Kalinjar went with Panna. (Imperial Gazetteer vol. 19 p.400; vol. 14 p.312)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -117,7 +117,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chhatarpur separates after a civil war.",
+      "note": "Chhatarpur separates after a civil war. (Imperial Gazetteer vol. 19 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

@@ -227,7 +227,7 @@
       "end_change": "founding",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Goa and Belgaum lost to the Bahmanis. The governor Saluva Narasimha wins back the east coast. (Imperial Gazetteer vol. 12 Goa)",
+      "note": "Goa and Belgaum lost to the Bahmanis. The governor Saluva Narasimha wins back the east coast. (Imperial Gazetteer vol. 12 p.251, Goa)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -413,7 +413,7 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Tuluva dynasty)",
       "confidence": "medium",
-      "note": "Kondavidu taken in 1515 (about 1516 in Imperial Gazetteer vol. 15). The lands beyond the Krishna were handed back to Orissa. (Sewell note 207)",
+      "note": "Kondavidu taken in 1515 (about 1516 in Imperial Gazetteer vol. 15 p.393). The lands beyond the Krishna were handed back to Orissa. (Sewell note 207)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sewell1900",
@@ -452,7 +452,7 @@
       "end_change": "succession",
       "name": "Vijayanagara (Tuluva dynasty)",
       "confidence": "medium",
-      "note": "Viswanatha Nayak was put over Madurai in 1529. The Imperial Gazetteer puts the start of his line about 1550. (Imperial Gazetteer vol. 16)",
+      "note": "Viswanatha Nayak was put over Madurai in 1529. The Imperial Gazetteer puts the start of his line about 1550. (Imperial Gazetteer vol. 16 p.389)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -562,7 +562,7 @@
       "end_change": "independence",
       "name": "Vijayanagara (Aravidu dynasty)",
       "confidence": "medium",
-      "note": "Golconda took Kondavidu and the coast to its south in 1579. (Imperial Gazetteer vol. 15)",
+      "note": "Golconda took Kondavidu and the coast to its south in 1579. (Imperial Gazetteer vol. 15 p.393)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

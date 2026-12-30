@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1565,
       "to": 1612,
-      "note": "The Wodeyars paid the viceroy at Srirangapatna, and stopped by 1612-13.",
+      "note": "The Wodeyars paid the viceroy at Srirangapatna, less and less willingly after 1565. In 1610 Raja Wodeyar took Srirangapatna from him. (Imperial Gazetteer vol. 18 p.178)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -43,7 +44,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 18 p.161)",
       "sources": [
         "igi1909"
       ]
@@ -340,7 +341,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Haidar Ali conquers Keladi (Bednore) and its ports on the west coast.",
+      "note": "Haidar Ali conquers Keladi (Bednore) and its ports on the west coast. (Imperial Gazetteer vol. 18 p.181)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -356,7 +357,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The chief of Sonda is driven out. (Imperial Gazetteer vol. 23 on Sonda)",
+      "note": "The chief of Sonda is driven out. (Imperial Gazetteer vol. 23 p.82)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
@@ -371,7 +372,7 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Malabar conquered; it rises again within two years. (Imperial Gazetteer vol. 17 on Malabar) Sira goes back to the Marathas until 1774. (Imperial Gazetteer vol. 23 p.16)",
+      "note": "Malabar conquered; it rises again within two years. (Imperial Gazetteer vol. 17 p.57) Sira goes back to the Marathas until 1774. (Imperial Gazetteer vol. 23 p.16)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -387,7 +388,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "War with the British and the Marathas: the Malabar chiefs are free again for some years. (Imperial Gazetteer vol. 17 on Malabar)",
+      "note": "War with the British and the Marathas: the Malabar chiefs are free again for some years. (Imperial Gazetteer vol. 17 p.57)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -403,7 +404,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Malabar conquered again. (Imperial Gazetteer vol. 17 on Malabar)",
+      "note": "Malabar conquered again. (Imperial Gazetteer vol. 17 p.57)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -435,7 +436,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The border reaches the Krishna. (Imperial Gazetteer vol. 6 on Bagalkot)",
+      "note": "The border reaches the Krishna. (Imperial Gazetteer vol. 6 p.182, Bagalkot Town)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -451,7 +452,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chitradurga and Cuddapah are conquered. (Imperial Gazetteer vol. 10 on Chitaldroog)",
+      "note": "Chitradurga (Imperial Gazetteer vol. 10 p.291) and Cuddapah are conquered.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -547,7 +548,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The treaty of Srirangapatna: Tipu Sultan gives half his lands to the British, the Nizam and the Marathas.",
+      "note": "The treaty of Srirangapatna: Tipu Sultan gives half his lands to the British, the Nizam and the Marathas. (Imperial Gazetteer vol. 18 p.182)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

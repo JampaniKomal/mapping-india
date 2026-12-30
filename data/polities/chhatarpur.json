@@ -33,7 +33,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 10 p.198)",
       "sources": [
         "igi1909"
       ]
@@ -56,7 +56,7 @@
       },
       "begin_change": "founding",
       "confidence": "medium",
-      "note": "Sone Shah Ponwar, a general of Panna, takes the west of that state for himself during a civil war.",
+      "note": "Sone Shah Ponwar, a general of Panna, takes the west of that state for himself during a civil war. (Imperial Gazetteer vol. 19 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

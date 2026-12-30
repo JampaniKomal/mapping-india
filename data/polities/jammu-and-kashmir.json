@@ -12,7 +12,7 @@
       "relation": "vassal",
       "from": 1846,
       "to": 1858,
-      "note": "Treaty of Amritsar, 1846.",
+      "note": "Treaty of Amritsar, 1846. (Imperial Gazetteer vol. 15 p.95)",
       "sources": [
         "igi1909"
       ]
@@ -22,7 +22,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 15 p.71)",
       "sources": [
         "igi1909"
       ]
@@ -50,7 +50,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "By the treaty of Amritsar (16 March 1846) the British hand Kashmir to Gulab Singh for 75 lakh rupees. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "note": "By the treaty of Amritsar (16 March 1846) the British hand Kashmir to Gulab Singh for 75 lakh rupees. (Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -66,7 +66,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The garrison at Gilgit is destroyed and the Indus is the frontier for eight years. The high desert to the north-east had no settled frontier and is left empty. (Imperial Gazetteer vol. 15 on Kashmir) The Kashmir valley, Jammu, Ladakh and Baltistan.",
+      "note": "The garrison at Gilgit is destroyed and the Indus is the frontier for eight years. The high desert to the north-east had no settled frontier and is left empty. (Imperial Gazetteer vol. 15 p.96) The Kashmir valley, Jammu, Ladakh and Baltistan.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -82,7 +82,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gilgit held again. The frontier north and east of Ladakh was never settled and is left empty.",
+      "note": "Gilgit held again (Imperial Gazetteer vol. 15 p.96). The frontier north and east of Ladakh was never settled and is left empty.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

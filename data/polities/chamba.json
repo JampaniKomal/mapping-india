@@ -33,8 +33,10 @@
       "relation": "tributary",
       "from": 1809,
       "to": 1846,
-      "note": "Paid tribute to Lahore.",
+      "note": "Ranjit Singh made Chamba subject in 1809, with the other states of the Kangra hills. The British took it over after the Sikh war. (Hutchison and Vogel vol. 1 p.53) The Gazetteer says it \"escaped almost unscathed\" from the Sikhs. (Imperial Gazetteer vol. 10 p.130)",
       "sources": [
+        "hutchison1933",
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -43,7 +45,7 @@
       "relation": "vassal",
       "from": 1846,
       "to": 1858,
-      "note": "Under the British after the First Sikh War.",
+      "note": "Under the British after the First Sikh War. (Imperial Gazetteer vol. 10 p.130)",
       "sources": [
         "igi1909"
       ]
@@ -53,7 +55,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 10 p.129)",
       "sources": [
         "igi1909"
       ]
@@ -117,7 +119,7 @@
       },
       "begin_change": "conquest",
       "confidence": "medium",
-      "note": "Lahaul passed to Kullu in the late 1600s. (Imperial Gazetteer vol. 16 has about 1700) One of the oldest hill states; its rajas kept their own government under Mughals, Sikhs and British.",
+      "note": "Lahaul passed to Kullu in the late 1600s. (Imperial Gazetteer vol. 16 p.116 has about 1700) One of the oldest hill states; its rajas kept their own government under Mughals, Sikhs and British.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

@@ -10,9 +10,11 @@
     {
       "overlord": "panna",
       "relation": "vassal",
-      "from": 1731,
+      "from": 1807,
       "to": 1809,
+      "note": "The British took Nagod to be tributary to Panna and put it in Panna's grant of 1807. In 1809 they gave it a grant of its own, since it had been independent all through the Bundela time. (Imperial Gazetteer vol. 18 p.301)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -30,7 +32,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 18 p.300)",
       "sources": [
         "igi1909"
       ]

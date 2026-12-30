@@ -12,7 +12,9 @@
       "relation": "vassal",
       "from": 1806,
       "to": 1840,
+      "note": "Gobind Rao submitted to the British in 1806 and kept his lands. They took over the misgoverned estate in 1838, and it lapsed in 1840. (Imperial Gazetteer vol. 14 p.19)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     }

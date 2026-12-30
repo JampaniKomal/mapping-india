@@ -312,7 +312,7 @@
       "end_change": "conquest",
       "name": "Humayun at Kabul",
       "confidence": "medium",
-      "note": "The Arghun line ends in 1554, and Quetta is drawn with Kandahar from here.",
+      "note": "The Arghun line ends in 1554 (Imperial Gazetteer vol. 22 p.397), and Quetta is drawn with Kandahar from here.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -896,7 +896,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Ahoms took Gauhati during the war of succession between Shah Jahan's sons. (Imperial Gazetteer vol. 6)",
+      "note": "The Ahoms took Gauhati during the war of succession between Shah Jahan's sons. (Imperial Gazetteer vol. 6 p.28)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -978,7 +978,7 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "The Ahoms retook Gauhati in November 1667 and held it at Saraighat in 1671. (Imperial Gazetteer vol. 6 puts this about 1664)",
+      "note": "The Ahoms retook Gauhati in November 1667 and held it at Saraighat in 1671. (Imperial Gazetteer vol. 6 p.29 puts this about 1664)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1032,7 +1032,7 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Chhatrasal Bundela, at war with the empire since 1671, made Panna his seat in 1675. (Imperial Gazetteer vol. 19)",
+      "note": "Chhatrasal Bundela, at war with the empire since 1671, made Panna his seat in 1675. (Imperial Gazetteer vol. 19 p.404)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1253,7 +1253,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "The Rajput princes rise after Aurangzeb's death: Marwar and Amber take back Nagaur and Sambhar. The Kalhoras govern part of Sindh as imperial officers. (Imperial Gazetteer vol. 22 on Sambhar)",
+      "note": "The Rajput princes rise after Aurangzeb's death: Marwar and Amber take back Nagaur and Sambhar. The Kalhoras govern part of Sindh as imperial officers. (Imperial Gazetteer vol. 22 p.22)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -1349,7 +1349,7 @@
       "begin_change": "treaty",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "The Sayyid brothers, ruling through young emperors, grant the Marathas their home lands and a share of the Deccan's revenue. The Kalhoras take most of upper Sindh. (Imperial Gazetteer vol. 22 on Sindh)",
+      "note": "The Sayyid brothers, ruling through young emperors, grant the Marathas their home lands and a share of the Deccan's revenue. The Kalhoras take most of upper Sindh. (Imperial Gazetteer vol. 22 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -1397,7 +1397,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost Bhavnagar (now a state of its own); Champaner and Dohad to the Marathas; most of Bhopal to Bhopal; Yanam to the French.",
+      "note": "Lost Bhavnagar (now a state of its own; Imperial Gazetteer vol. 8 p.93); Champaner and Dohad to the Marathas; most of Bhopal to Bhopal; Yanam to the French.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1557,7 +1557,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost most of Lower Sind to the Kalhoras; part of Malwa, Bhilsa and Sironj to the Marathas.",
+      "note": "Lost most of Lower Sind to the Kalhoras (Imperial Gazetteer vol. 22 p.398); part of Malwa, Bhilsa and Sironj to the Marathas.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -1668,7 +1668,7 @@
       "begin_change": "treaty",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Ahmad Shah Durrani takes the Punjab and Kashmir. (Imperial Gazetteer vol. 15 on Kashmir; vol. 16 on Lahore)",
+      "note": "Ahmad Shah Durrani takes the Punjab and Kashmir. (Imperial Gazetteer vol. 15 p.93; vol. 16 on Lahore)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -1684,7 +1684,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Lost most of North Gujarat to Radhanpur; part of Central Gujarat to the Marathas; Aligarh and Mathura to Bharatpur.",
+      "note": "Lost most of North Gujarat to Radhanpur; part of Central Gujarat to the Marathas (Imperial Gazetteer vol. 5 p.107, Ahmadabad); Aligarh and Mathura to Bharatpur.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

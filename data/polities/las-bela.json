@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1742,
       "to": 1858,
-      "note": "Under the khans of Kalat, loosely.",
+      "note": "Under the khans of Kalat in name. The Khan could call on it for troops, but its chiefs kept much of their independence. (Imperial Gazetteer vol. 6 p.280)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -22,7 +23,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 16 p.144)",
       "sources": [
         "igi1909"
       ]

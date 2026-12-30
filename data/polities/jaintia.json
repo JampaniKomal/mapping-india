@@ -12,7 +12,9 @@
       "relation": "vassal",
       "from": 1707,
       "to": 1765,
+      "note": "The Ahoms took Jaintiapur and proclaimed the kingdom annexed in 1708, but a rising drove them out. The book names no tribute after that. (Gait 1906 p.171-174)",
       "sources": [
+        "gait1906",
         "wikipedia"
       ]
     },
@@ -21,7 +23,9 @@
       "relation": "vassal",
       "from": 1824,
       "to": 1835,
+      "note": "The British opened talks with the Raja in 1824, when the Burmese came near, but he did not want to bind himself. They annexed his plains on 15 March 1835. (Gait 1906 p.261, 302)",
       "sources": [
+        "gait1906",
         "wikipedia"
       ]
     }
@@ -51,7 +55,7 @@
       "begin_change": "founding",
       "end_change": "annexation",
       "confidence": "low",
-      "note": "A line of kings is known from about 1500. They held the Jaintia hills, with a winter seat at Jaintiapur in the plain below. One of them kidnapped the Kachari raja in 1707 and lost a war with the Ahoms for it. The British annexed the state in 1835. (Imperial Gazetteer vol. 6 on Assam)",
+      "note": "A line of kings is known from about 1500. They held the Jaintia hills, with a winter seat at Jaintiapur in the plain below. One of them kidnapped the Kachari raja in 1707 and lost a war with the Ahoms for it. The British annexed the state in 1835. (Imperial Gazetteer vol. 6 pp.30, 34)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

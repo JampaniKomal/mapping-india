@@ -31,7 +31,9 @@
       "relation": "vassal",
       "from": 1766,
       "to": 1794,
+      "note": "Jeypore was tributary to Vizianagram until the Company gave it a grant of its own in 1794. The book does not give the year 1766. (Imperial Gazetteer vol. 14 p.103)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     }

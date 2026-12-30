@@ -44,7 +44,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 18 p.419)",
       "sources": [
         "igi1909"
       ]
@@ -67,7 +67,7 @@
       },
       "begin_change": "founding",
       "confidence": "low",
-      "note": "Jam Rawal of Kutch founded Nawanagar in 1540. It was almost always at war with its neighbours or the Mughals, and paid the emperors tribute in Shah Jahan's time.",
+      "note": "Jam Rawal of Kutch founded Nawanagar in 1540 (Imperial Gazetteer vol. 18 p.420). It was almost always at war with its neighbours or the Mughals, and paid the emperors tribute in Shah Jahan's time.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

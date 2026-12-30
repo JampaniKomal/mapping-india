@@ -33,7 +33,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 14 p.236)",
       "sources": [
         "igi1909"
       ]
@@ -55,7 +55,7 @@
       "begin_change": "independence",
       "end_change": "founding",
       "confidence": "medium",
-      "note": "Sher Khan Babi breaks with the Mughal governor (1730; the Gazetteer has 1738). (Imperial Gazetteer vol. 8 on Bombay)",
+      "note": "Sher Khan Babi breaks with the Mughal governor (1730; the Gazetteer has 1738). (Imperial Gazetteer vol. 8 p.287)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

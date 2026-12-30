@@ -88,7 +88,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 24 p.85)",
       "sources": [
         "igi1909"
       ]
@@ -253,7 +253,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Hammir Singh of the Sisodia branch takes Chittor again. 1326 is the usual date; the Imperial Gazetteer puts it towards the middle of the century. (Imperial Gazetteer vol. 24 Udaipur)",
+      "note": "Hammir Singh of the Sisodia branch takes Chittor again. 1326 is the usual date; the Imperial Gazetteer puts it towards the middle of the century. (Imperial Gazetteer vol. 24 p.88)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -354,7 +354,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rana Sanga captures the sultan of Malwa near Gagron in 1519. He held or led most of eastern Rajputana and, through Medini Rai at Chanderi and Silhadi at Raisen, the forts of northern Malwa. This is the widest reach of Mewar.",
+      "note": "Rana Sanga captures the sultan of Malwa near Gagron in 1519. He held or led most of eastern Rajputana and, through Medini Rai at Chanderi and Silhadi at Raisen, the forts of northern Malwa. This is the widest reach of Mewar. (Imperial Gazetteer vol. 24 p.89)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -405,7 +405,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gujarat sacked Chittor in 1535 (Imperial Gazetteer vol. 24 has 1534) but had to leave when Humayun came. Ajmer and Tonk went to Marwar.",
+      "note": "Gujarat sacked Chittor in 1535 (Imperial Gazetteer vol. 24 p.89 has 1534) but had to leave when Humayun came. Ajmer and Tonk went to Marwar.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -456,7 +456,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rana Pratap was beaten at Haldighati in June 1576 and lost Kumbhalgarh, but fought on from the hills. (Imperial Gazetteer vol. 24)",
+      "note": "Rana Pratap was beaten at Haldighati in June 1576 and lost Kumbhalgarh, but fought on from the hills. (Imperial Gazetteer vol. 24 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

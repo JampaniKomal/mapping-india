@@ -124,7 +124,7 @@
       "end_change": "treaty",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "After Afzal Khan's death Shivaji took Wai, Vishalgad and the coast down to Rajapur. (Imperial Gazetteer vol. 24)",
+      "note": "After Afzal Khan's death Shivaji took Wai, Vishalgad and the coast down to Rajapur. (Imperial Gazetteer vol. 24 p.321, Vishalgarh)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -311,7 +311,7 @@
       "end_change": "succession",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "Shahu holds Satara; his aunt Tarabai's party sets up a separate state at Kolhapur. (Imperial Gazetteer vol. 8 on Bombay)",
+      "note": "Shahu holds Satara; his aunt Tarabai's party sets up a separate state at Kolhapur. (Imperial Gazetteer vol. 8 p.290)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -377,7 +377,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chhatrasal of Panna leaves a third of Bundelkhand to the Peshwa, Baji Rao I. (Imperial Gazetteer vol. 19 on Panna)",
+      "note": "Chhatrasal of Panna leaves a third of Bundelkhand to the Peshwa, Baji Rao I. (Imperial Gazetteer vol. 19 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -393,7 +393,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Malwa is shared out among the Peshwa's generals: Sindhia, Holkar and the Pawars of Dhar and Dewas.",
+      "note": "Malwa is shared out among the Peshwa's generals: Sindhia, Holkar and the Pawars of Dhar and Dewas. (Imperial Gazetteer vol. 17 p.105)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -425,7 +425,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Baji Rao I reaches the suburbs of Delhi, then beats the Nizam at Bhopal; all of Malwa is his.",
+      "note": "Baji Rao I reaches the suburbs of Delhi, then beats the Nizam at Bhopal; all of Malwa is his. (Imperial Gazetteer vol. 8 p.290)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -472,7 +472,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Raghuji Bhonsle's armies take Chhattisgarh and hold Trichinopoly and Madura for two years. (Imperial Gazetteer vol. 8 on the Central Provinces; vol. 16 on Madura)",
+      "note": "Raghuji Bhonsle's armies take Chhattisgarh and hold Trichinopoly and Madura for two years. (Imperial Gazetteer vol. 8 on the Central Provinces; vol. 16 p.390)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -504,7 +504,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Raghuji Bhonsle makes Nagpur his seat; the Nizam wins Trichinopoly back.",
+      "note": "Raghuji Bhonsle makes Nagpur his seat; the Nizam wins Trichinopoly back (Imperial Gazetteer vol. 16 p.390).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -536,7 +536,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "After ten years of raids on Bengal, Alivardi Khan cedes Orissa to the Bhonsles of Nagpur. (Imperial Gazetteer vol. 19 on Orissa)",
+      "note": "After ten years of raids on Bengal, Alivardi Khan cedes Orissa to the Bhonsles of Nagpur. (Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -568,7 +568,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ahmedabad falls, ending Mughal rule in Gujarat; the Peshwa and the Gaekwad share the province.",
+      "note": "Ahmedabad falls, ending Mughal rule in Gujarat; the Peshwa and the Gaekwad share the province. (Imperial Gazetteer vol. 5 p.107)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -616,7 +616,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Ajmer from Marwar; part of Kuntala from Savanur.",
+      "note": "Gained Ajmer from Marwar (Imperial Gazetteer vol. 14 p.185); part of Kuntala from Savanur.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -664,7 +664,7 @@
       "begin_change": "treaty",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "The Nizam cedes Ahmadnagar, Burhanpur and Bijapur after the battle of Udgir, but Ahmad Shah Durrani has driven the Marathas from the Punjab.",
+      "note": "The Nizam cedes Ahmadnagar, Burhanpur and Bijapur after the battle of Udgir (Imperial Gazetteer vol. 8 p.291), but Ahmad Shah Durrani has driven the Marathas from the Punjab.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -760,7 +760,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mysore holds the country south of the Krishna, while the Marathas fight the British over the succession at Poona. (Imperial Gazetteer vol. 6 on Bagalkot)",
+      "note": "Mysore holds the country south of the Krishna, while the Marathas fight the British over the succession at Poona. (Imperial Gazetteer vol. 6 p.182, Bagalkot Town)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -776,7 +776,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained part of Dahala from Garha.",
+      "note": "Gained part of Dahala from Garha. (Imperial Gazetteer vol. 17 p.161, Mandla)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -824,7 +824,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Tipu Sultan hands back Badami and its country after a war. (Imperial Gazetteer vol. 6 on Bagalkot)",
+      "note": "Tipu Sultan hands back Badami and its country after a war. (Imperial Gazetteer vol. 6 p.182, Bagalkot Town)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -856,7 +856,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost part of Dahala to Nagpur.",
+      "note": "Lost part of Dahala to Nagpur. (Imperial Gazetteer vol. 17 p.161, Mandla)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

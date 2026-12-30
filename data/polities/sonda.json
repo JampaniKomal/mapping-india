@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1565,
       "to": 1674,
-      "note": "Paid tribute to Bijapur.",
+      "note": "Ali Adil Shah II of Bijapur forced the Raja to pay tribute at the end of a war in the south. The book does not say what was paid before. (Grant Duff vol. 1 p.146)",
       "sources": [
+        "grantduff1921",
         "wikipedia"
       ]
     }
@@ -37,7 +38,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Arasappa Nayaka founded the line in 1555, or in 1590 by the Imperial Gazetteer. Shivaji held Karwar for some years after 1675. Haidar Ali conquered it in 1763-64, and the raja found shelter in Goa. (Imperial Gazetteer vol. 23 on Sonda)",
+      "note": "Arasappa Nayaka founded the line in 1555, or in 1590 by the Imperial Gazetteer. Shivaji held Karwar for some years after 1675. Haidar Ali conquered it in 1763-64, and the raja found shelter in Goa. (Imperial Gazetteer vol. 23 p.82)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

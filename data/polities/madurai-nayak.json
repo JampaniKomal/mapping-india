@@ -12,8 +12,10 @@
       "relation": "vassal",
       "from": 1529,
       "to": 1640,
-      "note": "The nayaks of the Tamil country paid the emperors into the 1630s.",
+      "note": "The emperor made Visvanatha Nayaka his viceroy in Madurai about 1529. By about 1636 Tirumala Nayaka no longer obeyed the emperor. (Sewell 1932 p.245, 276) An old district gazetteer has the nayaks free soon after 1565. (Francis 1906 p.349)",
       "sources": [
+        "sewell1932",
+        "francis1906",
         "wikipedia"
       ]
     },
@@ -61,7 +63,7 @@
       "begin_change": "founding",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Viswanatha Nayak governed Madurai, Trichinopoly and the Coimbatore country. (Imperial Gazetteer vol. 16 lists these lands, and dates the line from about 1550)",
+      "note": "Viswanatha Nayak governed Madurai, Trichinopoly and the Coimbatore country. (Imperial Gazetteer vol. 16 pp.389-390 lists these lands, and dates the line from about 1550)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -148,7 +150,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mysore took Salem after 1687. The last Nayaks rule from Trichinopoly. After a quarrel over the throne Chanda Sahib of the Carnatic tricks the queen, Minakshi, out of the fort in 1736.",
+      "note": "Mysore took Salem after 1687. The last Nayaks rule from Trichinopoly. After a quarrel over the throne Chanda Sahib of the Carnatic tricks the queen, Minakshi, out of the fort in 1736 (Imperial Gazetteer vol. 16 p.390).",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

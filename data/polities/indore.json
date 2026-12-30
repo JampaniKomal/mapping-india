@@ -23,7 +23,7 @@
       "relation": "vassal",
       "from": 1818,
       "to": 1858,
-      "note": "Treaty of Mandsaur, 6 January 1818. (Imperial Gazetteer vol. 13 on Indore)",
+      "note": "Treaty of Mandsaur, 6 January 1818. (Imperial Gazetteer vol. 13 p.338)",
       "sources": [
         "igi1909"
       ]
@@ -33,7 +33,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 13 p.333)",
       "sources": [
         "igi1909"
       ]
@@ -61,7 +61,7 @@
       "begin_change": "succession",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Malhar Rao Holkar had been given Malwa land from 1731 on. After him Ahilya Bai ruled from Maheshwar until 1795. (Imperial Gazetteer vol. 13 on Indore)",
+      "note": "Malhar Rao Holkar had been given Malwa land from 1731 on. After him Ahilya Bai ruled from Maheshwar until 1795. (Imperial Gazetteer vol. 13 pp.335-336)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -77,7 +77,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Jaswant Rao Holkar makes peace with the British in December 1805. Sironj and Tonk go to his general Amir Khan. (Imperial Gazetteer vol. 13 on Indore)",
+      "note": "Jaswant Rao Holkar makes peace with the British in December 1805. Sironj and Tonk go to his general Amir Khan. (Imperial Gazetteer vol. 13 p.337)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

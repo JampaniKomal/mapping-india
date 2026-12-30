@@ -22,8 +22,8 @@
       "overlord": "dutch-ceylon",
       "relation": "vassal",
       "from": 1663,
-      "to": 1773,
-      "note": "The Dutch took the fort in 1663 and bound the kings by treaty. (Imperial Gazetteer vol. 17)",
+      "to": 1776,
+      "note": "The Dutch took the fort in 1663 and bound the kings by treaty. (Imperial Gazetteer vol. 17 p.57)",
       "sources": [
         "wikipedia",
         "igi1909"
@@ -32,9 +32,11 @@
     {
       "overlord": "mysore",
       "relation": "tributary",
-      "from": 1773,
+      "from": 1776,
       "to": 1791,
+      "note": "Haidar Ali invaded in 1776. The Raja owned him as overlord and paid tribute, to him and then to Tipu, until 1791. (Imperial Gazetteer vol. 10 p.343)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -52,7 +54,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 10 p.340)",
       "sources": [
         "igi1909"
       ]

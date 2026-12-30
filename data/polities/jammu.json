@@ -43,7 +43,7 @@
       "relation": "vassal",
       "from": 1809,
       "to": 1846,
-      "note": "Subject to Lahore; Gulab Singh was made raja by Ranjit Singh in 1820 (1822 in some accounts). (Imperial Gazetteer vol. 15 on Kashmir)",
+      "note": "Subject to Lahore; Gulab Singh was made raja by Ranjit Singh in 1820 (1822 in some accounts). (Imperial Gazetteer vol. 15 p.94)",
       "sources": [
         "igi1909"
       ]
@@ -136,7 +136,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The rajas often served the Mughals, on terms that are not clear. Ranjit Dev, who died about 1780, was the chief power among the hill states. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "note": "The rajas often served the Mughals, on terms that are not clear. Ranjit Dev, who died about 1780, was the chief power among the hill states. (Imperial Gazetteer vol. 15 p.94)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -202,7 +202,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Baltistan conquered. In 1841 Zorawar Singh dies in Tibet; a peace with Lhasa in 1842 restores the old border. (Imperial Gazetteer vol. 15 on Kashmir)",
+      "note": "Baltistan conquered. In 1841 Zorawar Singh dies in Tibet; a peace with Lhasa in 1842 restores the old border. (Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

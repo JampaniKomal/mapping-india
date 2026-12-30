@@ -12,7 +12,10 @@
       "relation": "vassal",
       "from": 1724,
       "to": 1757,
+      "note": "The nawab had to join the Nizam's army in the war for the Carnatic. The Nizam's heir subdued the country in 1752, and the Marathas overran it in 1757. (Grant Duff vol. 1 p.440; Imperial Gazetteer vol. 11 p.61)",
       "sources": [
+        "grantduff1921",
+        "igi1909",
         "wikipedia"
       ]
     }

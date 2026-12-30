@@ -24,7 +24,7 @@
       "relation": "vassal",
       "from": 1815,
       "to": 1858,
-      "note": "Restored by the British in 1815.",
+      "note": "Restored by the British in 1815. (Imperial Gazetteer vol. 23 p.270)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -35,7 +35,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 23 p.269)",
       "sources": [
         "igi1909"
       ]
@@ -137,7 +137,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Dehra Dun regained after Najib-ud-Daula's death. The Gurkhas overrun the kingdom in 1803-04. (Imperial Gazetteer vol. 12 on Garhwal)",
+      "note": "Dehra Dun regained after Najib-ud-Daula's death. The Gurkhas overrun the kingdom in 1803-04. (Imperial Gazetteer vol. 12 p.166)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

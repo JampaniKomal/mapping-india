@@ -12,8 +12,9 @@
       "relation": "vassal",
       "from": 1544,
       "to": 1555,
-      "note": "The family had joined Sher Shah against Marwar.",
+      "note": "In 1544 Bikaner's ruler joined Sher Shah's army and fought beside it against Marwar. (Imperial Gazetteer vol. 8 p.205)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -43,7 +44,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 8 p.202)",
       "sources": [
         "igi1909"
       ]
@@ -123,7 +124,7 @@
       },
       "begin_change": "conquest",
       "confidence": "low",
-      "note": "The family returned after Sher Shah beat Marwar in 1544. The limits hardly changed after that. Its rajas had served the Mughals; the deserts kept the Marathas away.",
+      "note": "The family returned after Sher Shah beat Marwar in 1544 (Imperial Gazetteer vol. 8 p.205). The limits hardly changed after that. Its rajas had served the Mughals; the deserts kept the Marathas away.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

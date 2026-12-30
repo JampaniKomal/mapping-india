@@ -33,7 +33,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 12 p.416)",
       "sources": [
         "igi1909"
       ]
@@ -61,7 +61,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ranoji Sindhia had received Ujjain in 1731-32. Mahadji Sindhia, who survived Panipat, builds a state of his own from here.",
+      "note": "Ranoji Sindhia had received Ujjain in 1731-32. Mahadji Sindhia, who survived Panipat, builds a state of his own from here. (Imperial Gazetteer vol. 12 p.421)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -109,7 +109,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gwalior fort, held by the British and then by the Rana of Gohad since 1780, is retaken. (Imperial Gazetteer vol. 12 on Gwalior)",
+      "note": "Gwalior fort, held by the British and then by the Rana of Gohad since 1780, is retaken. (Imperial Gazetteer vol. 12 p.441)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
@@ -140,7 +140,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lost Ajmer to Marwar.",
+      "note": "Lost Ajmer to Marwar. (Imperial Gazetteer vol. 14 p.186)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -171,7 +171,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gained Ajmer from Marwar.",
+      "note": "Gained Ajmer from Marwar. (Imperial Gazetteer vol. 14 p.186)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -187,7 +187,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Irish soldier George Thomas holds Hansi for himself. (Imperial Gazetteer vol. 13 on Hissar)",
+      "note": "The Irish soldier George Thomas holds Hansi for himself. (Imperial Gazetteer vol. 13 p.146)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
@@ -202,7 +202,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Thomas is defeated by Sindhia's French general Perron.",
+      "note": "Thomas is defeated by Sindhia's French general Perron. (Imperial Gazetteer vol. 13 p.146)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909"
@@ -233,7 +233,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gwalior and Gohad are given back by the British; the Chambal is the northern border.",
+      "note": "Gwalior and Gohad are given back by the British; the Chambal is the northern border. (Imperial Gazetteer vol. 12 p.424)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -249,7 +249,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Bundela chiefs of Chanderi are driven out.",
+      "note": "The Bundela chiefs of Chanderi are driven out. (Imperial Gazetteer vol. 10 p.164)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -265,7 +265,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Ajmer goes to the Company; the Rajput states no longer pay tribute to Sindhia directly.",
+      "note": "Ajmer goes to the Company; the Rajput states no longer pay tribute to Sindhia directly. (Imperial Gazetteer vol. 12 p.424)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

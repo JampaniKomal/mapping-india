@@ -12,7 +12,9 @@
       "relation": "vassal",
       "from": 1724,
       "to": 1737,
+      "note": "Dost Muhammad made terms with the Nizam in 1720 and sent him a son as hostage; the Nizam later backed that son as ruler. The book also says that Dost Muhammad took his independence. (Imperial Gazetteer vol. 8 p.128)",
       "sources": [
+        "igi1909",
         "wikipedia"
       ]
     },
@@ -42,7 +44,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 8 p.125)",
       "sources": [
         "igi1909"
       ]

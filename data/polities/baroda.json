@@ -33,7 +33,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 7 p.25)",
       "sources": [
         "igi1909"
       ]
@@ -67,7 +67,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Gaekwads raided Gujarat from 1721 and shared Ahmedabad with the Peshwa from 1753; drawn on their own from the battle of Panipat.",
+      "note": "The Gaekwads raided Gujarat from 1721 and shared Ahmedabad with the Peshwa from 1753; drawn on their own from the battle of Panipat. (Imperial Gazetteer vol. 7 p.34)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

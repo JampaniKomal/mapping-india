@@ -134,7 +134,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Goa coast only. Held the port of Gopakapattana until an army from Delhi plundered it about 1312. (Imperial Gazetteer vol. 12 Goa)",
+      "note": "The Goa coast only. Held the port of Gopakapattana until an army from Delhi plundered it about 1312. (Imperial Gazetteer vol. 12 p.251, Goa)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -151,7 +151,7 @@
       "end_change": "conquest",
       "name": "Goa (Kadamba chiefs)",
       "confidence": "low",
-      "note": "The Imperial Gazetteer ends the dynasty in 1312; other accounts keep it going until about 1345.",
+      "note": "The Imperial Gazetteer ends the dynasty in 1312 (vol. 12 p.251); other accounts keep it going until about 1345.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

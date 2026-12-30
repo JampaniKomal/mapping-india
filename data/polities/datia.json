@@ -41,7 +41,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 11 p.195)",
       "sources": [
         "igi1909"
       ]
@@ -63,7 +63,7 @@
       "begin_change": "founding",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Founded for Bhagwan Rao, a son of Bir Singh Deo of Orchha. A branch of Orchha since 1626.",
+      "note": "Founded for Bhagwan Rao, a son of Bir Singh Deo of Orchha. A branch of Orchha since 1626. (Imperial Gazetteer vol. 11 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

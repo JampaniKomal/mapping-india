@@ -34,7 +34,7 @@
       "relation": "vassal",
       "from": 1819,
       "to": 1858,
-      "note": "Protection from 5 January 1819.",
+      "note": "Protection from 5 January 1819. (Imperial Gazetteer vol. 21 p.241)",
       "sources": [
         "igi1909",
         "wikipedia"
@@ -45,7 +45,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 21 p.240)",
       "sources": [
         "igi1909"
       ]
@@ -69,7 +69,7 @@
       },
       "begin_change": "independence",
       "confidence": "medium",
-      "note": "It began with a Mughal grant of the 1650s; when the Marathas took Malwa its raja paid them and kept his land. Its land is approximate.",
+      "note": "It began with a Mughal grant of the 1650s; when the Marathas took Malwa its raja paid them and kept his land. Its land is approximate. (Imperial Gazetteer vol. 21 p.241)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

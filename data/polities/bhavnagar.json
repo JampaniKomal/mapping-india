@@ -32,7 +32,7 @@
       "relation": "vassal",
       "from": 1858,
       "to": 1948,
-      "note": "Princely state under the British Crown.",
+      "note": "Princely state under the British Crown. (Imperial Gazetteer vol. 8 p.92)",
       "sources": [
         "igi1909"
       ]
@@ -54,7 +54,7 @@
       "begin_change": "founding",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Bhavsinh, chief of Sihor, founds the port of Bhavnagar after beating off a Maratha raid.",
+      "note": "Bhavsinh, chief of Sihor, founds the port of Bhavnagar after beating off a Maratha raid. (Imperial Gazetteer vol. 8 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
