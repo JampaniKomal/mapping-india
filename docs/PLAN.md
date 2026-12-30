@@ -1,6 +1,6 @@
 # The plan
 
-*25 December 2026.* What comes next for Mapping India. Why things are the way they are stands in [DECISIONS.md](DECISIONS.md).
+*30 December 2026.* What comes next for Mapping India. Why things are the way they are stands in [DECISIONS.md](DECISIONS.md).
 
 ## Where we are
 
@@ -11,7 +11,7 @@
 ## Still to do from the opening
 
 1. A look in Firefox and Safari. (Komal has looked on a real phone: fine.)
-2. **Add a state,** followed to the end. (The form was tried from the live map, but not sent. A border was sent and merged on the first day.)
+2. **Add a state,** sent on GitHub itself. (On 30 December 2026 it was followed to the end on a laptop, with a copy of the data: the form, the robot, the parts added by hand, the map. A border was sent and merged on the live site on the first day, the same way. The first real suggestion of a state will show the rest.)
 3. A preview picture for the repository, in its settings on GitHub.
 
 Version 1.0.0 was released on 25 December 2026. A DOI from Zenodo can come with any later release, if scholars ask for one.

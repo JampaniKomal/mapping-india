@@ -96,7 +96,7 @@ export function applyIssue(data, { kind, number, fields: f }) {
     if (!id) throw new Error("The state has no name");
     if (data.polities.some((p) => p.data.id === id)) throw new Error(`There is already a state "${short(id, 60)}". If it is the same one, use "Propose a border"; if not, give another id`);
     const wikidata = /^Q[1-9]\d*$/.exec(line(f.wikidata))?.[0];
-    data.polities.push({ file: `data/polities/${id}.json`, data: { id, name, short_name: name.slice(0, 20).trim(), color: freeColor(data.polities, from, to), ...(wikidata ? { wikidata } : {}), capitals: [], territories: [border] } });
+    data.polities.push({ file: `data/polities/${id}.json`, data: { id, name, short_name: name.slice(0, 20).trim(), color: freeColor(data.polities, from, to), ...(wikidata ? { wikidata } : {}), capitals: [], territories: [] } }); // applyBorder gives it the border
     byHand.push("a summary in one sentence", `the capital${line(f.capitals) ? `: ${quote(f.capitals)}` : ""}`);
     if (line(f.overlord)) byHand.push(`the overlord: ${quote(f.overlord)}`);
     if (name.length > 20) byHand.push(`a shorter name for the map than ${quote(name.slice(0, 20))}`);

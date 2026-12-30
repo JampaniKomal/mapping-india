@@ -81,6 +81,22 @@ const CHECKS = {
     assert.equal(to.searchParams.get("template"), "2-propose-a-border.yml");
     return faults;
   },
+  "the border editor: a state the map does not have, from the end of the list to the form on GitHub": async (visit) => {
+    const { page, faults } = await visit("?year=1450", DESK);
+    const add = page.getByRole("button", { name: "Add a missing state" });
+    for (let i = 0; i < 20 && !(await add.count()); i++) { // the list grows as one scrolls
+      await page.locator(".panel [data-state]").last().scrollIntoViewIfNeeded();
+      await page.waitForTimeout(100);
+    }
+    await add.click();
+    await page.getByLabel("Name", { exact: true }).fill("Trial State");
+    const { x, y } = await page.evaluate(() => window.atlas.map.project([77.2, 28.6]));
+    await page.mouse.click(x, y);
+    await page.getByLabel("Source, with the page").fill("Smith 1914 p.1");
+    const q = new URL(await page.locator(".edit .send").getAttribute("href")).searchParams;
+    assert.deepEqual(["template", "name", "year_from", "districts"].map((k) => q.get(k)), ["3-add-a-state.yml", "Trial State", "1450", "delhi"]);
+    return faults;
+  },
   "a link with rubbish in it opens the map all the same": async (visit) => {
     const { page, faults } = await visit("?year=abc&view=1,2,x&state=nobody&place=nowhere", DESK);
     assert.ok((await page.evaluate(() => window.atlas.debug().states)) > 0);

@@ -6,6 +6,16 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 30 Dec 2026, fourth part: "Add a state" followed to the end
+
+The way from **Add a missing state** on the map to the finished state was tried from one end to the other, with an invented state on a copy of the data. Nothing of it was sent to GitHub, so that no test stands among the real suggestions.
+
+- **It works:** the form comes out right, the robot makes the file, takes the land from Delhi and Vijayanagara in those years, and says what is left to do by hand (a summary, the capital, the overlord, a shorter name). With those added, the checks pass and the state stands on the map with its card.
+- **One fault, repaired:** what the source says was written twice into the note of a new state. The unit tests had not looked at the note; now one does.
+- **The browser check has an eighth visit:** a state the map does not have, from the end of the list to the form.
+- **Not tried:** sending the form on GitHub's own page, and the robot there with a new state. With a border both worked on 25 December.
+- **[WEAK_SPOTS.md](WEAK_SPOTS.md) brought up to date:** the sentence about "about 180 notes" is gone, since most of them have a page for the whole border now; Skardu in 1637 has a book (Saksena 1958).
+
 ## 30 Dec 2026, third part: pages for the borders that had none
 
 274 borders had no page for the whole border: 225 named a page about one town only, 15 a book without a page, and 34 no book. Claude looked all of them up in the book texts on the laptop. **219 now name a page, and 55 stay without one.** No border and no year moved; only notes changed.

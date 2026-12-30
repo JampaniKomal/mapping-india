@@ -141,8 +141,10 @@ test("issue: a stranger's words call nobody and pass for nobody's in the pull re
 
 test("issue: a new state gets a file, an id and a colour of its own", () => {
   const d = data();
-  const r = applyIssue(d, { kind: "new-state", number: 8, fields: { name: "Śaka Republic", wikidata: "Q42", year_from: "100", year_to: "149", districts: "south -s4", source: "Smith 1914, p. 13" } });
+  const r = applyIssue(d, { kind: "new-state", number: 8, fields: { name: "Śaka Republic", wikidata: "Q42", year_from: "100", year_to: "149", districts: "south -s4", source: "Smith 1914, p. 13", why: "The Sakas held the south (Smith 1914 p.13)" } });
   const p = r.changed[0];
+  assert.deepEqual(land(d, "saka-republic"), ["100-150 south -s4"]);
+  assert.equal(p.data.territories[0].note, "The Sakas held the south (Smith 1914 p.13)", "what the source says stands there once");
   assert.equal(p.file, "data/polities/saka-republic.json");
   assert.equal(p.data.name, "Saka Republic", "names on the map have no accents");
   assert.equal(p.data.wikidata, "Q42");
