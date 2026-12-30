@@ -22,9 +22,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Breaks away as the Seunas fall. Muhammad bin Tughluq destroyed it about 1327; Sewell (ch.2) puts this in 1334.",
+      "note": "Breaks away as the Seunas fall. Muhammad bin Tughluq destroyed it about 1327; Sewell (ch.2) puts this in 1334. The Cambridge History has its raja give shelter to the rebel Gurshasp, a cousin of the sultan, and die in the last charge. (Cambridge History vol. 3 p.140)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "sewell1900",
         "wikipedia"
       ],

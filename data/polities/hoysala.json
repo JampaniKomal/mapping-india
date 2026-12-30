@@ -124,9 +124,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ballala II takes the fort of Uchchangi and Nolambavadi. (for Halebidu: Imperial Gazetteer vol. 2 p.337)",
+      "note": "Ballala II takes the fort of Uchchangi and Nolambavadi. (Rice 1909 p.102) (for Halebidu: Imperial Gazetteer vol. 2 p.337)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -190,9 +191,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Kaveri lands lost to the Pandyas. The kingdom was divided between two brothers from 1254 to 1292. (for Halebidu: Oxford History 1923 p.203)",
+      "note": "The Kaveri lands lost to the Pandyas. The kingdom was divided between two brothers from 1254 to 1292. (Rice 1909 p.97) (for Halebidu: Oxford History 1923 p.203)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "oxford1923",
         "wikipedia"
       ],

@@ -89,9 +89,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Prola II adds land to the north, still under the Chalukyas. (for Hanamkonda: Haig 1907 p.66; Imperial Gazetteer vol. 2 p.340)",
+      "note": "Prola II adds land to the north, still under the Chalukyas. (Sewell 1932 p.96) (for Hanamkonda: Haig 1907 p.66; Imperial Gazetteer vol. 2 p.340)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "haig1907",
         "igi1909",
         "wikipedia"
@@ -154,9 +155,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "The Godavari delta added in the 1230s, by about 1240. Ganapati marries his daughter Rudrama to a Chalukya prince of the delta. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
+      "note": "The Godavari delta added in the 1230s, by about 1240. Ganapati marries his daughter Rudrama to a Chalukya prince of the delta. Inscriptions of 1254 name him in Kurnool, Guntur and Kistna. (Sewell 1932 p.150) (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "haig1907",
         "igi1909",
         "wikipedia"
@@ -189,9 +191,10 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Rudrama Devi's early reign. No Kakatiya record is known from Vengi in these years: local chiefs ruled there, and the Eastern Ganga king invaded about 1274. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
+      "note": "Rudrama Devi's early reign. (Sewell 1932 p.154-156) No Kakatiya record is known from Vengi in these years: local chiefs ruled there, and the Eastern Ganga king invaded about 1274. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "haig1907",
         "igi1909",
         "wikipedia"
@@ -224,9 +227,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Vengi regained by about 1278. The chief Ambadeva, in revolt from 1273, holds the Cuddapah country on his own. (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
+      "note": "Vengi regained by about 1278. The chief Ambadeva, in revolt from 1273, holds the Cuddapah country on his own. (Sewell 1932 p.159, 166) (for Warangal: Haig 1907 p.66-67; Imperial Gazetteer vol. 2 p.338)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "haig1907",
         "igi1909",
         "wikipedia"

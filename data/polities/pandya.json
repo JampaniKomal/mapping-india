@@ -215,9 +215,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maravarman Sundara Pandya throws off the Cholas and takes part of Kongu. (for Madurai: Imperial Gazetteer vol. 2 p.340)",
+      "note": "Maravarman Sundara Pandya throws off the Cholas and takes part of Kongu. (Sewell 1932 p.138) (for Madurai: Imperial Gazetteer vol. 2 p.340)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],

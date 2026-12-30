@@ -96,9 +96,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gangavadi (southern Karnataka) and the upper Kongu country. (for Gangavadi: Imperial Gazetteer vol. 18 pp.169-170)",
+      "note": "Gangavadi (southern Karnataka) and the upper Kongu country. By tradition the kingdom reached south to Kongu. (Rice 1909 p.31) (for Gangavadi: Imperial Gazetteer vol. 18 pp.169-170)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],

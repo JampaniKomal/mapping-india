@@ -47,7 +47,7 @@
       },
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Negombo is taken for good in January 1644. (for Galle: Tennent 1859 vol. 2 p.44)",
+      "note": "Negombo is taken for good in January 1644. (Codrington 1926 p.109) (for Galle: Tennent 1859 vol. 2 p.44)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "tennent1859",
@@ -96,9 +96,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Trincomalee and Batticaloa were garrisoned in 1665. The forts of Malabar, taken by 1663, are not drawn. (for Nagapattinam: Imperial Gazetteer vol. 23 p.229)",
+      "note": "Trincomalee and Batticaloa were garrisoned in 1665. (Codrington 1926 p.116-117) The forts of Malabar, taken by 1663, are not drawn. (for Nagapattinam: Imperial Gazetteer vol. 23 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "igi1909",
         "wikipedia"
       ],
@@ -147,9 +148,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "After a war Kandy gives up the rest of the coast, so the king is shut in from the sea. (for Ceylon coasts: Tennent 1859 vol. 2 p.61; for Nagapattinam: Imperial Gazetteer vol. 23 p.229)",
+      "note": "After a war Kandy gives up the rest of the coast, so the king is shut in from the sea. (Codrington 1926 p.122) (for Ceylon coasts: Tennent 1859 vol. 2 p.61; for Nagapattinam: Imperial Gazetteer vol. 23 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "tennent1859",
         "igi1909",
         "wikipedia"

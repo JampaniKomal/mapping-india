@@ -6,6 +6,34 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 30 Dec 2026, third part: pages for the borders that had none
+
+274 borders had no page for the whole border: 225 named a page about one town only, 15 a book without a page, and 34 no book. Claude looked all of them up in the book texts on the laptop. **219 now name a page, and 55 stay without one.** No border and no year moved; only notes changed.
+
+- **217 were looked up and written in; 2 had a page all along.** Mirashi numbers his introduction in small Roman figures ("p.lxxi"), and the count did not read those. Now it does.
+- **The page stands right after what the book says.** Where the book only supports a part of the note, or a near year, a short sentence says what the book has.
+- **"(for a town: ...)" was taken out** where it repeated the page that now stands for the whole border.
+- **The books differ, and the map stays as it is; the note tells it:**
+  - Palas and Senas: Smith has Vijayasena take north Bengal about 1119 and Ray about 1130 (map 1150). Ray has the Gahadavalas press on into Magadha until about 1180 (map: Patna back with the Palas in 1146).
+  - Kamarupa: Ray puts Brahmapala about 1000 (map 900).
+  - Chera: Sewell puts Sthanu Ravi about 900 and is not sure of it (map 844).
+  - Ghazni: Nandana falls in 1013 (map 1014), and Hansi on 1 January 1038 (note 1037).
+  - Bengal: Mahmud Shah takes the throne in 1442 (map 1436), and the Abyssinian officers rule from 1486 (note 1487).
+  - Kashmir: Shihabuddin reigns 1359-78 (note about 1354-73).
+  - Orissa: its kings hold Kondavidu from about 1420, says Sewell (map 1453-54).
+  - Marwar goes back to Udai Singh about 1581 (map August 1583).
+  - Ahmadnagar city is given up in 1616 (map 1617).
+  - Kota becomes a state of its own about 1625, under Jahangir (map 1631, under Shah Jahan).
+  - Gingee falls to Bijapur on 17 December 1649, says Sarkar (note: end of 1648).
+  - Mysore reaches Hassan and Salem already under Dodda Deva Raja, 1659-72 (map 1690-94).
+  - Awadh: Saadat Khan about 1724 (map 1722); Benares under him from about 1722 (map 1728).
+  - Sirhind falls to the Sikhs in 1763 (map 1764), Multan goes back to the Afghans in 1779 (map 1780), and Attock is lost in 1812 (map 1813).
+  - Nagar Haveli: Danvers dates the treaty 6 January 1780 (map 1783).
+- **Why the map stays:** the same reason as in the second part, below. These borders rest on other books or articles too, and one line in one book is not enough to move them.
+- **Looked for and not found, 55.** 43 keep their page about one town, and 12 give none. They are mostly small changes that the old books pass over: the first Palas, the Orissa kings before 1490, the nayaks after 1530, Nagar Haveli and Gwalior in the 1740s and 1750s.
+
+---
+
 ## 30 Dec 2026, second part: pages for the rest of the Gazetteer notes
 
 After Claude Duet's 406 notes, 161 were left that name the *Imperial Gazetteer* without a page and should have one. Claude looked them all up in the book texts on the laptop. **151 now name the page, and 10 stay without one.** No border and no year moved; only notes changed.

@@ -96,9 +96,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "West Bengal lost to the Kamboja kings. Chandelas and Kalachuris also raid. (for Vikramashila: Oxford History 1923 p.185)",
+      "note": "West Bengal lost to the Kamboja kings. (Ray vol. 1 p.308-309) Chandelas and Kalachuris also raid. (for Vikramashila: Oxford History 1923 p.185)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "oxford1923",
         "wikipedia"
       ],
@@ -193,7 +194,7 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "North Bengal lost in the Kaivarta revolt. (for Munger: Smith 1914 p.402)",
+      "note": "North Bengal lost in the Kaivarta revolt. (Smith 1914 p.400) (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
@@ -209,7 +210,7 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Ramapala wins north Bengal back with the help of many allied chiefs. (for Munger: Smith 1914 p.402)",
+      "note": "Ramapala wins north Bengal back with the help of many allied chiefs. (Smith 1914 p.400) (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
@@ -225,9 +226,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Tirhut lost to Nanyadeva and Radha to the first Senas. Ramapala died about 1120. (for Munger: Smith 1914 p.402)",
+      "note": "Tirhut lost to Nanyadeva and Radha to the first Senas. Another view puts Nanyadeva in the middle of the 12th century. (Ray vol. 1 p.204-205) Ramapala died about 1120. (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "smith1914",
         "wikipedia"
       ],
@@ -241,9 +243,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Patna plain is held by the Gahadavalas. (for Munger: Smith 1914 p.402)",
+      "note": "The Patna plain is held by the Gahadavalas. (Ray vol. 1 p.369) (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "smith1914",
         "wikipedia"
       ],
@@ -273,9 +276,10 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "low",
-      "note": "North Bengal lost to Vijayasena. (for Munger: Smith 1914 p.402)",
+      "note": "North Bengal lost to Vijayasena. Smith dates it about 1119 and Ray about 1130. (Smith 1914 p.403; Ray vol. 1 p.258) (for Munger: Smith 1914 p.402)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "smith1914",
         "wikipedia"
       ],

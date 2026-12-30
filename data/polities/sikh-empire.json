@@ -50,9 +50,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Amritsar is added; Ranjit Singh was crowned Maharaja in 1801. (for Lahore: Imperial Gazetteer vol. 2 p.503)",
+      "note": "Amritsar is added (Oxford History 1923 p.614); Ranjit Singh was crowned Maharaja in 1801. (for Lahore: Imperial Gazetteer vol. 2 p.503)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -164,7 +165,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The country between the Jhelum and the Indus, and the Derajat beyond it, are added. (for Kashmir valley: Imperial Gazetteer vol. 15 p.95)",
+      "note": "The country between the Jhelum and the Indus, and the Derajat beyond it, are added. (Imperial Gazetteer vol. 20 p.272) (for Kashmir valley: Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -180,7 +181,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bannu pays tribute, collected by armies sent every few years. (for Kashmir valley: Imperial Gazetteer vol. 15 p.95)",
+      "note": "Bannu pays tribute, collected by armies sent every few years. (Imperial Gazetteer vol. 6 p.394) (for Kashmir valley: Imperial Gazetteer vol. 15 p.95)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

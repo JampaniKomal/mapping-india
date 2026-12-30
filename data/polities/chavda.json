@@ -45,9 +45,10 @@
       "begin_change": "founding",
       "end_change": "founding",
       "confidence": "low",
-      "note": "Chiefs at Panchasar in later chronicles. The Navsari inscription of 739 lists them among the peoples attacked by an Arab army. (for Patan: Imperial Gazetteer vol. 20 p.24)",
+      "note": "Chiefs at Panchasar in later chronicles. (Bombay Gazetteer vol. 1.1 p.147-148) The Navsari inscription of 739 lists them among the peoples attacked by an Arab army. (for Patan: Imperial Gazetteer vol. 20 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "igi1909",
         "wikipedia"
       ],

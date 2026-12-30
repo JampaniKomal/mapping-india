@@ -62,9 +62,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "The Hoysala lands join on the death of Ballala III. By 1346 Harihara is called ruler of the country between the eastern and western seas. (for Vijayanagara: Imperial Gazetteer vol. 2 p.382)",
+      "note": "The Hoysala lands join on the death of Ballala III. (Sewell 1932 p.184, 188) By 1346 Harihara is called ruler of the country between the eastern and western seas. (for Vijayanagara: Imperial Gazetteer vol. 2 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],
@@ -82,9 +83,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Prince Kampana defeats the Sambuvaraya chiefs of the Kanchi country (inscription of 1363-64). (for Vijayanagara: Imperial Gazetteer vol. 2 p.382)",
+      "note": "Prince Kampana defeats the Sambuvaraya chiefs of the Kanchi country (inscription of 1363-64). (Sewell 1932 p.195) (for Vijayanagara: Imperial Gazetteer vol. 2 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],
@@ -119,9 +121,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Sangama dynasty)",
       "confidence": "medium",
-      "note": "Lands south of the Krishna taken from the Reddis under Harihara II. (for Vijayanagara: Oxford History 1923 p.302; for Old Goa: Imperial Gazetteer vol. 12 p.251)",
+      "note": "Lands south of the Krishna taken from the Reddis under Harihara II. An inscription names him in the Kurnool country in 1386. (Sewell 1932 p.203) (for Vijayanagara: Oxford History 1923 p.302; for Old Goa: Imperial Gazetteer vol. 12 p.251)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "oxford1923",
         "igi1909",
         "wikipedia"
@@ -524,9 +527,10 @@
       "end_change": "treaty",
       "name": "Vijayanagara (Aravidu dynasty)",
       "confidence": "medium",
-      "note": "Bijapur took Adoni, Dharwar and Bankapur by about 1575. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
+      "note": "Bijapur took Adoni, Dharwar and Bankapur by about 1575. (Bombay Gazetteer vol. 1.2 p.645-646) (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "igi1909",
         "wikipedia"
       ],
@@ -614,9 +618,10 @@
       "end_change": "conquest",
       "name": "Vijayanagara (Aravidu dynasty)",
       "confidence": "medium",
-      "note": "Raja Wodeyar of Mysore took Srirangapatna, the seat of the emperor's viceroy, in 1610. (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
+      "note": "Raja Wodeyar of Mysore took Srirangapatna, the seat of the emperor's viceroy, in 1610. (Rice 1909 p.124) (for Chandragiri: Imperial Gazetteer vol. 10 p.169)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],

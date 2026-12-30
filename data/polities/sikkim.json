@@ -91,7 +91,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bhutan took Kalimpong in a war of about 1700-06. Sikkim still had the Limbu country to the west. (Aitchison vol. 2)",
+      "note": "Bhutan took Kalimpong in a war of about 1700-06. (Aitchison vol. 2 p.311) Sikkim still had the Limbu country to the west.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -107,7 +107,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Limbu country west of the Singalila ridge goes to Nepal.",
+      "note": "The Limbu country west of the Singalila ridge goes to Nepal. Aitchison says only that Sikkim lost the country between the present border of Nepal and the Tambur river. (Aitchison vol. 2 p.312)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",
@@ -123,7 +123,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Gurkhas take the capital and hold the west of the kingdom; the king flees to Tibet. (Aitchison vol. 2)",
+      "note": "The Gurkhas take the capital and hold the west of the kingdom; the king flees to Tibet. (Aitchison vol. 2 p.311)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",
@@ -139,7 +139,7 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "After the war between Nepal and China the king returns and rules east of the Tista; Nepal keeps the west and Tibet the Chumbi valley. (Aitchison vol. 2)",
+      "note": "After the war between Nepal and China the king returns and rules east of the Tista; Nepal keeps the west and Tibet the Chumbi valley. (Aitchison vol. 2 p.311)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",
@@ -155,7 +155,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The British give back the lands taken by Nepal; the treaty was signed at Titalia in 1817. (Aitchison vol. 2)",
+      "note": "The British give back the lands taken by Nepal; the treaty was signed at Titalia in 1817. (Aitchison vol. 2 p.311-312, 323)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

@@ -111,9 +111,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Marathas and Sikhs drive the Afghans out of the Punjab for about a year. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
+      "note": "The Marathas and Sikhs drive the Afghans out of the Punjab for about a year. The Marathas entered Lahore in May 1758. (Grant Duff vol. 1 p.513) (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "grantduff1921",
         "igi1909",
         "wikipedia"
       ],
@@ -143,7 +144,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Sikhs take Sirhind. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
+      "note": "The Sikhs take Sirhind. The Gazetteer has 1763. (Imperial Gazetteer vol. 20 p.34) (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -175,7 +176,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ahmad Shah dies; Sikh chiefs hold Multan for eight years. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
+      "note": "Ahmad Shah dies; Sikh chiefs hold Multan for eight years. (Imperial Gazetteer vol. 18 p.27) (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -191,7 +192,7 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "Timur Shah, ruling from Kabul, wins back Multan. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
+      "note": "Timur Shah, ruling from Kabul, wins back Multan. The Gazetteer has 1779. (Imperial Gazetteer vol. 18 p.27) (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -207,7 +208,7 @@
       "begin_change": "collapse",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Timur Shah dies and his sons fight over the throne; the lands north of the Hindu Kush fall to local rulers. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
+      "note": "Timur Shah dies and his sons fight over the throne; the lands north of the Hindu Kush fall to local rulers. (Imperial Gazetteer vol. 5 p.36) (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -223,7 +224,7 @@
       "begin_change": "conquest",
       "end_change": "collapse",
       "confidence": "medium",
-      "note": "Attock, the crossing of the Indus, is lost to Ranjit Singh. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
+      "note": "Attock, the crossing of the Indus, is lost to Ranjit Singh. The Gazetteer has 1812. (Imperial Gazetteer vol. 6 p.138) (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

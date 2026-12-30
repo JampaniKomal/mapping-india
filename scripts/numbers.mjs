@@ -5,25 +5,24 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { booksIn, hasPage, loadData } from "./lib/validate.mjs";
+import { PAGE, hasPage, loadData } from "./lib/validate.mjs";
 import { isMain } from "./lib/main.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 /** Everything the guides count. */
 export function count({ polities, events, regions, sources }) {
-  const names = (note) => booksIn(note, sources).length > 0;
   const borders = polities.flatMap((p) => p.data.territories), is = (confidence) => (t) => t.confidence === confidence;
   const wiki = (t) => t.sources.every((s) => s === "wikipedia"), lords = polities.flatMap((p) => p.data.overlords ?? []);
   const rest = borders.filter((t) => !hasPage(t.note)); // no page for the whole border
-  const town = rest.filter((t) => /\bpp?\.\s?\d/.test(t.note)), other = rest.filter((t) => !town.includes(t)), early = borders.filter((t) => t.from < 650);
+  const town = rest.filter((t) => PAGE.test(t.note)), early = borders.filter((t) => t.from < 650);
   const in1909 = (t) => t.from <= 1909 && t.to > 1909; // everyone with an overlord then was a princely state: Hunza and Nagar under Kashmir, the rest under the British
   const princely = polities.filter(({ data: p }) => p.territories.some(in1909) && p.overlords?.some(in1909));
   return {
     states: polities.length, borders: borders.length, events: events.length, pieces: regions.districts.length, groups: regions.groups.size, sources: Object.keys(sources).length - 1, // without Wikipedia
     low: borders.filter(is("low")).length, medium: borders.filter(is("medium")).length, high: borders.filter(is("high")).length,
     wiki: borders.filter(wiki).length, book: borders.filter((t) => !wiki(t)).length,
-    page: borders.length - rest.length, noPage: rest.length, town: town.length, bookNoPage: other.filter((t) => names(t.note)).length, noBook: other.filter((t) => !names(t.note)).length,
+    page: borders.length - rest.length, noPage: rest.length, town: town.length, none: rest.length - town.length,
     early: early.length, earlyLow: early.filter(is("low")).length, princely: princely.length, lords: lords.length, lordsWiki: lords.filter(wiki).length,
   };
 }
@@ -37,7 +36,7 @@ export const QUOTES = {
   "docs/REGIONS.md": ["There are {pieces} of them, in {groups} regions"],
   "docs/WEAK_SPOTS.md": [
     "{states} states, {borders} borders.", "{book} borders cite a book", "{wiki} borders rest on English Wikipedia alone", "{low} borders are `low`, {medium} `medium` and {high} `high`",
-    "{noPage} borders have no page for the whole border.** The notes of {town} give a page about one town only, {bookNoPage} name a book without a page, and {noBook} name no book",
+    "{noPage} borders have no page for the whole border.** The notes of {town} give a page about one town only, and {none} give no page at all",
     "{earlyLow} of the {early} borders are `low`", "{princely} are on the map", "for {lordsWiki} of {lords} periods",
   ],
   "web/src/About.svelte": ["whole pieces of land, {pieces} in all"],

@@ -44,10 +44,10 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Kanhoji Angre submits to Shahu and keeps the coast around Kolaba. The line ends in 1840 and the British annex the state. (Aitchison vol. 7)",
+      "note": "Kanhoji Angre submits to Shahu and keeps the coast around Kolaba. The line ends in 1840 and the British annex the state. The Gazetteer has Kanhoji throw off Shahu in 1713 and rule ten forts of the coast on his own. (Imperial Gazetteer vol. 15 p.358)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "aitchison1909",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

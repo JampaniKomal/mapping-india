@@ -56,10 +56,10 @@
       "begin_change": "founding",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Mir Sohrab Khan's share of Sindh after the Talpurs took over. (Aitchison vol. 7)",
+      "note": "Mir Sohrab Khan's share of Sindh after the Talpurs took over. (Imperial Gazetteer vol. 15 p.211)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "aitchison1909",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

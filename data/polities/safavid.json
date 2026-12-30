@@ -83,7 +83,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Shah Abbas retook Kandahar in 1622. A later governor handed it to Shah Jahan in 1638. (for Kandahar: Beni Prasad 1922 p.31; Oxford History 1923 p.385)",
+      "note": "Shah Abbas retook Kandahar in 1622. (Oxford History 1923 p.385) A later governor handed it to Shah Jahan in 1638. (for Kandahar: Beni Prasad 1922 p.31)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "beniprasad1922",
@@ -100,7 +100,7 @@
       "begin_change": "unknown",
       "end_change": "unknown",
       "confidence": "low",
-      "note": "Kandahar is in Mughal hands: its governor, Ali Mardan Khan, gave it to Shah Jahan in 1638, and Shah Abbas II took it back in February 1649. Herat and Sistan stay Persian. (for Kandahar: Saksena 1958 p.217-218, 225)",
+      "note": "Kandahar is in Mughal hands: its governor, Ali Mardan Khan, gave it to Shah Jahan in 1638, and Shah Abbas II took it back in February 1649. (Saksena 1958 p.217-218, 225) Herat and Sistan stay Persian.",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "saksena1958",
@@ -119,7 +119,7 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "medium",
-      "note": "Persia took Kandahar again in 1649 and kept it. (for Kandahar: Imperial Gazetteer vol. 2 p.401; Oxford History 1923 p.402)",
+      "note": "Persia took Kandahar again in 1649 and kept it. (Oxford History 1923 p.402) (for Kandahar: Imperial Gazetteer vol. 2 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

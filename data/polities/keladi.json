@@ -167,9 +167,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Basavapatna, a part of the Mughal province of Sira until then, is shown with Keladi from here; who held it after the Mughals is not clear.",
+      "note": "Basavapatna, a part of the Mughal province of Sira until then, is shown with Keladi from here; who held it after the Mughals is not clear. Rice has a queen of Keladi take the town in the later 17th century. (Rice 1909 p.159)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "wikipedia",
         "igi1909"
       ],

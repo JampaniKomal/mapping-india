@@ -88,9 +88,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Lalliya and his successors recover Kabul. The first step into the northern Punjab is assumed here. (for Hund: Smith 1914 p.374; Imperial Gazetteer vol. 2 p.311)",
+      "note": "Lalliya and his successors recover Kabul. Kalhana praises Lalliya's power at Udabhanda. (Ray vol. 1 p.73-75) The first step into the northern Punjab is assumed here. (for Hund: Smith 1914 p.374; Imperial Gazetteer vol. 2 p.311)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "smith1914",
         "igi1909",
         "wikipedia"
@@ -105,9 +106,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Bhimadeva's kingdom, known from his coins and inscriptions. (for Hund: Imperial Gazetteer vol. 2 p.311; Smith 1914 p.374)",
+      "note": "Bhimadeva's kingdom, known from his coins and inscriptions. (Ray vol. 1 p.78) (for Hund: Imperial Gazetteer vol. 2 p.311; Smith 1914 p.374)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "igi1909",
         "smith1914",
         "wikipedia"

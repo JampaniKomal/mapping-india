@@ -84,7 +84,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Arakan conquered at the turn of 1784-85 (older books say 1784); many Arakanese flee into Bengal. (for Arakan: Imperial Gazetteer vol. 9 p.123)",
+      "note": "Arakan conquered at the turn of 1784-85 (older books say 1784); many Arakanese flee into Bengal. (Imperial Gazetteer vol. 9 p.123)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -100,9 +100,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Manipur is taken. (Aitchison vol. 2)",
+      "note": "Manipur is taken: its raja Marjit Singh is driven out to Cachar. (Gait 1906 p.266)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "aitchison1909",
         "wikipedia"
       ],

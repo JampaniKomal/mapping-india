@@ -210,9 +210,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
       "confidence": "medium",
-      "note": "The house of Ilyas returns with Mahmud Shah. (for Gaur: Imperial Gazetteer vol. 2 p.372)",
+      "note": "The house of Ilyas returns with Mahmud Shah. The Cambridge History has him take the throne in 1442. (Cambridge History vol. 3 p.267) (for Gaur: Imperial Gazetteer vol. 2 p.372)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -230,9 +231,10 @@
       "end_change": "succession",
       "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
       "confidence": "medium",
-      "note": "Arakan takes Chittagong in 1459. Officers of Abyssinian origin ruled Bengal from 1487 to 1494. (for Gaur: Imperial Gazetteer vol. 2 pp.372-373)",
+      "note": "Arakan takes Chittagong in 1459. Officers of Abyssinian origin ruled Bengal from 1487 to 1494. The Cambridge History starts them in 1486. (Cambridge History vol. 3 p.268-269) (for Gaur: Imperial Gazetteer vol. 2 pp.372-373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -267,9 +269,10 @@
       "end_change": "independence",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "The Khen kingdom of Kamata is taken in 1498, and Bengal's governor reaches Hajo by 1502. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
+      "note": "The Khen kingdom of Kamata is taken in 1498 (Cambridge History vol. 3 p.271), and Bengal's governor reaches Hajo by 1502. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -284,9 +287,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "Local chiefs drive the garrison out of Kamata about 1505. From 1512 to 1516 Bengal fought Tripura and Arakan over Chittagong. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
+      "note": "Local chiefs drive the garrison out of Kamata about 1505. (Cambridge History vol. 3 p.271-272) From 1512 to 1516 Bengal fought Tripura and Arakan over Chittagong. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -304,9 +308,10 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Husain Shahi dynasty)",
       "confidence": "medium",
-      "note": "Chittagong is won in the war of 1512-1516 with Arakan and Tripura. (for Gaur: Imperial Gazetteer vol. 2 p.373)",
+      "note": "Chittagong is won in the war of 1512-1516 with Arakan and Tripura. It still had a governor of the king of Bengal in 1528. (Cambridge History vol. 3 p.273) (for Gaur: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],

@@ -98,9 +98,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Khurasan was added in 994. Mahmud became ruler in 998 and was independent of the Samanids from 999. He held the Afghan highlands, Herat, Khurasan and Balkh; his lands farther west lie outside this map. (for Ghazni: Imperial Gazetteer vol. 12 p.232)",
+      "note": "Khurasan was added in 994. Mahmud became ruler in 998 and was independent of the Samanids from 999. (Cambridge History vol. 3 p.11-13) He held the Afghan highlands, Herat, Khurasan and Balkh; his lands farther west lie outside this map. (for Ghazni: Imperial Gazetteer vol. 12 p.232)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -146,7 +147,7 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "The Salt Range after the fall of Nandana in 1014. The Shahi kings still held the land east of the Jhelum. (for Ghazni: Imperial Gazetteer vol. 2 p.353; for Nandana: Cambridge History vol. 3 p.17)",
+      "note": "The Salt Range after the fall of Nandana in 1014; the Cambridge History has 1013. (Cambridge History vol. 3 p.17) The Shahi kings still held the land east of the Jhelum. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -199,9 +200,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Herat, Khurasan and Balkh go to the Seljuks after the battle of Dandanaqan. Hansi and Thanesar, taken in 1037, were lost again in 1043. From 1117 the sultans were under Seljuk overlordship. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
+      "note": "Herat, Khurasan and Balkh go to the Seljuks after the battle of Dandanaqan. Hansi and Thanesar, taken in 1037, were lost again in 1043; the Cambridge History has Hansi fall on 1 January 1038. (Cambridge History vol. 3 p.31-33) From 1117 the sultans were under Seljuk overlordship. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -215,9 +217,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The land beyond the Sutlej goes to the Chahamanas of Ajmer about this time. Ghazni itself had been burnt by the Ghurids in 1151. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
+      "note": "The land beyond the Sutlej goes to the Chahamanas of Ajmer about this time. Ghazni itself had been burnt by the Ghurids in 1151. (Cambridge History vol. 3 p.35-37) (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],

@@ -313,6 +313,7 @@ test("a border's note stands alone, and high confidence needs a page for the bor
   assert.match(all({ from: 100, to: 500, confidence: "medium", note: "The same land." }), /no change in 400 years/);
   assert.match(all({ confidence: "high", note: "It holds the coast. (for Diu: Imperial Gazetteer vol. 2 p.449)" }), /needs a page for this border/);
   assert.doesNotMatch(all({ confidence: "high", note: "It holds the coast. (Imperial Gazetteer vol. 2 p.449)" }), /needs a page/);
+  assert.doesNotMatch(all({ confidence: "high", note: "It holds the coast. (Mirashi 1955 p.lxviii-lxx)" }), /needs a page/);
 });
 
 test("an overlord is on the map for the whole of the period", () => {

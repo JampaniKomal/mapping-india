@@ -91,9 +91,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Peshawar taken from the Ghaznavids in 1179. (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
+      "note": "Peshawar taken from the Ghaznavids in 1179. (Cambridge History vol. 3 p.39) (for Ghazni: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],

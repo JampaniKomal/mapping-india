@@ -76,9 +76,10 @@
       "begin_change": "annexation",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "The kingdom of Kotte passed to Portugal when its last king died. Its lowlands were not firmly held until about 1620. (for Diu: Imperial Gazetteer vol. 2 p.449)",
+      "note": "The kingdom of Kotte passed to Portugal when its last king died. (Codrington 1926 p.101) Its lowlands were not firmly held until about 1620. (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "igi1909",
         "wikipedia"
       ],
@@ -92,9 +93,10 @@
       "begin_change": "annexation",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Jaffna was annexed in 1619. Trincomalee and Batticaloa, fortified in the 1620s, are drawn with Kandy. (for Diu: Imperial Gazetteer vol. 2 p.449)",
+      "note": "Jaffna was annexed in 1619. (Codrington 1926 p.104) Trincomalee and Batticaloa, fortified in the 1620s, are drawn with Kandy. (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "igi1909",
         "wikipedia"
       ],
@@ -127,7 +129,7 @@
       },
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Negombo is lost to the Dutch for good in January 1644. (for Diu: Imperial Gazetteer vol. 2 p.449)",
+      "note": "Negombo is lost to the Dutch for good in January 1644. (Codrington 1926 p.109) (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -144,9 +146,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Colombo fell to the Dutch in May 1656. (for Diu: Imperial Gazetteer vol. 2 p.449)",
+      "note": "Colombo fell to the Dutch in May 1656. (Codrington 1926 p.111) (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "igi1909",
         "wikipedia"
       ],
@@ -160,9 +163,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Mannar and Jaffna, the last Portuguese posts in Ceylon, fell in 1658. (for Diu: Imperial Gazetteer vol. 2 p.449)",
+      "note": "Mannar and Jaffna, the last Portuguese posts in Ceylon, fell in 1658. (Codrington 1926 p.116) (for Diu: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "igi1909",
         "wikipedia"
       ],
@@ -211,7 +215,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Marathas grant Nagar Haveli, inland from Daman, as payment for a captured ship; Dadra is bought in 1785. (for Nagar Haveli: Danvers 1894 vol. 2 p.465; for Old Goa: Imperial Gazetteer vol. 2 p.448)",
+      "note": "The Marathas grant Nagar Haveli, inland from Daman, as payment for a captured ship; Danvers dates the treaty 6 January 1780 (Danvers 1894 vol. 2 p.464-465). Dadra is bought in 1785. (for Old Goa: Imperial Gazetteer vol. 2 p.448)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "danvers1894",
@@ -230,7 +234,7 @@
       },
       "begin_change": "conquest",
       "confidence": "medium",
-      "note": "Goa with the New Conquests (the hill country around it, taken between 1746 and 1788 from local chiefs), Daman with Nagar Haveli, and Diu. (for Old Goa: Imperial Gazetteer vol. 2 p.448)",
+      "note": "Goa with the New Conquests (the hill country around it, taken between 1746 and 1788 from local chiefs), Daman with Nagar Haveli, and Diu. The Gazetteer puts the New Conquests in the later half of the 18th century. (Imperial Gazetteer vol. 12 p.249) (for Old Goa: Imperial Gazetteer vol. 2 p.448)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

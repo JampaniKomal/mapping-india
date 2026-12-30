@@ -168,9 +168,10 @@
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
       "confidence": "medium",
-      "note": "Prithvi Narayan Shah of Gorkha takes Kathmandu and Patan in 1768 and Bhadgaon in 1769, and makes Kathmandu his capital. The country is now called Nepal. (for Kathmandu: Oxford History 1923 p.176)",
+      "note": "Prithvi Narayan Shah of Gorkha takes Kathmandu and Patan in 1768 and Bhadgaon in 1769, and makes Kathmandu his capital. (Imperial Gazetteer vol. 19 p.32-33) The country is now called Nepal. (for Kathmandu: Oxford History 1923 p.176)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "oxford1923",
         "wikipedia"
       ],
@@ -237,7 +238,7 @@
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
       "confidence": "medium",
-      "note": "Sikkim is overrun. A war with Tibet and China follows in 1788-1792. (Aitchison vol. 2)",
+      "note": "Sikkim is overrun. A war with Tibet and China follows in 1788-1792. (Aitchison vol. 2 p.91-92, 311)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",
@@ -271,7 +272,7 @@
       "end_change": "conquest",
       "name": "Kingdom of Nepal (Shah dynasty)",
       "confidence": "medium",
-      "note": "An army sent by the Qing court comes within a day's march of Kathmandu in 1792 and peace is made. Nepal keeps the part of Sikkim west of the Tista, with Darjeeling. (Aitchison vol. 2)",
+      "note": "An army sent by the Qing court comes within a few miles of Kathmandu in 1792 and peace is made. Nepal keeps the part of Sikkim west of the Tista, with Darjeeling. (Aitchison vol. 2 p.92, 311)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

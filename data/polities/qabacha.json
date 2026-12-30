@@ -63,9 +63,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lahore lost to Yildiz for about a year. (for Multan: Imperial Gazetteer vol. 2 p.355)",
+      "note": "Lahore lost to Yildiz for about a year. (Cambridge History vol. 3 p.52) (for Multan: Imperial Gazetteer vol. 2 p.355)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -79,9 +80,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Lahore regained for a few months after Yildiz's defeat, then lost to Iltutmish. (for Multan: Imperial Gazetteer vol. 2 p.355)",
+      "note": "Lahore regained for a few months after Yildiz's defeat, then lost to Iltutmish. (Cambridge History vol. 3 p.52) (for Multan: Imperial Gazetteer vol. 2 p.355)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],

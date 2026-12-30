@@ -141,7 +141,7 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "By the treaty of Purandar Shivaji gave 23 forts to the Mughals and kept 12. (for Raigad: Sarkar 1920 p.139; for Wai: Imperial Gazetteer vol. 24 p.348)",
+      "note": "By the treaty of Purandar Shivaji gave 23 forts to the Mughals and kept 12. (Sarkar 1920 p.139) (for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sarkar1920",
@@ -162,7 +162,7 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "Shivaji took the forts back in 1670. Surat was raided in 1664 and 1670 but never held. (for Wai: Imperial Gazetteer vol. 24 p.348; for Purandar: Sarkar 1920 p.187)",
+      "note": "Shivaji took the forts back in 1670. (Sarkar 1920 p.187-188) Surat was raided in 1664 and 1670 but never held. (for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -200,9 +200,10 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "In 1677-78 Shivaji took Gingee, Vellore and the Baramahal in the far south. This is the widest reach before 1707. (for Wai: Imperial Gazetteer vol. 24 p.348)",
+      "note": "In 1677-78 Shivaji took Gingee, Vellore and the Baramahal in the far south. (Sarkar 1920 p.341-342, 348) This is the widest reach before 1707. (for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
         "igi1909",
         "wikipedia"
       ],
@@ -220,9 +221,10 @@
       "end_change": "conquest",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "Sambhaji was executed and Raigad taken in 1689. Rajaram went to Gingee; at home the hill and sea forts held out. (for Wai: Imperial Gazetteer vol. 24 p.348)",
+      "note": "Sambhaji was executed and Raigad taken in 1689. Rajaram went to Gingee (Oxford History 1923 p.443-444); at home the hill and sea forts held out. (for Wai: Imperial Gazetteer vol. 24 p.348)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -328,7 +330,7 @@
       "end_change": "treaty",
       "name": "Maratha Kingdom",
       "confidence": "medium",
-      "note": "Kanhoji Angre, admiral of the fleet, rules Kolaba on his own under Shahu. (for Satara: Imperial Gazetteer vol. 2 p.440)",
+      "note": "Kanhoji Angre, admiral of the fleet, rules Kolaba on his own under Shahu. (Imperial Gazetteer vol. 15 p.358) (for Satara: Imperial Gazetteer vol. 2 p.440)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -648,9 +650,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The widest reach: Maratha horsemen take Lahore and Attock and hold the Punjab for about a year, with a local governor. (for Bagalkot: Imperial Gazetteer vol. 6 p.182)",
+      "note": "The widest reach: Maratha horsemen take Lahore and Attock and hold the Punjab for about a year, with a local governor. (Grant Duff vol. 1 p.513) (for Bagalkot: Imperial Gazetteer vol. 6 p.182)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "grantduff1921",
         "igi1909",
         "wikipedia"
       ],
@@ -792,9 +795,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Lost Nagar Haveli to the Portuguese.",
+      "note": "Lost Nagar Haveli to the Portuguese. (Danvers 1894 vol. 2 p.465)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "danvers1894",
         "igi1909",
         "wikipedia"
       ],
@@ -840,9 +844,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "A share of Tipu Sultan's northern lands, after the war fought together with the British and the Nizam. (for Mandla: Imperial Gazetteer vol. 17 p.161)",
+      "note": "A share of Tipu Sultan's northern lands, after the war fought together with the British and the Nizam. It brought them back to the Tungabhadra river. (Oxford History 1923 p.560) (for Mandla: Imperial Gazetteer vol. 17 p.161)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],

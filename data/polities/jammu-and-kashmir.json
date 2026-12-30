@@ -98,9 +98,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chilas and Yasin come under the Gilgit Agency.",
+      "note": "Chilas and Yasin come under the Gilgit Agency. Chilas was occupied after an attack on a British mission in 1892, and a political officer was put there. (Aitchison vol. 11 p.260)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "aitchison1909",
         "igi1909",
         "wikipedia"
       ],

@@ -77,9 +77,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kondapalli and Ellore were taken from the Gajapatis in 1531. (for Golconda: Imperial Gazetteer vol. 13 p.238; for Warangal: Haig 1907 p.85-86)",
+      "note": "Kondapalli and Ellore were taken from the Gajapatis in 1531. An inscription of March 1531 shows an officer of the sultan at Kondapalli. (Sewell 1932 p.246) (for Golconda: Imperial Gazetteer vol. 13 p.238; for Warangal: Haig 1907 p.85-86)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "haig1907",
         "wikipedia"

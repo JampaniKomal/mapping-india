@@ -97,9 +97,10 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Lahore taken from Qabacha in the winter of 1216-17. (for Delhi: Imperial Gazetteer vol. 2 p.357)",
+      "note": "Lahore taken from Qabacha in the winter of 1216-17. (Cambridge History vol. 3 p.52) (for Delhi: Imperial Gazetteer vol. 2 p.357)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -185,9 +186,10 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "low",
-      "note": "Balban rebuilds Lahore and holds the Punjab with forts and garrisons. Bengal's governor Tughral rebels in the late 1270s. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
+      "note": "Balban rebuilds Lahore and holds the Punjab with forts and garrisons. Bengal's governor Tughral rebels in the late 1270s. (Cambridge History vol. 3 p.79) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -202,7 +204,7 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Balban defeats Tughral about 1281 and makes his son Bughra Khan governor of Bengal. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442; for Lakhnauti: Cambridge History vol. 3 p.80-81)",
+      "note": "Balban defeats Tughral about 1281 and makes his son Bughra Khan governor of Bengal. (Cambridge History vol. 3 p.80-81) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -220,9 +222,10 @@
       "end_change": "succession",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Bengal becomes a separate kingdom under Bughra Khan after Balban's death. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
+      "note": "Bengal becomes a separate kingdom under Bughra Khan after Balban's death. (Cambridge History vol. 3 p.83) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -271,9 +274,10 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "Ranthambore taken from the Chahamanas in July 1301, and with it the country along the Chambal. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
+      "note": "Ranthambore taken from the Chahamanas in July 1301 (Cambridge History vol. 3 p.103-105), and with it the country along the Chambal. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -322,9 +326,10 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "Most of Bundelkhand: a 1309 inscription near Damoh names Alauddin as sovereign, where Chandela kings were named before. Malik Kafur's march to Warangal in 1309-10 brought tribute, not land. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
+      "note": "Most of Bundelkhand: a 1309 inscription near Damoh names Alauddin as sovereign, where Chandela kings were named before. Malik Kafur's march to Warangal in 1309-10 brought tribute, not land. (Cambridge History vol. 3 p.114-115) (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -430,9 +435,10 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Hammir Singh wins back Chittor about 1326. (for Achalpur: Imperial Gazetteer vol. 15 p.228)",
+      "note": "Hammir Singh wins back Chittor about 1326; the Cambridge History finds the date uncertain. (Cambridge History vol. 3 p.525-526) (for Achalpur: Imperial Gazetteer vol. 15 p.228)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -464,9 +470,10 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Local chiefs drive the governors out of coastal Andhra about 1330. (for Achalpur: Imperial Gazetteer vol. 15 p.228)",
+      "note": "Local chiefs drive the governors out of coastal Andhra about 1330. Sewell names Prolaya Vema among them, without that year. (Sewell 1932 p.189-190) (for Achalpur: Imperial Gazetteer vol. 15 p.228)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],
@@ -553,9 +560,10 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Mewat is left to its own chief in 1372; Ajmer goes to Mewar under Kshetra Singh (1364-82) and Jalor to an Afghan family about 1373. (for Hisar: Imperial Gazetteer vol. 2 p.364)",
+      "note": "Mewat is left to its own chief in 1372; Ajmer goes to Mewar under Kshetra Singh (1364-82; Cambridge History vol. 3 p.526) and Jalor to an Afghan family about 1373. (for Hisar: Imperial Gazetteer vol. 2 p.364)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -570,9 +578,10 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Tughlaq dynasty)",
       "confidence": "medium",
-      "note": "Khandesh goes its own way under Malik Raja (by 1382). (for Hisar: Imperial Gazetteer vol. 2 p.364)",
+      "note": "Khandesh goes its own way under Malik Raja (by 1382). (Cambridge History vol. 3 p.294) (for Hisar: Imperial Gazetteer vol. 2 p.364)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -783,9 +792,10 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Lodi dynasty)",
       "confidence": "medium",
-      "note": "Narwar taken from the Tomaras of Gwalior in 1508. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
+      "note": "Narwar taken from the Tomaras of Gwalior in 1508. (Cambridge History vol. 3 p.243-244) (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -800,9 +810,10 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Lodi dynasty)",
       "confidence": "medium",
-      "note": "Ibrahim Lodi takes Gwalior about 1518. In the same years he lost battles to Rana Sanga of Mewar at Khatoli and Dholpur. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
+      "note": "Ibrahim Lodi takes Gwalior about 1518. (Cambridge History vol. 3 p.248) In the same years he lost battles to Rana Sanga of Mewar at Khatoli and Dholpur. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -820,9 +831,10 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Lodi dynasty)",
       "confidence": "medium",
-      "note": "Bihar breaks away under the Lohani governors. The nobles of the Punjab invite Babur, who meets Ibrahim at Panipat in April 1526. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
+      "note": "Bihar breaks away under the Lohani governors. (Cambridge History vol. 3 p.249-250) The nobles of the Punjab invite Babur, who meets Ibrahim at Panipat in April 1526. (for Jaunpur: Imperial Gazetteer vol. 2 p.375)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],

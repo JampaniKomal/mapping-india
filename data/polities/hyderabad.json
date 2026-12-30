@@ -94,9 +94,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The first Nizam at his strongest; his authority over the nawabs of Kurnool, Cuddapah, Savanur and the Carnatic is loose.",
+      "note": "The first Nizam at his strongest; his authority over the nawabs of Kurnool, Cuddapah, Savanur and the Carnatic is loose. By his death in 1748 the Nizam was fairly established as an independent ruler, with Berar among his lands. (Imperial Gazetteer vol. 13 p.239)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "igihyd1909",
         "wikipedia"
       ],

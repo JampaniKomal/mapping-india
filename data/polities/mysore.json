@@ -100,9 +100,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Raja Wodeyar took Srirangapatna in 1610 and moved his seat there. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
+      "note": "Raja Wodeyar took Srirangapatna in 1610 and moved his seat there. (Rice 1909 p.124) (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -170,9 +171,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "The Wodeyar kings hold the plateau around their capital. The land is drawn as before, and its limits in these years are approximate. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
+      "note": "The Wodeyar kings hold the plateau around their capital. The land is drawn as before, and its limits in these years are approximate. Rice has Dodda Deva Raja (1659-72) reach Hassan and Salem already. (Rice 1909 p.129) (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -189,9 +191,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Dodda Devaraja (1659-73) won Erode and Dharapuram from Madurai. The year is approximate. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
+      "note": "Dodda Devaraja (1659-73) won Erode and Dharapuram from Madurai. (Rice 1909 p.129) The year is approximate. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -208,9 +211,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Mughals took Bangalore in July 1687 and passed it to Chikka Devaraja for money. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
+      "note": "The Mughals took Bangalore in July 1687 and passed it to Chikka Devaraja for money. (Rice 1909 p.165) (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -224,9 +228,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
+      "note": "Salem and the Baramahal were taken after 1687, and Hassan and the Baba Budan hills from Keladi by 1694. By 1704 the kingdom reached the Baramahal in the east and the borders of Coorg in the west. (Rice 1909 p.129) (for Srirangapatna: Imperial Gazetteer vol. 22 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -306,7 +311,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Haidar Ali, the army's commander, takes control of the state and wins Sira and Tarikere; the Wodeyar kings keep the throne only. (for Sira: Bowring 1893 p.34; for Tarikere: Rice 1909 p.162)",
+      "note": "Haidar Ali, the army's commander, takes control of the state (Rice 1909 p.131-132) and wins Sira and Tarikere; the Wodeyar kings keep the throne only. (for Sira: Bowring 1893 p.34; for Tarikere: Rice 1909 p.162)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "rice1909",
@@ -468,9 +473,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "At its largest. Haidar Ali invades the Carnatic and beats a British force at Pollilur; he dies in 1782 and Tipu Sultan follows him. (for Chetwai: Imperial Gazetteer vol. 10 p.195)",
+      "note": "At its largest. Haidar Ali invades the Carnatic and beats a British force at Pollilur (Bowring 1893 p.90-91); he dies in 1782 and Tipu Sultan follows him. (for Chetwai: Imperial Gazetteer vol. 10 p.195)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bowring1893",
         "igi1909",
         "wikipedia"
       ],

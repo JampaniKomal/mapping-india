@@ -51,7 +51,7 @@
       "begin_change": "independence",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Saadat Khan is made governor of Awadh and founds a line of hereditary rulers. (for Faizabad: Imperial Gazetteer vol. 19 p.280)",
+      "note": "Saadat Khan is made governor of Awadh and founds a line of hereditary rulers. The Gazetteer has about 1724. (Imperial Gazetteer vol. 19 p.280)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -67,7 +67,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The country around Benares is added; its rajas collect the revenue for the nawab. (for Faizabad: Imperial Gazetteer vol. 19 p.280)",
+      "note": "The country around Benares is added; its rajas collect the revenue for the nawab. The Gazetteer has the nawab hold it from about 1722. (Imperial Gazetteer vol. 7 p.180) (for Faizabad: Imperial Gazetteer vol. 19 p.280)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -179,9 +179,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Benares and its country pass to the Company; the capital moves to Lucknow. (for Bareilly: Imperial Gazetteer vol. 21 p.308)",
+      "note": "Benares and its country pass to the Company (Oxford History 1923 p.538); the capital moves to Lucknow. (for Bareilly: Imperial Gazetteer vol. 21 p.308)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],

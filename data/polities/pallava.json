@@ -201,9 +201,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Nandivarman III beats the Pandyas at Tellaru, dated between 830 and 850, and recovers the coast. Nellore goes to Vengi. (for Kanchipuram: Oxford History 1923 p.207)",
+      "note": "Nandivarman III beats the Pandyas at Tellaru, dated between 830 and 850, and recovers the coast. (Sewell 1932 p.34) Nellore goes to Vengi. (for Kanchipuram: Oxford History 1923 p.207)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "oxford1923",
         "wikipedia"
       ],

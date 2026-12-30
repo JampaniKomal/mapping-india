@@ -243,9 +243,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Gauhati was retaken in November 1667 and held at the battle of Saraighat in 1671. (for Sadiya: Imperial Gazetteer vol. 6 p.33)",
+      "note": "Gauhati was retaken in November 1667 (Gait 1906 p.146-148) and held at the battle of Saraighat in 1671. (for Sadiya: Imperial Gazetteer vol. 6 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "igi1909",
         "wikipedia"
       ],
@@ -259,9 +260,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "A governor handed Gauhati to the Mughals in 1679 during quarrels at the Ahom court. (for Sadiya: Imperial Gazetteer vol. 6 p.33)",
+      "note": "A governor handed Gauhati to the Mughals in 1679 during quarrels at the Ahom court. (Gait 1906 p.157) (for Sadiya: Imperial Gazetteer vol. 6 p.33)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "igi1909",
         "wikipedia"
       ],
@@ -294,9 +296,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Moamoria leader is recognised as ruler of the Matak country in the east. (for Gauhati: Imperial Gazetteer vol. 6 p.29)",
+      "note": "The Moamoria leader is recognised as ruler of the Matak country in the east. (Gait 1906 p.218-219) (for Gauhati: Imperial Gazetteer vol. 6 p.29)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "igi1909",
         "wikipedia"
       ],

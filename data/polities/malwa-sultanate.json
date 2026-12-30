@@ -193,9 +193,10 @@
       "end_change": "conquest",
       "name": "Malwa Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "Civil war: Medini Rai governs in Mahmud Khalji II's name, and Garha takes the south-east. (for Ranthambore Fort: Imperial Gazetteer vol. 21 p.235)",
+      "note": "Civil war: Medini Rai governs in Mahmud Khalji II's name (Cambridge History vol. 3 p.366-367), and Garha takes the south-east. (for Ranthambore Fort: Imperial Gazetteer vol. 21 p.235)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],

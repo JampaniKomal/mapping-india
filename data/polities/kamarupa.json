@@ -215,9 +215,10 @@
       "end_change": "collapse",
       "name": "Kamarupa (Pala dynasty)",
       "confidence": "low",
-      "note": "The officials choose Brahmapala as king when the old line ends. These Palas are not the Palas of Bengal. Ratnapala and his successors, known from land grants. The hold on the upper valley is uncertain. (for Gauhati: Oxford History 1923 p.178-79)",
+      "note": "The officials choose Brahmapala as king when the old line ends. Ray puts him about 1000. (Ray vol. 1 p.239) These Palas are not the Palas of Bengal. Ratnapala and his successors, known from land grants. The hold on the upper valley is uncertain. (for Gauhati: Oxford History 1923 p.178-79)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "oxford1923",
         "wikipedia"
       ],

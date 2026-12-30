@@ -92,9 +92,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ahmad Shah pushes into eastern Kathiawar. The Bahmanis took Mahim and Thana in 1429 and lost them again soon after.",
+      "note": "Ahmad Shah pushes into eastern Kathiawar. The Bahmanis took Mahim and Thana in 1429 and lost them again soon after; the Cambridge History has this in 1430. (Cambridge History vol. 3 p.299)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -181,9 +182,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bahadur Shah took Raisen in 1532 and then Ranthambore from Mewar. This is the widest reach of Gujarat. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
+      "note": "Bahadur Shah took Raisen in 1532 and then Ranthambore from Mewar. (Cambridge History vol. 3 p.328-330) This is the widest reach of Gujarat. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -213,9 +215,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Bahadur Shah recovered Gujarat in 1536 but not Malwa. He was killed off Diu in 1537. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
+      "note": "Bahadur Shah recovered Gujarat in 1536 but not Malwa. He was killed off Diu in 1537. (Cambridge History vol. 3 p.333-335) (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -249,7 +252,7 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nawanagar was founded in 1540 by Jam Rawal, who came from Kutch. (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
+      "note": "Nawanagar was founded in 1540 by Jam Rawal, who came from Kutch. (Imperial Gazetteer vol. 18 p.420) (for Ahmedabad: Imperial Gazetteer vol. 8 p.284)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

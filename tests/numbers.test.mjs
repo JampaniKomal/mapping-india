@@ -17,7 +17,7 @@ test("numbers: every quoted count is found in its guide, and has a value", () =>
   }
   assert.equal(counts.low + counts.medium + counts.high, counts.borders);
   assert.equal(counts.page + counts.noPage, counts.borders);
-  assert.equal(counts.town + counts.bookNoPage + counts.noBook, counts.noPage);
+  assert.equal(counts.town + counts.none, counts.noPage);
 });
 
 test("numbers: an old count is corrected, a right one stays, a lost sentence is named", () => {

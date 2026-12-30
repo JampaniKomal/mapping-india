@@ -185,9 +185,10 @@
       "end_change": "conquest",
       "name": "Bahmani (outer provinces)",
       "confidence": "low",
-      "note": "The west coast goes to Bijapur. Two brothers, Malik Ashraf and his elder, hold Daulatabad as Bahmani officers. (for Golconda: Imperial Gazetteer vol. 12 p.309; for Warangal: Haig 1907 p.79-84)",
+      "note": "The west coast goes to Bijapur. Two brothers, Malik Ashraf and his elder, hold Daulatabad as Bahmani officers. The governors of Bijapur, Ahmadnagar and Berar had been independent since 1490. (Cambridge History vol. 3 p.425) (for Golconda: Imperial Gazetteer vol. 12 p.309; for Warangal: Haig 1907 p.79-84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "haig1907",
         "wikipedia"
@@ -206,9 +207,10 @@
       "end_change": "independence",
       "name": "Bahmani (outer provinces)",
       "confidence": "low",
-      "note": "Telangana, under its governor Sultan Quli, and the Gulbarga country still name the king at Bidar. (for Golconda: Imperial Gazetteer vol. 12 p.309; for Warangal: Haig 1907 p.79-84)",
+      "note": "Telangana, under its governor Sultan Quli, and the Gulbarga country still name the king at Bidar. Sultan Quli became independent in 1512. (Cambridge History vol. 3 p.425) (for Golconda: Imperial Gazetteer vol. 12 p.309; for Warangal: Haig 1907 p.79-84)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "haig1907",
         "wikipedia"

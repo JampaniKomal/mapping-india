@@ -79,9 +79,10 @@
       "name": "Venad",
       "short_name": "Venad",
       "confidence": "low",
-      "note": "The chiefs of Venad rule from Quilon (Kollam) after the Chera kingdom breaks up, on the coast down to Cape Comorin with the hills behind. Ravi Varma Kulasekhara (from 1299) raided the Tamil country as far as Kanchi but did not hold it. (for Thiruvananthapuram: Imperial Gazetteer vol. 24 p.6)",
+      "note": "The chiefs of Venad rule from Quilon (Kollam) after the Chera kingdom breaks up, on the coast down to Cape Comorin with the hills behind. Ravi Varma Kulasekhara (from 1299) raided the Tamil country as far as Kanchi but did not hold it. He was crowned at Kanchi in 1312 or 1313. (Aiya 1906 p.259) (for Thiruvananthapuram: Imperial Gazetteer vol. 24 p.6)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "aiya1906",
         "igi1909",
         "wikipedia"
       ],

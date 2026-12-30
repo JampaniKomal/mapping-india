@@ -120,9 +120,10 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "low",
-      "note": "Malwa lost in the disputed succession after Siddharaja's death. (for Patan: Imperial Gazetteer vol. 20 p.24)",
+      "note": "Malwa lost in the disputed succession after Siddharaja's death. (Ray vol. 2 p.886-887) (for Patan: Imperial Gazetteer vol. 20 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ray1931",
         "igi1909",
         "wikipedia"
       ],
@@ -153,9 +154,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A Ghurid army was defeated at Kasahrada, near Abu, in 1178. (for Patan: Imperial Gazetteer vol. 20 p.24)",
+      "note": "A Ghurid army was defeated at Kasahrada, near Abu, in 1178. (Bombay Gazetteer vol. 1.1 p.195) (for Patan: Imperial Gazetteer vol. 20 p.24)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "igi1909",
         "wikipedia"
       ],

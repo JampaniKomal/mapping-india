@@ -92,9 +92,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gulbarga and Kalyani added, about 1504, from what was left of the Bahmani lands. (for Old Goa: Imperial Gazetteer vol. 12 p.251)",
+      "note": "Gulbarga and Kalyani added, about 1504, from what was left of the Bahmani lands. (Cambridge History vol. 3 p.429) (for Old Goa: Imperial Gazetteer vol. 12 p.251)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -144,9 +145,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The four sultanates beat Vijayanagara near Talikota in January 1565, and Bijapur took the Raichur country for good. It had held it for some years after 1530 too. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
+      "note": "The four sultanates beat Vijayanagara near Talikota in January 1565 (Oxford History 1923 p.306), and Bijapur took the Raichur country for good. It had held it for some years after 1530 too. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -163,9 +165,10 @@
       "begin_change": "conquest",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Adoni, Dharwar and Bankapur were taken between 1568 and 1575. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
+      "note": "Adoni, Dharwar and Bankapur were taken between 1568 and 1575. (Bombay Gazetteer vol. 1.2 p.645-646) (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "bombay1896",
         "igi1909",
         "wikipedia"
       ],
@@ -182,9 +185,10 @@
       "begin_change": "annexation",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Bidar was annexed in 1619. (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
+      "note": "Bidar was annexed in 1619. (Cambridge History vol. 3 p.433) (for Vishalgad: Imperial Gazetteer vol. 24 p.321)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -289,9 +293,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shivaji took the fort of Torna and held the Poona country, in name for Bijapur. (for Bijapur: Imperial Gazetteer vol. 2 p.400)",
+      "note": "Shivaji took the fort of Torna and held the Poona country, in name for Bijapur. (Sarkar 1920 p.32-33) (for Bijapur: Imperial Gazetteer vol. 2 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
         "igi1909",
         "wikipedia"
       ],
@@ -305,9 +310,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gingee surrendered at the end of 1648. This is the widest reach of Bijapur. (for Bijapur: Imperial Gazetteer vol. 2 p.400)",
+      "note": "Gingee surrendered at the end of 1648. Sarkar has 17 December 1649. (Sarkar 1920 p.41) This is the widest reach of Bijapur. (for Bijapur: Imperial Gazetteer vol. 2 p.400)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
         "igi1909",
         "wikipedia"
       ],

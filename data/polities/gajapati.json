@@ -57,9 +57,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Kondavidu and the Guntur country taken from Vijayanagara in 1453-54. Kapilendra's son beat the Bahmanis at Devarakonda in 1458. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
+      "note": "Kondavidu and the Guntur country taken from Vijayanagara in 1453-54. Sewell thinks the Orissa kings held Kondavidu from about 1420. (Sewell 1932 p.213, 223) Kapilendra's son beat the Bahmanis at Devarakonda in 1458. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],
@@ -124,9 +125,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Saluva Narasimha of Vijayanagara, taken prisoner, gives up Udayagiri for his freedom. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
+      "note": "Saluva Narasimha of Vijayanagara, taken prisoner, gives up Udayagiri for his freedom. An inscription still names the Gajapati king in Guntur in 1500. (Sewell 1932 p.233) (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],
@@ -177,9 +179,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Golconda took Kondapalli and Ellore in 1531. (for Orissa: Imperial Gazetteer vol. 19 p.250)",
+      "note": "Golconda took Kondapalli and Ellore in 1531. (Sewell 1932 p.246, for Kondapalli) (for Orissa: Imperial Gazetteer vol. 19 p.250)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "wikipedia"
       ],

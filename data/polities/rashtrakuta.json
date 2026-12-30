@@ -177,9 +177,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Krishna III comes to the throne. Kolhapur is held by a Shilahara vassal. (for Manyakheta: Smith 1914 p.429)",
+      "note": "Krishna III comes to the throne. (Sewell 1932 p.46) Kolhapur is held by a Shilahara vassal. (for Manyakheta: Smith 1914 p.429)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "smith1914",
         "wikipedia"
       ],

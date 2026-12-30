@@ -61,10 +61,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The family divides Sindh: Hyderabad, Mirpur and Khairpur, the last drawn on its own. (Aitchison vol. 7)",
+      "note": "The family divides Sindh: Hyderabad, Mirpur and Khairpur, the last drawn on its own. (Imperial Gazetteer vol. 22 p.399)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "aitchison1909",
+        "igi1909",
         "wikipedia"
       ],
       "status": "draft",

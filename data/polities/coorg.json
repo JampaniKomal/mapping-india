@@ -43,9 +43,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "A branch of the Keladi family ruled from Haleri by about 1600; before that Coorg had many local chiefs. Haidar Ali of Mysore takes it over in 1780. (for Madikeri: Imperial Gazetteer vol. 17 p.292)",
+      "note": "A branch of the Keladi family ruled from Haleri by about 1600; before that Coorg had many local chiefs. Haidar Ali of Mysore takes it over in 1780. (Rice 1909 p.134; Imperial Gazetteer vol. 11 p.11) (for Madikeri: Imperial Gazetteer vol. 17 p.292)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "rice1909",
         "igi1909",
         "wikipedia"
       ],
@@ -59,7 +60,7 @@
       "begin_change": "independence",
       "end_change": "annexation",
       "confidence": "medium",
-      "note": "Raja Vira Rajendra, escapes from a Mysore prison and takes the country back. The British annex it in 1834 after a short war. (Aitchison vol. 9)",
+      "note": "Raja Vira Rajendra escapes from a Mysore prison and takes the country back. The British annex it in 1834 after a short war. (Aitchison vol. 9 p.222)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

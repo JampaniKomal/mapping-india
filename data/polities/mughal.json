@@ -181,9 +181,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Babur took Chanderi in January 1528. Multan fell to the Arghuns that year and passed to the Mughals by 1530. (for Agra: Imperial Gazetteer vol. 2 p.394)",
+      "note": "Babur took Chanderi in January 1528. (Oxford History 1923 p.323) Multan fell to the Arghuns that year and passed to the Mughals by 1530. (for Agra: Imperial Gazetteer vol. 2 p.394)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -197,9 +198,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The battle of the Ghaghra (May 1529) brought in the land up to the Bihar border. Badakhshan had its own prince from about now and is left out. (for Agra: Imperial Gazetteer vol. 2 p.394)",
+      "note": "The battle of the Ghaghra (May 1529) brought in the land up to the Bihar border. (Oxford History 1923 p.323) Badakhshan had its own prince from about now and is left out. (for Agra: Imperial Gazetteer vol. 2 p.394)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -229,9 +231,10 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Gujarat and Malwa were lost again within about a year. (for Agra: Imperial Gazetteer vol. 2 p.394)",
+      "note": "Gujarat and Malwa were lost again within about a year. (Cambridge History vol. 3 p.333) (for Agra: Imperial Gazetteer vol. 2 p.394)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -347,9 +350,10 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Akbar succeeded in 1556 and Kabul went to his half-brother. Hemu held Delhi for a month before the second battle of Panipat (5 November 1556). (for Delhi: Imperial Gazetteer vol. 2 p.397)",
+      "note": "Akbar succeeded in 1556 and Kabul went to his half-brother. (Smith 1917 p.33) Hemu held Delhi for a month before the second battle of Panipat (5 November 1556). (for Delhi: Imperial Gazetteer vol. 2 p.397)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1917",
         "igi1909",
         "wikipedia"
       ],
@@ -398,9 +402,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Rani Durgavati of Garha was beaten in 1564. Garha was later handed back in return for forts, shown here as Bhopal, Saugor and Damoh. Jodhpur was taken the same year. (for Mandu: Imperial Gazetteer vol. 2 p.398)",
+      "note": "Rani Durgavati of Garha was beaten in 1564. (Smith 1917 p.68-71) Garha was later handed back in return for forts, shown here as Bhopal, Saugor and Damoh. Jodhpur was taken the same year. (for Mandu: Imperial Gazetteer vol. 2 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1917",
         "igi1909",
         "wikipedia"
       ],
@@ -479,9 +484,10 @@
       },
       "begin_change": "conquest",
       "confidence": "medium",
-      "note": "Daud Karrani was beaten and killed at Rajmahal in July 1576, but chiefs kept the eastern delta. In the west Siwana, Jalor and Kumbhalgarh were taken. (for Bihar: Imperial Gazetteer vol. 8 p.171)",
+      "note": "Daud Karrani was beaten and killed at Rajmahal in July 1576, but chiefs kept the eastern delta. (Smith 1917 p.145-146) In the west Siwana, Jalor and Kumbhalgarh were taken. (for Bihar: Imperial Gazetteer vol. 8 p.171)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "smith1917",
         "igi1909",
         "wikipedia"
       ],
@@ -512,7 +518,7 @@
       "begin_change": "treaty",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Akbar gave Jodhpur back to Udai Singh of Marwar in August 1583. (for Gaur: Imperial Gazetteer vol. 2 p.398)",
+      "note": "Akbar gave Jodhpur back to Udai Singh of Marwar in August 1583. The Gazetteer has about 1581. (Imperial Gazetteer vol. 14 p.184) (for Gaur: Imperial Gazetteer vol. 2 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -528,7 +534,7 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mirza Hakim died in 1585 and Kabul was joined to the empire. (for Peshawar: Imperial Gazetteer vol. 19 p.152; for Kabul: Smith 1917 p.230)",
+      "note": "Mirza Hakim died in 1585 and Kabul was joined to the empire. (Smith 1917 p.230) (for Peshawar: Imperial Gazetteer vol. 19 p.152)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -631,7 +637,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Asirgarh, the last fort of Khandesh, surrendered in January 1601. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229; for Asirgarh: Oxford History 1923 p.347)",
+      "note": "Asirgarh, the last fort of Khandesh, surrendered in January 1601. (Oxford History 1923 p.297) (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229; for Asirgarh: Oxford History 1923 p.347)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -669,7 +675,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Islam Khan had subdued the chiefs of eastern Bengal and Sylhet by 1612, and took western Kamrup from the Koch in 1612-13. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229; for Koch Hajo: Gait 1906 p.64)",
+      "note": "Islam Khan had subdued the chiefs of eastern Bengal and Sylhet by 1612, and took western Kamrup from the Koch in 1612-13. (Gait 1906 p.64) (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -702,9 +708,10 @@
       "begin_change": "conquest",
       "end_change": "founding",
       "confidence": "medium",
-      "note": "Prince Khurram took back Ahmadnagar in 1617. By 1619 the raja of Marwar held Merta, Phalodi and Jalor again, as grants for service. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229)",
+      "note": "Prince Khurram took back Ahmadnagar in 1617. The Oxford History has 1616. (Oxford History 1923 p.384) By 1619 the raja of Marwar held Merta, Phalodi and Jalor again, as grants for service. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -735,9 +742,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Persia retook Kandahar in 1622. The Dun valley passes to Garhwal at about this time. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229)",
+      "note": "Persia retook Kandahar in 1622. (Oxford History 1923 p.385) The Dun valley passes to Garhwal at about this time. (for Asirgarh Fort: Imperial Gazetteer vol. 15 p.229)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -751,7 +759,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Shah Jahan made Kota a state of its own in 1631; Jhalawar is drawn with it. (for Hooghly: Imperial Gazetteer vol. 2 p.449)",
+      "note": "Shah Jahan made Kota a state of its own in 1631; the Gazetteer has Jahangir do it about 1625, and Shah Jahan confirm it (Imperial Gazetteer vol. 15 p.412). Jhalawar is drawn with it. (for Hooghly: Imperial Gazetteer vol. 2 p.449)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -767,9 +775,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Daulatabad, then the seat of the Ahmadnagar kings, was taken in 1633. (for Daulatabad: Imperial Gazetteer vol. 11 p.201; Elliot and Dowson vol. 7 p.37)",
+      "note": "Daulatabad, then the seat of the Ahmadnagar kings, was taken in 1633. (Oxford History 1923 p.398-399) (for Daulatabad: Imperial Gazetteer vol. 11 p.201; Elliot and Dowson vol. 7 p.37)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "elliotdowson1877",
         "wikipedia"
@@ -944,7 +953,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "By the treaty of Purandar (June 1665) Shivaji gave up 23 forts around Poona and Kalyan. (for Purandar: Sarkar 1920 p.139; for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "By the treaty of Purandar (June 1665) Shivaji gave up 23 forts around Poona and Kalyan. (Sarkar 1920 p.139) (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sarkar1920",
@@ -961,9 +970,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The governor of Bengal took Chittagong from Arakan in January 1666. (for Purandar: Sarkar 1920 p.139; for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "The governor of Bengal took Chittagong from Arakan in January 1666. (Oxford History 1923 p.424-425) (for Purandar: Sarkar 1920 p.139; for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "sarkar1920",
         "igi1909",
         "wikipedia"
@@ -994,9 +1004,10 @@
       "begin_change": "annexation",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Gond kingdom of Deogarh was put under direct Mughal rule in August 1669. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "The Gond kingdom of Deogarh was put under direct Mughal rule in August 1669. (Sarkar, Aurangzib vol. 5 p.404-405) (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1924",
         "igi1909",
         "wikipedia"
       ],
@@ -1013,9 +1024,10 @@
       "begin_change": "conquest",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Shivaji won back the forts he had given up. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "Shivaji won back the forts he had given up. (Sarkar 1920 p.187-188) (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sarkar1920",
         "igi1909",
         "wikipedia"
       ],
@@ -1070,7 +1082,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Chhatrasal held Mahoba, Kalinjar and the Saugor country by about 1680. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "Chhatrasal held Mahoba, Kalinjar and the Saugor country by about 1680. (Imperial Gazetteer vol. 13 p.14) (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -1086,9 +1098,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The battle of Itakhuli in 1682 ended Mughal rule in Kamrup. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "The battle of Itakhuli in 1682 ended Mughal rule in Kamrup. (Gait 1906 p.160-161) (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "gait1906",
         "igi1909",
         "wikipedia"
       ],
@@ -1134,9 +1147,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Sambhaji was executed in March 1689 and Raigad was taken. Poona and Kalyan were Mughal; the Marathas kept most hill and sea forts. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "Sambhaji was executed in March 1689 and Raigad was taken. (Oxford History 1923 p.443) Poona and Kalyan were Mughal; the Marathas kept most hill and sea forts. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],
@@ -1201,7 +1215,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Satara was taken in 1700 and Panhala in 1701, in Aurangzeb's last campaigns. (for Daulatabad: Imperial Gazetteer vol. 11 p.201; for Satara: Sarkar, Aurangzib vol. 5 p.170-175)",
+      "note": "Satara was taken in 1700 and Panhala in 1701, in Aurangzeb's last campaigns. (Sarkar, Aurangzib vol. 5 p.15) (for Daulatabad: Imperial Gazetteer vol. 11 p.201; for Satara: Sarkar, Aurangzib vol. 5 p.170-175)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -1381,7 +1395,7 @@
       "begin_change": "independence",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Saadat Khan makes Awadh his own; Badan Singh, a Jat chief, founds Bharatpur. (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
+      "note": "Saadat Khan makes Awadh his own; Badan Singh, a Jat chief, founds Bharatpur. (Imperial Gazetteer vol. 19 p.280; vol. 8 p.75) (for Daulatabad: Imperial Gazetteer vol. 11 p.201)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

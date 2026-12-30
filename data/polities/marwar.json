@@ -484,9 +484,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Godwar is lent by the rana of Mewar, in return for troops, and kept. (Tod vol. 1 ch. 16)",
+      "note": "Godwar is lent by the rana of Mewar, in return for troops, and kept. (Imperial Gazetteer vol. 24 p.92; Tod vol. 1 ch. 16)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "tod1829",
         "wikipedia"
       ],

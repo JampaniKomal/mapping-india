@@ -54,9 +54,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "low",
-      "note": "Kapaya Nayaka takes Warangal. He led many chiefs rather than a firm state, so the limits are rough. Haig gives other dates for the event.",
+      "note": "Kapaya Nayaka takes Warangal. (Sewell 1932 p.189) He led many chiefs rather than a firm state, so the limits are rough. Haig gives other dates for the event.",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "haig1907",
         "wikipedia"
       ],

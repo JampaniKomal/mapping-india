@@ -98,9 +98,10 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Dutch took Trincomalee and Batticaloa in 1665, and Kandy lost its ports. The hills and the dry plains of the north and east, with a few small ports. (Pieris 1918 on 1665)",
+      "note": "The Dutch took Trincomalee and Batticaloa in 1665, and Kandy lost its ports. (Codrington 1926 p.116-117) The hills and the dry plains of the north and east, with a few small ports.",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "codrington1926",
         "pieris1918",
         "wikipedia"
       ],

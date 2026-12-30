@@ -70,9 +70,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Mughal troops push them out of Kannauj, Lucknow and Jaunpur in 1527, and Bihar is left. (for Bihar: Ferishta vol. 2 p.103)",
+      "note": "Mughal troops push them out of Kannauj, Lucknow and Jaunpur in 1527, and Bihar is left. The family had broken with Ibrahim Lodi a few years before. (Cambridge History vol. 3 p.249-250) (for Bihar: Ferishta vol. 2 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "ferishta1829",
         "wikipedia"
       ],

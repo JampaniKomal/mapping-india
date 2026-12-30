@@ -316,7 +316,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "The Dutch port of Nagapattinam is captured. (for Burdwan: Imperial Gazetteer vol. 2 p.478; for Nagapattinam: Aitchison vol. 10 p.69)",
+      "note": "The Dutch port of Nagapattinam is captured. (Imperial Gazetteer vol. 19 p.3) (for Burdwan: Imperial Gazetteer vol. 2 p.478; for Nagapattinam: Aitchison vol. 10 p.69)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -735,7 +735,7 @@
       "begin_change": "annexation",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Coorg is annexed after a short war. (Aitchison vol. 9)",
+      "note": "Coorg is annexed after a short war. (Aitchison vol. 9 p.222)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "aitchison1909",

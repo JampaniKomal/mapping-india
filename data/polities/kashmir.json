@@ -317,9 +317,10 @@
       "end_change": "unknown",
       "name": "Kashmir Sultanate (Shah Mir dynasty)",
       "confidence": "low",
-      "note": "Shihabuddin (about 1354-73) takes Pakhli and makes the southern hill rajas submit. The chronicles also claim Swat, Gilgit and Ladakh; these are not drawn. (for Kashmir valley: Imperial Gazetteer vol. 2 p.373)",
+      "note": "Shihabuddin (about 1354-73) takes Pakhli and makes the southern hill rajas submit. The Cambridge History puts his reign at 1359-78. (Cambridge History vol. 3 p.278) The chronicles also claim Swat, Gilgit and Ladakh; these are not drawn. (for Kashmir valley: Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -389,9 +390,10 @@
       "end_change": "succession",
       "name": "Kashmir Sultanate (Shah Mir dynasty)",
       "confidence": "medium",
-      "note": "The old line came back in name, with the Chak nobles behind the throne. (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
+      "note": "The old line came back in name, with the Chak nobles behind the throne. (Cambridge History vol. 3 p.289-290) (for Kashmir valley: Imperial Gazetteer vol. 15 p.93)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],

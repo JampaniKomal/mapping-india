@@ -142,9 +142,10 @@
       "begin_change": "conquest",
       "end_change": "succession",
       "confidence": "medium",
-      "note": "Vengi taken from the Cholas about 1118 and held for some fifteen years. (for Kalyani: Imperial Gazetteer vol. 2 p.336; Oxford History 1923 p.202)",
+      "note": "Vengi taken from the Cholas about 1118 (Sewell 1932 p.97, 100) and held for some fifteen years. (for Kalyani: Imperial Gazetteer vol. 2 p.336; Oxford History 1923 p.202)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "sewell1932",
         "igi1909",
         "oxford1923",
         "wikipedia"

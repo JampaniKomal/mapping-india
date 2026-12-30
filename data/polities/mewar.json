@@ -269,7 +269,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Kshetra Singh (1364-82) takes Ajmer and Mandalgarh; the year is an estimate within his reign. (for Mewar: Cambridge History vol. 3 p.526)",
+      "note": "Kshetra Singh (1364-82) takes Ajmer and Mandalgarh; the year is an estimate within his reign. (Cambridge History vol. 3 p.526)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1928",
@@ -475,7 +475,7 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Pratap had won back most of Mewar by the late 1580s, but not Chittor. (for Udaipur: Imperial Gazetteer vol. 21 p.97)",
+      "note": "Pratap had won back most of Mewar by the late 1580s, but not Chittor. (Imperial Gazetteer vol. 24 p.90) (for Udaipur: Imperial Gazetteer vol. 21 p.97)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -494,9 +494,10 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "By the peace of 1615 Amar Singh accepted Mughal overlordship and got Chittor back, on terms that it was not to be fortified again. Mewar was free of the Mughals in practice after the rising of 1708-1710. In the later 18th century armies of Sindhia and Holkar wore it down.",
+      "note": "By the peace of 1615 Amar Singh accepted Mughal overlordship and got Chittor back, on terms that it was not to be fortified again. Mewar was free of the Mughals in practice after the rising of 1708-1710. In the later 18th century armies of Sindhia and Holkar wore it down. In 1614 the rana made his submission to Jahangir, on the condition that he should never have to come in person. (Imperial Gazetteer vol. 24 p.90)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "igi1909",
         "wikipedia",
         "aitchison1909"
       ],

@@ -109,9 +109,10 @@
       "begin_change": "annexation",
       "end_change": "independence",
       "confidence": "medium",
-      "note": "Berar was annexed in 1574, the widest reach of Ahmadnagar. The country around Paranda, its capital in 1600, is shown from the same time. (for Daulatabad: Imperial Gazetteer vol. 6 p.143)",
+      "note": "Berar was annexed in 1574, the widest reach of Ahmadnagar. (Cambridge History vol. 3 p.454) The country around Paranda, its capital in 1600, is shown from the same time. (for Daulatabad: Imperial Gazetteer vol. 6 p.143)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "haig1928",
         "igi1909",
         "wikipedia"
       ],
@@ -191,9 +192,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ahmadnagar city was given up to Prince Khurram in 1617. Malik Ambar kept Daulatabad until he died in 1626. (for Aurangabad: Imperial Gazetteer vol. 6 p.143)",
+      "note": "Ahmadnagar city was given up to Prince Khurram in 1617. The Oxford History has 1616. (Oxford History 1923 p.384) Malik Ambar kept Daulatabad until he died in 1626. (for Aurangabad: Imperial Gazetteer vol. 6 p.143)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "igi1909",
         "wikipedia"
       ],

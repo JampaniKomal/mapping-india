@@ -178,8 +178,10 @@ const AROUND = [0, 1, 2, 3, 4, 5, 6, 7].map((k) => [0.07 * Math.cos((k * Math.PI
 /** The text of a note without what stands in brackets, that is, without its references. */
 const outside = (note) => { let s = note, was; do { was = s; s = s.replace(/\([^()]*\)/g, " "); } while (s !== was); return s.trim(); };
 
+/** A page number, also in small Roman numerals: "p.449", "p.lxviii-lxx". */
+export const PAGE = /\bpp?\.\s?(?:\d|[ivxlc]+\b)/;
 /** Does the note name a page (or a law) for its border? "(for Diu: … p.449)" does not count: that page is about one town. */
-export const hasPage = (note) => (note.match(/\((?:[^()]|\([^()]*\))*\)/g) ?? []).some((r) => !/^\(for /i.test(r) && /\bpp?\.\s?\d|\bAct \d{4}/.test(r));
+export const hasPage = (note) => (note.match(/\((?:[^()]|\([^()]*\))*\)/g) ?? []).some((r) => !/^\(for /i.test(r) && (PAGE.test(r) || /\bAct \d{4}/.test(r)));
 
 /** A note stands alone: it says something, does not break off, and names the person it is about. */
 function checkNote(t, before, w, errors, warnings) {
