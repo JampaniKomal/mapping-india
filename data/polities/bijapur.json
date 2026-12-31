@@ -224,9 +224,10 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "By the peace of 1636 Bijapur got the south of Ahmadnagar with Poona, Paranda and the coast, and gave up Udgir. (Imperial Gazetteer vol. 2 pp.400-401)",
+      "note": "By the peace of 1636 Bijapur got the south of Ahmadnagar with Poona, Paranda and the coast, and gave up Udgir. The books read for this tell of the treaty of May 1636 and of the division of Ahmadnagar, but do not name the places. (Oxford History 1923 p.399-400; Imperial Gazetteer vol. 2 p.400-401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia",
         "igi1909"
       ],
@@ -330,9 +331,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "The Mughals took Bidar and Kalyani in 1657 (Imperial Gazetteer vol. 2 p.401), and Shivaji the coast around Kalyan.",
+      "note": "The Mughals took Bidar and Kalyani in 1657 (Oxford History 1923 p.407; Imperial Gazetteer vol. 2 p.401), and Shivaji the coast around Kalyan.",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "oxford1923",
         "wikipedia",
         "igi1909"
       ],

@@ -72,9 +72,10 @@
         "to": "exact"
       },
       "confidence": "medium",
-      "note": "Under British protection from 1809. Area in 1909: 636 square miles. (Imperial Gazetteer vol. 20 p.188)",
+      "note": "Under British protection by an agreement signed at Porbandar on 5 December 1809 (Aitchison vol. 6 p.153-154); a first engagement was made in 1807. Area in 1909: 636 square miles. (Imperial Gazetteer vol. 20 p.188-189)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "aitchison1909",
         "wikipedia",
         "igi1909"
       ],

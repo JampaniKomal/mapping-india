@@ -334,7 +334,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Maldeo won back Jodhpur in July 1545, but not Ajmer or Nagaur. (Imperial Gazetteer vol. 14 p.184)",
+      "note": "Maldeo won back Jodhpur in July 1545, but not Ajmer or Nagaur. (for the campaign of Sher Shah in 1544: Imperial Gazetteer vol. 14 p.183-184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -350,10 +350,12 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Akbar's officers took Merta in 1562 and Jodhpur in 1564. Chandrasen fought on from Siwana until it fell in 1576; he died in 1581. (Imperial Gazetteer vol. 14 p.184)",
+      "note": "Akbar's officers took Merta in 1562 and Jodhpur in 1564. Chandrasen fought on from Siwana until it fell in 1576; he died in 1581. (Smith 1917 p.59; Tod vol. 2 p.958-959; Imperial Gazetteer vol. 14 p.184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "smith1917",
+        "tod1829",
         "wikipedia"
       ],
       "status": "draft",
@@ -369,7 +371,7 @@
       "begin_change": "treaty",
       "end_change": "treaty",
       "confidence": "high",
-      "note": "Akbar gave Jodhpur back to Udai Singh in August 1583. (Imperial Gazetteer vol. 14 p.184)",
+      "note": "Akbar gave Jodhpur back to Udai Singh in August 1583; the Gazetteer has him follow his brother about 1581. (Imperial Gazetteer vol. 14 p.184)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",

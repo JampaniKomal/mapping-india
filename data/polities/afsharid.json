@@ -15,10 +15,11 @@
       "begin_change": "succession",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Nadir has himself crowned Shah of Iran. (Imperial Gazetteer vol. 5 p.36)",
+      "note": "Nadir has himself crowned Shah of Iran. (Sykes 1915 vol. 2 p.346-348) (for Kabul in 1738: Imperial Gazetteer vol. 5 p.36)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "sykes1915",
         "wikipedia"
       ],
       "status": "draft",

@@ -135,11 +135,12 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Vigraharaja IV takes Hansi and the overlordship of Delhi; his pillar inscription of 1164 was at Topra. Prithviraja III raids Mahoba in 1182. (Smith 1914 p.387; Imperial Gazetteer vol. 2 p.353)",
+      "note": "Vigraharaja IV takes Hansi and the overlordship of Delhi; his pillar inscription of 1164 was at Topra. Prithviraja III raids Mahoba in 1182. (Smith 1914 p.387; Cambridge History vol. 3 p.512) (for Prithviraja at Delhi and Ajmer: Imperial Gazetteer vol. 2 p.353)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

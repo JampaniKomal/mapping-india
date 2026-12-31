@@ -54,9 +54,10 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The northern half goes back to Delhi under the Lodis. Hasan Khan of Mewat joined Rana Sanga against Babur and died at Khanwa in March 1527. Babur then took Alwar. (Imperial Gazetteer vol. 2 p.394)",
+      "note": "The northern half goes back to Delhi under the Lodis. Hasan Khan of Mewat joined Rana Sanga against Babur and died at Khanwa in March 1527. Babur then took Alwar. (Ferishta vol. 2 p.59, 110-111) (for the battle: Imperial Gazetteer vol. 2 p.394)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "ferishta1829",
         "wikipedia",
         "igi1909"
       ],

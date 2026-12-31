@@ -173,10 +173,11 @@
       "end_change": "succession",
       "name": "Bengal Sultanate (Ilyas Shahi dynasty)",
       "confidence": "medium",
-      "note": "Ilyas Shah takes Sonargaon and rules all Bengal. Firuz Shah of Delhi marched in twice, in 1353 and 1359, and went home without it. (Imperial Gazetteer vol. 2 p.364, 372)",
+      "note": "Ilyas Shah takes Sonargaon and rules all Bengal. Firuz Shah of Delhi marched in twice, in 1353 and 1359, and went home without it (Cambridge History vol. 3 p.176, 178, 263). The Imperial Gazetteer calls both marches a success, but has Bengal independent all the same. (Imperial Gazetteer vol. 2 p.364, 372)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

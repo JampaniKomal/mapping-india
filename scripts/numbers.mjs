@@ -36,7 +36,7 @@ export const QUOTES = {
   "docs/REGIONS.md": ["There are {pieces} of them, in {groups} regions"],
   "docs/WEAK_SPOTS.md": [
     "{states} states, {borders} borders.", "{book} borders cite a book", "{wiki} borders rest on English Wikipedia alone", "{low} borders are `low`, {medium} `medium` and {high} `high`",
-    "{noPage} borders have no page for the whole border.** The notes of {town} give a page about one town only, and {none} give no page at all",
+    "{noPage} borders have no page for the whole border.** The notes of {town} give a page for a part of the note only, such as one town, and {none} give no page at all",
     "{earlyLow} of the {early} borders are `low`", "{princely} are on the map", "for {lordsWiki} of {lords} periods",
   ],
   "web/src/About.svelte": ["whole pieces of land, {pieces} in all"],

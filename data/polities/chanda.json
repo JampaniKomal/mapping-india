@@ -49,9 +49,10 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "low",
-      "note": "Bhim Ballal Singh is said to have brought the local chiefs together by 1320; no record of the time confirms it. The Gond kings held the forests south of Nagpur until Raghuji Bhonsle annexed them in 1751. (Imperial Gazetteer vol. 10 p.150-151)",
+      "note": "Bhim Ballal Singh is said to have brought the local chiefs together by 1320; no record of the time confirms it, and one list of the kings puts him at 1240 (Hiralal 1916 p.251). The Gond kings held the forests south of Nagpur until Raghuji Bhonsle annexed them in 1751. (Imperial Gazetteer vol. 10 p.150-151)",
       "method": "drawn from the sources' descriptions",
       "sources": [
+        "hiralal1916",
         "wikipedia",
         "igi1909"
       ],

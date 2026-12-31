@@ -122,7 +122,7 @@
       "end_change": "treaty",
       "name": "Malwa Sultanate (Khalji dynasty)",
       "confidence": "medium",
-      "note": "Mahmud Khalji puts his son Fidai Khan in charge of Ranthambore and the Hada country. (Cambridge History of India vol. 3, 1928; Imperial Gazetteer vol. 17 p.103)",
+      "note": "Mahmud Khalji puts his son Fidai Khan in charge of Ranthambore and the Hada country. (Cambridge History vol. 3 p.356; Imperial Gazetteer vol. 17 p.103)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1928",
@@ -227,10 +227,11 @@
       "end_change": "conquest",
       "name": "Malwa (Qadir Shah)",
       "confidence": "medium",
-      "note": "A former officer of the sultans, Mallu Khan, took the title Qadir Shah when the Mughals left. Sher Shah removed him in 1542. (Imperial Gazetteer vol. 17 p.104)",
+      "note": "A former officer of the sultans, Mallu Khan, took the title Qadir Shah when the Mughals left. Sher Shah removed him in 1542. (Cambridge History vol. 3 p.369-370; Imperial Gazetteer vol. 17 p.104)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

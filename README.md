@@ -26,7 +26,7 @@ It works on phones, and offline after the first visit. Nothing on the page comes
 
 ## How sure is it?
 
-This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. Every border cites a book or a scholarly article: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. For 2,192 borders the note names the page; for the others it names a page about one town only, or no page at all. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The map shows doubt: the paler the colour, the less certain the land.
+This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. Every border cites a book or a scholarly article: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. For 2,178 borders the note names the page; for the others it names a page for a part of the note only, such as one town, or no page at all. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The map shows doubt: the paler the colour, the less certain the land.
 
 [Where the map is weakest](docs/WEAK_SPOTS.md) lists, century by century, what is guessed, what is missing and where the sources disagree. If you know one of those subjects, that is where help counts most.
 
@@ -56,7 +56,7 @@ To work on the site itself, run `npm run dev` after the data build: http://local
 | `npm run check:web` | Type-checks the site |
 | `npm run build:share` | After both builds: a page, a preview picture and a poster for every decade, photographed in Chrome (a few minutes) |
 | `npm run budgets` | Checks the download sizes: the site before the map engine at most 250 KB, the whole timeline 300 KB, the notes 300 KB |
-| `npm run smoke` | Opens the built site in Chrome and tries it: a desktop, a phone, a state's card, the border editor, a broken link, no network |
+| `npm run smoke` | Opens the built site in Chrome and tries it: a desktop, a phone, a state's card, the border editor, a broken link, the visit counter, no network |
 | `npm run numbers` | Compares the counts in these guides with the data; `-- --write` corrects them |
 | `npm run screenshots` | Photographs the site at fixed years and compares with `tests/screenshots/`; `-- --update` saves new pictures once you have looked at them |
 | `node scripts/export.mjs 1200 1200.geojson` | Saves one year of the map for QGIS and other map programs; every file and field is explained in [data/README.md](data/README.md) |

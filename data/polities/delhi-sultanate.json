@@ -80,10 +80,11 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Iltutmish holds Delhi and the plain as far as Benares. Lahore, Gwalior and Jalor are lost after Aibak's death. (Imperial Gazetteer vol. 2 p.357-358)",
+      "note": "Iltutmish holds Delhi and the plain as far as Benares. Lahore, Gwalior and Jalor are lost after Aibak's death. (for Lahore: Imperial Gazetteer vol. 2 p.357-358) (for Gwalior: Cambridge History vol. 3 p.55)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

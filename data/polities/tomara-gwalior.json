@@ -38,10 +38,11 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Vir Singh Tomar seizes the fort in 1394. Dungar Singh (1425-59) and Man Singh (1486-1516) are the best-known rulers. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.440)",
+      "note": "Vir Singh Tomar seizes the fort in 1394. The Gazetteer dates this 1398, and the Cambridge History has Har Singh take it in the confusion after Timur's invasion (Cambridge History vol. 3 p.202, 533). Dungar Singh (1425-59) and Man Singh (1486-1516) are the best-known rulers. (for Gwalior Fort: Imperial Gazetteer vol. 12 p.440)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "haig1928",
         "wikipedia"
       ],
       "status": "draft",

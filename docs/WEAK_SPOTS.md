@@ -7,7 +7,7 @@ As of 30 December 2026: 602 states, 2,247 borders. **All of them are drafts**: n
 ## True of the whole map
 
 - **The books are old.** 2,247 borders cite a book. Most are the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories (1914, 1923); the early centuries also use older regional histories, such as H. C. Ray's (1931-1936) for the north and Robert Sewell's lists of inscriptions (1932) for the south. All were chosen because anyone can read them online. Newer research has overtaken parts of them, and page or plate references to modern works would help everywhere.
-- **55 borders have no page for the whole border.** The notes of 43 give a page about one town only, and 12 give no page at all, although most have a book among their sources. The old books were searched for all of them in December 2026, so a newer book is needed here. They are never marked `high`.
+- **69 borders have no page for the whole border.** The notes of 58 give a page for a part of the note only, such as one town, and 11 give no page at all, although most have a book among their sources. The old books were searched for all of them in December 2026, so a newer book is needed here. They are never marked `high`.
 - **0 borders rest on English Wikipedia alone**, since 27 December 2026. The last nine (the kings of Parata, the first Kidarites, the Kongu Cheras, the first Kalachuris of Tripuri, the Devas of Samatata, the last Khasa kings, and Persia at Herat 1638-1649) now also cite a scholarly work, and stay `low`. Two of those works see things differently from the map: Khan (1963) puts the Devas about 75 years earlier, and Arokiaswami (1956) gives most of Kongu to the Gangas, not the Cheras.
 - **A book named for a border often supports only a part of it:** one town, one year. The note says which place it was read for.
 - **Page numbers** were read from scans and checked against the page heads by a program. A few may be one page off.
@@ -15,7 +15,7 @@ As of 30 December 2026: 602 states, 2,247 borders. **All of them are drafts**: n
 - **A border is made of whole pieces of land** ([REGIONS.md](REGIONS.md)), so a state smaller than a piece cannot be drawn, and a line can be off by half a piece.
 - **"No change" often means "nothing recorded".** Many hill states and forest kingdoms keep the same land for centuries for that reason. If nothing changes for 250 years or more, the border is `low`.
 - **Captions and capitals carry no source of their own.** Where a book names only one seat of a state, that seat is shown for the whole time of the state. The years of some moves are rough: those of the Alupas, Bashahr, Bastar and Chotanagpur.
-- **Who stood under whom** rests on Wikipedia alone for 56 of 1,099 periods. For a few of the others the book named is in doubt or says otherwise; the note then tells it. Where a book is named for a tributary of the 18th century, it often proves the tribute but not its first year: 1761 stands in many places for "after the battle of Panipat".
+- **Who stood under whom** rests on Wikipedia alone for 54 of 1,099 periods. For a few of the others the book named is in doubt or says otherwise; the note then tells it. Where a book is named for a tributary of the 18th century, it often proves the tribute but not its first year: 1761 stands in many places for "after the battle of Panipat".
 - **Raids are not drawn.** They are in the notes and events: Somnath, the Mongol raids, Timur in 1398, Surat in 1664.
 - **Empty land** means one of three things:
   - We know of no state there, or not well enough.

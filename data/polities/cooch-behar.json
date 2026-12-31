@@ -129,10 +129,11 @@
       "begin_change": "conquest",
       "end_change": "treaty",
       "confidence": "medium",
-      "note": "Bhutan took over the western Duars at the foot of the hills in the late 1600s. The date is not certain. Squeezed between the Mughals, who took its southern districts by 1711, and Bhutan. (Imperial Gazetteer vol. 10 p.382)",
+      "note": "Bhutan took over the western Duars at the foot of the hills in the late 1600s. The date is not certain. Squeezed between the Mughals, who took its southern districts by 1711, and Bhutan. (Gait 1906 p.307; Imperial Gazetteer vol. 10 p.382)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "gait1906",
         "wikipedia",
         "aitchison1909"
       ],

@@ -13,6 +13,7 @@ Facts from old books, gathered in December 2026 to draw the borders and to test 
 - **`facts/overlord_link_pages.csv`:** 80 rows, nearly all from the 1908 *Imperial Gazetteer*, on who stood under whom between 1343 and 1822. Some verdicts were too harsh or too kind; what the map took is in [DECISIONS.md](../DECISIONS.md), 27 and 29 December. Its `page` is the number of the scan, not the printed page; the notes on the map give the printed one.
 - **`facts/overlord_link_pages_2.csv`:** 51 more rows of the same kind, from 29 December, for the years from 1526 on. Here `page` is the printed page. `proposed_note` is what the collector suggested; the map often says it differently ([DECISIONS.md](../DECISIONS.md), 30 December).
 - **`quotes/igi1908_page_numbers.md`:** how the pages were found for 406 notes that name the *Imperial Gazetteer*, and which notes still have none.
+- **`quotes/igi1908_page_check.md`** and **`quotes/overlord_books_and_page_checks.md`:** a second Claude opened the scans of the pages named on 30 December, and says for each one whether it backs the note.
 - **`quotes/`:** the lines as they stand in each book, with its address, so that a fact can be found again.
 
 ## Whose words they are

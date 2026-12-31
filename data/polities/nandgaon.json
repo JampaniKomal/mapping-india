@@ -56,10 +56,11 @@
       },
       "begin_change": "treaty",
       "confidence": "medium",
-      "note": "Founded in 1765 by a Bairagi trader-monk as a grant from Nagpur. Area in 1909: 871 square miles. (Imperial Gazetteer vol. 18 p.356)",
+      "note": "Estates that Nagpur gave to a line of Bairagi monks who lent money. The start is dated 1723 (Aitchison vol. 1 p.393), 1765, or late in the 18th century by the Gazetteer. Area in 1909: 871 square miles. (Imperial Gazetteer vol. 18 p.356)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
+        "aitchison1909",
         "wikipedia"
       ],
       "status": "draft",
