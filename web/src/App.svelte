@@ -5,7 +5,6 @@
   import { createAtlas, type Atlas, type Now } from "./map/index.ts";
   import Tape from "./Tape.svelte";
   import Panel from "./Panel.svelte";
-  import About from "./About.svelte";
   import Editor from "./Editor.svelte";
   import { draftFrom, paint, type Draft } from "./edit.ts";
   import { keyYear, ticks } from "./timeline.ts";
@@ -45,6 +44,7 @@
   let panelOpen = $state(innerWidth >= 1000 || params.has("state") || params.has("place"));
   let tab = $state<"states" | "events">("states");
   let aboutOpen = $state(false);
+  let About = $state.raw<typeof import("./About.svelte").default | null>(null); // long text: loaded once the map has drawn
   // may this browser's visits be counted? null: not said yet; undefined: not to be asked
   const saidBefore = mayAsk(location.hostname, navigator) ? answer() : undefined;
   let counted = $state(saidBefore);
@@ -119,6 +119,12 @@
     atlas?.readNotes().then((n) => (notes = n)).catch(() => (notesFailed = true));
   }
 
+  /** Load the About box: after the notes, or at once when somebody opens it before that. */
+  const readAbout = () => import("./About.svelte").then((m) => (About = m.default)).catch(() => (aboutOpen = false)); // no network: the next click tries again
+  $effect(() => {
+    if (aboutOpen && !About) readAbout();
+  });
+
   onMount(() => {
     // The poster (a picture of this page's map) shows while the code and the map load. It
     // moves into the map's box, under the title and panels, and fades once the map has drawn.
@@ -131,7 +137,7 @@
         selected = a.data.byId.get(params.get("state") ?? "") ?? null;
         place = a.data.regions.index.get(params.get("place") ?? "") ?? null;
         now = a.now();
-        a.notes.then((n) => (notes = n)).catch(() => (notesFailed = true));
+        a.notes.then((n) => (notes = n)).catch(() => (notesFailed = true)).finally(readAbout);
         a.onHover((d) => (under = d));
         a.onPick((p) => {
           if (draft) {
@@ -446,7 +452,7 @@
       </button>
     {/if}
   </div>
-  <About bind:open={aboutOpen} counts={counted !== undefined} counted={!!counted} oncount={sayCount} />
+  {#if About}<About bind:open={aboutOpen} counts={counted !== undefined} counted={!!counted} oncount={sayCount} />{/if}
 {/if}
 
 <style>
