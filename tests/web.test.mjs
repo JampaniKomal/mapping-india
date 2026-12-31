@@ -14,6 +14,7 @@ import { dotMesh, edgeMesh, flat, landMesh } from "../web/src/map/mesh.ts";
 import { REPO, changeText, editUrl, fmtArea, fmtSpan, formatView, issueUrl, parseView, parseYear, recentEvent, splitNote } from "../web/src/panels.ts";
 import { find, nearestYear, pieceNames } from "../web/src/find.ts";
 import { changes, draftFrom, missing, paint } from "../web/src/edit.ts";
+import { mayAsk } from "../web/src/count.ts";
 import { place } from "../web/src/map/collide.ts";
 import { ticks, keyYear, advance } from "../web/src/timeline.ts";
 import { miniRegions, miniTopology, polity } from "./helpers.mjs";
@@ -397,4 +398,12 @@ test("web: 'Data file' and 'Report a mistake' open the right page on GitHub", ()
     assert.ok(existsSync(join(root, file)), file);
     assert.match(file, /^data\/polities\/[a-z0-9-]+\.json$/);
   }
+});
+
+test("visits: only the published map asks, and not a browser that already says no", () => {
+  assert.equal(mayAsk("jampanikomal.github.io", {}), true);
+  assert.equal(mayAsk("localhost", {}), false);
+  assert.equal(mayAsk("someone.github.io", {}), false);
+  assert.equal(mayAsk("jampanikomal.github.io", { globalPrivacyControl: true }), false);
+  assert.equal(mayAsk("jampanikomal.github.io", { doNotTrack: "1" }), false);
 });

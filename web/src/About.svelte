@@ -3,7 +3,8 @@
   import { REPO } from "./panels.ts";
   import Key from "./Key.svelte";
 
-  let { open = $bindable() }: { open: boolean } = $props();
+  // counts: whether visits can be counted here at all; counted: whether this browser's are (count.ts)
+  let { open = $bindable(), counts, counted, oncount }: { open: boolean; counts: boolean; counted: boolean; oncount: (yes: boolean) => void } = $props();
   let dialog = $state<HTMLDialogElement>();
 
   $effect(() => {
@@ -75,8 +76,23 @@
     form in GitHub issues. Issues are public, so leave out private details; copyright claims go through
     <a href="https://github.com/contact/dmca" target="_blank" rel="noopener">GitHub's DMCA form</a>, and anything that
     must stay private can be reported to GitHub from the "..." menu on the content. All of these use GitHub; the
-    project has no email address. The map sets no cookies and follows nobody; GitHub, which hosts it, logs visitors' IP addresses for its own security.
+    project has no email address.
   </p>
+  <h3>Your visit</h3>
+  <p>
+    The map sets no cookies and tells no other company about you, unless you say yes to being counted. Then Google
+    Analytics sets two cookies and learns that there is a visit: when, from roughly which town, with what kind of
+    browser and device, from which website, and whether this browser came before. It does not see which years or states you look at, or what you
+    type, and nothing is used for advertising. How Google handles it is in its
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. GitHub, which hosts
+    the map, logs visitors' IP addresses for its own security.
+  </p>
+  {#if counts}
+    <p class="counted">
+      {counted ? "Your visits are counted." : "Your visits are not counted."}
+      <button onclick={() => oncount(!counted)}>{counted ? "Stop, and delete the cookies" : "Count my visits"}</button>
+    </p>
+  {/if}
   <h3>Why it ends in 1947</h3>
   <p>
     The map ends with the subcontinent as it stood on the eve of independence and partition in August 1947. Later borders
@@ -127,6 +143,22 @@
   }
   p {
     margin: 0 0 8px;
+  }
+  .counted button {
+    all: unset;
+    margin-left: 4px;
+    padding: 3px 10px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    font: 600 12.5px var(--sans);
+    cursor: pointer;
+  }
+  .counted button:hover {
+    background: var(--paper-2);
+  }
+  .counted button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
   }
   a {
     color: var(--accent);

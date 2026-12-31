@@ -11,6 +11,7 @@
   import { keyYear, ticks } from "./timeline.ts";
   import { formatView, parseView, parseYear, eventYear, recentEvent } from "./panels.ts";
   import { nearestYear, type Found } from "./find.ts";
+  import { answer, count, decide, mayAsk } from "./count.ts";
   import type { Border, Notes } from "./map/types.ts";
 
   const params = new URLSearchParams(location.search);
@@ -44,6 +45,14 @@
   let panelOpen = $state(innerWidth >= 1000 || params.has("state") || params.has("place"));
   let tab = $state<"states" | "events">("states");
   let aboutOpen = $state(false);
+  // may this browser's visits be counted? null: not said yet; undefined: not to be asked
+  const saidBefore = mayAsk(location.hostname, navigator) ? answer() : undefined;
+  let counted = $state(saidBefore);
+  if (saidBefore) count();
+  function sayCount(yes: boolean) {
+    decide(yes);
+    counted = yes;
+  }
   // the border editor: the draft, the border it started from, its earlier versions, the paint mode
   let draft = $state<Draft | null>(null);
   let before = $state.raw<Border | null>(null);
@@ -367,6 +376,14 @@
       <p class="disclaimer">
         Historical borders are approximate and drawn from cited sources. Not official boundaries. No present-day claim.
       </p>
+      {#if counted === null}
+        <p class="ask">
+          May Google Analytics count your visit, with cookies?
+          <button onclick={() => sayCount(true)}>Yes</button>
+          <button onclick={() => sayCount(false)}>No</button>
+          <button class="more" onclick={() => (aboutOpen = true)}>What it sees</button>
+        </p>
+      {/if}
     </header>
     {#if draft}
       <aside class="card editor" aria-label="Border editor">
@@ -429,7 +446,7 @@
       </button>
     {/if}
   </div>
-  <About bind:open={aboutOpen} />
+  <About bind:open={aboutOpen} counts={counted !== undefined} counted={!!counted} oncount={sayCount} />
 {/if}
 
 <style>
@@ -527,6 +544,37 @@
     margin: 6px 0 0;
     font: 12px/1.35 var(--sans);
     color: var(--muted);
+  }
+  .ask {
+    margin: 8px 0 0;
+    padding-top: 7px;
+    border-top: 1px solid var(--line);
+    font: 12px/1.35 var(--sans);
+  }
+  .ask button {
+    all: unset;
+    margin: 6px 4px 0 0;
+    padding: 4px 12px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--paper);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .ask button:hover {
+    background: var(--paper-2);
+  }
+  .ask .more {
+    padding: 4px;
+    border-color: transparent;
+    background: none;
+    font-weight: 400;
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  .ask button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
   }
   .editor {
     width: 320px;

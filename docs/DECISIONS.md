@@ -6,6 +6,30 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 31 Dec 2026, second part: visits are counted, for those who say yes
+
+Komal has Google Analytics on other pages (LINITE and the portfolio) and asked whether the map can have it too. How was delegated.
+
+- **It uses the measurement ID those pages have.** The map stands in the same reports as "Mapping India". No new account was needed.
+- **It asks first.** The title card has one line: "May Google Analytics count your visit, with cookies?", with Yes, No, and what it sees. The About box promised no cookies and no followers. That still holds for everybody who has not said yes.
+- **Not picked: counting everybody without asking.** It would show more visits, but it breaks that promise, and many countries want a yes before such cookies.
+- **Not picked: Google Analytics without cookies.** Google's script has no setting for it. With the consent switched off it sends reports that hardly appear anywhere for a small site.
+- **The numbers will be too low,** since many visitors never answer. They show the trend, not the total.
+- **Google's script runs in a page of its own** (`web/count.html`), unseen. On the map itself it would also report the links people click, and those hold the year, the state and what was typed into the border editor. Tried with the real script, its reports to Google stopped and read: one page view, with the address of the front page and nothing about the map.
+- **A no is kept, and a yes can be taken back** in the About box, which also deletes the two cookies. Browsers that send "do not track" are never asked.
+- **Copies and tests do not count:** only the published address asks.
+- **The browser check has a tenth visit** for all of this. The About box and SECURITY.md say it in plain words.
+
+## 31 Dec 2026: the pages of 30 December read again, and better notes
+
+A second Claude (Claude Duet) opened the scanned page of the *Imperial Gazetteer* for the notes that had got a page on 30 December. Claude checked its changes against the book texts on the laptop and took them all.
+
+- **23 page numbers were corrected or widened,** and three links or borders got a book: Gersoppa and the Pandyas under Vijayanagara, and Kurnool.
+- **Volume 7 it could not open.** Claude looked the pages up in the text of that volume: 16 stand as they were, and five could not be settled (p.32 Songadh, p.121 Bastar, p.148 Belgaum, p.162 Bellary, p.214 Bengal), mostly because the page marks are missing there.
+- **56 notes were made better** where Duet found a page weak or the book different: a page that says it more plainly, or a short sentence on what the book has. Examples: Porbandar's agreement of 5 December 1809 (Aitchison); Gwalior taken by Iltutmish in 1232 and by the Tomaras about 1398 (Cambridge History); Kahlur's move to Bilaspur in 1654 (Hutchison and Vogel).
+- **15 pages now say which part of their note they back,** such as "(for Lahore: ...)", where they stood for the whole border before. So 69 borders have no page for the whole border, not 55.
+- **No border and no year moved.** Where a book gives another year, the note says so.
+
 ## 30 Dec 2026, fifth part: "Add a missing state" on empty land
 
 The button stood only at the end of the list of states: in 1450 that is after 114 names. Claude proposed to show it on empty land too, and Komal said yes. How it works was delegated.

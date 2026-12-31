@@ -4,7 +4,7 @@
 // With an address (`npm run smoke -- https://jampanikomal.github.io/mapping-india`) it visits the published map.
 // Pictures are compared by scripts/screenshots.mjs, not here. Exits 1 if a check fails.
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { startServer } from "./serve.mjs";
@@ -120,6 +120,42 @@ const CHECKS = {
     await other.getByRole("link", { name: "Open the map" }).waitFor();
     await other.close();
     return [];
+  },
+  "counting visits: nothing goes to Google before a yes, and a no or a stop is kept": async (_, { base, browser }) => {
+    // The page asks only at its public address, so the files under test are shown there. Google's script is a stand-in.
+    const home = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), "..", "package.json"), "utf8")).homepage;
+    const context = await browser.newContext({ ...DESK, reducedMotion: "reduce", serviceWorkers: "block" });
+    try {
+      const asked = [];
+      await context.route(`${home}**`, async (r) => r.fulfill({ response: await r.fetch({ url: r.request().url().replace(home, `${base}/`) }) }));
+      await context.route(/google/, (r) => {
+        asked.push(r.request().url());
+        return r.fulfill({ contentType: "text/javascript", body: 'document.cookie = "map_ga=1; path=/mapping-india/; secure"' });
+      });
+      const page = await context.newPage(), faults = faultsOf(page, home);
+      const cookies = async () => (await context.cookies()).map((c) => c.name);
+      const open = async (address) => { await page.goto(home + address); await settle(page); };
+      await open("?year=1700&state=mughal");
+      assert.deepEqual([asked, await cookies()], [[], []], "before an answer");
+      await page.locator(".ask").getByRole("button", { name: "No", exact: true }).click();
+      await open("?year=1700");
+      assert.equal(await page.locator(".ask").count(), 0, "it does not ask again");
+      assert.deepEqual([asked, await cookies()], [[], []], "after a no");
+      await page.getByRole("button", { name: "About this map" }).click();
+      await page.getByRole("button", { name: "Count my visits" }).click();
+      await page.waitForFunction(() => document.cookie.includes("map_ga"));
+      assert.equal(asked.length, 1);
+      assert.match(asked[0], /^https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-\w+$/, "the address says nothing about the map");
+      const told = await page.evaluate(() => JSON.stringify([...document.getElementById("visit-count").contentWindow.dataLayer].map((a) => [...a])));
+      assert.ok(told.includes(`"page_location":"${home}"`) && !/1700|mughal/.test(told), told);
+      await page.getByRole("button", { name: "Stop, and delete the cookies" }).click();
+      assert.deepEqual(await cookies(), []);
+      await open("?year=1700");
+      assert.equal(asked.length, 1, "after a stop");
+      return faults.filter((f) => !f.includes("googletagmanager"));
+    } finally {
+      await context.close();
+    }
   },
   "without a network, after one visit": async (visit) => {
     const { page, context, faults } = await visit("?year=1526", { ...DESK, serviceWorkers: "allow" });

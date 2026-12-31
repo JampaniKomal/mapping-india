@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Visit counter · Mapping India</title>
+  <!-- Google Analytics, in an empty page of its own. The map opens this page, unseen, only after a visitor has said
+       yes (web/src/count.ts). On the map itself, Google's script would also report every link and every address, and
+       those hold the year, the state and what was typed into the border editor. From here it sees that there is a visit. -->
+  <script>
+    if (parent !== window) {
+      const ID = "G-HYDMJEVLFQ", home = new URL("./", location.href);
+      window.dataLayer = [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+      gtag("js", new Date());
+      gtag("config", ID, {
+        page_title: "Mapping India",
+        page_location: home.href,
+        page_referrer: parent.document.referrer,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+        cookie_prefix: "map",
+        cookie_path: home.pathname,
+        cookie_flags: "SameSite=Lax;Secure",
+      });
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${ID}`;
+      document.head.append(script);
+    }
+  </script>
+</head>
+<!-- taller than its frame, or Google would report that it was scrolled to the end -->
+<body style="height: 9999px"></body>
+</html>

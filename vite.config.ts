@@ -53,7 +53,7 @@ function clearLastBuild(): Plugin {
     name: "clear-last-build",
     apply: "build",
     async buildStart() {
-      for (const f of ["assets", "share", "index.html", "404.html", "sw.js", "sitemap.xml"]) await rm(join(site, f), { recursive: true, force: true });
+      for (const f of ["assets", "share", "index.html", "404.html", "count.html", "sw.js", "sitemap.xml"]) await rm(join(site, f), { recursive: true, force: true });
       for (const f of await readdir(site)) if (/^\d+$/.test(f)) await rm(join(site, f), { recursive: true, force: true });
     },
   };
@@ -145,10 +145,21 @@ function notFoundPage(): Plugin {
   };
 }
 
+// The visit counter's page (web/count.html), as it is.
+function countPage(): Plugin {
+  return {
+    name: "count-page",
+    apply: "build",
+    async generateBundle() {
+      this.emitFile({ type: "asset", fileName: "count.html", source: await readFile(fileURLToPath(new URL("./web/count.html", import.meta.url)), "utf8") });
+    },
+  };
+}
+
 export default defineConfig({
   root: fileURLToPath(new URL("./web/", import.meta.url)), // so it runs from any folder
   base: "./",
-  plugins: [svelte(), serveSiteFolders(), clearLastBuild(), serviceWorker(), notFoundPage(), licencesInsideMapLibre()],
+  plugins: [svelte(), serveSiteFolders(), clearLastBuild(), serviceWorker(), notFoundPage(), countPage(), licencesInsideMapLibre()],
   server: { port: 5175, strictPort: true },
   build: {
     outDir: "../site",

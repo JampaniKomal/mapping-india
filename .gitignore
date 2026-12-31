@@ -9,6 +9,7 @@ raw/
 # the built site (npm run build:web): site/basemap/ and site/fonts/ are committed, the rest is built
 site/index.html
 site/404.html
+site/count.html
 site/assets/
 site/sw.js
 # the share pages, previews and posters (npm run build:share)
