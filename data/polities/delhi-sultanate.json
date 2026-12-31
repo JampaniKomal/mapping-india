@@ -186,7 +186,7 @@
       "end_change": "conquest",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "low",
-      "note": "Balban rebuilds Lahore and holds the Punjab with forts and garrisons. Bengal's governor Tughral rebels in the late 1270s. (Cambridge History vol. 3 p.79) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
+      "note": "Balban rebuilds Lahore and holds the Punjab with forts and garrisons. Bengal's governor Tughral rebels in the late 1270s. (Cambridge History vol. 3 p.79) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.440)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1928",
@@ -204,7 +204,7 @@
       "end_change": "independence",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Balban defeats Tughral about 1281 and makes his son Bughra Khan governor of Bengal. (Cambridge History vol. 3 p.80-81) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
+      "note": "Balban defeats Tughral about 1281 and makes his son Bughra Khan governor of Bengal. (Cambridge History vol. 3 p.80-81) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.440)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -222,7 +222,7 @@
       "end_change": "succession",
       "name": "Delhi Sultanate (Mamluk dynasty)",
       "confidence": "medium",
-      "note": "Bengal becomes a separate kingdom under Bughra Khan after Balban's death. (Cambridge History vol. 3 p.83) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.442)",
+      "note": "Bengal becomes a separate kingdom under Bughra Khan after Balban's death. (Cambridge History vol. 3 p.83) (for Gwalior Fort: Imperial Gazetteer vol. 12 p.440)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "haig1928",
