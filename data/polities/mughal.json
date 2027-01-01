@@ -12,7 +12,7 @@
       "relation": "tributary",
       "from": 1772,
       "to": 1785,
-      "note": "Shah Alam II came back to Delhi in 1772 with Maratha help. (Imperial Gazetteer vol. 2 p.411)",
+      "note": "Shah Alam II came back to Delhi in 1772 with Maratha help; the Gazetteer has 1771. (Imperial Gazetteer vol. 2 p.411)",
       "sources": [
         "igi1909"
       ]
@@ -467,7 +467,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Patna and the Bengal capital Tanda fell in 1574. Bhakkar in upper Sindh came over the same year. (Imperial Gazetteer vol. 2 p.398)",
+      "note": "Patna and the Bengal capital Tanda fell in 1574. Bhakkar in upper Sindh came over the same year. The Gazetteer has Bengal first taken in 1575. (Imperial Gazetteer vol. 2 p.398)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
@@ -825,7 +825,7 @@
       "begin_change": "conquest",
       "end_change": "unknown",
       "confidence": "medium",
-      "note": "Shah Jahan's armies held Balkh and Badakhshan in 1646-47. (Imperial Gazetteer vol. 2 p.401)",
+      "note": "Shah Jahan's armies held Balkh and Badakhshan in 1646-47. The Gazetteer has the campaign begin in 1645. (Imperial Gazetteer vol. 2 p.401)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",

@@ -14,6 +14,7 @@ Komal asked for unused time to go into the map. What to do with it was delegated
 - **Nearly all of them hold.** Most of the doubtful ones were faults of the scans: lost page numbers and misread names.
 - **25 borders and links were put right:** a better page (Gwadar, Halebid, Herat, the Tarai given back in 1860), a second book (Cooch Behar, the Cholas after 949, Banavasi), or a label where the page backs only the kingdom and not the border (Kamarupa, Warangal). So 73 borders have no page for the whole border, not 69.
 - **Where a book disagrees, the note now says so:** Kota from about 1625 and not 1631, Herat in 1380 and not 1381, Banavasi in 1302.
+- **Then the years.** Where a note gives a year and the page it names has another one for the same event, the note now says what the book has: 35 more notes, such as Multan lost in 1525 and not 1528, or Bikaner taken in 1541 and not 1542. Most differ by a year or two.
 - **The areas of 1909** were compared too, and no wrong one was found. The table in volume 4 cannot be read in the scan, so the states' own articles were used.
 - **No border and no year moved.**
 

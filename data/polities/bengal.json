@@ -101,7 +101,7 @@
       "end_change": "conquest",
       "name": "Lakhnauti under the Khalji rulers",
       "confidence": "medium",
-      "note": "North and west Bengal, ruled from Lakhnauti after the raid on Nadia, about 1200-1204. Largely independent until 1225. (Smith 1914 p.405-406; Imperial Gazetteer vol. 2 p.359, 371)",
+      "note": "North and west Bengal, ruled from Lakhnauti after the raid on Nadia, about 1200-1204. Smith puts the raid probably in 1199. Largely independent until 1225. (Smith 1914 p.405-406; Imperial Gazetteer vol. 2 p.359, 371)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
@@ -191,7 +191,7 @@
       "end_change": "succession",
       "name": "Bengal Sultanate (house of Ganesha)",
       "confidence": "medium",
-      "note": "Raja Ganesha's son rules as Sultan Jalaluddin Muhammad. The Imperial Gazetteer dates this break in the Ilyas line 1407-46. (Imperial Gazetteer vol. 7 p.212, 218)",
+      "note": "Raja Ganesha's son rules as Sultan Jalaluddin Muhammad. The Imperial Gazetteer dates this break in the Ilyas line 1407-46, and has Jalaluddin king in 1414. (Imperial Gazetteer vol. 7 p.212, 218)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -395,7 +395,7 @@
       "end_change": "succession",
       "name": "Bengal Sultanate (Muhammad Shahi dynasty)",
       "confidence": "medium",
-      "note": "The Sur governor of Bengal made himself king when Islam Shah died. (Imperial Gazetteer vol. 2 p.373; Smith 1917 p.122)",
+      "note": "The Sur governor of Bengal made himself king when Islam Shah died. The Gazetteer has him killed in 1554. (Imperial Gazetteer vol. 2 p.373; Smith 1917 p.122)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
@@ -447,7 +447,7 @@
       "end_change": "conquest",
       "name": "Bengal Sultanate (Karrani dynasty)",
       "confidence": "medium",
-      "note": "Daud Khan lost Patna and Tanda in 1574 and fought on from Orissa and the east. He was killed at Rajmahal in July 1576. (Imperial Gazetteer vol. 2 p.373)",
+      "note": "Daud Khan lost Patna and Tanda in 1574 and fought on from Orissa and the east. He was killed at Rajmahal in July 1576. The Gazetteer dates the attack on Patna 1575. (Imperial Gazetteer vol. 2 p.373)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "igi1909",
