@@ -6,6 +6,17 @@ Every choice we make about Mapping India goes here: what was asked, the options,
 
 ---
 
+## 1 Jan 2027: every page number compared with its book
+
+Komal asked for unused time to go into the map. What to do with it was delegated. The plan says that checking the drafts against their sources counts most, so Claude compared every page a note names with the text of that page.
+
+- **3,509 page citations** were looked up in the book texts on the laptop: do the names and years of the note stand on the page? A script sorted them, and the ones it was unsure of were read one by one. 216 more name a book whose text is not here.
+- **Nearly all of them hold.** Most of the doubtful ones were faults of the scans: lost page numbers and misread names.
+- **25 borders and links were put right:** a better page (Gwadar, Halebid, Herat, the Tarai given back in 1860), a second book (Cooch Behar, the Cholas after 949, Banavasi), or a label where the page backs only the kingdom and not the border (Kamarupa, Warangal). So 73 borders have no page for the whole border, not 69.
+- **Where a book disagrees, the note now says so:** Kota from about 1625 and not 1631, Herat in 1380 and not 1381, Banavasi in 1302.
+- **The areas of 1909** were compared too, and no wrong one was found. The table in volume 4 cannot be read in the scan, so the states' own articles were used.
+- **No border and no year moved.**
+
 ## 31 Dec 2026, second part: visits are counted, for those who say yes
 
 Komal has Google Analytics on other pages (LINITE and the portfolio) and asked whether the map can have it too. How was delegated.

@@ -173,12 +173,13 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sundara Chola and Uttama Chola win back the north after the death of Krishna III. (for Thanjavur: Smith 1914 p.464; Oxford History 1923 p.206)",
+      "note": "Sundara Chola and Uttama Chola win back the north after the death of Krishna III. (Smith 1914 p.464) Sewell has Uttama take the throne from his cousin about 969. (Sewell 1932 p.51, 53) (for Thanjavur: Smith 1914 p.465)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
         "oxford1923",
-        "wikipedia"
+        "wikipedia",
+        "sewell1932"
       ],
       "status": "draft",
       "regions": "venkatagiri madanapalle chandragiri chittoor tondaimandalam nadu-naadu cholamandalam"

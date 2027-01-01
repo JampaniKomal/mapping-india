@@ -164,11 +164,12 @@
       "begin_change": "annexation",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The central Punjab annexed about 1021 and ruled by a governor at Lahore. (Smith 1914 p.374)",
+      "note": "The central Punjab annexed about 1021 and ruled by a governor at Lahore. (Smith 1914 p.374; Imperial Gazetteer vol. 2 p.311)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "igi1909"
       ],
       "status": "draft",
       "regions": "kabulistan nangarhar bamiyan-region zabulistan kandahar-region sistan herat-region khurasan balkh-region tokharistan -khuttal gandhara swat dir bajaur hazara bannu-region derajat sind-sagar chaj rechna bari jullundur-region bahawalpur-region -derawar"

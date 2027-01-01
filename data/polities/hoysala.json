@@ -191,7 +191,7 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Kaveri lands lost to the Pandyas. The kingdom was divided between two brothers from 1254 to 1292. (Rice 1909 p.97) (for Halebidu: Oxford History 1923 p.203)",
+      "note": "The Kaveri lands lost to the Pandyas. The kingdom was divided between two brothers from 1254 to 1292. (Rice 1909 p.97) (for Halebidu: Oxford History 1923 p.203-204)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "rice1909",
@@ -225,11 +225,12 @@
       "begin_change": "conquest",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Ballala III takes the Banavasi country while the Seunas are weakened. (Imperial Gazetteer vol. 2 p.343)",
+      "note": "Ballala III takes the Banavasi country while the Seunas are weakened. Sewell has him march to Banavasi only in 1302. (Sewell 1932 p.174) (for Halebidu: Imperial Gazetteer vol. 2 p.343)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "wikipedia",
-        "igi1909"
+        "igi1909",
+        "sewell1932"
       ],
       "status": "draft",
       "regions": "penukonda madanapalle bellary-region -rayadrug nolambavadi banavasi-region hoysala-nad -coorg -kalasa gangavadi -piriyapatna dharmapuri krishnagiri"
@@ -258,11 +259,12 @@
       "begin_change": "independence",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The northern edge goes to Kampili. (Sewell 1932 p.179)",
+      "note": "The northern edge goes to Kampili. (Cambridge History vol. 3 p.140) (for Ballala III in Mysore: Sewell 1932 p.179)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "sewell1932",
-        "wikipedia"
+        "wikipedia",
+        "haig1928"
       ],
       "status": "draft",
       "regions": "penukonda madanapalle nolambavadi banavasi-region hoysala-nad -kalasa gangavadi dharmapuri krishnagiri"

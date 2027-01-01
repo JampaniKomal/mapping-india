@@ -26,7 +26,7 @@ It works on phones, and offline after the first visit. Nothing on the page comes
 
 ## How sure is it?
 
-This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. Every border cites a book or a scholarly article: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. For 2,178 borders the note names the page; for the others it names a page for a part of the note only, such as one town, or no page at all. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The map shows doubt: the paler the colour, the less certain the land.
+This is a first version. **Every border is still a draft:** no person has yet checked it against its sources. Every border cites a book or a scholarly article: mostly the *Imperial Gazetteer of India* (1907-1909) and Vincent Smith's histories, and for the early centuries older regional histories. For 2,174 borders the note names the page; for the others it names a page for a part of the note only, such as one town, or no page at all. Many of these books are a century old, so most borders also use the state's article in the English Wikipedia for facts and dates. The map shows doubt: the paler the colour, the less certain the land.
 
 [Where the map is weakest](docs/WEAK_SPOTS.md) lists, century by century, what is guessed, what is missing and where the sources disagree. If you know one of those subjects, that is where help counts most.
 

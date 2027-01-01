@@ -58,11 +58,12 @@
       "begin_change": "founding",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "Sukapha, a Tai prince, crosses the Patkai hills and settles south of the Brahmaputra. (Smith 1914 p.370)",
+      "note": "Sukapha, a Tai prince, crosses the Patkai hills and settles south of the Brahmaputra. (Gait 1906 p.72-73; Smith 1914 p.370)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "smith1914",
-        "wikipedia"
+        "wikipedia",
+        "gait1906"
       ],
       "status": "draft",
       "regions": "garhgaon"
@@ -296,7 +297,7 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "medium",
-      "note": "The Moamoria leader is recognised as ruler of the Matak country in the east. (Gait 1906 p.218-219) (for Gauhati: Imperial Gazetteer vol. 6 p.29)",
+      "note": "The Moamoria leader is recognised as ruler of the Matak country in the east. (Gait 1906 p.218) (for Gauhati: Imperial Gazetteer vol. 6 p.31-32)",
       "method": "drawn from the sources' descriptions",
       "sources": [
         "gait1906",

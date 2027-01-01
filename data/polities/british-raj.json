@@ -44,10 +44,11 @@
       "begin_change": "treaty",
       "end_change": "conquest",
       "confidence": "high",
-      "note": "Osmanabad and the Raichur Doab go back to Hyderabad, and the western Tarai to Nepal, after the revolt of 1857. (Imperial Gazetteer vol. 2 p.515) Sindhia cedes Burhanpur. (Imperial Gazetteer vol. 19 p.108-109; vol. 9 p.105)",
+      "note": "Osmanabad and the Raichur Doab go back to Hyderabad, and the western Tarai to Nepal, after the revolt of 1857. (Imperial Gazetteer vol. 13 p.242; Aitchison vol. 2 p.97) Sindhia cedes Burhanpur. (Imperial Gazetteer vol. 19 p.108-109; vol. 9 p.105)",
       "method": "drawn from the sources' descriptions",
       "sources": [
-        "igi1909"
+        "igi1909",
+        "aitchison1909"
       ],
       "status": "draft",
       "regions": "gandhara -tirah -kurram hazara bannu derajat sind-sagar chaj rechna bari jullundur hoshiarpur ludhiana sirhind ferozepore ambala haryana -narnaul -loharu kangra-hills -chamba -mandi -suket upper-sind -khairpur lower-sind ajmer dhandhuka central-gujarat -cambay -baroda broach surat dangs khandwa burhanpur jhansi lalitpur kalpi mahoba banda kalinjar dahala raipur ratanpur durg sirpur korba dhamtari khandesh berar nagpur-region desh -bhor -phaltan -aundh -akalkot south-maratha -kolhapur -sangli -jath -mudhol -jamkhandi north-konkan -jawhar -janjira mahad dabhol ratnagiri rajapur kalinga vengi -yanam guntur-region nellore-region rayalaseema -banganapalle bellary vijayanagara harpanahalli banavasi karwar honavar coorg tuluva tondaimandalam -pondicherry nadu-naadu kongu cholamandalam -karaikal -pudukkottai pandya-nadu malabar -mahe upper-doab braj kannauj-region rohilkhand -rampur awadh purvanchal kumaon srinagar-garhwal chamoli magadha tirhut anga jharkhand utkala -athgarh -nilgiri-state angul khondmals west-orissa -patna-state -sonpur -kalahandi varendra radha -chandernagore vanga samatata sylhet-region chittagong-region jalpaiguri goalpara lower-assam upper-assam cachar jaintia darjeeling arakan toungoo lower-burma andamans"
